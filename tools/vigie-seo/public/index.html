@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigie SEO</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#1d2321;--muted:#5d6763;--line:#e1e5e1;--brand:#0f7a5c;--brand2:#e9f5f0;--err:#c0392b;--warn:#c27c0e;--note:#2f6db5;--ok:#1e8a55}
+@media (prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b201e;--ink:#e8ece9;--muted:#9aa5a0;--line:#2b322f;--brand:#3fbf92;--brand2:#1d2c26;--err:#ef6b5b;--warn:#e2a33a;--note:#6ea6ea;--ok:#4cc98a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand)}header{background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.logo{font-weight:800;font-size:18px;letter-spacing:-.3px}.logo span{color:var(--brand)}nav a{margin-right:14px;text-decoration:none;color:var(--muted);font-weight:600}nav a.on{color:var(--ink)}
+main{max-width:1150px;margin:0 auto;padding:20px 16px 60px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:24px 0 10px}.muted{color:var(--muted)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.btn{border:0;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer;background:var(--brand);color:#fff;font-size:14px}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}.btn:disabled{opacity:.5;cursor:wait}
+input,select{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 10px;font-size:14px}
+.score{font-size:40px;font-weight:800;line-height:1}.pill{display:inline-block;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:700}
+.e{color:var(--err)}.w{color:var(--warn)}.n{color:var(--note)}.okc{color:var(--ok)}.pe{background:color-mix(in srgb,var(--err) 14%,transparent);color:var(--err)}.pw{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.pn{background:color-mix(in srgb,var(--note) 14%,transparent);color:var(--note)}
+.kpis{display:flex;gap:12px;flex-wrap:wrap}.kpi{flex:1 1 140px}.kpi b{display:block;font-size:26px}.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;cursor:pointer;white-space:nowrap}td.url{word-break:break-all}
+.issue{border-bottom:1px solid var(--line);padding:10px 0}.issue summary{cursor:pointer;display:flex;gap:10px;align-items:center;list-style:none}.issue summary::-webkit-details-marker{display:none}.issue ul{margin:8px 0 0;padding-left:18px;max-height:320px;overflow:auto}
+.delta{font-size:12px;font-weight:700}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;font-weight:600}.tabs button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--brand);border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}@keyframes s{to{transform:rotate(360deg)}}
+.chart{width:100%;height:120px}.empty{padding:30px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="logo">Vigie <span>SEO</span></div><nav><a href="#/" data-n="home">Projets</a><a href="#/page" data-n="page">Contrôle d'une page</a><a href="#/aide" data-n="aide">Aide</a></nav></header>
+<main id="app"></main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const api = async (p, o = {}) => { const r = await fetch("/api" + p, { headers: { "content-type": "application/json" }, ...o }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || r.status); return r.json(); };
+const fmtDate = (d) => d ? new Date(d).toLocaleString("fr-FR", { dateStyle: "medium", timeStyle: "short" }) : "–";
+const sevPill = { error: '<span class="pill pe">Erreur</span>', warning: '<span class="pill pw">Avertissement</span>', notice: '<span class="pill pn">Remarque</span>' };
+const color = (v) => v >= 90 ? "okc" : v >= 70 ? "w" : "e";
+let timer;
+
+function delta(now, before, lowerIsBetter = true) {
+  if (before === undefined || before === null) return "";
+  const d = now - before; if (!d) return '<span class="delta muted">=</span>';
+  const good = lowerIsBetter ? d < 0 : d > 0;
+  return `<span class="delta ${good ? "okc" : "e"}">${d > 0 ? "+" : ""}${d}</span>`;
+}
+
+async function home() {
+  const ps = await api("/projects");
+  $("#app").innerHTML = `<h1>Mes projets</h1><p class="muted">Ajoutez un site : Vigie SEO l'explore, contrôle chaque page et garde l'historique de vos audits.</p>
+  <form id="add" class="card row" style="margin:16px 0"><input name="url" placeholder="monsite.org" required style="flex:2 1 220px"><input name="name" placeholder="Nom (facultatif)" style="flex:1 1 160px"><select name="maxPages"><option>50</option><option>100</option><option selected>200</option><option>500</option><option>1000</option></select><button class="btn">Ajouter et auditer</button></form>
+  <div class="grid">${ps.map((p) => `<a class="card" href="#/p/${p.id}" style="text-decoration:none;color:inherit">
+    <div class="row" style="justify-content:space-between"><b>${esc(p.name)}</b>${p.running ? '<span class="spin"></span>' : ""}</div>
+    <div class="muted" style="font-size:13px">${esc(p.url)}</div>
+    ${p.last ? `<div class="row" style="margin-top:12px;gap:16px"><div><div class="score ${color(p.last.health)}">${p.last.health}%</div><div class="muted" style="font-size:12px">santé ${delta(p.last.health, p.prev?.health, false)}</div></div>
+      <div style="font-size:13px"><span class="e">${p.last.errors} erreurs</span> ${delta(p.last.errors, p.prev?.errors)}<br><span class="w">${p.last.warnings} avertissements</span> ${delta(p.last.warnings, p.prev?.warnings)}<br><span class="muted">${p.last.crawled} pages · ${fmtDate(p.last.date)}</span></div></div>`
+      : `<p class="muted">${p.running ? `Audit en cours : ${p.running.crawled}/${p.running.max} pages` : "Pas encore d'audit"}</p>`}
+  </a>`).join("") || '<div class="card empty muted">Aucun projet pour l\'instant.</div>'}</div>`;
+  $("#add").onsubmit = async (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); e.target.querySelector("button").disabled = true; try { const p = await api("/projects", { method: "POST", body: JSON.stringify(f) }); location.hash = "#/p/" + p.id; } catch (err) { alert(err.message); e.target.querySelector("button").disabled = false; } };
+  if (ps.some((p) => p.running)) timer = setTimeout(route, 3000);
+}
+
+let state = { tab: "apercu", sort: "url", dir: 1, q: "", sev: "all" };
+async function project(id) {
+  const p = await api(`/projects/${id}/status`);
+  let a = null; try { a = await api(`/projects/${id}/audits/latest`); } catch {}
+  const hist = await api(`/projects/${id}/audits`);
+  const run = p.running ? `<span class="spin"></span> Audit en cours : <b>${p.running.crawled}</b>/${p.running.max} pages` : "";
+  let html = `<div class="row" style="justify-content:space-between"><div><h1>${esc(p.name)}</h1><div class="muted">${esc(p.url)} · ${p.maxPages} pages max · dernier audit : ${fmtDate(a?.date)}</div></div>
+   <div class="row">${run}<button class="btn" id="run" ${p.running ? "disabled" : ""}>Relancer l'audit</button>${a ? `<a class="btn ghost" href="/api/projects/${id}/audits/latest?format=csv">Exporter CSV</a>` : ""}<button class="btn ghost" id="del">Supprimer</button></div></div>`;
+  if (!a) { $("#app").innerHTML = html + `<div class="card empty muted" style="margin-top:16px">${p.running ? "Premier audit en cours…" : "Aucun audit."}</div>`; bindProject(id); if (p.running) timer = setTimeout(route, 2500); return; }
+  const s = a.scores, pv = a.previous;
+  html += `<div class="tabs">${[["apercu", "Vue d'ensemble"], ["problemes", "Problèmes"], ["pages", "Pages explorées"], ["historique", "Historique"]].map(([k, l]) => `<button data-t="${k}" class="${state.tab === k ? "on" : ""}">${l}</button>`).join("")}</div><div id="tab"></div>`;
+  $("#app").innerHTML = html; bindProject(id);
+  document.querySelectorAll("[data-t]").forEach((b) => b.onclick = () => { state.tab = b.dataset.t; project(id); });
+  const T = $("#tab");
+  if (state.tab === "apercu") {
+    const top = [...a.issues].sort((x, y) => ["error", "warning", "notice"].indexOf(x.severity) - ["error", "warning", "notice"].indexOf(y.severity) || y.count - x.count).slice(0, 6);
+    const worst = Object.entries(a.issues.reduce((m, i) => { for (const it of i.items) if (i.severity !== "notice") (m[it.url] = m[it.url] || []).push(i.label); return m; }, {})).sort((x, y) => y[1].length - x[1].length).slice(0, 6);
+    T.innerHTML = `<div class="kpis"><div class="card kpi"><span class="muted">Santé du site</span><b class="${color(s.health)}">${s.health}% ${delta(s.health, pv?.scores.health, false)}</b><div class="bar"><i style="width:${s.health}%"></i></div></div>
+      <div class="card kpi"><span class="muted">Pages explorées</span><b>${s.crawled}</b><span class="muted" style="font-size:13px">${s.pagesWithIssues} avec problèmes</span></div>
+      <div class="card kpi"><span class="muted">Erreurs</span><b class="e">${s.errors} ${delta(s.errors, pv?.scores.errors)}</b></div>
+      <div class="card kpi"><span class="muted">Avertissements</span><b class="w">${s.warnings} ${delta(s.warnings, pv?.scores.warnings)}</b></div>
+      <div class="card kpi"><span class="muted">Remarques</span><b class="n">${s.notices} ${delta(s.notices, pv?.scores.notices)}</b></div></div>
+      <div class="grid" style="margin-top:14px"><div class="card"><h2 style="margin-top:0">Principaux problèmes</h2>${top.map((i) => `<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)"><span>${sevPill[i.severity]} ${esc(i.label)}</span><b>${i.count}</b></div>`).join("") || '<p class="okc">Aucun problème 🎉</p>'}</div>
+      <div class="card"><h2 style="margin-top:0">Notes par thème</h2>${Object.entries(s.themes).map(([k, v]) => `<div style="margin:6px 0"><div class="row" style="justify-content:space-between"><span>${esc(k)}</span><b class="${color(v)}">${v}%</b></div><div class="bar"><i style="width:${v}%"></i></div></div>`).join("")}</div>
+      <div class="card"><h2 style="margin-top:0">Pages à améliorer</h2>${worst.map(([u, l]) => `<div style="padding:6px 0;border-bottom:1px solid var(--line);font-size:13px"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/[^/]+/, "") || "/")}</a><br><span class="muted">${esc(l.join(", "))}</span></div>`).join("") || '<p class="muted">Rien à signaler.</p>'}</div>
+      <div class="card"><h2 style="margin-top:0">Exploration</h2><p style="font-size:14px">${a.complete ? "Site exploré en entier" : `<span class='w'>Exploration partielle</span> (limite de ${a.maxPages} pages atteinte : les liens entrants ne sont pas comptés)`}<br>robots.txt : ${a.robotsFound ? "trouvé" : "<span class='w'>absent</span>"}<br>Plan du site : ${a.sitemapCount} adresses<br>Pages bloquées : ${a.blocked.length}<br>Temps moyen : ${Math.round(a.pages.filter((x) => x.ms).reduce((t, x) => t + x.ms, 0) / Math.max(1, a.pages.filter((x) => x.ms).length))} ms</p></div></div>`;
+  }
+  if (state.tab === "problemes") {
+    const list = a.issues.filter((i) => state.sev === "all" || i.severity === state.sev).sort((x, y) => ["error", "warning", "notice"].indexOf(x.severity) - ["error", "warning", "notice"].indexOf(y.severity) || y.count - x.count);
+    T.innerHTML = `<div class="row" style="margin-bottom:8px">${[["all", "Tous"], ["error", "Erreurs"], ["warning", "Avertissements"], ["notice", "Remarques"]].map(([k, l]) => `<button class="btn ${state.sev === k ? "" : "ghost"}" data-s="${k}">${l}</button>`).join("")}</div>
+      <div class="card">${list.map((i) => { const before = pv?.counts?.[i.id]; return `<details class="issue"><summary>${sevPill[i.severity]} <b style="flex:1">${esc(i.label)}</b><span class="muted" style="font-size:13px">${esc(i.category)}</span> <b>${i.count}</b> ${delta(i.count, before ?? 0)}</summary><p class="muted" style="margin:6px 0">💡 ${esc(i.advice)}</p><ul>${i.items.map((it) => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.url)}</a>${it.detail ? ` <span class="muted">– ${esc(it.detail)}</span>` : ""}</li>`).join("")}</ul></details>`; }).join("") || '<p class="okc">Aucun problème dans cette catégorie.</p>'}
+      ${pv ? `<p class="muted" style="font-size:13px">Problèmes résolus depuis l'audit précédent : ${Object.keys(pv.counts).filter((k) => !a.issues.some((i) => i.id === k)).length}</p>` : ""}</div>`;
+    T.querySelectorAll("[data-s]").forEach((b) => b.onclick = () => { state.sev = b.dataset.s; project(id); });
+  }
+  if (state.tab === "pages") {
+    const cols = [["url", "Adresse"], ["status", "HTTP"], ["ms", "ms"], ["words", "Mots"], ["inbound", "Liens entrants"], ["depth", "Profondeur"], ["title", "Titre"]];
+    const rows = a.pages.filter((x) => !state.q || (x.url + " " + (x.title || "")).toLowerCase().includes(state.q.toLowerCase())).sort((x, y) => { const k = state.sort; return ((x[k] ?? -1) > (y[k] ?? -1) ? 1 : -1) * state.dir; });
+    T.innerHTML = `<div class="row" style="margin-bottom:8px"><input id="q" placeholder="Filtrer les pages…" value="${esc(state.q)}" style="flex:1"> <span class="muted">${rows.length} pages</span></div><div class="card" style="overflow:auto"><table><tr>${cols.map(([k, l]) => `<th data-k="${k}">${l}${state.sort === k ? (state.dir > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr>
+      ${rows.slice(0, 500).map((x) => `<tr><td class="url"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url.replace(/^https?:\/\/[^/]+/, "") || "/")}</a>${x.noindex ? ' <span class="pill pn">noindex</span>' : ""}${x.blocked ? ' <span class="pill pn">bloquée</span>' : ""}</td><td class="${x.status >= 400 || x.status === 0 ? "e" : ""}">${x.status ?? "–"}</td><td class="${x.ms > 1500 ? "w" : ""}">${x.ms ?? "–"}</td><td class="${x.words < 200 ? "w" : ""}">${x.words ?? "–"}</td><td>${x.inbound ?? 0}</td><td>${x.depth ?? "–"}</td><td>${esc(x.title || "")} <span class="muted" style="font-size:12px">${x.title ? `(${x.title.length})` : ""}</span></td></tr>`).join("")}</table></div>`;
+    T.querySelectorAll("th").forEach((th) => th.onclick = () => { if (state.sort === th.dataset.k) state.dir *= -1; else { state.sort = th.dataset.k; state.dir = 1; } project(id); });
+    const q = $("#q"); q.oninput = () => { state.q = q.value; clearTimeout(q.t); q.t = setTimeout(() => project(id).then(() => { const n = $("#q"); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }), 350); };
+  }
+  if (state.tab === "historique") {
+    const h = [...hist].reverse(), W = 600, H = 120, max = 100;
+    const pts = h.map((x, i) => `${h.length > 1 ? (i / (h.length - 1)) * (W - 20) + 10 : W / 2},${H - 10 - (x.health / max) * (H - 20)}`).join(" ");
+    T.innerHTML = `<div class="card"><h2 style="margin-top:0">Évolution de la santé</h2><svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--brand)" stroke-width="3"/>${h.map((x, i) => `<circle cx="${h.length > 1 ? (i / (h.length - 1)) * (W - 20) + 10 : W / 2}" cy="${H - 10 - (x.health / max) * (H - 20)}" r="4" fill="var(--brand)"><title>${x.health}% – ${fmtDate(x.date)}</title></circle>`).join("")}</svg>
+      <table><tr><th>Date</th><th>Santé</th><th>Pages</th><th>Erreurs</th><th>Avertissements</th><th>Remarques</th></tr>${hist.map((x) => `<tr><td>${fmtDate(x.date)}</td><td class="${color(x.health)}">${x.health}%</td><td>${x.crawled}</td><td class="e">${x.errors}</td><td class="w">${x.warnings}</td><td class="n">${x.notices}</td></tr>`).join("")}</table></div>`;
+  }
+  if (p.running) timer = setTimeout(route, 3000);
+}
+function bindProject(id) {
+  $("#run").onclick = async () => { await api(`/projects/${id}/run`, { method: "POST" }); route(); };
+  $("#del").onclick = async () => { if (confirm("Supprimer ce projet et son historique ?")) { await api(`/projects/${id}`, { method: "DELETE" }); location.hash = "#/"; } };
+}
+
+function pageCheck() {
+  $("#app").innerHTML = `<h1>Contrôle d'une page</h1><p class="muted">Analyse immédiate d'une seule adresse : balises, contenu, données structurées, liens.</p>
+  <form id="f" class="card row" style="margin:16px 0"><input name="url" placeholder="https://monsite.org/ma-page/" required style="flex:1"><button class="btn">Analyser</button></form><div id="r"></div>`;
+  $("#f").onsubmit = async (e) => { e.preventDefault(); const b = e.target.querySelector("button"); b.disabled = true; $("#r").innerHTML = '<span class="spin"></span> Analyse…';
+    try { const { page: p, issues } = await api("/check", { method: "POST", body: JSON.stringify({ url: e.target.url.value }) });
+      const facts = [["HTTP", p.status], ["Temps", p.ms + " ms"], ["Titre", `${p.title || "–"} (${(p.title || "").length})`], ["Description", `${p.description || "–"} (${(p.description || "").length})`], ["H1", (p.h1 || []).join(" | ") || "–"], ["Mots", p.words], ["Canonical", p.canonical || "–"], ["Langue", p.lang || "–"], ["hreflang", (p.hreflang || []).map((h) => h.lang).join(", ") || "–"], ["Données structurées", (p.jsonld || []).join(", ") || "–"], ["Liens internes / externes", `${(p.internal || []).length} / ${(p.external || []).length}`], ["Images sans alt", `${p.imagesNoAlt ?? 0} sur ${p.images ?? 0}`], ["HSTS", p.hsts ? "oui" : "non"], ["Indexable", p.noindex ? "non (noindex)" : "oui"]];
+      $("#r").innerHTML = `<div class="grid"><div class="card"><h2 style="margin-top:0">Résultat</h2>${issues.length ? issues.map((i) => `<div style="padding:6px 0;border-bottom:1px solid var(--line)">${sevPill[i.severity]} ${esc(i.label)}${i.items[0].detail ? ` <span class="muted">– ${esc(i.items[0].detail)}</span>` : ""}<div class="muted" style="font-size:13px">💡 ${esc(i.advice)}</div></div>`).join("") : '<p class="okc">Aucun problème détecté 🎉</p>'}</div>
+        <div class="card"><h2 style="margin-top:0">Détails</h2><table>${facts.map(([k, v]) => `<tr><th style="cursor:default">${k}</th><td class="url">${esc(v)}</td></tr>`).join("")}</table></div></div>`;
+    } catch (err) { $("#r").innerHTML = `<p class="e">${esc(err.message)}</p>`; } b.disabled = false; };
+}
+
+function aide() {
+  $("#app").innerHTML = `<h1>Aide</h1><div class="card"><p><b>Vigie SEO</b> est votre outil personnel d'audit SEO. Il fonctionne sans abonnement et sans envoyer vos données à un service tiers.</p>
+  <ul><li><b>Projets</b> : un site par projet. L'audit explore le site depuis l'accueil et le plan du site, dans la limite de pages choisie, en respectant robots.txt.</li>
+  <li><b>Santé du site</b> : part des pages sans erreur ni avertissement (une page avec un avertissement compte pour un tiers environ).</li>
+  <li><b>Erreurs</b> : à corriger en priorité (pages cassées, titres en double…). <b>Avertissements</b> : à améliorer. <b>Remarques</b> : à vérifier, parfois voulues.</li>
+  <li><b>Historique</b> : chaque audit est gardé (20 derniers) ; les flèches montrent l'évolution depuis l'audit précédent.</li>
+  <li>Un nouvel audit est lancé automatiquement chaque semaine tant que l'outil reste allumé.</li></ul>
+  <p class="muted">Données non incluses (elles demandent des bases payantes) : volumes de mots-clés, positions Google en temps réel, liens externes (backlinks). Pour vos vrais clics et positions, utilisez Google Search Console.</p></div>`;
+}
+
+function route() {
+  clearTimeout(timer);
+  const h = location.hash.slice(1) || "/";
+  document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("on", (h === "/" || h.startsWith("/p/")) ? a.dataset.n === "home" : h.startsWith("/" + a.dataset.n)));
+  const m = h.match(/^\/p\/([\w-]+)/);
+  (m ? project(m[1]) : h === "/page" ? Promise.resolve(pageCheck()) : h === "/aide" ? Promise.resolve(aide()) : home()).catch((e) => $("#app").innerHTML = `<p class="e">${esc(e.message)}</p>`);
+}
+window.onhashchange = () => { state = { ...state, tab: "apercu", q: "", sev: "all" }; route(); };
+route();
+</script>
+</body>
+</html>
