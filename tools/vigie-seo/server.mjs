@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import dns from "node:dns/promises";
 import net from "node:net";
 import { audit, scores, checkPage, CHECKS } from "./crawler.mjs";
+import { suggestions, competitor } from "./insights.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.VIGIE_DATA || path.join(HERE, "data");
@@ -30,11 +31,35 @@ async function publicUrl(raw) {
   try { u = new URL(String(raw || "").includes("://") ? raw : `https://${raw}`); } catch { return null; }
   if (!/^https?:$/.test(u.protocol) || /^(localhost|.*\.local|.*\.internal)$/i.test(u.hostname)) return null;
   const priv = (ip) => net.isIPv4(ip) ? /^(0|10|127|169\.254|172\.(1[6-9]|2\d|3[01])|192\.168|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7]))\./.test(ip + ".") : /^(::1?$|fc|fd|fe80)/i.test(ip);
+  if (process.env.VIGIE_SKIP_DNS_CHECK === "1" && !net.isIP(u.hostname)) return u; // tests derrière un proxy sans DNS
   try {
     const addrs = net.isIP(u.hostname) ? [u.hostname] : (await dns.lookup(u.hostname, { all: true })).map((a) => a.address);
     if (!addrs.length || addrs.some(priv)) return null;
   } catch { return null; }
   return u;
+}
+
+const compDir = (id) => path.join(DATA, "competitors", id);
+const compRunning = new Map(); // "projet:url" -> progression
+function listCompetitors(id) {
+  if (!fs.existsSync(compDir(id))) return [];
+  return fs.readdirSync(compDir(id)).filter((f) => f.endsWith(".json")).map((f) => {
+    const c = readJSON(path.join(compDir(id), f), {});
+    return { id: f.replace(/\.json$/, ""), url: c.url, date: c.date, pages: c.stats?.pages, words: c.stats?.words, gap: c.gap?.length || 0 };
+  }).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+}
+async function runCompetitor(p, u) {
+  const key = `${p.id}:${u.origin}`;
+  if (compRunning.has(key)) return;
+  compRunning.set(key, { url: u.origin, crawled: 0 });
+  try {
+    const files = listAudits(p.id);
+    const own = files[0] ? readJSON(path.join(auditDir(p.id), files[0]), null) : null;
+    const rep = await competitor(u.origin + "/", own, 60, (x) => compRunning.set(key, { url: u.origin, crawled: x.crawled }));
+    fs.mkdirSync(compDir(p.id), { recursive: true });
+    writeJSON(path.join(compDir(p.id), `${u.hostname.replace(/[^a-z0-9.-]/gi, "")}.json`), rep);
+  } catch (e) { console.error("Concurrent échoué", u.href, e); }
+  finally { compRunning.delete(key); }
 }
 
 function summary(p) {
@@ -102,6 +127,7 @@ const server = http.createServer(async (req, res) => {
     if (p && req.method === "DELETE" && !parts[3]) {
       writeJSON(projectsFile, projects().filter((x) => x.id !== p.id));
       fs.rmSync(auditDir(p.id), { recursive: true, force: true });
+      fs.rmSync(compDir(p.id), { recursive: true, force: true });
       return send(res, 200, { ok: true });
     }
     if (p && req.method === "PATCH" && !parts[3]) {
@@ -132,6 +158,27 @@ const server = http.createServer(async (req, res) => {
       const u = await publicUrl(b.url);
       if (!u) return send(res, 400, { error: "Adresse invalide ou non publique" });
       return send(res, 200, await checkPage(u.href));
+    }
+    if (parts[1] === "suggest" && req.method === "POST") {
+      const b = await readBody(req);
+      const q = String(b.q || "").trim().slice(0, 80);
+      if (!q) return send(res, 400, { error: "Mot-clé manquant" });
+      return send(res, 200, await suggestions(q, { lang: /^[a-z]{2}$/.test(b.lang) ? b.lang : "fr", country: /^[a-z]{2}$/.test(b.country) ? b.country : "tg" }));
+    }
+    if (p && parts[3] === "competitors" && !parts[4] && req.method === "GET")
+      return send(res, 200, { list: listCompetitors(p.id), running: [...compRunning.entries()].filter(([k]) => k.startsWith(p.id + ":")).map(([, v]) => v) });
+    if (p && parts[3] === "competitors" && !parts[4] && req.method === "POST") {
+      const b = await readBody(req);
+      const u = await publicUrl(b.url);
+      if (!u) return send(res, 400, { error: "Adresse invalide ou non publique" });
+      runCompetitor(p, u);
+      return send(res, 202, { ok: true });
+    }
+    if (p && parts[3] === "competitors" && parts[4]) {
+      const f = path.join(compDir(p.id), `${parts[4].replace(/[^a-z0-9.-]/gi, "")}.json`);
+      if (!fs.existsSync(f)) return send(res, 404, { error: "Analyse introuvable" });
+      if (req.method === "DELETE") { fs.unlinkSync(f); return send(res, 200, { ok: true }); }
+      return send(res, 200, readJSON(f, {}));
     }
     if (parts[1] === "checks") return send(res, 200, CHECKS);
     return send(res, 404, { error: "Introuvable" });

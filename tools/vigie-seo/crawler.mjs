@@ -1,5 +1,6 @@
 // Vigie SEO – robot d'audit : explore un site, mesure chaque page et liste les problèmes.
 import * as cheerio from "cheerio";
+import { terms, pageKeywords } from "./insights.mjs";
 
 const UA = "VigieSEO/1.0 (+audit personnel)";
 
@@ -67,7 +68,8 @@ async function readSitemap(url, seen = new Set(), depth = 0) {
 }
 
 function analyse(page, origin) {
-  const $ = cheerio.load(page.body);
+  // Un espace avant chaque balise pour que les mots de deux éléments voisins ne soient pas collés
+  const $ = cheerio.load(page.body.replace(/</g, " <"));
   const out = {};
   out.title = $("head > title").first().text().trim();
   out.description = ($('meta[name="description"]').attr("content") || "").trim();
@@ -78,6 +80,10 @@ function analyse(page, origin) {
   out.lang = $("html").attr("lang") || "";
   out.viewport = $('meta[name="viewport"]').length > 0;
   out.hreflang = $('link[rel="alternate"][hreflang]').map((_, e) => ({ lang: $(e).attr("hreflang"), href: normalize($(e).attr("href"), page.url) })).get();
+  // Toutes les balises utiles (affichées dans « Contrôle d'une page »)
+  out.tags = {};
+  $("meta[name], meta[property]").each((_, e) => { const k = $(e).attr("name") || $(e).attr("property"); if (/^(description|keywords|robots|author|og:|twitter:|article:|msvalidate|google-site)/i.test(k)) out.tags[k] = ($(e).attr("content") || "").slice(0, 300); });
+  out.headings = $("h1, h2, h3").map((_, e) => ({ level: e.tagName.toLowerCase(), text: $(e).text().replace(/\s+/g, " ").trim().slice(0, 140) })).get().slice(0, 60);
   out.ogTitle = !!$('meta[property="og:title"]').attr("content");
   out.ogImage = !!$('meta[property="og:image"]').attr("content");
   out.jsonld = [];
@@ -95,6 +101,7 @@ function analyse(page, origin) {
   $("script, style, noscript, template").remove();
   const text = ($("main").length ? $("main") : $("body")).text().replace(/\s+/g, " ").trim();
   out.words = text ? text.split(" ").length : 0;
+  out.topTerms = terms(`${out.title} ${out.h1.join(" ")} ${text}`, 15);
   out.internal = [];
   out.external = [];
   out.nofollowExternal = 0;
@@ -303,5 +310,5 @@ export async function checkPage(url) {
   const p = { url: u, status: r.status, ms: r.ms, error: r.error || null, redirects: [], hsts: !!r.headers["strict-transport-security"], depth: 0, inbound: 0, inSitemap: false, type: r.headers["content-type"] || "" };
   if (r.status === 200 && p.type.includes("html")) Object.assign(p, analyse(r, new URL(u).origin));
   const issues = computeIssues([p], { inSitemap: new Set() }).filter((i) => !["one_inbound", "orphan", "deep"].includes(i.id));
-  return { page: p, issues };
+  return { page: p, issues, keywords: p.topTerms ? pageKeywords({ ...p, topTerms: terms(r.body ? (() => { const $ = cheerio.load(r.body.replace(/</g, " <")); $("script, style, noscript, template").remove(); return `${p.title} ${(p.h1 || []).join(" ")} ${($("main").length ? $("main") : $("body")).text()}`; })() : "", 25) }) : [] };
 }

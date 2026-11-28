@@ -18,7 +18,7 @@ input,select{border:1px solid var(--line);background:var(--card);color:var(--ink
 .score{font-size:40px;font-weight:800;line-height:1}.pill{display:inline-block;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:700}
 .e{color:var(--err)}.w{color:var(--warn)}.n{color:var(--note)}.okc{color:var(--ok)}.pe{background:color-mix(in srgb,var(--err) 14%,transparent);color:var(--err)}.pw{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.pn{background:color-mix(in srgb,var(--note) 14%,transparent);color:var(--note)}
 .kpis{display:flex;gap:12px;flex-wrap:wrap}.kpi{flex:1 1 140px}.kpi b{display:block;font-size:26px}.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--brand)}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;cursor:pointer;white-space:nowrap}td.url{word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;cursor:pointer;white-space:nowrap}td.url{overflow-wrap:anywhere}.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr))}th.k{width:150px;white-space:normal;cursor:default}
 .issue{border-bottom:1px solid var(--line);padding:10px 0}.issue summary{cursor:pointer;display:flex;gap:10px;align-items:center;list-style:none}.issue summary::-webkit-details-marker{display:none}.issue ul{margin:8px 0 0;padding-left:18px;max-height:320px;overflow:auto}
 .delta{font-size:12px;font-weight:700}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;font-weight:600}.tabs button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--brand);border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}@keyframes s{to{transform:rotate(360deg)}}
@@ -26,7 +26,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 </style>
 </head>
 <body>
-<header><div class="logo">Vigie <span>SEO</span></div><nav><a href="#/" data-n="home">Projets</a><a href="#/page" data-n="page">Contrôle d'une page</a><a href="#/aide" data-n="aide">Aide</a></nav></header>
+<header><div class="logo">Vigie <span>SEO</span></div><nav><a href="#/" data-n="home">Projets</a><a href="#/page" data-n="page">Contrôle d'une page</a><a href="#/mots" data-n="mots">Idées de mots-clés</a><a href="#/aide" data-n="aide">Aide</a></nav></header>
 <main id="app"></main>
 <script>
 const $ = (s) => document.querySelector(s);
@@ -69,7 +69,7 @@ async function project(id) {
    <div class="row">${run}<button class="btn" id="run" ${p.running ? "disabled" : ""}>Relancer l'audit</button>${a ? `<a class="btn ghost" href="/api/projects/${id}/audits/latest?format=csv">Exporter CSV</a>` : ""}<button class="btn ghost" id="del">Supprimer</button></div></div>`;
   if (!a) { $("#app").innerHTML = html + `<div class="card empty muted" style="margin-top:16px">${p.running ? "Premier audit en cours…" : "Aucun audit."}</div>`; bindProject(id); if (p.running) timer = setTimeout(route, 2500); return; }
   const s = a.scores, pv = a.previous;
-  html += `<div class="tabs">${[["apercu", "Vue d'ensemble"], ["problemes", "Problèmes"], ["pages", "Pages explorées"], ["historique", "Historique"]].map(([k, l]) => `<button data-t="${k}" class="${state.tab === k ? "on" : ""}">${l}</button>`).join("")}</div><div id="tab"></div>`;
+  html += `<div class="tabs">${[["apercu", "Vue d'ensemble"], ["problemes", "Problèmes"], ["pages", "Pages explorées"], ["historique", "Historique"], ["concurrents", "Concurrents"]].map(([k, l]) => `<button data-t="${k}" class="${state.tab === k ? "on" : ""}">${l}</button>`).join("")}</div><div id="tab"></div>`;
   $("#app").innerHTML = html; bindProject(id);
   document.querySelectorAll("[data-t]").forEach((b) => b.onclick = () => { state.tab = b.dataset.t; project(id); });
   const T = $("#tab");
@@ -107,7 +107,46 @@ async function project(id) {
     T.innerHTML = `<div class="card"><h2 style="margin-top:0">Évolution de la santé</h2><svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--brand)" stroke-width="3"/>${h.map((x, i) => `<circle cx="${h.length > 1 ? (i / (h.length - 1)) * (W - 20) + 10 : W / 2}" cy="${H - 10 - (x.health / max) * (H - 20)}" r="4" fill="var(--brand)"><title>${x.health}% – ${fmtDate(x.date)}</title></circle>`).join("")}</svg>
       <table><tr><th>Date</th><th>Santé</th><th>Pages</th><th>Erreurs</th><th>Avertissements</th><th>Remarques</th></tr>${hist.map((x) => `<tr><td>${fmtDate(x.date)}</td><td class="${color(x.health)}">${x.health}%</td><td>${x.crawled}</td><td class="e">${x.errors}</td><td class="w">${x.warnings}</td><td class="n">${x.notices}</td></tr>`).join("")}</table></div>`;
   }
+  if (state.tab === "concurrents") await competitorsTab(id, T);
   if (p.running) timer = setTimeout(route, 3000);
+}
+
+async function competitorsTab(id, T) {
+  const c = await api(`/projects/${id}/competitors`);
+  const cur = state.comp && c.list.find((x) => x.id === state.comp) ? state.comp : c.list[0]?.id;
+  T.innerHTML = `<div class="card"><h2 style="margin-top:0">Analyser un concurrent</h2><p class="muted" style="margin-top:0">Vigie explore jusqu'à 60 pages du site concurrent (en respectant son robots.txt) : ses sujets, ses mots-clés, sa structure, et les mots-clés qu'il travaille mais pas vous.</p>
+    <form id="cf" class="row"><input name="url" placeholder="site-concurrent.com" required style="flex:1"><button class="btn">Analyser</button></form>
+    ${c.running.map((r) => `<p><span class="spin"></span> Analyse de ${esc(r.url)} : ${r.crawled} pages…</p>`).join("")}
+    ${c.list.length ? `<div class="row" style="margin-top:12px">${c.list.map((x) => `<button class="btn ${x.id === cur ? "" : "ghost"}" data-c="${esc(x.id)}">${esc(x.url.replace(/^https?:\/\//, ""))}</button>`).join("")}</div>` : ""}</div><div id="crep"></div>`;
+  T.querySelector("#cf").onsubmit = async (e) => { e.preventDefault(); try { await api(`/projects/${id}/competitors`, { method: "POST", body: JSON.stringify({ url: e.target.url.value }) }); project(id); } catch (err) { alert(err.message); } };
+  T.querySelectorAll("[data-c]").forEach((b) => b.onclick = () => { state.comp = b.dataset.c; project(id); });
+  if (c.running.length) timer = setTimeout(() => project(id), 4000);
+  if (!cur) return;
+  const r = await api(`/projects/${id}/competitors/${encodeURIComponent(cur)}`);
+  if (r.error) { $("#crep").innerHTML = `<div class="card" style="margin-top:14px"><p class="e">${esc(r.url)} : ${esc(r.error)}. Réessayez plus tard.</p><a href="#" id="cdel">Supprimer cette analyse</a></div>`; $("#cdel").onclick = async (e) => { e.preventDefault(); await api(`/projects/${id}/competitors/${encodeURIComponent(cur)}`, { method: "DELETE" }); state.comp = null; project(id); }; return; }
+  const s = r.stats;
+  $("#crep").innerHTML = `<div class="kpis" style="margin-top:14px"><div class="card kpi"><span class="muted">Pages dans son plan du site</span><b>${r.sitemapCount || "aucun"}</b></div>
+    <div class="card kpi"><span class="muted">Mots par page</span><b>${s.words}</b><span class="muted" style="font-size:13px">vous : ${s.ownWords}</span></div>
+    <div class="card kpi"><span class="muted">Temps de réponse</span><b>${s.ms} ms</b><span class="muted" style="font-size:13px">vous : ${s.ownMs} ms</span></div>
+    <div class="card kpi"><span class="muted">Pages avec description</span><b>${s.withDescription}/${s.pages}</b></div></div>
+    <div class="grid" style="margin-top:14px">
+    <div class="card"><h2 style="margin-top:0">Mots-clés qu'il travaille et pas vous</h2><p class="muted" style="margin-top:0;font-size:13px">Des idées de pages, de sections ou de mots à ajouter.</p>${r.gap.map((g) => `<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0"><span>${esc(g.term)}</span><span class="muted">${g.pages} pages</span></div>`).join("") || '<p class="muted">Aucun écart notable.</p>'}</div>
+    <div class="card"><h2 style="margin-top:0">Ses mots-clés principaux</h2>${r.topTerms.slice(0, 25).map((g) => `<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:4px 0"><span>${esc(g.term)}</span><span class="muted">${g.pages} p. · vous : <b class="${g.yours ? "okc" : "w"}">${g.yours}</b></span></div>`).join("")}</div>
+    <div class="card"><h2 style="margin-top:0">Structure du site</h2>${r.sections.map((x) => `<div class="row" style="justify-content:space-between;padding:3px 0"><span>/${esc(x.section)}</span><b>${x.pages}</b></div>`).join("")}<h2>Données structurées</h2>${r.schema.map((x) => `<span class="pill pn" style="margin:2px">${esc(x.type)} (${x.pages})</span>`).join(" ") || '<p class="muted">Aucune</p>'}</div></div>
+    <div class="card" style="margin-top:14px;overflow:auto"><h2 style="margin-top:0">Ses titres de pages</h2><table><tr><th>Page</th><th>Titre</th><th>H1</th><th>Mots</th></tr>${r.titles.map((x) => `<tr><td class="url"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url.replace(/^https?:\/\/[^/]+/, "") || "/")}</a></td><td>${esc(x.title)}</td><td>${esc(x.h1)}</td><td>${x.words}</td></tr>`).join("")}</table>
+    <p class="muted" style="font-size:13px">Analysé le ${fmtDate(r.date)} · ${r.crawled} pages explorées. <a href="#" id="cdel">Supprimer cette analyse</a></p></div>`;
+  $("#cdel").onclick = async (e) => { e.preventDefault(); await api(`/projects/${id}/competitors/${encodeURIComponent(cur)}`, { method: "DELETE" }); state.comp = null; project(id); };
+}
+
+function motsCles() {
+  $("#app").innerHTML = `<h1>Idées de mots-clés</h1><p class="muted">Ce que les internautes tapent vraiment dans Google autour d'un sujet (suggestions de recherche Google). Utilisez-les dans vos titres, vos textes et vos nouvelles pages.</p>
+  <form id="f" class="card row" style="margin:16px 0"><input name="q" placeholder="emploi lomé" required style="flex:2 1 220px"><select name="country"><option value="tg">Togo</option><option value="bj">Bénin</option><option value="ci">Côte d'Ivoire</option><option value="sn">Sénégal</option><option value="cm">Cameroun</option><option value="fr">France</option><option value="ca">Canada</option><option value="be">Belgique</option><option value="us">États-Unis</option></select><select name="lang"><option value="fr">Français</option><option value="en">Anglais</option></select><button class="btn">Chercher</button></form><div id="r"></div>`;
+  $("#f").onsubmit = async (e) => { e.preventDefault(); const b = e.target.querySelector("button"); b.disabled = true; $("#r").innerHTML = '<span class="spin"></span> Recherche des suggestions…';
+    try { const list = await api("/suggest", { method: "POST", body: JSON.stringify(Object.fromEntries(new FormData(e.target))) });
+      const group = (k, l) => { const x = list.filter((i) => i.kind === k); return x.length ? `<div class="card"><h2 style="margin-top:0">${l} <span class="muted">(${x.length})</span></h2>${x.map((i) => `<div style="padding:4px 0;border-bottom:1px solid var(--line)">${esc(i.q)}</div>`).join("")}</div>` : ""; };
+      $("#r").innerHTML = list.length ? `<div class="row" style="margin-bottom:10px"><button class="btn ghost" id="cp">Copier toute la liste</button><span class="muted">${list.length} idées</span></div><div class="grid">${group("principale", "Recherches principales")}${group("question", "Questions")}${group("suite", "Variantes")}</div>` : '<p class="muted">Aucune suggestion : essayez un mot-clé plus court.</p>';
+      const cp = $("#cp"); if (cp) cp.onclick = () => navigator.clipboard.writeText(list.map((i) => i.q).join("\n")).then(() => cp.textContent = "Copié ✓");
+    } catch (err) { $("#r").innerHTML = `<p class="e">${esc(err.message)}</p>`; } b.disabled = false; };
 }
 function bindProject(id) {
   $("#run").onclick = async () => { await api(`/projects/${id}/run`, { method: "POST" }); route(); };
@@ -118,10 +157,13 @@ function pageCheck() {
   $("#app").innerHTML = `<h1>Contrôle d'une page</h1><p class="muted">Analyse immédiate d'une seule adresse : balises, contenu, données structurées, liens.</p>
   <form id="f" class="card row" style="margin:16px 0"><input name="url" placeholder="https://monsite.org/ma-page/" required style="flex:1"><button class="btn">Analyser</button></form><div id="r"></div>`;
   $("#f").onsubmit = async (e) => { e.preventDefault(); const b = e.target.querySelector("button"); b.disabled = true; $("#r").innerHTML = '<span class="spin"></span> Analyse…';
-    try { const { page: p, issues } = await api("/check", { method: "POST", body: JSON.stringify({ url: e.target.url.value }) });
+    try { const { page: p, issues, keywords = [] } = await api("/check", { method: "POST", body: JSON.stringify({ url: e.target.url.value }) });
       const facts = [["HTTP", p.status], ["Temps", p.ms + " ms"], ["Titre", `${p.title || "–"} (${(p.title || "").length})`], ["Description", `${p.description || "–"} (${(p.description || "").length})`], ["H1", (p.h1 || []).join(" | ") || "–"], ["Mots", p.words], ["Canonical", p.canonical || "–"], ["Langue", p.lang || "–"], ["hreflang", (p.hreflang || []).map((h) => h.lang).join(", ") || "–"], ["Données structurées", (p.jsonld || []).join(", ") || "–"], ["Liens internes / externes", `${(p.internal || []).length} / ${(p.external || []).length}`], ["Images sans alt", `${p.imagesNoAlt ?? 0} sur ${p.images ?? 0}`], ["HSTS", p.hsts ? "oui" : "non"], ["Indexable", p.noindex ? "non (noindex)" : "oui"]];
-      $("#r").innerHTML = `<div class="grid"><div class="card"><h2 style="margin-top:0">Résultat</h2>${issues.length ? issues.map((i) => `<div style="padding:6px 0;border-bottom:1px solid var(--line)">${sevPill[i.severity]} ${esc(i.label)}${i.items[0].detail ? ` <span class="muted">– ${esc(i.items[0].detail)}</span>` : ""}<div class="muted" style="font-size:13px">💡 ${esc(i.advice)}</div></div>`).join("") : '<p class="okc">Aucun problème détecté 🎉</p>'}</div>
-        <div class="card"><h2 style="margin-top:0">Détails</h2><table>${facts.map(([k, v]) => `<tr><th style="cursor:default">${k}</th><td class="url">${esc(v)}</td></tr>`).join("")}</table></div></div>`;
+      $("#r").innerHTML = `<div class="grid wide"><div class="card"><h2 style="margin-top:0">Résultat</h2>${issues.length ? issues.map((i) => `<div style="padding:6px 0;border-bottom:1px solid var(--line)">${sevPill[i.severity]} ${esc(i.label)}${i.items[0].detail ? ` <span class="muted">– ${esc(i.items[0].detail)}</span>` : ""}<div class="muted" style="font-size:13px">💡 ${esc(i.advice)}</div></div>`).join("") : '<p class="okc">Aucun problème détecté 🎉</p>'}</div>
+        <div class="card"><h2 style="margin-top:0">Détails</h2><table>${facts.map(([k, v]) => `<tr><th class="k">${k}</th><td class="url">${esc(v)}</td></tr>`).join("")}</table></div></div>
+        <div class="card" style="margin-top:14px;overflow:auto"><h2 style="margin-top:0">Mots-clés de la page</h2><p class="muted" style="margin-top:0;font-size:13px">Les expressions les plus présentes. Les mots-clés importants doivent figurer dans le titre (T), le H1 et la description (D).</p><table><tr><th>Expression</th><th>Fois</th><th>Densité</th><th>T</th><th>H1</th><th>D</th><th>URL</th></tr>${keywords.map((k) => `<tr><td>${esc(k.term)}</td><td>${k.count}</td><td>${k.density} %</td>${[k.inTitle, k.inH1, k.inDescription, k.inUrl].map((v) => `<td class="${v ? "okc" : "muted"}">${v ? "✓" : "–"}</td>`).join("")}</tr>`).join("")}</table></div>
+        <div class="grid wide" style="margin-top:14px"><div class="card" style="overflow:auto"><h2 style="margin-top:0">Balises (meta, Open Graph, Twitter)</h2><table>${Object.entries(p.tags || {}).map(([k, v]) => `<tr><th class="k">${esc(k)}</th><td class="url">${esc(v)}</td></tr>`).join("") || "<tr><td class='muted'>Aucune</td></tr>"}</table></div>
+        <div class="card"><h2 style="margin-top:0">Plan de la page (titres)</h2>${(p.headings || []).map((h) => `<div style="padding:2px 0 2px ${h.level === "h1" ? 0 : h.level === "h2" ? 14 : 28}px"><span class="pill pn">${h.level.toUpperCase()}</span> ${esc(h.text)}</div>`).join("") || '<p class="muted">Aucun titre</p>'}</div></div>`;
     } catch (err) { $("#r").innerHTML = `<p class="e">${esc(err.message)}</p>`; } b.disabled = false; };
 }
 
@@ -131,8 +173,8 @@ function aide() {
   <li><b>Santé du site</b> : part des pages sans erreur ni avertissement (une page avec un avertissement compte pour un tiers environ).</li>
   <li><b>Erreurs</b> : à corriger en priorité (pages cassées, titres en double…). <b>Avertissements</b> : à améliorer. <b>Remarques</b> : à vérifier, parfois voulues.</li>
   <li><b>Historique</b> : chaque audit est gardé (20 derniers) ; les flèches montrent l'évolution depuis l'audit précédent.</li>
-  <li>Un nouvel audit est lancé automatiquement chaque semaine tant que l'outil reste allumé.</li></ul>
-  <p class="muted">Données non incluses (elles demandent des bases payantes) : volumes de mots-clés, positions Google en temps réel, liens externes (backlinks). Pour vos vrais clics et positions, utilisez Google Search Console.</p></div>`;
+  <li><b>Concurrents</b> (onglet d'un projet) : analyse un site concurrent et montre les mots-clés qu'il travaille et pas vous.</li><li><b>Idées de mots-clés</b> : les suggestions de recherche Google autour d'un sujet, par pays et par langue.</li><li>Un nouvel audit est lancé automatiquement chaque semaine tant que l'outil reste allumé.</li></ul>
+  <p class="muted">Données non incluses (elles demandent des bases payantes, disponibles dans OpenSEO) : volumes de recherche exacts des mots-clés, positions Google en temps réel, liens externes (backlinks). Pour vos vrais clics et positions, utilisez Google Search Console.</p></div>`;
 }
 
 function route() {
@@ -140,7 +182,7 @@ function route() {
   const h = location.hash.slice(1) || "/";
   document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("on", (h === "/" || h.startsWith("/p/")) ? a.dataset.n === "home" : h.startsWith("/" + a.dataset.n)));
   const m = h.match(/^\/p\/([\w-]+)/);
-  (m ? project(m[1]) : h === "/page" ? Promise.resolve(pageCheck()) : h === "/aide" ? Promise.resolve(aide()) : home()).catch((e) => $("#app").innerHTML = `<p class="e">${esc(e.message)}</p>`);
+  (m ? project(m[1]) : h === "/page" ? Promise.resolve(pageCheck()) : h === "/mots" ? Promise.resolve(motsCles()) : h === "/aide" ? Promise.resolve(aide()) : home()).catch((e) => $("#app").innerHTML = `<p class="e">${esc(e.message)}</p>`);
 }
 window.onhashchange = () => { state = { ...state, tab: "apercu", q: "", sev: "all" }; route(); };
 route();
