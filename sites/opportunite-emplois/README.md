@@ -8,7 +8,7 @@ Variables d'environnement (Render) : `SITE_URL`, `ADSENSE_CLIENT` (ca-pub-…), 
 
 Champs d'une offre : `id` (unique, minuscules et tirets), `type` (bourse | emploi | stage), `titre`, `organisme`, `pays`, `niveau`, `financement`, `dateLimite` (AAAA-MM-JJ), `publie` (AAAA-MM-JJ), `description`, `lien` (source officielle de préférence).
 
-Types : `bourse`, `emploi`, `stage`, `formation`. Champ facultatif `secteur: "ong"` pour les offres d'ONG (rubrique /ong/). `dateLimite: null` = offre ouverte en continu.
+Types : `bourse`, `emploi`, `stage`, `formation`. Champ facultatif `secteur: "ong"` pour les offres d'ONG (rubrique /ong/). `dateLimite: null` = offre ouverte en continu. Champ facultatif `concours: true` pour faire apparaître une offre dans la rubrique /concours/ (les concours, prix, hackathons, fellowships et appels à candidatures y sont déjà classés automatiquement d'après le titre et la description).
 
 Règle de vérification : une offre n'est publiée que si l'annonce précise est retrouvée sur le site officiel de l'organisme (ou sur un portail officiel de recrutement : careers.un.org, ReliefWeb avec lien vers l'annonce, portail carrières de l'ONG). Le champ `lien` doit pointer vers l'annonce elle-même, jamais vers une page d'accueil. Les programmes permanents (portail de recrutement, formation ouverte en continu) peuvent pointer vers leur page officielle.
 
