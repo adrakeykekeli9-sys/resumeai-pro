@@ -6,7 +6,7 @@ import path from "node:path";
 const SITE = (process.env.SITE_URL || "https://opportunite-emplois.onrender.com").replace(/\/$/, "");
 // Clé publique IndexNow (Bing, Yandex… ; Bing alimente la recherche de ChatGPT et Copilot). Elle n'est pas secrète.
 const INDEXNOW_KEY = "8d0b67d7ae314909a0223224053424d1";
-// Code de vérification Bing Webmaster Tools (balise META « msvalidate.01 ») ; vide tant qu'il n'est pas fourni
+// Code de vérification Bing Webmaster Tools (balise META « msvalidate.01 »). NE PAS SUPPRIMER : sans lui, Bing perd la vérification du site.
 const BING_VERIFY = "8F13515009356F42FB1F821FA0E54B49";
 const ADSENSE = (process.env.ADSENSE_CLIENT || "").trim(); // ex : ca-pub-1234567890123456
 const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "";
