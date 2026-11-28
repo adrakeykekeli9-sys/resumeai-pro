@@ -171,6 +171,18 @@ export async function audit({ start, maxPages = 200, concurrency = 4, onProgress
   await Promise.all(Array.from({ length: concurrency }, worker));
 
   const list = [...pages.values()].filter((p) => !p.pending);
+  // Une page qui n'a pas répondu (coupure réseau, serveur qui se réveille) ou qui a renvoyé une erreur 5xx
+  // est réessayée deux fois, seule, avant d'être déclarée en erreur.
+  for (const p of list.filter((x) => x.status === 0 || x.status >= 500).slice(0, 50)) {
+    for (let k = 0; k < 2 && (p.status === 0 || p.status >= 500); k++) {
+      await new Promise((ok) => setTimeout(ok, 1500));
+      const again = await fetchPage(p.url, 30000);
+      if (again.status && again.status < 500) {
+        p.status = again.status; p.ms = again.ms; p.error = null; p.type = again.headers["content-type"] || "";
+        if (again.status === 200 && p.type.includes("html")) Object.assign(p, analyse(again, origin));
+      }
+    }
+  }
   // Une page lente peut l'être par hasard (serveur d'audit chargé, réveil de l'hébergeur) :
   // on la remesure seule, une par une, et on garde le meilleur temps.
   for (const p of list.filter((x) => x.status === 200 && x.ms > 1500).slice(0, 30)) {
@@ -240,7 +252,8 @@ function computeIssues(pages, { inSitemap, complete = true }) {
     if (p.status === 200 && p.url.startsWith("https:") && !p.hsts && p.depth === 0) add("no_hsts", p.url);
   }
   for (const p of html) {
-    const broken = p.internal.filter((l) => status.has(l) && (status.get(l) >= 400 || status.get(l) === 0));
+    // Seule une vraie erreur (4xx/5xx) rend un lien « cassé » ; une page injoignable est signalée une seule fois, à part
+    const broken = p.internal.filter((l) => status.has(l) && status.get(l) >= 400);
     if (broken.length) add("broken_internal", p.url, broken.slice(0, 5).join(", "));
     if (p.jsonldErrors) add("jsonld_invalid", p.url, `${p.jsonldErrors} bloc(s)`);
     if (p.mixed) add("mixed", p.url, `${p.mixed} ressource(s)`);
