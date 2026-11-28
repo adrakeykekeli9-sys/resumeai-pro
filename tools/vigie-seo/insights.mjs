@@ -7,7 +7,7 @@ the of and to in for on with at by from or an be is are was were it its this tha
 www http https com org fr html`.split(/\s+/));
 
 // Mots d'interface et de date (boutons, « il y a 3 jours »…) : jamais utiles comme mots-clés
-const UI = new Set(`voir lire suite cliquer cliquez ici plus partager publié publiée publiés semaine semaines jour jours mois an ans heure heures minute minutes hier aujourd'hui demain lundi mardi mercredi jeudi vendredi samedi dimanche read more see click share posted ago day days week weeks month months year years hour hours today menu accueil home connexion login`.split(/\s+/));
+const UI = new Set(`voir lire suite cliquer cliquez ici plus partager publié publiée publiés semaine semaines jour jours mois an ans heure heures minute minutes hier aujourd'hui demain lundi mardi mercredi jeudi vendredi samedi dimanche read more see click share posted ago day days week weeks month months year years hour hours today menu accueil home connexion login cookies cookie filter filtre filtrer apply postuler subscribe membership register inscription abonnement pub publicité newsletter`.split(/\s+/));
 
 const norm = (w) => w.toLowerCase().replace(/[’']/g, "'").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
 

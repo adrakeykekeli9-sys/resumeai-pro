@@ -12,7 +12,14 @@ async function fetchPage(url, timeoutMs = 20000) {
     const res = await fetch(url, { redirect: "manual", signal: ctrl.signal, headers: { "user-agent": UA, accept: "text/html,*/*" } });
     const headers = Object.fromEntries(res.headers.entries());
     const type = headers["content-type"] || "";
-    const body = type.includes("html") || type.includes("xml") || type.includes("text") ? await res.text() : "";
+    let body = "";
+    if (type.includes("html") || type.includes("xml") || type.includes("text")) {
+      // Respecte l'encodage annoncé (en-tête ou balise meta), sinon UTF-8 : évite les « C�te d'Ivoire »
+      const buf = Buffer.from(await res.arrayBuffer());
+      let cs = (/charset=["']?([\w-]+)/i.exec(type) || [])[1];
+      if (!cs) cs = (/<meta[^>]+charset=["']?([\w-]+)/i.exec(buf.subarray(0, 4096).toString("latin1")) || [])[1];
+      try { body = new TextDecoder(cs || "utf-8").decode(buf); } catch { body = new TextDecoder("utf-8").decode(buf); }
+    }
     return { url, status: res.status, headers, body, ms: Date.now() - t0, location: headers.location ? new URL(headers.location, url).href : null };
   } catch (e) {
     return { url, status: 0, headers: {}, body: "", ms: Date.now() - t0, error: e.name === "AbortError" ? "délai dépassé" : String(e.message || e) };
