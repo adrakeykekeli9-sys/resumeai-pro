@@ -5,6 +5,8 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
+import dns from "node:dns/promises";
+import net from "node:net";
 import { audit, scores, checkPage, CHECKS } from "./crawler.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -20,6 +22,20 @@ const projects = () => readJSON(projectsFile, []);
 const auditDir = (id) => path.join(DATA, "audits", id);
 const listAudits = (id) => (fs.existsSync(auditDir(id)) ? fs.readdirSync(auditDir(id)).filter((f) => f.endsWith(".json")).sort().reverse() : []);
 const running = new Map(); // projectId -> progression
+
+
+// Refuse les adresses internes ou privées (l'outil est accessible sans mot de passe)
+async function publicUrl(raw) {
+  let u;
+  try { u = new URL(String(raw || "").includes("://") ? raw : `https://${raw}`); } catch { return null; }
+  if (!/^https?:$/.test(u.protocol) || /^(localhost|.*\.local|.*\.internal)$/i.test(u.hostname)) return null;
+  const priv = (ip) => net.isIPv4(ip) ? /^(0|10|127|169\.254|172\.(1[6-9]|2\d|3[01])|192\.168|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7]))\./.test(ip + ".") : /^(::1?$|fc|fd|fe80)/i.test(ip);
+  try {
+    const addrs = net.isIP(u.hostname) ? [u.hostname] : (await dns.lookup(u.hostname, { all: true })).map((a) => a.address);
+    if (!addrs.length || addrs.some(priv)) return null;
+  } catch { return null; }
+  return u;
+}
 
 function summary(p) {
   const files = listAudits(p.id);
@@ -46,7 +62,7 @@ async function runAudit(p) {
 }
 
 function send(res, code, body, type = "application/json; charset=utf-8") {
-  res.writeHead(code, { "content-type": type, "cache-control": "no-store", "x-content-type-options": "nosniff" });
+  res.writeHead(code, { "content-type": type, "cache-control": "no-store", "x-content-type-options": "nosniff", "x-robots-tag": "noindex, nofollow" });
   res.end(typeof body === "string" || Buffer.isBuffer(body) ? body : JSON.stringify(body));
 }
 const readBody = (req) => new Promise((ok) => { let s = ""; req.on("data", (c) => { s += c; if (s.length > 1e5) req.destroy(); }); req.on("end", () => { try { ok(JSON.parse(s || "{}")); } catch { ok({}); } }); });
@@ -64,6 +80,8 @@ const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
   const parts = url.pathname.split("/").filter(Boolean);
   try {
+    if (url.pathname === "/robots.txt") return send(res, 200, "User-agent: *\nDisallow: /\n", "text/plain; charset=utf-8");
+    if (url.pathname === "/healthz") return send(res, 200, { ok: true });
     if (parts[0] !== "api") {
       const file = path.join(HERE, "public", "index.html");
       return send(res, 200, fs.readFileSync(file), "text/html; charset=utf-8");
@@ -72,7 +90,8 @@ const server = http.createServer(async (req, res) => {
     if (req.method === "GET" && parts[1] === "projects" && !parts[2]) return send(res, 200, projects().map(summary));
     if (req.method === "POST" && parts[1] === "projects" && !parts[2]) {
       const b = await readBody(req);
-      let u; try { u = new URL(String(b.url || "").includes("://") ? b.url : `https://${b.url}`); } catch { return send(res, 400, { error: "Adresse invalide" }); }
+      const u = await publicUrl(b.url);
+      if (!u) return send(res, 400, { error: "Adresse invalide ou non publique" });
       const p = { id: crypto.randomUUID().slice(0, 8), name: String(b.name || u.hostname).slice(0, 80), url: u.origin + "/", maxPages: Math.min(2000, Math.max(10, Number(b.maxPages) || 200)), created: new Date().toISOString() };
       writeJSON(projectsFile, [...projects(), p]);
       runAudit(p);
@@ -110,7 +129,9 @@ const server = http.createServer(async (req, res) => {
     }
     if (parts[1] === "check" && req.method === "POST") {
       const b = await readBody(req);
-      return send(res, 200, await checkPage(String(b.url || "")));
+      const u = await publicUrl(b.url);
+      if (!u) return send(res, 400, { error: "Adresse invalide ou non publique" });
+      return send(res, 200, await checkPage(u.href));
     }
     if (parts[1] === "checks") return send(res, 200, CHECKS);
     return send(res, 404, { error: "Introuvable" });
