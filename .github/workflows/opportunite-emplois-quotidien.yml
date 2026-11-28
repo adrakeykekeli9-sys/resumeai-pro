@@ -75,3 +75,7 @@ jobs:
         run: |
           if [ -z "$RENDER_DEPLOY_HOOK" ]; then echo "::warning::Secret RENDER_DEPLOY_HOOK absent : le site n'est pas redéployé"; exit 0; fi
           curl -fsS -X POST "$RENDER_DEPLOY_HOOK" > /dev/null && echo "Déploiement Render demandé"
+      - name: Signaler les nouvelles pages à Bing (IndexNow, pour ChatGPT et Copilot)
+        run: |
+          sleep 240  # laisse à Render le temps de mettre le site à jour
+          python3 -I scripts/indexnow.py

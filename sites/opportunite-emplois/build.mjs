@@ -4,6 +4,8 @@ import fs from "node:fs";
 import path from "node:path";
 
 const SITE = (process.env.SITE_URL || "https://opportunite-emplois.onrender.com").replace(/\/$/, "");
+// Clé publique IndexNow (Bing, Yandex… ; Bing alimente la recherche de ChatGPT et Copilot). Elle n'est pas secrète.
+const INDEXNOW_KEY = "adb2b0eb79f3b0dc817410c3c25f8f4d";
 const ADSENSE = (process.env.ADSENSE_CLIENT || "").trim(); // ex : ca-pub-1234567890123456
 const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "";
 const CONTACT_WHATSAPP = process.env.CONTACT_WHATSAPP || "";
@@ -393,7 +395,21 @@ const intl = open.filter(isInternational);
 const deIn = (c) => (LANG === "en" ? `in ${cname(c.name)}` : c.de);
 
 function buildLang() {
-  write("index.html", listPage({ pathname: "/", title: t(`Emplois, stages, bourses en Afrique – ${NAME}`, `Jobs and scholarships in Africa – ${NAME}`), h1: t("Emplois, stages et <em>bourses d'études</em>, mis à jour chaque jour.", "Jobs, internships and <em>scholarships</em>, updated every day."), lede: t("Les offres ouvertes aux jeunes et aux professionnels d'Afrique francophone, avec un lien vers la source officielle. Service gratuit, sans inscription.", "Open offers for young people and professionals in Africa and abroad, each with a link to the official source. Free service, no sign-up."), items: open, all, showTabs: true, extraLd: [
+  // FAQ de l'accueil : réponses courtes et factuelles, faciles à citer par Google et par les assistants IA
+  const homeFaq = LANG === "en" ? [
+    ["How do I find a job in Togo?", `Opportunité d'Emplois lists ${open.filter((o) => /^Togo/.test(o.pays)).length} open offers in Togo today, checked every morning on Togolese job sites and official recruitment portals. Each listing links to the original posting; you always apply directly to the employer.`],
+    ["Is the site free?", "Yes. Browsing, applying and the daily WhatsApp message are free and require no sign-up. A real employer never asks you to pay to apply."],
+    ["Where can I find scholarships and internships for Africans?", `The Scholarships and Internships pages list ${open.filter((o) => o.type === "bourse").length} scholarships and ${open.filter((o) => o.type === "stage").length} internships that are open now, including fully funded programmes abroad, with their deadlines.`],
+    ["How are offers checked?", "An offer is published only if the employer is named, the way to apply is clear and the deadline has not passed. For the UN, NGOs and large organizations, the link always points to their official recruitment portal."],
+  ] : [
+    ["Comment trouver un emploi au Togo ?", `Opportunité d'Emplois publie aujourd'hui ${open.filter((o) => /^Togo/.test(o.pays)).length} offres ouvertes au Togo, vérifiées chaque matin sur les sites d'emploi togolais et les portails de recrutement officiels. Chaque fiche renvoie vers l'annonce d'origine : vous postulez toujours directement auprès de l'employeur.`],
+    ["Le site est-il gratuit ?", "Oui. La consultation, la candidature et le message WhatsApp du jour sont gratuits et sans inscription. Un vrai employeur ne demande jamais d'argent pour postuler."],
+    ["Où trouver des bourses d'études et des stages pour les Africains ?", `Les pages Bourses et Stages listent ${open.filter((o) => o.type === "bourse").length} bourses et ${open.filter((o) => o.type === "stage").length} stages ouverts en ce moment, dont des programmes entièrement financés à l'étranger, avec leur date limite.`],
+    ["Comment les offres sont-elles vérifiées ?", "Une offre n'est publiée que si l'employeur est nommé, si la façon de postuler est claire et si la date limite n'est pas dépassée. Pour l'ONU, les ONG et les grandes organisations, le lien mène toujours à leur portail officiel de recrutement."],
+  ];
+  const homeFaqHtml = `<section class="page" style="margin-top:28px"><h2>${t("Questions fréquentes", "Frequently asked questions")}</h2>${homeFaq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join("")}</section>`;
+  write("index.html", listPage({ pathname: "/", title: t(`Emplois, stages, bourses en Afrique – ${NAME}`, `Jobs and scholarships in Africa – ${NAME}`), h1: t("Emplois, stages et <em>bourses d'études</em>, mis à jour chaque jour.", "Jobs, internships and <em>scholarships</em>, updated every day."), lede: t("Les offres ouvertes aux jeunes et aux professionnels d'Afrique francophone, avec un lien vers la source officielle. Service gratuit, sans inscription.", "Open offers for young people and professionals in Africa and abroad, each with a link to the official source. Free service, no sign-up."), items: open, all, showTabs: true, seoBlock: homeFaqHtml, extraLd: [
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: homeFaq.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: r } })) },
     { "@context": "https://schema.org", "@type": "WebSite", name: NAME, url: SITE + t("/", "/en/"), inLanguage: LANG },
     { "@context": "https://schema.org", "@type": "Organization", name: NAME, url: SITE + "/", logo: SITE + "/og.png", ...(CONTACT_EMAIL ? { email: CONTACT_EMAIL } : {}) }] }));
   write("international/index.html", listPage({ pathname: "/international/", title: t(`Emplois et bourses à l'international (${MOIS_MAJ()})`, `International jobs and scholarships (${MOIS_MAJ()})`), h1: t(`Emplois, stages et bourses <em>à l'international</em>`, `International <em>jobs, internships and scholarships</em>`), lede: t(`${intl.length} offres ouvertes aux candidats de toutes nationalités, y compris du Togo et de toute l'Afrique francophone : postes internationaux des Nations Unies et des ONG, missions dans d'autres pays, bourses d'études à l'étranger. Les postes réservés aux nationaux d'un autre pays et les recrutements locaux sont exclus. Vérifiez toujours les conditions de nationalité sur la fiche officielle.`, `${intl.length} offers open to candidates of all nationalities, including from Togo and all of Africa: international UN and NGO positions, assignments in other countries and scholarships abroad. Positions reserved for nationals of another country and local hires are excluded. Always check nationality requirements on the official posting.`), items: intl, all, showTabs: true, extraLd: [breadcrumbLd([[t("Accueil", "Home"), "/"], ["International", "/international/"]])] }));
@@ -532,7 +548,10 @@ const entries = urls.flatMap(([u, dt, both]) => {
   return both ? [`<url><loc>${SITE}${u}</loc>${lm}${alts(u)}</url>`, `<url><loc>${SITE}${enPath(u)}</loc>${lm}${alts(u)}</url>`] : [`<url><loc>${SITE}${u}</loc>${lm}</url>`];
 });
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`);
-write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /whatsapp/\nDisallow: /o/\n\n# Audit OpenSEO : la limite de pages va aux pages françaises (la version /en/ est leur traduction)\nUser-agent: OpenSEO-Audit\nDisallow: /en/\nDisallow: /whatsapp/\nDisallow: /o/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// Robots des assistants IA (ChatGPT, Claude, Perplexity, Gemini, Copilot…) : bienvenus, avec les mêmes exclusions que les autres
+const AI_BOTS = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "Claude-SearchBot", "Claude-User", "ClaudeBot", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User"];
+write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
+write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /whatsapp/\nDisallow: /o/\n\n# Assistants IA : bienvenus\n${AI_BOTS.map((b) => `User-agent: ${b}`).join("\n")}\nAllow: /\nDisallow: /whatsapp/\nDisallow: /o/\n\n# Audit OpenSEO : la limite de pages va aux pages françaises (la version /en/ est leur traduction)\nUser-agent: OpenSEO-Audit\nDisallow: /en/\nDisallow: /whatsapp/\nDisallow: /o/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 // llms.txt : résumé du site pour les moteurs de réponse IA (recommandation geo-optimizer / seo-geo)
 {
   const LANG0 = LANG; LANG = "fr";
