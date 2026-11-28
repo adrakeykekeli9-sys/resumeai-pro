@@ -164,6 +164,12 @@ export async function audit({ start, maxPages = 200, concurrency = 4, onProgress
   await Promise.all(Array.from({ length: concurrency }, worker));
 
   const list = [...pages.values()].filter((p) => !p.pending);
+  // Une page lente peut l'être par hasard (serveur d'audit chargé, réveil de l'hébergeur) :
+  // on la remesure seule, une par une, et on garde le meilleur temps.
+  for (const p of list.filter((x) => x.status === 200 && x.ms > 1500).slice(0, 30)) {
+    const again = await fetchPage(p.url);
+    if (again.status === 200) p.ms = Math.min(p.ms, again.ms);
+  }
   for (const p of list) p.inbound = inbound.get(p.url) || 0;
   const complete = queue.length === 0; // tout le site a été exploré ?
   return { start: startUrl, origin, date: new Date().toISOString(), maxPages, complete, robotsFound: robotsRes.status === 200, sitemapUrls, sitemapCount: inSitemap.size, blocked, pages: list, issues: computeIssues(list, { inSitemap, complete }) };
@@ -272,6 +278,7 @@ export function scores(result) {
   const n = Math.max(1, pages.length);
   const byPage = new Map();
   for (const is of result.issues) for (const it of is.items) {
+    if (is.severity === "notice") continue; // les remarques ne comptent pas comme des problèmes
     const cur = byPage.get(it.url) || { error: 0, warning: 0, notice: 0 };
     cur[is.severity]++;
     byPage.set(it.url, cur);
