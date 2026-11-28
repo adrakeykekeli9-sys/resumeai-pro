@@ -6,6 +6,8 @@ import path from "node:path";
 const SITE = (process.env.SITE_URL || "https://opportunite-emplois.onrender.com").replace(/\/$/, "");
 // Clé publique IndexNow (Bing, Yandex… ; Bing alimente la recherche de ChatGPT et Copilot). Elle n'est pas secrète.
 const INDEXNOW_KEY = "8d0b67d7ae314909a0223224053424d1";
+// Code de vérification Bing Webmaster Tools (balise META « msvalidate.01 ») ; vide tant qu'il n'est pas fourni
+const BING_VERIFY = "";
 const ADSENSE = (process.env.ADSENSE_CLIENT || "").trim(); // ex : ca-pub-1234567890123456
 const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "";
 const CONTACT_WHATSAPP = process.env.CONTACT_WHATSAPP || "";
@@ -166,6 +168,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="/style.css">
+${BING_VERIFY ? `<meta name="msvalidate.01" content="${esc(BING_VERIFY)}">` : ""}
 ${ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE)}" crossorigin="anonymous"></script>` : ""}
 ${(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head>
