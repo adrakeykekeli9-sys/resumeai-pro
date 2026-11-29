@@ -5114,6 +5114,64 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50771182"
+  },
+  {
+   "id": "pnue-responsable-principal-e-de-la-gestion-des-programmes",
+   "type": "emploi",
+   "titre": "Responsable principal(e) de la gestion des programmes",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Expérience avancée en gestion de programmes environnementaux et de projets financés par le FEM, grade P-5, maîtrise du français (niveau ONU III) et de l'anglais (niveau ONU II)",
+   "financement": "Engagement temporaire, grade P-5",
+   "dateLimite": "2026-12-03",
+   "publie": "2026-11-29",
+   "description": "Le PNUE recrute à Kinshasa un(e) responsable chargé(e) de superviser stratégiquement le Programme d'impact sur les paysages durables du bassin du Congo, financé par le FEM. Le poste implique un dialogue politique avec six pays de la région, la coordination de projets sur la biodiversité et les moyens de subsistance, et de fréquents déplacements dans la région et à Nairobi. Les candidatures se font exclusivement via le portail officiel de recrutement des Nations Unies.",
+   "lien": "https://careers.un.org/jobSearchDescription/288118?language=fr",
+   "secteur": "onu",
+   "international": true
+  },
+  {
+   "id": "hcdh-pathologiste-legal-e-2-postes",
+   "type": "emploi",
+   "titre": "Pathologiste légal(e) (2 postes)",
+   "organisme": "HCDH (Haut-Commissariat des Nations Unies aux droits de l'homme)",
+   "pays": "RD Congo (Kinshasa, Beni)",
+   "niveau": "Médecin légiste spécialisé en pathologie médico-légale et enquêtes sur les décès, maîtrise du français (niveau ONU III) et anglais souhaitable",
+   "financement": "Engagement temporaire, grade P-4 (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2026-12-03",
+   "publie": "2026-11-29",
+   "description": "Le Haut-Commissariat des Nations Unies aux droits de l'homme recrute deux pathologistes légaux pour le Bureau conjoint des Nations Unies aux droits de l'homme (BCNUDH/MONUSCO), affectés à Kinshasa et à Beni en RDC. Les postes consistent à mener des examens médico-légaux, conseiller les autorités judiciaires et superviser les enquêtes sur les charniers et fosses communes. Les candidatures se font exclusivement via le portail officiel de recrutement de l'ONU, en indiquant le lieu d'affectation souhaité dans la lettre de motivation.",
+   "lien": "https://careers.un.org/jobSearchDescription/288840?language=fr",
+   "secteur": "onu",
+   "international": true
+  },
+  {
+   "id": "hcdh-bureau-conjoint-des-nations-unies-aux-droits-de-l-homme-anthropol",
+   "type": "emploi",
+   "titre": "Anthropologue légal(e) (2 postes), P-3",
+   "organisme": "HCDH - Bureau conjoint des Nations Unies aux droits de l'homme (BCNUDH/MONUSCO)",
+   "pays": "RD Congo (Kinshasa, Beni)",
+   "niveau": "Master en pathologie médico-légale ou équivalent (ou licence + 2 ans d'expérience qualifiante), 5 ans d'expérience de médecin légiste ou médecin dont une expérience en contexte de conflit ou post-conflit, français niveau ONU III",
+   "financement": "Poste temporaire de 6 mois au grade P-3, sous réserve des fonds",
+   "dateLimite": "2026-12-03",
+   "publie": "2026-11-29",
+   "description": "Le Bureau conjoint des Nations Unies aux droits de l'homme en RD Congo recrute deux anthropologues légaux pour appuyer les enquêtes sur les décès, les violences et les charniers. Les postes sont basés à Kinshasa et à Beni, et le candidat peut indiquer sa préférence de lieu dans sa lettre de motivation. Les candidatures se font exclusivement en ligne sur le portail de recrutement officiel de l'ONU avant le 3 décembre 2026.",
+   "lien": "https://careers.un.org/jobSearchDescription/288847?language=fr",
+   "secteur": "onu"
+  },
+  {
+   "id": "hcdh-agent-e-d-information-geospatiale",
+   "type": "emploi",
+   "titre": "Agent(e) d'information géospatiale",
+   "organisme": "HCDH (Haut-Commissariat des Nations Unies aux droits de l'homme)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master en géoinformatique, information géospatiale, sciences de la Terre, télédétection ou domaine équivalent (ou licence avec deux ans d'expérience supplémentaires) ; au moins 5 ans d'expérience en gestion de l'information géospatiale ou cartographie ; français niveau ONU III, anglais ONU II souhaitable",
+   "financement": "Poste temporaire de 6 mois (grade P-3), sous réserve des fonds ; rémunération non précisée dans l'annonce",
+   "dateLimite": "2026-12-03",
+   "publie": "2026-11-29",
+   "description": "Le HCDH, avec l'équipe d'assistance technique au gouvernement de la RDC et le Bureau conjoint des Nations Unies aux droits de l'homme (MONUSCO), recrute un(e) agent(e) d'information géospatiale basé(e) à Kinshasa. Le poste consiste à produire des cartes et analyses géospatiales à l'appui des enquêtes médico-légales, à développer des bases de données et tableaux de bord, et à assurer le contrôle qualité des données. La candidature se fait en ligne sur le portail de recrutement des Nations Unies, avant le 3 décembre 2026.",
+   "lien": "https://careers.un.org/jobSearchDescription/289115?language=fr",
+   "secteur": "onu"
   }
  ]
 }
