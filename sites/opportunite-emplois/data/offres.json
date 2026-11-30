@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "offres": [
   {
    "id": "unicef-me-sa",
@@ -5172,6 +5172,108 @@
    "description": "Le HCDH, avec l'équipe d'assistance technique au gouvernement de la RDC et le Bureau conjoint des Nations Unies aux droits de l'homme (MONUSCO), recrute un(e) agent(e) d'information géospatiale basé(e) à Kinshasa. Le poste consiste à produire des cartes et analyses géospatiales à l'appui des enquêtes médico-légales, à développer des bases de données et tableaux de bord, et à assurer le contrôle qualité des données. La candidature se fait en ligne sur le portail de recrutement des Nations Unies, avant le 3 décembre 2026.",
    "lien": "https://careers.un.org/jobSearchDescription/289115?language=fr",
    "secteur": "onu"
+  },
+  {
+   "id": "lucreatif-responsable-exploitation-kara",
+   "type": "emploi",
+   "titre": "Responsable exploitation, site industriel de Kara (Tchitchao)",
+   "organisme": "Cabinet LUCREATIF",
+   "pays": "Togo (Kara)",
+   "niveau": "Expérience en gestion d'un site industriel",
+   "financement": "Salaire non précisé",
+   "dateLimite": "2026-12-15",
+   "publie": "2026-11-30",
+   "international": false,
+   "description": "Le cabinet de recrutement LUCREATIF recrute, pour une entreprise industrielle, un responsable exploitation basé à Tchitchao, dans la région de Kara : management des équipes, pilotage de la production et optimisation des ressources du site. Le dossier (lettre, CV avec trois références, diplômes, attestations de travail et pièce d'identité) s'envoie par e-mail au cabinet avant le 15 décembre 2026. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b0cc6081140e-le-cabinet-lucreatif-recrute"
+  },
+  {
+   "id": "ahoe-immobilier-assistante-gestion-lome",
+   "type": "emploi",
+   "titre": "Assistante en gestion administrative, communication et commerciale",
+   "organisme": "Ahoe Immobilier",
+   "pays": "Togo (Lomé)",
+   "niveau": "Notions de gestion administrative et commerciale",
+   "financement": "Salaire non précisé",
+   "dateLimite": "2026-12-05",
+   "publie": "2026-11-30",
+   "international": false,
+   "description": "L'agence Ahoe Immobilier recrute à Lomé une assistante chargée des tâches administratives, des visites de biens immobiliers et des contenus pour les réseaux sociaux. Le poste est à pourvoir dès le 7 décembre ; habiter près de l'Université de Lomé est souhaité. Envoyez votre CV par e-mail ou par WhatsApp avant le 5 décembre 2026. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b0cc4ffbc992-recrutement-assistante-en-gestion-administrative-communication-et-commerciale-hf"
+  },
+  {
+   "id": "talents-plus-developpeurs-full-stack-benin",
+   "type": "emploi",
+   "titre": "Développeurs full stack (2 postes), entreprise de télécommunications",
+   "organisme": "Talents Plus ETT Bénin",
+   "pays": "Bénin",
+   "niveau": "Expérience en développement full stack",
+   "financement": "Salaire non précisé",
+   "dateLimite": "2026-12-06",
+   "publie": "2026-11-30",
+   "international": false,
+   "description": "Le cabinet Talents Plus ETT Bénin recrute deux développeurs full stack pour une entreprise de télécommunications : analyse des besoins, conception et développement d'applications. Le dossier s'envoie par e-mail avec la référence ETT-1126105DFS dans l'objet, avant le 6 décembre 2026. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b0cc9be8cbe0-talent-plus-ett-benin-recrute"
+  },
+  {
+   "id": "acted-volontaire-finance-kinshasa",
+   "type": "emploi",
+   "titre": "Volontaire finance pays, Kinshasa (6 mois)",
+   "organisme": "Acted",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master en finance, audit ou gestion",
+   "financement": "Volontariat avec indemnité, voir l'annonce",
+   "dateLimite": "2026-12-25",
+   "publie": "2026-11-30",
+   "international": true,
+   "secteur": "ong",
+   "contrat": "Volontariat",
+   "description": "L'ONG Acted recrute un volontaire finance pour sa mission en RD Congo, à Kinshasa, pour un volontariat de six mois. Le poste convient à un jeune diplômé de master en finance, audit ou gestion qui veut débuter dans l'humanitaire. CV et lettre de motivation à envoyer par e-mail avec la référence indiquée sur l'annonce officielle, avant le 25 décembre 2026 ; Acted ne demande aucuns frais.",
+   "lien": "https://www.acted.org/fr/offres-emploi/republique-democratique-du-congo-volontaire-finance-pays-kinshasa/"
+  },
+  {
+   "id": "unicef-maroc-stage-planification-suivi",
+   "type": "stage",
+   "titre": "Stage planification, suivi et évaluation, UNICEF Rabat (3 mois)",
+   "organisme": "UNICEF",
+   "pays": "Maroc (Rabat)",
+   "niveau": "Étudiant ou jeune diplômé (suivi-évaluation, statistiques)",
+   "financement": "Indemnité mensuelle (voir l'annonce)",
+   "dateLimite": "2026-12-08",
+   "publie": "2026-11-30",
+   "international": false,
+   "secteur": "onu",
+   "description": "Le bureau de l'UNICEF au Maroc propose un stage de trois mois dans sa section planification, suivi et évaluation, à Rabat. Le ou la stagiaire appuie l'analyse des données et le suivi des programmes pour les enfants. Candidature en ligne sur le portail de recrutement de l'UNICEF avant le 8 décembre 2026.",
+   "lien": "https://jobs.unicef.org/jobs/internship-section-planning-suivi-evaluation-rabat-maroc-3-mois-morocco-marrakech-c346a681-ab01-4ab5-b4ca-916d732cace4"
+  },
+  {
+   "id": "wef-hoffmann-leaders-planetary-futures-2027",
+   "type": "formation",
+   "titre": "Hoffmann Leaders for Planetary Futures 2027 (Forum économique mondial)",
+   "organisme": "Forum économique mondial (WEF)",
+   "pays": "International",
+   "niveau": "Cadres en milieu de carrière (environ 10 à 15 ans d'expérience)",
+   "financement": "Programme sélectif, voir la page officielle",
+   "dateLimite": "2027-01-18",
+   "publie": "2026-11-30",
+   "international": true,
+   "concours": true,
+   "description": "Le Forum économique mondial lance la première promotion de son programme Hoffmann Leaders for Planetary Futures, destiné aux leaders de la recherche, des entreprises, de la finance, des gouvernements, de la société civile et des communautés locales qui veulent intégrer la science et les données dans les grandes décisions pour la planète. Le programme vise des profils en milieu de carrière ; candidature sur la page officielle avant le 18 janvier 2027.",
+   "lien": "https://initiatives.weforum.org/hoffmann-planetary-futures/home"
+  },
+  {
+   "id": "ugent-bourses-doctorales-global-south-2027",
+   "type": "bourse",
+   "titre": "Bourses doctorales de l'Université de Gand pour le Sud global 2027",
+   "organisme": "Université de Gand (UGent)",
+   "pays": "Belgique (Gand) et pays partenaire",
+   "niveau": "Doctorat",
+   "financement": "Environ 2 850 € par mois pendant les séjours à Gand",
+   "dateLimite": "2027-02-09",
+   "publie": "2026-11-30",
+   "international": true,
+   "description": "L'Université de Gand attribue chaque année 15 bourses doctorales « sandwich » de 48 mois à des candidats de pays du Sud global : 24 mois financés par Gand et 24 mois par l'université partenaire. Le dossier est déposé conjointement par un directeur de thèse à Gand et un autre dans l'université partenaire ; vérifiez que votre pays figure sur la liste officielle. Date limite : 9 février 2027.",
+   "lien": "https://www.ugent.be/en/research/funding/bof/dos"
   }
  ]
 }
