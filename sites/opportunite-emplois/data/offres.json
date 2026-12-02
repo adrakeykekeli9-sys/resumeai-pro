@@ -1,6 +1,20 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "offres": [
+  {
+   "id": "stsl-auditeur-interne-lome",
+   "type": "emploi",
+   "titre": "Auditeur interne (H/F) à la STSL",
+   "organisme": "Société Togolaise de Stockage de Lomé (STSL)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+4/5 en audit, finance ou comptabilité, 5 à 8 ans d'expérience",
+   "financement": "Salaire non précisé",
+   "dateLimite": "2026-12-07",
+   "publie": "2026-12-02",
+   "international": false,
+   "description": "Avis de recrutement à Lomé : la Société Togolaise de Stockage de Lomé (STSL), acteur de la logistique pétrolière, recrute un auditeur interne pour sa Direction de l'Audit Interne. Le poste couvre les audits financiers, opérationnels et de conformité, le suivi des recommandations et la prévention de la fraude ; la connaissance du SYSCOHADA et une certification CIA sont appréciées. Envoyez CV et lettre de motivation par e-mail avec l'objet « Auditeur Interne ST2026 » avant le 7 décembre 2026. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b0f56f1924c5-recrutement-auditeur-interne-hf"
+  },
   {
    "id": "unicef-me-sa",
    "type": "emploi",
