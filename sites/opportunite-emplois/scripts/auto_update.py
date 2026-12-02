@@ -9,7 +9,10 @@ Fonctionne sans session Claude Code : elle tourne même quand l'abonnement Claud
 Le fichier data/vus.json garde les annonces déjà examinées pour ne pas les relire.
 
 Usage : python3 -I scripts/auto_update.py   (depuis sites/opportunite-emplois)
-Variables : ANTHROPIC_API_KEY (facultative), CLAUDE_MODEL (défaut claude-opus-5-5),
+Sans crédit API (ou sans clé), le script passe en « mode sans IA » : il publie seulement les annonces locales
+du Togo complètes (employeur nommé, poste, e-mail, date limite future), avec une description modèle et
+"a_verifier": true, pour que la routine Claude les revérifie dès qu'elle tourne.
+Variables : ANTHROPIC_API_KEY (facultative), CLAUDE_MODEL (défaut claude-haiku-5-5),
 MAX_NOUVELLES (défaut 20).
 """
 import datetime as dt
@@ -28,7 +31,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.3
 AUJ = dt.datetime.utcnow().date()
 AUJS = AUJ.isoformat()
 MAX_NOUVELLES = int(os.environ.get("MAX_NOUVELLES", "20"))
-MODELE = os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")
+MODELE = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
 MAX_APPELS = int(os.environ.get("MAX_APPELS", "80"))
 EXCLUS = re.compile(r"humanitairehub|jobrelais|emploitogo|facebook|twitter|linkedin\.com/share|whatsapp|t\.me|"
                     r"wp\.org|wordpress|gravatar|instagram|youtube|pinterest|fonts\.|schema\.org|x\.com|telegram|"
@@ -327,22 +330,145 @@ def valider(f, source, url, liens, dl_lue, existants):
     return lien, dl
 
 
+# ---------------------------------------------------------------- mode sans IA (crédit API épuisé)
+# Organisations qui ont un portail de recrutement : sans IA, on ne peut pas retrouver le lien officiel
+# (règle a), donc on ne publie pas leurs annonces relayées.
+PORTAILS = re.compile(r"\b(onu|nations unies|unicef|pnud|undp|oms|who|fao|unesco|unhcr|hcr|pam|wfp|oim|iom|unfpa|"
+                      r"onusida|bad|banque africaine|banque mondiale|world bank|boad|bidc|bceao|cedeao|ecowas|"
+                      r"amf-umoa|uemoa|union africaine|giz|enabel|expertise france|afd|usaid|plan international|"
+                      r"world vision|care|oxfam|save the children|msf|médecins|croix-rouge|cicr|icrc|irc|nrc|drc|"
+                      r"acf|action contre la faim|catholic relief|crs|caritas|ecobank|orabank|coris|nsia|sunu|"
+                      r"université|university|ambassade|embassy|handicap international|humanité|inclusion|international|ong|ngo|"
+                      r"fondation|foundation|agence|programme|projet|ministère|ministry)\b", re.I)
+VILLES_TG = ("Lomé", "Kara", "Sokodé", "Kpalimé", "Atakpamé", "Dapaong", "Tsévié", "Aného", "Bassar", "Mango",
+             "Notsé", "Tchamba", "Badou", "Vogan", "Kandé", "Sotouboua", "Tabligbo", "Blitta", "Cinkassé")
+MOIS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+           "November", "December"]
+MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
+           "novembre", "décembre"]
+
+
+class IAIndisponible(Exception):
+    pass
+
+
+def erreur_credit(e):
+    """Vrai si l'erreur vient du compte API (crédit épuisé, clé invalide ou bloquée), pas de l'annonce."""
+    t = f"{type(e).__name__} {e}".lower()
+    return any(k in t for k in ("credit balance", "billing", "authenticationerror", "permissiondenied",
+                                "invalid x-api-key", "insufficient", "quota", "spend limit", "usage limit"))
+
+
+def fiche_sans_ia(source, url):
+    """Fiche prudente pour une annonce d'employeur local (règle b), sans IA.
+    Publie seulement si : employeur nommé, poste, lieu au Togo, e-mail de candidature et date limite future.
+    Renvoie (fiche_fr, fiche_en) ou None."""
+    if source not in ("JobRelais", "EmploiTogo"):
+        return None
+    page = get(url)
+    m = re.search(r"<article.*?</article>", page, re.S)
+    if not m:
+        return None
+    bloc = m.group(0)
+    h1m = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+    h1 = texte(h1m.group(1)) if h1m else ""
+    s = texte(bloc)
+    # employeur
+    emp = None
+    me = re.search(r"\b(?:Entreprise|Employeur|Structure|Société|Cabinet recruteur)\s*:?\s+(.{3,80}?)\s+"
+                   r"(?:Secteur|Lieu|Direction|Poste|Date|Statut|Rattachement|Type|Localisation|Contexte)\b", s)
+    if me:
+        emp = me.group(1).strip(" :–-")
+    elif re.search(r"\brecrute\b", h1, re.I):
+        emp = re.split(r"\s+recrute\b", h1, flags=re.I)[0].strip(" :–-")
+        emp = re.sub(r"^(?:l[’']|le |la |les )", "", emp, flags=re.I).strip()
+    if not emp or len(emp) < 3 or re.search(r"(une|un|des)\s+(entreprise|société|structure|cabinet|ong|particulier)"
+                                             r"|de la place|confidentiel|anonyme", emp, re.I):
+        return None
+    if PORTAILS.search(emp):
+        return None
+    # poste
+    mp = re.search(r"\bPoste\s*:\s*(.{3,90}?)\s+(?:Élément|Entreprise|Organisation|Lieu|Date|Statut|Missions?|"
+                   r"Publiée|FEMME|HOMME|Dans le cadre|Description|Profil|Contexte|Nombre)\b", s, re.I)
+    poste = mp.group(1).strip(" :–-") if mp else ""
+    mn = re.search(r"\((\d+)\s+postes?\)", h1)
+    if not poste:
+        poste = f"{mn.group(1)} postes" if mn else ""
+    if not poste:
+        return None
+    if poste.isupper():
+        poste = " ".join(w if (len(w) <= 4 and w.strip("()").isalpha() and w.strip("()") not in ("DE", "DES", "ET", "EN", "LA", "LE", "LES", "DU", "AU"))
+                         else w.lower() for w in poste.split())
+        poste = poste.replace("(H/F)", "(H/F)").replace("(h/f)", "(H/F)")
+        poste = poste[0].upper() + poste[1:]
+    # date limite : texte de l'annonce, sinon titre EmploiTogo « …-JJ/MM/AAAA »
+    dl = None
+    md = re.search(r"(?:date limite|au plus tard|délai de dépôt|clôture)[^0-9]{0,60}(\d{1,2}\s+[A-Za-zéûÉÛ]+\.?\s+\d{4})",
+                   s, re.I)
+    if md:
+        dl = date_fr(md.group(1))
+    if not dl:
+        mt = re.search(r"(\d{2})[/-](\d{2})[/-](\d{4})", h1)
+        if mt:
+            try:
+                dl = dt.date(int(mt.group(3)), int(mt.group(2)), int(mt.group(1))).isoformat()
+            except ValueError:
+                dl = None
+    if not dl or dl <= (AUJ + dt.timedelta(days=1)).isoformat():
+        return None  # au moins 2 jours pour postuler
+    # comment postuler : un e-mail dans l'annonce
+    if not re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", bloc):
+        return None
+    # lieu : au Togo seulement
+    ville = next((v for v in VILLES_TG if v.lower() in s.lower()), None)
+    if not ville and not re.search(r"\bTogo\b", s):
+        return None
+    if re.search(r"\b(Abidjan|Dakar|Cotonou|Ouagadougou|Niamey|Bamako|Libreville|Douala|Yaoundé|Kinshasa|Conakry)\b", s) \
+            and not ville:
+        return None
+    pays = f"Togo ({ville})" if ville else "Togo"
+    lieu_fr = f"à {ville}" if ville else "au Togo"
+    lieu_en = f"in {ville}, Togo" if ville else "in Togo"
+    j = dt.date.fromisoformat(dl)
+    date_lisible = f"{j.day} {MOIS_FR[j.month - 1]} {j.year}"
+    date_en = f"{j.day} {MOIS_EN[j.month - 1]} {j.year}"
+    titre = poste if mp else f"Avis de recrutement : {poste}"
+    fr = dict(type="emploi", titre=titre[:110], organisme=emp[:90], pays=pays,
+              niveau="Voir le profil demandé dans l'annonce", financement="Salaire non précisé",
+              dateLimite=dl, international=False,
+              description=(f"Avis de recrutement {lieu_fr} : {emp} recrute pour le poste « {poste} ». Le dossier de "
+                           f"candidature s'envoie par e-mail, selon les instructions de l'annonce, avant le {date_lisible}. "
+                           f"Lisez bien le profil demandé avant de postuler. Annonce relayée par {source}."),
+              lien=url, a_verifier=True)
+    en_ = dict(titre=f"Job vacancy: {poste}"[:110],
+               description=(f"{emp} is hiring {lieu_en} for the position “{poste}”. Applications are sent by e-mail, following the "
+                            f"instructions in the posting, by {date_en}. Read the required profile carefully before "
+                            f"applying. Posting shared by {source}."),
+               niveau="See the required profile in the posting", financement="Salary not specified",
+               pays=pays.replace("Lomé", "Lomé"))
+    return fr, en_
+
+
 def annonces(d, en, vus):
     cle = os.environ.get("ANTHROPIC_API_KEY")
-    if not cle:
-        log("ANTHROPIC_API_KEY absente : collecte des annonces sautée")
-        return [], {}
-    import anthropic
-    client = anthropic.Anthropic()
+    client = None
+    if cle:
+        import anthropic
+        client = anthropic.Anthropic()
+    else:
+        log("::warning::ANTHROPIC_API_KEY absente : mode sans IA (annonces locales du Togo seulement)")
     existants = {"liens": {o["lien"] for o in d["offres"]},
                  "titres": {(o["titre"].lower(), o["organisme"].lower()) for o in d["offres"]},
                  "ids": {o["id"] for o in d["offres"]}}
     vus_set = set(vus["urls"])
     ajout, par_source, appels = [], {}, 0
+    sans_ia = client is None
     # Le Togo d'abord, sans plafond d'ajouts (seulement un plafond d'appels) ; puis HumanitaireHub.
     nb_togo = None
     for source, url in candidates_togo() + candidates_humanitairehub():
         if source == "HumanitaireHub":
+            if sans_ia:
+                break  # sans IA, impossible de retrouver le lien officiel (règle a)
             if nb_togo is None:
                 nb_togo = len(ajout)
             if len(ajout) - nb_togo >= MAX_NOUVELLES or appels >= MAX_APPELS:
@@ -350,6 +476,31 @@ def annonces(d, en, vus):
         elif appels >= MAX_APPELS:
             break
         if url in vus_set or url in existants["liens"]:
+            continue
+        if sans_ia:
+            # Mode prudent : l'annonce n'est marquée « vue » que si elle est publiée, pour que l'IA
+            # puisse encore l'examiner quand le crédit reviendra.
+            r = fiche_sans_ia(source, url)
+            if not r:
+                continue
+            fr, f_en = r
+            if (fr["titre"].lower(), fr["organisme"].lower()) in existants["titres"]:
+                continue
+            vus["urls"].append(url)
+            vus_set.add(url)
+            base = slug(f"{fr['organisme'].split('(')[0]} {fr['titre']}") or "offre"
+            oid, n = base, 2
+            while oid in existants["ids"]:
+                oid, n = f"{base}-{n}", n + 1
+            o = dict(id=oid, publie=AUJS, **fr)
+            d["offres"].append(o)
+            en[oid] = f_en
+            existants["liens"].add(url)
+            existants["titres"].add((fr["titre"].lower(), fr["organisme"].lower()))
+            existants["ids"].add(oid)
+            ajout.append(oid)
+            par_source[source + " (sans IA)"] = par_source.get(source + " (sans IA)", 0) + 1
+            log("ajoutée sans IA", oid)
             continue
         vus["urls"].append(url)
         vus_set.add(url)
@@ -361,8 +512,32 @@ def annonces(d, en, vus):
             appels += 1
             f = demander_ia(client, source, url, corps, liens, entete)
         except Exception as e:
-            log("IA : échec", url, e)
             vus["urls"].remove(url)
+            vus_set.discard(url)
+            if erreur_credit(e):
+                log(f"::warning::API Claude indisponible (crédit épuisé ou clé refusée) : passage en mode sans IA. {str(e)[:200]}")
+                sans_ia = True
+                os.environ["OE_MODE_SANS_IA"] = "1"
+                # on retente cette annonce en mode prudent
+                r = fiche_sans_ia(source, url)
+                if r and (r[0]["titre"].lower(), r[0]["organisme"].lower()) not in existants["titres"]:
+                    fr, f_en = r
+                    vus["urls"].append(url)
+                    vus_set.add(url)
+                    base = slug(f"{fr['organisme'].split('(')[0]} {fr['titre']}") or "offre"
+                    oid, n = base, 2
+                    while oid in existants["ids"]:
+                        oid, n = f"{base}-{n}", n + 1
+                    d["offres"].append(dict(id=oid, publie=AUJS, **fr))
+                    en[oid] = f_en
+                    existants["liens"].add(url)
+                    existants["titres"].add((fr["titre"].lower(), fr["organisme"].lower()))
+                    existants["ids"].add(oid)
+                    ajout.append(oid)
+                    par_source[source + " (sans IA)"] = par_source.get(source + " (sans IA)", 0) + 1
+                    log("ajoutée sans IA", oid)
+            else:
+                log("IA : échec", url, e)
             continue
         ok = valider(f, source, url, liens, dl_lue, existants)
         if not ok:
@@ -399,9 +574,17 @@ def main():
     ajout_ca = canada(d, en)
     d["maj"] = AUJS
     sauver(d, en, vus)
-    print(f"Mise à jour automatique du {AUJS} : {len(ajout_ann) + len(ajout_ca)} offres ajoutées "
-          f"({', '.join(f'{k} {v}' for k, v in par_source.items()) or 'annonces : 0'}, Canada {len(ajout_ca)}), "
-          f"{len(retirees)} retirées.")
+    bilan = (f"Mise à jour automatique du {AUJS} : {len(ajout_ann) + len(ajout_ca)} offres ajoutées "
+             f"({', '.join(f'{k} {v}' for k, v in par_source.items()) or 'annonces : 0'}, Canada {len(ajout_ca)}), "
+             f"{len(retirees)} retirées.")
+    if os.environ.get("OE_MODE_SANS_IA") or not os.environ.get("ANTHROPIC_API_KEY"):
+        bilan += (" MODE SANS IA : l'API Claude ne répond pas (crédit épuisé ?). Seules les annonces locales du Togo "
+                  "complètes (employeur, poste, e-mail, date limite) sont publiées, marquées « a_verifier ».")
+    print(bilan)
+    resume = os.environ.get("GITHUB_STEP_SUMMARY")
+    if resume:
+        with open(resume, "a") as fh:
+            fh.write(bilan + "\n")
 
 
 if __name__ == "__main__":

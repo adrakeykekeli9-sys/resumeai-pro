@@ -4,7 +4,13 @@ name: Opportunité d'Emplois – mise à jour quotidienne
 # Puis Render remet le site en ligne grâce au secret RENDER_DEPLOY_HOOK (Render > Settings > Deploy Hook).
 on:
   schedule:
-    - cron: "17 4 * * *"   # 04:17 UTC = 04:17 à Lomé
+    # GitHub lance souvent ces tâches avec des heures de retard (13 h, 15 h, 22 h observés fin novembre 2026).
+    # On demande donc 4 essais le matin (heure de Lomé = UTC) : le premier qui démarre fait la mise à jour,
+    # les suivants voient qu'elle est déjà faite et s'arrêtent tout de suite.
+    - cron: "17 4 * * *"
+    - cron: "41 5 * * *"
+    - cron: "23 6 * * *"
+    - cron: "52 7 * * *"
   workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
 
 permissions:
@@ -23,27 +29,45 @@ jobs:
         working-directory: sites/opportunite-emplois
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+      - name: Déjà faite aujourd'hui ?
+        id: garde
+        run: |
+          JOUR=$(date -u +%d/%m/%Y)
+          if [ "${{ github.event_name }}" = "schedule" ] && git log --format=%s -30 | grep -q "Mise à jour automatique du $JOUR"; then
+            echo "La mise à jour du $JOUR est déjà publiée : rien à faire."
+            echo "faire=non" >> "$GITHUB_OUTPUT"
+          else
+            echo "faire=oui" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.garde.outputs.faire == 'oui'
         with:
           python-version: "3.12"
       - uses: actions/setup-node@v4
+        if: steps.garde.outputs.faire == 'oui'
         with:
           node-version: "20"
       - name: Installer le SDK Claude
+        if: steps.garde.outputs.faire == 'oui'
         run: pip install anthropic
       - name: Collecter et vérifier les offres
+        if: steps.garde.outputs.faire == 'oui'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-opus-5-5' }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-haiku-5-5' }}
         run: python3 -I scripts/auto_update.py
       - name: Construire le site (contrôle)
+        if: steps.garde.outputs.faire == 'oui'
         env:
           SITE_URL: https://opportunite-emplois.org
         run: node build.mjs
       - name: Publier
+        if: steps.garde.outputs.faire == 'oui'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-opus-5-5' }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-haiku-5-5' }}
         run: |
           git config user.name "opportunite-emplois-bot"
           git config user.email "opportunite-emplois-bot@users.noreply.github.com"
@@ -70,12 +94,14 @@ jobs:
           done
           echo "::error::Impossible de publier la mise à jour"; exit 1
       - name: Remettre le site en ligne (Render)
+        if: steps.garde.outputs.faire == 'oui'
         env:
           RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
         run: |
           if [ -z "$RENDER_DEPLOY_HOOK" ]; then echo "::warning::Secret RENDER_DEPLOY_HOOK absent : le site n'est pas redéployé"; exit 0; fi
           curl -fsS -X POST "$RENDER_DEPLOY_HOOK" > /dev/null && echo "Déploiement Render demandé"
       - name: Signaler les nouvelles pages à Bing (IndexNow, pour ChatGPT et Copilot)
+        if: steps.garde.outputs.faire == 'oui'
         run: |
           sleep 240  # laisse à Render le temps de mettre le site à jour
           python3 -I scripts/indexnow.py

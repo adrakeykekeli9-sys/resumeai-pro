@@ -35,15 +35,25 @@ Le site est généré en français (racine) et en anglais (`/en/…`), avec un s
 
 ## Mise à jour automatique (sans Claude Code)
 
-Le fichier `.github/workflows/opportunite-emplois-quotidien.yml` lance chaque matin à 04:17 UTC
-`scripts/auto_update.py` sur les serveurs de GitHub, puis demande à Render de remettre le site en ligne
-(secret GitHub `RENDER_DEPLOY_HOOK` = adresse « Deploy Hook » du service Render). Cela fonctionne même
-quand l'abonnement Claude est épuisé.
+Le fichier `.github/workflows/opportunite-emplois-quotidien.yml` lance chaque matin `scripts/auto_update.py`
+sur les serveurs de GitHub, puis demande à Render de remettre le site en ligne (secret GitHub
+`RENDER_DEPLOY_HOOK` = adresse « Deploy Hook » du service Render). Cela fonctionne même quand l'abonnement
+Claude est épuisé.
 
+- Horaire : 4 essais (04:17, 05:41, 06:23 et 07:52 UTC, heure de Lomé), car GitHub lance souvent ces tâches
+  avec des heures de retard. Le premier essai qui démarre fait la mise à jour ; les suivants voient le commit
+  « Mise à jour automatique du JJ/MM/AAAA » et s'arrêtent.
 - Sans réglage : retrait des offres expirées depuis plus de 30 jours, offres du Guichet-Emplois du Canada.
 - Avec le secret GitHub `ANTHROPIC_API_KEY` (clé de l'API Claude, facturée à l'usage, séparée de l'abonnement) :
   lecture en priorité de toutes les nouvelles annonces du Togo (JobRelais et EmploiTogo, 3 à 4 pages de liste), puis de HumanitaireHub, règle de vérification, fiche en
   français et en anglais (20 offres au plus par jour, variable `MAX_NOUVELLES`).
-- Modèle : `claude-opus-5-5` par défaut ; la variable GitHub `CLAUDE_MODEL` peut le changer (par exemple
-  `claude-haiku-5-5`, bien moins cher).
+- MODE SANS IA : si la clé manque ou si l'API refuse (crédit épuisé, clé bloquée), le script continue sans IA.
+  Il publie seulement les annonces locales du Togo complètes (employeur nommé et sans portail de recrutement,
+  poste, lieu au Togo, e-mail de candidature, date limite dans au moins 2 jours), avec une description modèle
+  et le champ `"a_verifier": true`. Les autres annonces ne sont pas marquées comme vues : l'IA les examinera
+  quand le crédit reviendra. Un avertissement « API Claude indisponible » apparaît dans le résumé du passage
+  sur GitHub (onglet Actions).
+- ROUTINE CLAUDE : chaque jour, revérifier les offres `"a_verifier": true` (poste, employeur, date, lieu),
+  réécrire leur description en 2 à 4 phrases originales et leur version anglaise, puis retirer le champ.
+- Modèle : `claude-haiku-5-5` par défaut (le moins cher) ; la variable GitHub `CLAUDE_MODEL` peut le changer.
 - `data/vus.json` garde les annonces déjà examinées.
