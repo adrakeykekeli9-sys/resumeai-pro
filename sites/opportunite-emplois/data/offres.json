@@ -2,6 +2,37 @@
  "maj": "2026-12-02",
  "offres": [
   {
+   "id": "mdm-charge-projet-medical-kabo-rca",
+   "type": "emploi",
+   "titre": "Chargé(e) de projet médical à Kabo, Médecins du Monde",
+   "organisme": "Médecins du Monde",
+   "pays": "Centrafrique (Kabo, Ouham)",
+   "niveau": "Profil médical avec expérience de gestion de projet humanitaire",
+   "financement": "3 392 € brut par mois, prime d'expatriation de 10 %, logement et transport pris en charge",
+   "dateLimite": null,
+   "publie": "2026-12-02",
+   "international": true,
+   "secteur": "ong",
+   "contrat": "CDD",
+   "description": "Médecins du Monde recrute un(e) chargé(e) de projet médical pour sa base de Kabo, dans l'Ouham en République centrafricaine, ouverte en 2026 avec le soutien de la DG ECHO. Le poste couvre la coordination des activités médicales de 6 formations sanitaires, l'encadrement des équipes nationales et la réponse aux urgences sanitaires. CDD d'expatrié à pourvoir dès que possible jusqu'au 31 mai 2027 ; candidature sur le site officiel de Médecins du Monde.",
+   "lien": "https://www.medecinsdumonde.org/job/charge-de-projet-medical-kabo-f-h/"
+  },
+  {
+   "id": "arua-bourses-recherche-debut-carriere-2027",
+   "type": "bourse",
+   "titre": "Bourses de recherche ARUA pour jeunes chercheurs africains 2027",
+   "organisme": "ARUA (Alliance des universités de recherche africaines) et Fondation Mastercard",
+   "pays": "Afrique (universités des centres d'excellence ARUA)",
+   "niveau": "Doctorat, 35 ans au plus, nationalité africaine",
+   "financement": "Séjour de recherche de 6 mois financé, hors du pays d'origine",
+   "dateLimite": "2027-02-15",
+   "publie": "2026-12-02",
+   "international": true,
+   "concours": true,
+   "description": "L'Alliance des universités de recherche africaines (ARUA), avec la Fondation Mastercard, ouvre la 3e cohorte de son programme de bourses de recherche en début de carrière : 40 jeunes chercheurs africains titulaires d'un doctorat passeront 6 mois dans une université d'un autre pays africain liée à un centre d'excellence ARUA, de mai-juin à octobre-novembre 2027. Il faut avoir 35 ans au plus ; au moins 70 % des bourses iront à des femmes. Candidature en ligne sur le site officiel de l'ARUA avant le 15 février 2027.",
+   "lien": "https://arua.org.za/early-career-research-fellowships/"
+  },
+  {
    "id": "stsl-auditeur-interne-lome",
    "type": "emploi",
    "titre": "Auditeur interne (H/F) à la STSL",
