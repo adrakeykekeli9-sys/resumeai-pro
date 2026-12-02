@@ -8,3 +8,6 @@ coverage/
 !.env.example
 .claude/skills/seo/.venv/
 **/__pycache__/
+
+# Liens de cache Playwright créés par « claude-seo setup » (propres à chaque machine)
+.claude/skills/seo/ms-playwright/.links/
