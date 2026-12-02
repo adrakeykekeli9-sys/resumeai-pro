@@ -2327,20 +2327,6 @@
    "secteur": "ong"
   },
   {
-   "id": "chai-cameroun-assistant-financier",
-   "type": "emploi",
-   "titre": "Assistant(e) financier(ère)",
-   "organisme": "Clinton Health Access Initiative (CHAI)",
-   "pays": "Cameroun (Yaoundé)",
-   "niveau": "Formation en comptabilité ou finance",
-   "financement": "Poste rémunéré",
-   "dateLimite": null,
-   "publie": "2026-11-22",
-   "description": "CHAI Cameroun recrute un(e) assistant(e) financier(ère) à Yaoundé. Aucune date limite n'est indiquée : postulez rapidement sur le portail officiel de CHAI.",
-   "lien": "https://careers-chai.icims.com/jobs/16456/finance-assistant,-chai-cameroon/job",
-   "secteur": "ong"
-  },
-  {
    "id": "crs-mali-coordinateur-financier-paludisme",
    "type": "emploi",
    "titre": "Coordinateur financier – projet paludisme du Fonds mondial",
@@ -2821,21 +2807,6 @@
    "publie": "2026-11-23",
    "description": "L'ONG française TGH recrute son directeur ou sa directrice pays au Tchad, basé(e) à N'Djamena, pour une prise de poste fin décembre ou début janvier. Aucune date limite n'est indiquée : candidature sur le site officiel de TGH.",
    "lien": "https://www.trianglegh.org/recrutements/directeur-directrice-pays-tchad/",
-   "secteur": "ong",
-   "international": true
-  },
-  {
-   "id": "croix-rouge-lux-madagascar-delegue-admin-finance",
-   "type": "emploi",
-   "titre": "Délégué administration et finance",
-   "organisme": "Croix-Rouge luxembourgeoise",
-   "pays": "Madagascar (Antananarivo)",
-   "niveau": "Expérience en gestion administrative et financière humanitaire",
-   "financement": "CDD de 12 mois renouvelable",
-   "dateLimite": null,
-   "publie": "2026-11-23",
-   "description": "La Croix-Rouge luxembourgeoise recrute un délégué administration et finance pour sa mission à Madagascar (poste non accompagné). Aucune date limite n'est indiquée : candidature sur le portail officiel de la Croix-Rouge luxembourgeoise (réf. 7045).",
-   "lien": "https://portail.croix-rouge.lu/carrieres/offres/7045",
    "secteur": "ong",
    "international": true
   },
@@ -5613,19 +5584,6 @@
    "lien": "https://app.babele.co/application-definition/1271"
   },
   {
-   "id": "unicom-africa-recrutement-de-plusieurs-profils-en-communication-respon",
-   "type": "emploi",
-   "titre": "Recrutement de plusieurs profils en communication (responsable clientèle, chefs de pub, responsable média, event planners, directeur artistique, graphiste senior)",
-   "organisme": "UNICOM AFRICA",
-   "pays": "Togo (Lomé)",
-   "niveau": "BAC+2 minimum en communication, marketing ou domaine équivalent, avec 3 ans d'expérience confirmée en agence de communication",
-   "financement": "Non précisé dans l'annonce",
-   "dateLimite": "2026-12-08",
-   "publie": "2026-12-01",
-   "description": "L'agence de communication UNICOM AFRICA recrute plusieurs profils (responsable clientèle, chefs de pub, responsable média, event planners, directeur artistique et graphiste senior) pour renforcer ses équipes créatives, commerciales et événementielles. Les candidats doivent envoyer leur CV par e-mail à l'adresse indiquée dans l'annonce, en précisant le poste visé en objet, avant le 8 décembre 2026. Annonce relayée par EmploiTogo.",
-   "lien": "https://www.emploitogo.info/lagence-de-communication-unicom-africa-recrute-plusieurs-postes/"
-  },
-  {
    "id": "jsi-research-training-institute-conseiller-ere-technique-en-gestion-du",
    "type": "emploi",
    "titre": "Conseiller(ère) technique en gestion du SIGL et de la chaîne d'approvisionnement des produits médicaux et vaccins",
@@ -5900,21 +5858,6 @@
    "description": "Le Conseil norvégien pour les réfugiés recrute un(e) officier(ère) de logistique basé(e) à N'Djamena pour planifier et coordonner les fonctions logistiques et d'approvisionnement du bureau tchadien. Le poste couvre notamment la gestion des transports, les achats, la maintenance des bâtiments et la gestion des stocks, avec une supervision d'équipe. La candidature se fait via le portail officiel de recrutement du NRC, avant la date limite.",
    "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22211",
    "secteur": "ong"
-  },
-  {
-   "id": "fao-specialiste-national-e-processus-du-fonds-vert-pour-le-climat-et-e",
-   "type": "emploi",
-   "titre": "Spécialiste national(e) – Processus du Fonds vert pour le climat et élaboration de projets",
-   "organisme": "FAO (Organisation des Nations Unies pour l'alimentation et l'agriculture)",
-   "pays": "Gabon (Libreville)",
-   "niveau": "Diplôme universitaire en sciences de l'environnement, changements climatiques, foresterie ou disciplines connexes ; minimum 3 ans d'expérience en élaboration de projets climatiques (Fonds vert pour le climat) ; français courant ; nationalité gabonaise",
-   "financement": "Accord de services personnels (PSA), 4 mois",
-   "dateLimite": "2026-12-14",
-   "publie": "2026-12-01",
-   "description": "La FAO recrute un(e) spécialiste national(e) pour appuyer le projet Readiness financé par le Fonds vert pour le climat, mis en œuvre avec l'AGADEV, Autorité nationale désignée du Gabon. Le poste, basé à Libreville, vise à renforcer les capacités nationales sur les procédures du Fonds vert et la rédaction de notes conceptuelles de projets. Les candidatures se font exclusivement via le portail officiel de recrutement de la FAO.",
-   "lien": "https://jobs.fao.org/careersection/fao_external/jobsearch.ftl",
-   "secteur": "onu",
-   "international": false
   },
   {
    "id": "canada-jobbank-50840831",
