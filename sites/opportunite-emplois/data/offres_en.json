@@ -2820,5 +2820,33 @@
   "niveau": "PhD, aged 35 or under, African national",
   "financement": "Funded 6-month research stay outside the home country",
   "pays": "Africa (ARUA centre of excellence universities)"
+ },
+ "fhi-360-charge-e-de-systemes-d-information-geographique-sig": {
+  "titre": "Geographic Information Systems (GIS) Officer",
+  "description": "FHI 360, a non-profit organization, is recruiting a GIS Officer based in Bunia to support the response to Bundibugyo virus disease under the STRIDES project funded by the U.S. Department of State. The role involves mapping population movement flows, identifying high-risk areas and producing geospatial analyses for the response management team. To apply, use FHI 360's official recruitment portal before the deadline.",
+  "niveau": "Operational geospatial (GIS) expertise applied to epidemiological data analysis, supporting the Ebola response",
+  "financement": "Full-time, USD 13,000 to 15,000 gross per year, travel up to 25% of the time",
+  "pays": "DR Congo (Bunia)"
+ },
+ "fhi-360-directeur-trice-technique-mise-en-uvre": {
+  "titre": "Technical Director, Implementation",
+  "description": "FHI 360, a non-profit organization, is recruiting a Technical Director for Implementation for its US government-funded AFGHS-FHI 360 program in the DR Congo. Based in Lubumbashi, the role oversees operational and technical delivery across Kinshasa and seven provinces, including activity monitoring and leadership of field teams. Applications must be submitted through FHI 360's official careers portal before the 17 December 2026 deadline.",
+  "niveau": "Senior technical management role supervising a team of technical advisors and regional coordinators for the AFGHS-FHI 360 program (detailed profile not visible in the advertisement)",
+  "financement": "Full-time; salary of USD 67,000 to 90,000 gross per year; travel of at least 25% of the time",
+  "pays": "DR Congo (Lubumbashi)"
+ },
+ "fhi-360-conseiller-ere-en-entreposage-et-distribution": {
+  "titre": "Warehousing and Distribution Advisor",
+  "description": "FHI 360, a non-profit organization, is recruiting a warehousing and distribution advisor for its health programme in the DRC, funded by the US government. Based in Kinshasa, the role involves overseeing warehousing contracts with regional distribution centres, strengthening their capacities and monitoring distribution through to the last mile. Applications must be submitted through FHI 360's official recruitment portal.",
+  "niveau": "Experienced profile in logistics and supply chain management for health products, with the ability to support regional distribution centres",
+  "financement": "Full-time, gross salary of USD 49,000 to 65,000 per year, travel up to 40% of the time",
+  "pays": "DR Congo (Kinshasa)"
+ },
+ "one-acre-fund-specialiste-des-achats": {
+  "titre": "Procurement Specialist",
+  "description": "One Acre Fund, which supports millions of smallholder farmers across Africa, is hiring a procurement specialist in Kigali to lead a team and improve supply quality for its Tubura programme in Rwanda. The role is restricted to Rwandan citizens or permanent residents. To apply, use the organisation's official recruitment page before 15 February 2027; there is no fee.",
+  "niveau": "Bachelor's degree in procurement, supply chain, business administration or a related field; at least 4 years of procurement or supply chain experience; proven team management experience (8 or more people); fluent English required, Kinyarwanda strongly preferred.",
+  "financement": "Contract type not specified; benefits: health insurance and paid leave; start as soon as possible. Eligibility restricted to Rwandan citizens or permanent residents.",
+  "pays": "Rwanda (Kigali)"
  }
 }
