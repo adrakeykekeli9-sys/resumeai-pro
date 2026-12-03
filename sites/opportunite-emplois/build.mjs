@@ -575,6 +575,41 @@ ${waParts.map((txt, i) => `<h2>Partie ${i + 1} / ${waParts.length}</h2>
 </script>`, { noindex: true, enAvailable: false }));
 write("whatsapp.txt", waParts.join("\n\n━━━━━━━━━━ partie suivante ━━━━━━━━━━\n\n"));
 
+// ─── Publication quotidienne sur LinkedIn et Facebook (via Zapier, flux RSS social.xml) ───
+// Un article par jour de publication : les nouvelles offres du jour, Togo d'abord. Zapier lit ce flux
+// chaque matin et publie l'article sur les pages, sans Claude. Le guid (date) empêche les doublons.
+const xmlEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const SOCIAL_MAX = 6;
+function socialPost(day) {
+  const fresh = open.filter((o) => o.publie === day);
+  if (!fresh.length) return null;
+  const togo = (o) => /^Togo/.test(o.pays);
+  const rang = (o) => (togo(o) ? 0 : isInternational(o) ? 1 : isOng(o) ? 2 : 3);
+  // Jusqu'à 4 offres du Togo, puis l'international, les ONG et le reste pour compléter
+  const tri = [...fresh].sort((a, b) => rang(a) - rang(b) || (a.dateLimite || "9999").localeCompare(b.dateLimite || "9999"));
+  const autres = tri.filter((o) => !togo(o));
+  const pick = [...tri.filter(togo).slice(0, Math.max(4, SOCIAL_MAX - autres.length)), ...autres].slice(0, SOCIAL_MAX);
+  const nTogo = fresh.filter(togo).length;
+  const lines = pick.map((o) => `🔹 ${o.titre}\n📍 ${o.pays}${o.dateLimite ? ` · jusqu'au ${fmt(o.dateLimite)}` : ""}\n👉 ${SITE}/offres/${o.id}/`);
+  const titre = `Offres d'emploi du ${fmt(day)} : Togo, Afrique et international`;
+  const texte = `💼 ${titre}\n\n` +
+    `Chaque matin, nous vérifions les nouvelles offres et vous donnons le lien officiel pour postuler. ` +
+    `Aujourd'hui : ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} opportunité${fresh.length > 1 ? "s" : ""}${nTogo ? `, dont ${nTogo} au Togo` : ""}.\n\n` +
+    lines.join("\n\n") +
+    `\n\n📋 Toutes les offres ouvertes (${open.length}) : ${SITE}\n` +
+    `✅ Postuler est toujours gratuit : ne payez jamais de « frais de dossier ».\n\n` +
+    `#EmploiTogo #Recrutement #Lomé #OffresDEmploi #Afrique #ONG #Stage`;
+  return { day, titre, texte, lien: SITE + "/" };
+}
+const socialDays = [...new Set(open.map((o) => o.publie).filter((x) => x && x <= data.maj))].sort().reverse().slice(0, 5);
+const socialItems = socialDays.map(socialPost).filter(Boolean);
+write("social.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>${xmlEsc(NAME)} – publications du jour</title><link>${SITE}/</link><description>Le post quotidien pour LinkedIn et Facebook.</description><language>fr</language>
+${socialItems.map((it) => `<item><title>${xmlEsc(it.titre)}</title><link>${it.lien}</link><guid isPermaLink="false">oe-social-${it.day}</guid><pubDate>${new Date(it.day + "T06:00:00Z").toUTCString()}</pubDate><description>${xmlEsc(it.texte)}</description></item>`).join("\n")}
+</channel></rss>
+`);
+if (socialItems[0]) write("social.txt", socialItems[0].texte);
+
 const urls = [
   ...["/", "/bourses/", "/emplois/", "/stages/", "/formations/", "/concours/", "/consultances/", "/ong/", "/guides/"].map((u) => [u, data.maj, true]),
   ...["/a-propos/", "/contact/", "/confidentialite/"].map((u) => [u, null, true]),
