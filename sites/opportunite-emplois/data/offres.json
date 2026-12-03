@@ -2,6 +2,20 @@
  "maj": "2026-12-03",
  "offres": [
   {
+   "id": "canada-cuisinier-trois-rivieres-takotako",
+   "type": "emploi",
+   "titre": "Cuisinier/cuisinière – Restaurant Takotako, Trois-Rivières (Québec)",
+   "organisme": "Restaurant Takotako",
+   "pays": "Canada (Trois-Rivières, QC)",
+   "niveau": "Non précisé",
+   "financement": "18,00 $ CA de l’heure",
+   "dateLimite": "2026-12-07",
+   "publie": "2026-12-03",
+   "international": true,
+   "description": "Le Restaurant Takotako recrute un cuisinier ou une cuisinière à Trois-Rivières, au Québec. L'offre est publiée sur le Guichet-Emplois officiel du Canada, qui indique qu'elle est ouverte aux candidats de l'étranger, avec ou sans permis de travail canadien, et qu'une EIMT est demandée par l'employeur. Le travail se fait en français, pour un salaire de 18 $ CA de l'heure. On postule directement sur le Guichet-Emplois avant le 7 décembre.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50787348"
+  },
+  {
    "id": "jobrelais-agent-manutention-agoe-avicole",
    "type": "emploi",
    "titre": "Agent de manutention (chargeur-déchargeur) – Agoè, Lomé",
