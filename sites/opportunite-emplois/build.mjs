@@ -590,13 +590,15 @@ function socialPost(day) {
   const autres = tri.filter((o) => !togo(o));
   const pick = [...tri.filter(togo).slice(0, Math.max(4, SOCIAL_MAX - autres.length)), ...autres].slice(0, SOCIAL_MAX);
   const nTogo = fresh.filter(togo).length;
-  const lines = pick.map((o) => `🔹 ${o.titre}\n📍 ${o.pays}${o.dateLimite ? ` · jusqu'au ${fmt(o.dateLimite)}` : ""}\n👉 ${SITE}/offres/${o.id}/`);
+  // Pas de parenthèses : LinkedIn les traite comme des caractères réservés
+  const np = (x) => String(x).replace(/\(([a-zè]{1,6})\)/g, "·$1").replace(/\s*\(([^)]*)\)/g, " – $1").replace(/[()]/g, "");
+  const lines = pick.map((o) => `🔹 ${np(o.titre)}\n📍 ${np(o.pays)}${o.dateLimite ? ` · jusqu'au ${fmt(o.dateLimite)}` : ""}\n👉 ${SITE}/offres/${o.id}/`);
   const titre = `Offres d'emploi du ${fmt(day)} : Togo, Afrique et international`;
   const texte = `💼 ${titre}\n\n` +
     `Chaque matin, nous vérifions les nouvelles offres et vous donnons le lien officiel pour postuler. ` +
     `Aujourd'hui : ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} opportunité${fresh.length > 1 ? "s" : ""}${nTogo ? `, dont ${nTogo} au Togo` : ""}.\n\n` +
     lines.join("\n\n") +
-    `\n\n📋 Toutes les offres ouvertes (${open.length}) : ${SITE}\n` +
+    `\n\n📋 Les ${open.length} offres ouvertes : ${SITE}\n` +
     `✅ Postuler est toujours gratuit : ne payez jamais de « frais de dossier ».\n\n` +
     `#EmploiTogo #Recrutement #Lomé #OffresDEmploi #Afrique #ONG #Stage`;
   return { day, titre, texte, lien: SITE + "/" };
