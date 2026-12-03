@@ -354,6 +354,8 @@ ${related.length ? `<h2 style="font-family:var(--display);margin:28px 0 12px">${
     })(),
     description: `${F(o, "titre")} : ${TYPES[o.type].toLowerCase()} – ${o.organisme}, ${F(o, "pays")}. ${t("Date limite", "Deadline")} : ${fmt(o.dateLimite)}. ${F(o, "description")}`.slice(0, 300),
     pathname: `/offres/${o.id}/`, body, ogType: "article",
+    // Offre clôturée : hors de l'index Google (elle reste visible pour les liens partagés)
+    noindex: !isOpen(o),
     jsonld: [breadcrumbLd([[t("Accueil", "Home"), "/"], [TYPES_PL[o.type], typeLink], ...(countryPage(o) ? [[cname(countryPage(o).name), `/pays/${countryPage(o).slug}/`]] : []), [F(o, "titre"), `/offres/${o.id}/`]]), jobPosting(o) || { "@context": "https://schema.org", "@type": "Article", headline: F(o, "titre"), datePublished: o.publie, dateModified: data.maj, inLanguage: LANG, publisher: { "@type": "Organization", name: NAME, url: SITE }, mainEntityOfPage: `${SITE}${LANG === "en" ? "/en" : ""}/offres/${o.id}/` }],
   });
 }
@@ -574,7 +576,8 @@ write("whatsapp.txt", waParts.join("\n\n━━━━━━━━━━ partie su
 const urls = [
   ...["/", "/bourses/", "/emplois/", "/stages/", "/formations/", "/concours/", "/consultances/", "/ong/", "/guides/"].map((u) => [u, data.maj, true]),
   ...["/a-propos/", "/contact/", "/confidentialite/"].map((u) => [u, null, true]),
-  ...all.map((o) => [`/offres/${o.id}/`, o.publie, true]),
+  // Plan du site : seulement les offres ouvertes (les offres clôturées sont en noindex)
+  ...all.filter(isOpen).map((o) => [`/offres/${o.id}/`, o.publie, true]),
   ...articles.map((a) => [`/guides/${a.slug}/`, a.date, false]),
   ["/international/", data.maj, true],
   ["/outil-cv/", data.maj, true],
