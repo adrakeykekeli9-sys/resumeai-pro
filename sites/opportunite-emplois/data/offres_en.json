@@ -3002,5 +3002,23 @@
   "niveau": "PMER profile for an emergency operation; education level and years of experience not specified in the excerpt; fluent English and French required",
   "financement": "12-month national position; salary not specified",
   "pays": "DR Congo (Kinshasa)"
+ },
+ "jobrelais-comptable-junior-agoe-avicole": {
+  "titre": "Junior accountant – poultry company, Agoè (Lomé)",
+  "description": "Job in Lomé, Togo: the recruitment firm JobRelais is hiring a junior accountant for a poultry company in Agoè Démakpoé. The role covers day-to-day bookkeeping, cash handling and tracking receivables; applicants need at least the Baccalauréat and one year of experience, with good Excel skills. Send your CV by WhatsApp only, stating the position « COMPTABLE ». Posted on JobRelais.",
+  "niveau": "Baccalauréat, 1 year of experience",
+  "financement": "60,000 to 100,000 FCFA per month"
+ },
+ "jobrelais-gerant-point-de-vente-adidogome": {
+  "titre": "Shop manager – Adidogomé, Lomé",
+  "description": "Job in Lomé, Togo: JobRelais is recruiting a manager for a poultry company's shop in Adidogomé. The job covers serving customers and tracking sales, cash receipts and stock; a Baccalauréat-level education and a flair for sales are required. Apply by sending your CV by WhatsApp only, stating « GÉRANT ». Posted on JobRelais.",
+  "niveau": "Baccalauréat",
+  "financement": "60,000 FCFA per month"
+ },
+ "jobrelais-agent-manutention-agoe-avicole": {
+  "titre": "Warehouse handler (loader/unloader) – Agoè, Lomé",
+  "description": "Job in Lomé, Togo: the recruitment firm JobRelais is hiring a handler for a poultry company in Agoè Démakpoé, to load, unload and store goods. The job needs physical fitness, punctuality and team spirit, and pays at least the minimum wage (SMIG). Send your CV by WhatsApp only, stating « MANUTENTIONNAIRE ». Posted on JobRelais.",
+  "niveau": "No diploma required",
+  "financement": "At least the minimum wage (SMIG)"
  }
 }

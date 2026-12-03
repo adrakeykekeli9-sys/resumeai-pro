@@ -2,6 +2,48 @@
  "maj": "2026-12-03",
  "offres": [
   {
+   "id": "jobrelais-agent-manutention-agoe-avicole",
+   "type": "emploi",
+   "titre": "Agent de manutention (chargeur-déchargeur) – Agoè, Lomé",
+   "organisme": "Cabinet JobRelais (pour le compte d'une entreprise avicole)",
+   "pays": "Togo (Lomé, Agoè Démakpoé)",
+   "niveau": "Sans diplôme exigé",
+   "financement": "Au moins le SMIG",
+   "dateLimite": "2026-12-07",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b10eeddc0e76-recrutement-agent-de-manutention-chargeur-dechargeur",
+   "description": "Offre d'emploi à Lomé : le cabinet JobRelais recrute un agent de manutention pour une entreprise avicole à Agoè Démakpoé, chargé du chargement, du déchargement et du rangement des marchandises. Le poste demande une bonne condition physique, de la ponctualité et l'esprit d'équipe, avec un salaire au moins égal au SMIG. Le CV s'envoie uniquement par WhatsApp en précisant « MANUTENTIONNAIRE ». Annonce relayée par JobRelais.",
+   "publie": "2026-12-03",
+   "international": false
+  },
+  {
+   "id": "jobrelais-gerant-point-de-vente-adidogome",
+   "type": "emploi",
+   "titre": "Gérant(e) de point de vente (H/F) – Adidogomé, Lomé",
+   "organisme": "Cabinet JobRelais (pour le compte d'une entreprise avicole)",
+   "pays": "Togo (Lomé, Adidogomé)",
+   "niveau": "Bac",
+   "financement": "60 000 FCFA par mois",
+   "dateLimite": "2026-12-07",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b10ee194cbad-recrutement-gerant-hf",
+   "description": "Recrutement à Lomé : JobRelais recherche un(e) gérant(e) pour le point de vente d'une entreprise avicole à Adidogomé. La mission comprend l'accueil des clients, le suivi des ventes, des encaissements et des stocks ; le niveau Bac et le sens du commerce sont demandés. Candidature par CV envoyé uniquement sur WhatsApp en précisant « GÉRANT ». Annonce relayée par JobRelais.",
+   "publie": "2026-12-03",
+   "international": false
+  },
+  {
+   "id": "jobrelais-comptable-junior-agoe-avicole",
+   "type": "emploi",
+   "titre": "Comptable junior (H/F) – entreprise avicole, Agoè",
+   "organisme": "Cabinet JobRelais (pour le compte d'une entreprise avicole)",
+   "pays": "Togo (Lomé, Agoè Démakpoé)",
+   "niveau": "Bac, 1 an d'expérience",
+   "financement": "60 000 à 100 000 FCFA par mois",
+   "dateLimite": "2026-12-08",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b10eceba54c8-recrutement-comptable-hf-junior",
+   "description": "Avis de recrutement à Lomé : le cabinet JobRelais recrute un(e) comptable junior pour une entreprise du secteur avicole basée à Agoè Démakpoé. Le poste couvre la comptabilité courante, la caisse et le suivi des créances ; il faut au moins le Bac et un an d'expérience, avec une bonne maîtrise d'Excel. Le CV s'envoie uniquement par WhatsApp en précisant le poste « COMPTABLE ». Annonce relayée par JobRelais.",
+   "publie": "2026-12-03",
+   "international": false
+  },
+  {
    "id": "mdm-charge-projet-medical-kabo-rca",
    "type": "emploi",
    "titre": "Chargé(e) de projet médical à Kabo, Médecins du Monde",
@@ -6128,7 +6170,8 @@
    "dateLimite": "2026-12-14",
    "publie": "2026-12-03",
    "description": "Vapor Ministries recrute un responsable chargé de développer des activités commerciales durables et de soutenir la transformation économique des communautés. Le poste est à pourvoir à temps plein, le lieu d'affectation restant à préciser. Les candidatures se font via le portail de recrutement officiel de l'organisation avant le 14 décembre 2026. Annonce relayée par JobRelais.",
-   "lien": "https://vaportogo.bamboohr.com/careers/57"
+   "lien": "https://vaportogo.bamboohr.com/careers/57",
+   "international": false
   },
   {
    "id": "la-ferme-doree-de-kati-commercial-e",
@@ -6156,7 +6199,8 @@
    "publie": "2026-12-03",
    "description": "Le Conseil norvégien pour les réfugiés (NRC) recrute un(e) chef(fe) de projet éducation à Bouar, en République centrafricaine, pour piloter la mise en œuvre et le suivi du programme éducation d'urgence et de protection. Le poste implique l'encadrement d'équipes terrain et la coordination avec les autorités locales et les partenaires humanitaires. Les candidatures se font via le portail officiel de recrutement du NRC.",
    "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/jobs/preview/22109/?mode=location",
-   "secteur": "ong"
+   "secteur": "ong",
+   "international": false
   },
   {
    "id": "organisation-mondiale-de-la-sante-consultant-e-national-e-ingenieur-de",
@@ -6244,7 +6288,8 @@
    "dateLimite": "2026-12-13",
    "publie": "2026-12-03",
    "description": "Expertise France recrute un(e) expert(e) indépendant(e) pour accompagner la Direction Générale de la Planification et des Données du MENFOP à Djibouti dans la planification et le suivi-évaluation de la réforme POLYVAL du secondaire polyvalent, avec intégration de la dimension genre. La mission combine interventions sur place et à distance, sur une durée de 40 jours. Les candidatures se font exclusivement via le portail officiel d'Expertise France.",
-   "lien": "https://expertise-france.gestmax.fr/cv/upload/vacancy/16788/media/1108"
+   "lien": "https://expertise-france.gestmax.fr/cv/upload/vacancy/16788/media/1108",
+   "international": true
   },
   {
    "id": "conseil-danois-pour-les-refugies-responsable-des-enquetes-mondiales",
@@ -6288,7 +6333,8 @@
    "publie": "2026-12-03",
    "description": "Le PNUD Sénégal recrute un(e) consultant(e) individuel(le) pour élaborer un cadre national de sauvegarde des droits humains et de l'environnement applicable aux industries extractives. La mission se déroule du 30 décembre 2026 au 15 mai 2027, et les termes de référence détaillés se trouvent sur l'avis publié. La candidature se soumet directement sur le portail officiel des achats du PNUD (Quantum) avant le 15 décembre 2026.",
    "lien": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52270",
-   "secteur": "onu"
+   "secteur": "onu",
+   "international": false
   },
   {
    "id": "pnud-specialiste-des-tic-et-de-la-numerisation",
@@ -6347,7 +6393,8 @@
    "publie": "2026-12-03",
    "description": "Le Programme alimentaire mondial recrute un(e) chargé(e) de programme principal(e) au sein de son bureau régional pour l'Afrique de l'Ouest et du Centre, basé à Dakar ou Diamniadio. Le poste renforce les capacités d'analyse des marchés, de la sécurité alimentaire et de la nutrition, notamment la gestion des données et la production de rapports. La candidature se fait uniquement via le portail officiel de recrutement du PAM.",
    "lien": "https://wd3.myworkdaysite.com/fr-FR/recruiting/wfp/job_openings/details/Senior-Programme-Associate--Food-Security-and-Market-Analysis----VAM--G7-_JR128930",
-   "secteur": "onu"
+   "secteur": "onu",
+   "international": false
   },
   {
    "id": "weworld-representant-e-pays",
