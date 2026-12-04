@@ -600,15 +600,63 @@ function socialPost(day) {
     `Aujourd'hui : ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} opportunité${fresh.length > 1 ? "s" : ""}${nTogo ? `, dont ${nTogo} au Togo` : ""}.\n\n` +
     lines.join("\n\n") +
     `\n\n📋 Les ${open.length} offres ouvertes : ${SITE}\n` +
+    `📄 Un CV et une lettre adaptés à ces offres avec notre IA, 3 essais gratuits par jour : ${SITE}/outil-cv/\n` +
     `✅ Postuler est toujours gratuit : ne payez jamais de « frais de dossier ».\n\n` +
     `#EmploiTogo #Recrutement #Lomé #OffresDEmploi #Afrique #ONG #Stage`;
-  return { day, titre, texte, lien: SITE + "/" };
+  return { day, titre, texte, lien: SITE + "/", guid: `oe-social-${day}`, heure: "06:00" };
+}
+// Post « Outil CV avec IA » le mercredi et le samedi, à midi (UTC), avec l'image social-outil-cv.png.
+// Trois textes en alternance : candidats, méthode pas à pas, recruteurs.
+const CV_URL = `${SITE}/outil-cv/`;
+const CV_POSTS = [
+  { titre: "Votre CV passe-t-il les filtres des recruteurs ?", texte:
+    `📄 Votre CV passe-t-il les filtres des recruteurs ?\n\nAvec l'outil CV avec IA d'Opportunité d'Emplois :\n` +
+    `✅ importez votre CV : il est relu et remis en forme proprement\n` +
+    `✅ collez une offre : l'IA repère les compétences demandées et adapte votre CV\n` +
+    `✅ obtenez une lettre de motivation adaptée à l'employeur\n` +
+    `✅ préparez votre entretien avec les questions les plus probables\n` +
+    `✅ traduisez votre CV pour postuler à l'international\n\n` +
+    `🎁 3 essais gratuits par jour, sans inscription.\n👉 ${CV_URL}\n\n` +
+    `L'outil n'invente rien : il met en valeur ce que vous avez réellement fait. Relisez toujours le résultat avant de l'envoyer.\n\n` +
+    `#CV #LettreDeMotivation #EmploiTogo #Recrutement #IA #Afrique` },
+  { titre: "Adapter son CV à une offre en 5 minutes", texte:
+    `🎯 Comment adapter votre CV à une offre en 5 minutes ?\n\n` +
+    `1️⃣ Ouvrez une offre sur opportunite-emplois.org et copiez la description du poste\n` +
+    `2️⃣ Ouvrez notre outil CV avec IA et collez-la avec votre CV\n` +
+    `3️⃣ L'IA repère les compétences demandées et met en avant vos expériences les plus proches\n` +
+    `4️⃣ Elle rédige une lettre de motivation adaptée à l'employeur\n` +
+    `5️⃣ Relisez, corrigez avec vos propres mots, puis postulez par le lien officiel\n\n` +
+    `🎁 3 essais gratuits par jour, sans inscription.\n👉 ${CV_URL}\n\n` +
+    `#CV #Candidature #EmploiTogo #Stage #Afrique #IA` },
+  { titre: "Recruteurs : triez vos candidatures avec l'IA", texte:
+    `👔 Recruteurs, RH, ONG et cabinets : vous recevez des dizaines de CV pour un seul poste ?\n\n` +
+    `L'espace recruteur de notre outil CV avec IA :\n` +
+    `✅ analyse votre fiche de poste et en extrait les critères clés\n` +
+    `✅ donne à chaque CV un score de correspondance avec le poste\n` +
+    `✅ propose un classement et une recommandation pour chaque candidat\n\n` +
+    `Vous gardez la décision finale : l'outil vous fait gagner du temps sur le premier tri.\n\n` +
+    `🎁 3 essais gratuits par jour.\n👉 ${CV_URL}\n\n` +
+    `#Recrutement #RH #RessourcesHumaines #Togo #ONG #IA` },
+];
+function cvPosts() {
+  const out = [];
+  const d = new Date(data.maj + "T00:00:00Z");
+  for (let k = 0; k < 8 && out.length < 2; k++) {
+    const x = new Date(d.getTime() - k * 86400000);
+    if (x.getUTCDay() !== 3 && x.getUTCDay() !== 6) continue;
+    const day = x.toISOString().slice(0, 10);
+    const n = Math.floor(x.getTime() / 86400000 / 7) * 2 + (x.getUTCDay() === 6 ? 1 : 0);
+    const v = CV_POSTS[n % CV_POSTS.length];
+    out.push({ day, titre: v.titre, texte: v.texte, lien: CV_URL, guid: `oe-social-cv-${day}`, heure: "12:00", image: `${SITE}/social-outil-cv.png` });
+  }
+  return out;
 }
 const socialDays = [...new Set(open.map((o) => o.publie).filter((x) => x && x <= data.maj))].sort().reverse().slice(0, 5);
 const socialItems = socialDays.map(socialPost).filter(Boolean);
+const feedItems = [...socialItems, ...cvPosts()].sort((a, b) => (b.day + b.heure).localeCompare(a.day + a.heure));
 write("social.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>${xmlEsc(NAME)} – publications du jour</title><link>${SITE}/</link><description>Le post quotidien pour LinkedIn et Facebook.</description><language>fr</language>
-${socialItems.map((it) => `<item><title>${xmlEsc(it.titre)}</title><link>${it.lien}</link><guid isPermaLink="false">oe-social-${it.day}</guid><pubDate>${new Date(it.day + "T06:00:00Z").toUTCString()}</pubDate><description>${xmlEsc(it.texte)}</description></item>`).join("\n")}
+${feedItems.map((it) => `<item><title>${xmlEsc(it.titre)}</title><link>${it.lien}</link><guid isPermaLink="false">${it.guid}</guid><pubDate>${new Date(`${it.day}T${it.heure}:00Z`).toUTCString()}</pubDate>${it.image ? `<enclosure url="${it.image}" type="image/png" length="0"/>` : ""}<description>${xmlEsc(it.texte)}</description></item>`).join("\n")}
 </channel></rss>
 `);
 if (socialItems[0]) write("social.txt", socialItems[0].texte);
