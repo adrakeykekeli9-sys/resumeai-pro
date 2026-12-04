@@ -2,6 +2,48 @@
  "maj": "2026-12-04",
  "offres": [
   {
+   "id": "emploitogo-laveurs-auto-moto-kegue-fortune",
+   "type": "emploi",
+   "titre": "Laveurs auto-moto – Kégué, Lomé (2 postes)",
+   "organisme": "Fortune Business Center",
+   "pays": "Togo (Lomé, Kégué)",
+   "niveau": "Aucun diplôme exigé",
+   "financement": "45 000 à 52 500 FCFA par mois + prime (temps plein)",
+   "dateLimite": "2026-12-23",
+   "lien": "https://www.emploitogo.info/job/laveurs-auto-moto-4/",
+   "description": "Fortune Business Center recrute deux laveurs auto-moto pour son lavage de Kégué à Lomé : un poste à temps plein (7h30-18h30, un jour de repos en semaine) et un poste à temps partiel le week-end. Aucune expérience n'est exigée ; savoir conduire une voiture est un atout et il faut habiter près de Kégué ou avoir un moyen de déplacement. Candidature par message WhatsApp uniquement au +228 91 13 26 56. Annonce relayée par EmploiTogo.",
+   "publie": "2026-12-04",
+   "international": false
+  },
+  {
+   "id": "emploitogo-vendeur-boutique-telephonie-synergie",
+   "type": "emploi",
+   "titre": "Vendeur·se en boutique – accessoires informatique et téléphonie, Lomé",
+   "organisme": "Cabinet Synergie (pour le compte d'une boutique d'accessoires téléphoniques)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac",
+   "financement": "Salaire fixe, CDD",
+   "dateLimite": "2026-12-05",
+   "lien": "https://www.emploitogo.info/job/vendeur-en-boutique-h-f-secteur-informatique-telephonie/",
+   "description": "Le Cabinet Synergie recrute à Lomé des vendeurs et vendeuses en boutique pour une structure qui vend des accessoires téléphoniques. Les missions : conseil et vente, tenue de la caisse et de la comptabilité journalière, gestion du stock. Profil : niveau Bac, au moins 1 an d'expérience en vente en boutique, maîtrise d'Excel et du paiement mobile. CDD à salaire fixe, prise de poste immédiate. Candidature : CV et lettre de motivation à recrutement@cabinetsynergie.com avant le 5 décembre. Annonce relayée par EmploiTogo.",
+   "publie": "2026-12-04",
+   "international": false
+  },
+  {
+   "id": "emploitogo-responsable-commercial-materiel-electrique-synergie",
+   "type": "emploi",
+   "titre": "Responsable commercial(e) – matériel électrique et construction, Lomé",
+   "organisme": "Cabinet Synergie (pour le compte d'une société de matériel électrique)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+3",
+   "financement": "Non précisé",
+   "dateLimite": "2026-12-08",
+   "lien": "https://www.emploitogo.info/job/responsable-commercial-h-f-experimente-dans-la-vente-des-materiaux-electriques-de-construction/",
+   "description": "Le Cabinet Synergie recrute à Lomé un(e) responsable commercial(e) pour une société qui vend du matériel électrique et des équipements de construction. Le poste couvre la prospection B2B, le montage des dossiers d'appels d'offres, la gestion du portefeuille clients et le reporting à la direction. Profil : Bac+3 en commerce, marketing, électrotechnique ou génie civil, au moins 3 ans d'expérience commerciale. Candidature : CV à recrutement@cabinetsynergie.com. Annonce relayée par EmploiTogo.",
+   "publie": "2026-12-04",
+   "international": false
+  },
+  {
    "id": "canada-cuisinier-trois-rivieres-takotako",
    "type": "emploi",
    "titre": "Cuisinier/cuisinière – Restaurant Takotako, Trois-Rivières (Québec)",
@@ -6456,21 +6498,6 @@
    "international": false
   },
   {
-   "id": "comite-international-de-la-croix-rouge-assistant-e-administratif-ve-fi",
-   "type": "emploi",
-   "titre": "Assistant(e) administratif(ve) finance et trésorerie",
-   "organisme": "Comité international de la Croix-Rouge (CICR)",
-   "pays": "Bénin (Cotonou)",
-   "niveau": "Bac+2 en comptabilité, finance ou gestion, au moins 3 ans d'expérience en comptabilité ou trésorerie, excellente maîtrise du français",
-   "financement": "Non précisé dans l'annonce",
-   "dateLimite": "2026-12-16",
-   "publie": "2026-12-04",
-   "description": "Le Comité international de la Croix-Rouge recrute à Cotonou un(e) assistant(e) administratif(ve) chargé(e) du suivi des paiements, de la gestion des caisses et du contrôle des pièces comptables. Le poste comprend aussi l'appui à l'organisation des déplacements et aux démarches administratives du personnel expatrié. Les candidatures se font via la page officielle de l'offre sur Impactpool avant le 16 décembre 2026.",
-   "lien": "https://www.impactpool.org/jobs/1251351",
-   "secteur": "ong",
-   "international": false
-  },
-  {
    "id": "ecobank-togo-responsable-juridique-et-secretaire-general-directeur-jur",
    "type": "emploi",
    "titre": "Responsable juridique et secrétaire général (directeur juridique)",
@@ -6481,7 +6508,8 @@
    "dateLimite": "2026-12-14",
    "publie": "2026-12-04",
    "description": "Ecobank Togo recrute un responsable juridique et secrétaire général, chargé de conseiller la direction sur le risque juridique, de encadrer les contrats, le contentieux et la gouvernance de la banque. Le poste est basé à Lomé, en CDI à temps plein de niveau cadre. Les candidatures se font via le portail officiel de recrutement d'Ecobank, avec CV et dernier diplôme.",
-   "lien": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1367/?ref=ecobank&ref_page=aHR0cHM6Ly9lY29iYW5rLmNvbS9ncm91cC9hYm91dC11cy9jYXJlZXJz"
+   "lien": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1367/?ref=ecobank&ref_page=aHR0cHM6Ly9lY29iYW5rLmNvbS9ncm91cC9hYm91dC11cy9jYXJlZXJz",
+   "international": false
   },
   {
    "id": "fleur-des-champs-responsable-administratif-et-financier-raf-evolution-",
@@ -6509,20 +6537,6 @@
    "publie": "2026-12-04",
    "description": "Le cabinet Sca ResHum recrute pour le compte d'un de ses clients du secteur des télécommunications un Directeur Financier et Comptable en CDI à Lomé. Le poste couvre la gestion financière, comptable, fiscale et de trésorerie de l'entreprise, ainsi que le conseil à la direction générale. Les candidatures (CV, attestations de travail, diplômes, lettre de motivation) s'envoient par e-mail à l'adresse indiquée dans l'annonce, avec la référence DFC.tg122026 en objet, avant le 30 décembre 2026. Annonce relayée par EmploiTogo.",
    "lien": "https://www.emploitogo.info/le-cabinet-sca-reshum-recrute-30-12-2026/",
-   "international": false
-  },
-  {
-   "id": "fleur-des-champs-responsable-administratif-et-financier-h-f-evolution-",
-   "type": "emploi",
-   "titre": "Responsable administratif et financier (H/F), évolution vers DAF de groupe",
-   "organisme": "Fleur des Champs",
-   "pays": "Togo (Lomé)",
-   "niveau": "Bac+5 en finance, comptabilité, contrôle de gestion ou audit, au moins 5 ans d'expérience dont 3 ans comme RAF, expérience en agro-industrie appréciée, maîtrise du SYSCOHADA révisé et de la fiscalité togolaise",
-   "financement": "CDI, prise de poste prévue le 28/12/2026 ; rémunération non précisée",
-   "dateLimite": "2026-12-12",
-   "publie": "2026-12-04",
-   "description": "L'entreprise agroalimentaire Fleur des Champs, spécialisée dans l'abattage, la transformation et la distribution de volaille à Lomé, recherche un responsable administratif et financier appelé à devenir le pilier financier d'un groupe en cours de structuration. Le poste combine comptabilité, fiscalité, trésorerie, contrôle de gestion et, à terme, consolidation et financement du groupe. Pour postuler, il faut envoyer un CV et une lettre de motivation par e-mail à l'adresse indiquée dans l'annonce, avant le 12 décembre 2026. Annonce relayée par EmploiTogo.",
-   "lien": "https://www.emploitogo.info/responsable-administratif-et-financier-h-f-12-12-2026/",
    "international": false
   },
   {
@@ -6581,7 +6595,8 @@
    "publie": "2026-12-04",
    "description": "INSO, organisation internationale d'ONG dédiée à la sécurité des travailleurs humanitaires, recrute un responsable financier pour son bureau pays en RD Congo. Le poste, basé dans plusieurs bureaux de l'est du pays, consiste à piloter la gestion financière, la trésorerie, les rapports aux bailleurs et les audits. Pour postuler, envoyez un CV et une lettre de motivation avant le 18 décembre 2026 via le portail officiel de recrutement.",
    "lien": "https://recruitment.cezannehr.com/job/application/finance-manager-drc-fbeba?source=",
-   "secteur": "ong"
+   "secteur": "ong",
+   "international": true
   },
   {
    "id": "organisation-des-nations-unies-pour-l-alimentation-et-l-agriculture-sp",
@@ -6625,7 +6640,8 @@
    "publie": "2026-12-04",
    "description": "L'UNOPS recrute un(e) directeur(trice) pour son Bureau multipays pour l'Afrique de l'Ouest, basé à Dakar, qui couvre seize pays de la région et du Sahel. Le poste consiste à piloter le portefeuille d'activités, notamment en matière de gestion de projets, d'infrastructures et d'approvisionnement, et à représenter l'agence au niveau régional. Les candidatures se font exclusivement via le portail officiel de recrutement de l'UNOPS.",
    "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5430",
-   "secteur": "onu"
+   "secteur": "onu",
+   "international": true
   },
   {
    "id": "haut-commissariat-des-nations-unies-pour-les-refugies-assistant-e-prin-2",
@@ -6669,7 +6685,8 @@
    "publie": "2026-12-04",
    "description": "Le Haut-Commissariat des Nations Unies pour les réfugiés recrute un(e) assistant(e) principal(e) chargé(e) de l'approvisionnement pour son bureau de Brazzaville, au service des opérations d'achats, de dédouanement, d'entrepôts et de gestion des biens. Le poste est à temps plein en catégorie Service général GS5, avec une prise de fonction prévue en mars 2027. La candidature se fait en ligne sur le portail officiel de recrutement du HCR avant le 13 décembre 2026. Annonce relayée par HumanitaireHub.",
    "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/job/Brazzaville-Congo/Senior-Supply-Assistant_JR2670007-1",
-   "secteur": "onu"
+   "secteur": "onu",
+   "international": true
   },
   {
    "id": "haut-commissariat-des-nations-unies-pour-les-refugies-assistant-e-en-c",
@@ -6788,7 +6805,8 @@
    "publie": "2026-12-04",
    "description": "L'UNICEF, bureau de Guinée, recrute un(e) chargé(e) RH et culture pour un contrat temporaire de 364 jours à Conakry. Le poste appuie la mise en œuvre des services RH, le partenariat commercial, l'analyse de données RH et le développement des capacités. Les candidatures se font en ligne sur le portail officiel de l'UNICEF avant le 7 décembre 2026, sans frais de dossier.",
    "lien": "https://jobs.unicef.org/jobs/people-and-culture-officer-no-a-ta-364-days-139066-conakry-guinea-wcar-guinea",
-   "secteur": "onu"
+   "secteur": "onu",
+   "international": true
   },
   {
    "id": "croix-rouge-francaise-coordinateur-trice-administratif-ve-et-financier",
@@ -6817,7 +6835,8 @@
    "publie": "2026-12-04",
    "description": "Plan International recrute un(e) officier(ère) de sauvegarde sociale chargé(e) de veiller au respect des normes environnementales et sociales de la Banque mondiale dans le cadre d'un projet couvrant 13 sous-préfectures de l'ouest de la Centrafrique, avec Berbérati comme lieu de travail. Les candidatures se font en ligne sur le portail officiel de recrutement de Plan International, avant le 14 décembre 2026, l'organisation encourageant les candidatures anticipées.",
    "lien": "https://jobs.plan-international.org/job/P-Officier-de-Sauvegarde-Sociale/1462957033/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "international": true
   },
   {
    "id": "unesco-bureau-regional-multisectoriel-pour-l-afrique-centrale-assistan",
@@ -6831,21 +6850,8 @@
    "publie": "2026-12-04",
    "description": "L'UNESCO recrute un(e) assistant(e) administratif(ve) pour appuyer les projets du Secteur Culture de son bureau régional à Yaoundé. Le poste couvre la préparation des plans de travail, le suivi budgétaire et logistique des activités, ainsi que la gestion documentaire et administrative. La candidature se fait en ligne sur le portail de recrutement officiel de l'UNESCO avant le 18 décembre 2026.",
    "lien": "https://careers.unesco.org/job/Yaound-Assistante-Administratiftive-de-projets-Culture/1379191057/",
-   "secteur": "onu"
-  },
-  {
-   "id": "canada-jobbank-50787348",
-   "type": "emploi",
-   "titre": "Cuisinier/cuisinière, Trois-Rivières",
-   "organisme": "Restaurant Takotako",
-   "pays": "Canada (Trois-Rivières, QC)",
-   "niveau": "Voir les exigences sur l'annonce officielle",
-   "financement": "18,00 $ CA de l'heure",
-   "dateLimite": "2026-12-07",
-   "publie": "2026-12-04",
-   "international": true,
-   "description": "Poste en français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50787348"
+   "secteur": "onu",
+   "international": true
   }
  ]
 }
