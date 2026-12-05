@@ -600,6 +600,9 @@ ${waParts.map((txt, i) => `<h2>Partie ${i + 1} / ${waParts.length}</h2>
   if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(done,fallback); } else { fallback(); }
 });});
 </script>`, { noindex: true, enAvailable: false }));
+// Anciennes adresses d'offres retirées comme doublons mais déjà partagées : redirection vers l'offre gardée
+const ALIASES = { "canada-jobbank-50787348": "canada-cuisinier-trois-rivieres-takotako" };
+for (const [from, to] of Object.entries(ALIASES)) if (all.some((o) => o.id === to) && !all.some((o) => o.id === from)) write(`offres/${from}/index.html`, `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Offre déplacée</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}/offres/${to}/"><meta http-equiv="refresh" content="0;url=/offres/${to}/"></head><body><p><a href="/offres/${to}/">Voir l'offre</a></p></body></html>`);
 write("whatsapp.txt", waParts.join("\n\n━━━━━━━━━━ partie suivante ━━━━━━━━━━\n\n"));
 
 // ─── Publication quotidienne sur LinkedIn et Facebook (via Zapier, flux RSS social.xml) ───
