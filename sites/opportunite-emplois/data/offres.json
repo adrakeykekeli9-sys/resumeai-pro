@@ -4185,7 +4185,7 @@
    "pays": "Canada (Bathurst, NB)",
    "niveau": "Expérience en restauration",
    "financement": "17 à 19 $ CA de l'heure",
-   "dateLimite": "2026-12-03",
+   "dateLimite": "2026-12-17",
    "publie": "2026-11-26",
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
@@ -6893,6 +6893,62 @@
    "lien": "https://careers.unesco.org/job/Yaound-Assistante-Administratiftive-de-projets-Culture/1379191057/",
    "secteur": "onu",
    "international": true
+  },
+  {
+   "id": "intersos-chef-de-projet-srf-securite-alimentaire-et-moyens-d-existence",
+   "type": "emploi",
+   "titre": "Chef de projet SRF Sécurité alimentaire et moyens d'existence (SAME)",
+   "organisme": "INTERSOS",
+   "pays": "Tchad (Koukou)",
+   "niveau": "Master ou équivalent en agronomie, sécurité alimentaire, développement rural ou gestion de projet, au moins 5 ans en gestion de projets humanitaires, maîtrise du français obligatoire",
+   "financement": "Contrat d'un an à partir du 1er janvier 2027, salaire de 3 362 à 3 792 € brut par mois, hébergement en guesthouse partagée",
+   "dateLimite": "2026-12-22",
+   "publie": "2026-12-05",
+   "description": "INTERSOS, ONG humanitaire, recrute un chef de projet pour piloter un projet financé par SRF axé sur la sécurité alimentaire et les moyens d'existence, avec un volet protection, dans la région de l'Est du Tchad à Koukou. Le poste exige une expertise technique, de l'expérience de gestion de bailleurs institutionnels et l'encadrement d'équipes pluridisciplinaires. La candidature se fait en ligne sur la plateforme de recrutement officielle d'INTERSOS.",
+   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b1149fe0ab434d13cad349b/",
+   "secteur": "ong"
+  },
+  {
+   "id": "alima-responsable-logistique-projet",
+   "type": "emploi",
+   "titre": "Responsable logistique projet",
+   "organisme": "ALIMA",
+   "pays": "RD Congo (Bunia, Ituri)",
+   "niveau": "Responsable logistique : encadrement d'équipe, gestion des stocks et supervision de la chaîne logistique de projet humanitaire (profil détaillé sur le portail)",
+   "financement": "CDD de 6 mois renouvelable, prise de poste dès que possible ; logement commun, per diem, assurance santé, billets d'avion tous les 3 mois après 6 mois de mission (salaire non précisé)",
+   "dateLimite": "2026-12-18",
+   "publie": "2026-12-05",
+   "description": "ALIMA recrute un responsable logistique pour son projet en Ituri, à Bunia, dans l'est de la RD Congo, où les besoins humanitaires sont très importants. Le poste pilote la stratégie logistique sur zone, supervise l'approvisionnement, les stocks et la maintenance des infrastructures médicales, et encadre l'équipe logistique. La candidature se fait en ligne sur le portail officiel de recrutement d'ALIMA.",
+   "lien": "http://alliance.alima.ngo/jobs/responsable-logistique-projet-ituri-bunia-rdc-h-f-575",
+   "secteur": "ong"
+  },
+  {
+   "id": "croix-rouge-luxembourgeoise-delegue-e-programmes-benin-et-togo",
+   "type": "emploi",
+   "titre": "Délégué(e) Programmes (Bénin et Togo)",
+   "organisme": "Croix-Rouge luxembourgeoise (Aide internationale)",
+   "pays": "Bénin (Porto-Novo)",
+   "niveau": "Formation supérieure en habitat, WASH et/ou gestion de projets, au moins 5 ans d'expérience en coordination et mise en œuvre de projets humanitaires, maîtrise du français exigée.",
+   "financement": "CDD de 12 mois renouvelable, 40 heures par semaine",
+   "dateLimite": "2027-01-31",
+   "publie": "2026-12-05",
+   "description": "La Croix-Rouge luxembourgeoise recrute un délégué chargé de la gestion opérationnelle des projets de développement menés avec la Croix-Rouge béninoise, depuis Porto-Novo avec des déplacements dans le sud du Bénin et au Togo. Le poste couvre le suivi terrain, le budget, le reporting aux bailleurs et la coordination des équipes locales. La candidature se fait en ligne sur le portail carrières officiel de l'organisation, offre n° 7084.",
+   "lien": "https://portail.croix-rouge.lu/carrieres/offres/7084",
+   "secteur": "ong"
+  },
+  {
+   "id": "canada-jobbank-50787348",
+   "type": "emploi",
+   "titre": "Cuisinier/cuisinière, Trois-Rivières",
+   "organisme": "Restaurant Takotako",
+   "pays": "Canada (Trois-Rivières, QC)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "18,00 $ CA de l'heure",
+   "dateLimite": "2026-12-07",
+   "publie": "2026-12-05",
+   "international": true,
+   "description": "Poste en français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50787348"
   }
  ]
 }
