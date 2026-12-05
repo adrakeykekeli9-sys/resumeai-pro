@@ -1,6 +1,47 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "offres": [
+  {
+   "id": "jobrelais-nsct-classeur-junior-coton",
+   "type": "emploi",
+   "titre": "Classeurs juniors de coton – NSCT, Togo (4 postes)",
+   "organisme": "Nouvelle Société Cotonnière du Togo (NSCT)",
+   "pays": "Togo (Atakpamé et autres sites NSCT)",
+   "niveau": "Bac+3 à Bac+5 (agronomie, textile, électromécanique)",
+   "dateLimite": "2026-12-09",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b12c8fa5da0e-la-nouvelle-societe-cotonniere-du-togo-nsct-recrute",
+   "description": "Avis de recrutement de la Nouvelle Société Cotonnière du Togo (NSCT), filiale du groupe Olam : quatre classeurs juniors de coton sont recherchés pour ses usines et entrepôts au Togo, en recrutement interne et externe. Le poste consiste à classer la fibre de coton, contrôler sa qualité et saisir les données de classement ; il faut un Bac+3 ou Bac+5 en sciences agronomiques, textile ou électromécanique. Dossier à envoyer à recrutement@nsct.tg avant le 9 décembre 2026 à 17 h. Annonce relayée par JobRelais.",
+   "publie": "2026-12-05",
+   "international": false
+  },
+  {
+   "id": "emploitogo-cgcint-togo-comptable",
+   "type": "emploi",
+   "titre": "Comptable – CGCINT Togo, BTP, Lomé",
+   "organisme": "CGCINT Togo",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+4/5 en comptabilité ou finance, 3 ans d'expérience",
+   "dateLimite": "2026-12-08",
+   "lien": "https://www.emploitogo.info/cgcint-togo-recrute-08-12-2026/",
+   "description": "CGCINT Togo, entreprise du bâtiment et des travaux publics, recrute un ou une comptable pour son siège à Lomé. Le poste couvre la comptabilité générale et analytique, les déclarations fiscales, les rapprochements bancaires et les états financiers ; il faut un Bac+4/5 en comptabilité ou finance, au moins 3 ans d'expérience et une bonne connaissance de la fiscalité togolaise et de Sage. Candidature par WhatsApp au 72 86 00 09 avec l'objet « Candidature au poste de Comptable – CGCINT TOGO », avant le 8 décembre 2026. Annonce relayée par EmploiTogo.",
+   "publie": "2026-12-05",
+   "international": false
+  },
+  {
+   "id": "emploitogo-lamesin-nyo-medecin-conseil",
+   "type": "emploi",
+   "titre": "Médecin conseil, chef de projet qualité des soins – Lomé",
+   "organisme": "Lamesin Nyo (mutuelle de santé, avec l'ONG ATIA)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Docteur en médecine",
+   "contrat": "CDD",
+   "dateLimite": "2026-12-30",
+   "lien": "https://www.emploitogo.info/lamesin-nyo-recrute-30-12-2026/",
+   "description": "La mutuelle de santé Lamesin Nyo, accompagnée par l'ONG française ATIA, recrute à Lomé un médecin conseil en CDD d'un an, avec un CDI envisageable. La moitié du temps est consacrée au projet Doua Dador Nyoé d'amélioration de la qualité des soins entre pairs, l'autre moitié au réseau de formations sanitaires de la mutuelle ; la maîtrise du français et de l'éwé/mina est demandée. Envoyez diplôme, CV et lettre de motivation à info@lamesinnyo.org avec l'objet « médecin conseil » avant le 30 décembre 2026. Annonce relayée par EmploiTogo.",
+   "publie": "2026-12-05",
+   "international": false,
+   "secteur": "ong"
+  },
   {
    "id": "emploitogo-laveurs-auto-moto-kegue-fortune",
    "type": "emploi",
