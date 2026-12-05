@@ -141,6 +141,8 @@ def canada(d, en, maxn=6):
         if os.path.exists(sortie):
             os.remove(sortie)
     deja = {o["id"] for o in d["offres"]}
+    # une offre déjà publiée à la main a un autre id mais le même lien Guichet-Emplois
+    liens_deja = {o.get("lien", "").rstrip("/") for o in d["offres"]}
     ajout = []
     D = ("Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les "
          "candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher "
@@ -151,6 +153,8 @@ def canada(d, en, maxn=6):
     for x in trouves:
         oid = "canada-jobbank-" + x["jobbank_id"]
         dl = x.get("date_limite") or None
+        if oid not in deja and x.get("lien", "").rstrip("/") in liens_deja:
+            continue
         if oid in deja or (dl and dl <= AUJS):
             if oid in deja and dl:  # met à jour la date limite si elle a été prolongée
                 for o in d["offres"]:

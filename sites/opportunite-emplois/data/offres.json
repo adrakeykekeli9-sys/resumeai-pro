@@ -43,6 +43,36 @@
    "secteur": "ong"
   },
   {
+   "id": "msf-waca-juriste-referent-abidjan",
+   "type": "emploi",
+   "titre": "Juriste référent(e) – MSF Afrique de l'Ouest, Abidjan",
+   "organisme": "Médecins Sans Frontières (MSF WaCA)",
+   "pays": "Côte d'Ivoire (Abidjan)",
+   "niveau": "Master en droit",
+   "contrat": "CDD",
+   "dateLimite": "2026-12-24",
+   "lien": "https://medecinssansfrontiereswaca.recruitee.com/l/en/o/un-e-juriste-referent-e",
+   "description": "Médecins Sans Frontières Afrique de l'Ouest et du Centre (MSF WaCA) recrute à Abidjan un ou une juriste référent(e) en CDD, avec une prise de poste dès que possible. Le poste apporte des conseils juridiques aux équipes opérationnelles sur le cadre administratif et légal des missions, ainsi qu'à l'unité RH et devoir de protection de MSF WaCA. Candidature en ligne sur le portail de recrutement de MSF WaCA avant le 24 décembre 2026.",
+   "publie": "2026-12-05",
+   "international": true,
+   "secteur": "ong"
+  },
+  {
+   "id": "msf-ocb-referent-epidemies-mobile",
+   "type": "emploi",
+   "titre": "Référent(e) préparation et riposte aux épidémies – MSF",
+   "organisme": "Médecins Sans Frontières Belgique (MSF OCB)",
+   "pays": "Côte d'Ivoire (Abidjan), Belgique ou Kenya",
+   "niveau": "Profil médical, expérience des épidémies",
+   "contrat": "CDD",
+   "dateLimite": "2026-12-21",
+   "lien": "https://www.msf-azg.be/en/job/outbreak-preparedness-and-response-mobile-implementation-referent",
+   "description": "MSF Belgique recrute un ou une référent(e) mobile pour la préparation et la riposte aux épidémies, en CDD, basé(e) à Abidjan, Bruxelles ou Nairobi. La mission est de renforcer la capacité des équipes pays et projets à se préparer et à répondre aux flambées de maladies infectieuses émergentes et réémergentes, avec de fréquents déplacements sur le terrain. Candidature sur le site de recrutement officiel de MSF Belgique avant le 21 décembre 2026.",
+   "publie": "2026-12-05",
+   "international": true,
+   "secteur": "ong"
+  },
+  {
    "id": "emploitogo-laveurs-auto-moto-kegue-fortune",
    "type": "emploi",
    "titre": "Laveurs auto-moto – Kégué, Lomé (2 postes)",
@@ -6897,7 +6927,7 @@
   {
    "id": "intersos-chef-de-projet-srf-securite-alimentaire-et-moyens-d-existence",
    "type": "emploi",
-   "titre": "Chef de projet SRF Sécurité alimentaire et moyens d'existence (SAME)",
+   "titre": "Chef de projet sécurité alimentaire – INTERSOS, Tchad",
    "organisme": "INTERSOS",
    "pays": "Tchad (Koukou)",
    "niveau": "Master ou équivalent en agronomie, sécurité alimentaire, développement rural ou gestion de projet, au moins 5 ans en gestion de projets humanitaires, maîtrise du français obligatoire",
@@ -6906,12 +6936,13 @@
    "publie": "2026-12-05",
    "description": "INTERSOS, ONG humanitaire, recrute un chef de projet pour piloter un projet financé par SRF axé sur la sécurité alimentaire et les moyens d'existence, avec un volet protection, dans la région de l'Est du Tchad à Koukou. Le poste exige une expertise technique, de l'expérience de gestion de bailleurs institutionnels et l'encadrement d'équipes pluridisciplinaires. La candidature se fait en ligne sur la plateforme de recrutement officielle d'INTERSOS.",
    "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b1149fe0ab434d13cad349b/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "international": true
   },
   {
    "id": "alima-responsable-logistique-projet",
    "type": "emploi",
-   "titre": "Responsable logistique projet",
+   "titre": "Responsable logistique projet – ALIMA, Bunia (RD Congo)",
    "organisme": "ALIMA",
    "pays": "RD Congo (Bunia, Ituri)",
    "niveau": "Responsable logistique : encadrement d'équipe, gestion des stocks et supervision de la chaîne logistique de projet humanitaire (profil détaillé sur le portail)",
@@ -6920,7 +6951,8 @@
    "publie": "2026-12-05",
    "description": "ALIMA recrute un responsable logistique pour son projet en Ituri, à Bunia, dans l'est de la RD Congo, où les besoins humanitaires sont très importants. Le poste pilote la stratégie logistique sur zone, supervise l'approvisionnement, les stocks et la maintenance des infrastructures médicales, et encadre l'équipe logistique. La candidature se fait en ligne sur le portail officiel de recrutement d'ALIMA.",
    "lien": "http://alliance.alima.ngo/jobs/responsable-logistique-projet-ituri-bunia-rdc-h-f-575",
-   "secteur": "ong"
+   "secteur": "ong",
+   "international": true
   },
   {
    "id": "croix-rouge-luxembourgeoise-delegue-e-programmes-benin-et-togo",
@@ -6934,21 +6966,8 @@
    "publie": "2026-12-05",
    "description": "La Croix-Rouge luxembourgeoise recrute un délégué chargé de la gestion opérationnelle des projets de développement menés avec la Croix-Rouge béninoise, depuis Porto-Novo avec des déplacements dans le sud du Bénin et au Togo. Le poste couvre le suivi terrain, le budget, le reporting aux bailleurs et la coordination des équipes locales. La candidature se fait en ligne sur le portail carrières officiel de l'organisation, offre n° 7084.",
    "lien": "https://portail.croix-rouge.lu/carrieres/offres/7084",
-   "secteur": "ong"
-  },
-  {
-   "id": "canada-jobbank-50787348",
-   "type": "emploi",
-   "titre": "Cuisinier/cuisinière, Trois-Rivières",
-   "organisme": "Restaurant Takotako",
-   "pays": "Canada (Trois-Rivières, QC)",
-   "niveau": "Voir les exigences sur l'annonce officielle",
-   "financement": "18,00 $ CA de l'heure",
-   "dateLimite": "2026-12-07",
-   "publie": "2026-12-05",
-   "international": true,
-   "description": "Poste en français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50787348"
+   "secteur": "ong",
+   "international": true
   }
  ]
 }
