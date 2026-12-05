@@ -1,0 +1,9 @@
+{
+  "name": "opportunite-emplois-site",
+  "private": true,
+  "type": "module",
+  "description": "Site statique Opportunité d'Emplois (build.mjs). @resvg/resvg-js sert à dessiner le visuel quotidien des posts LinkedIn et Facebook.",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

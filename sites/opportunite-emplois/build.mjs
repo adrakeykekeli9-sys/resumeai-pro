@@ -128,6 +128,20 @@ nav.top a.cv-link{background:#F2B734;color:#1b1200;padding:2px 10px;border-radiu
 .prog{background:var(--surface);border:1px solid var(--line);border-left:5px solid #F2B734;border-radius:14px;padding:16px 18px;margin:14px 0}.prog h3{font-family:var(--display);margin:0 0 4px;font-size:1.15rem}.prog p.pub{margin:0 0 8px;color:var(--muted)}
 .dest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}.dest-grid a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--fg)}.dest-grid a:hover{border-color:var(--brand)}.dest-grid .flag{font-size:2rem;display:block}.dest-grid b{font-family:var(--display);font-size:1.1rem}
 .cv-hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}.cv-box{border-radius:14px;padding:18px 20px}.cv-box.cand{background:var(--emploi-soft)}.cv-box.rh{background:var(--bourse-soft)}.cv-box h2{margin-top:0}
+.promo{display:grid;grid-template-columns:1.15fr 1fr;gap:0;border-radius:18px;overflow:hidden;margin:22px 0;background:radial-gradient(120% 140% at 0% 0%,#1d5a46 0%,#0B2A24 60%);color:#fff;box-shadow:0 10px 30px rgba(11,42,36,.25)}
+.promo .pc{padding:22px 24px}.promo .tag{display:inline-block;border:1px solid rgba(242,183,52,.6);color:#F2B734;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:700;margin-bottom:10px}
+.promo h2{font-family:var(--display);font-size:1.55rem;line-height:1.2;margin:0 0 8px;color:#fff}.promo h2 em{font-style:normal;color:#F2B734}.promo p{margin:0 0 12px;color:#dfeee8}
+.promo ul{margin:0 0 14px;padding:0;list-style:none}.promo li{margin:4px 0;padding-left:22px;position:relative;color:#eaf5f0}.promo li:before{content:"✓";position:absolute;left:0;color:#F2B734;font-weight:800}
+.promo .acts{display:flex;gap:8px;flex-wrap:wrap}.promo .btn{background:#F2B734;color:#1b1200;border:0}.promo .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.promo .art{position:relative;min-height:230px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,0))}
+.doc{position:absolute;background:#fff;border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.35);padding:12px 12px 10px;color:#0B2A24;font-size:.62rem;font-weight:800;letter-spacing:.02em}
+.doc i{display:block;height:5px;border-radius:3px;background:#d9e4df;margin:5px 0}.doc i.s{width:60%}.doc i.m{width:80%}.doc i.g{background:#F2B734;width:45%}
+.doc.cv{width:42%;height:72%;left:14%;top:12%;transform:rotate(-6deg)}.doc.cv .ph{width:22px;height:22px;border-radius:50%;background:#b8d3c8;float:left;margin:0 8px 4px 0}
+.doc.lm{width:42%;height:66%;left:44%;top:20%;transform:rotate(5deg)}
+.rank{position:absolute;right:6%;bottom:9%;background:#fff;color:#0B2A24;border-radius:10px;padding:8px 10px;font-size:.7rem;font-weight:700;box-shadow:0 10px 22px rgba(0,0,0,.35);min-width:46%}
+.rank div{display:flex;justify-content:space-between;gap:8px;margin:3px 0}.rank b{color:#1d7a55}
+.promo.rhp{background:radial-gradient(120% 140% at 100% 0%,#5a3d0b 0%,#1f1606 65%)}
+@media (max-width:720px){.promo{grid-template-columns:1fr}.promo .art{min-height:190px;order:-1}}
 .cvband{background:linear-gradient(90deg,#F2B734,#FFD873);color:#1b1200}.cvband .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:12px;font-weight:700}.cvband a{background:#0B2A24;color:#fff;padding:8px 14px;border-radius:10px;text-decoration:none}.pays .intl b{background:rgba(0,0,0,.12)}
 `;
 
@@ -225,6 +239,15 @@ function offerCard(o, h = "h2") {
 </article>`;
 }
 
+// Bloc visuel « Outil CV avec IA » : candidats (CV + lettre) et recruteurs / RH (tri des candidatures)
+const promoArt = (rh) => `<div class="art" aria-hidden="true"><div class="doc cv"><span class="ph"></span>CURRICULUM VITAE<i class="m"></i><i class="s"></i><i></i><i class="g"></i><i></i><i class="m"></i><i class="s"></i><i></i><i class="m"></i></div><div class="doc lm">${t("LETTRE DE MOTIVATION", "COVER LETTER")}<i class="s"></i><i></i><i></i><i class="m"></i><i></i><i></i><i class="s"></i><i></i></div>${rh ? `<div class="rank">${t("Classement RH", "HR ranking")}<div><span>1. Candidat A</span><b>92 %</b></div><div><span>2. Candidat B</span><b>85 %</b></div><div><span>3. Candidat C</span><b>71 %</b></div></div>` : ""}</div>`;
+function promoCV(kind = "cand") {
+  const rh = kind === "rh";
+  const href = LANG === "en" ? "/en/outil-cv/" : "/outil-cv/";
+  if (rh) return `<aside class="promo rhp" aria-label="${t("Outil RH avec IA", "AI HR tool")}"><div class="pc"><span class="tag">${t("Recruteurs · RH · ONG · cabinets", "Recruiters · HR · NGOs · agencies")}</span><h2>${t("Des dizaines de CV pour un poste ? <em>Classés en quelques minutes</em>", "Dozens of CVs for one job? <em>Ranked in minutes</em>")}</h2><ul>${t("<li>Collez votre fiche de poste : l'IA en extrait les critères clés</li><li>Chaque CV reçoit un score de correspondance et une recommandation</li><li>Vous gardez la décision finale et gagnez du temps sur la présélection</li>", "<li>Paste your job description: the AI extracts the key criteria</li><li>Each CV gets a match score and a recommendation</li><li>You keep the final decision and save time on screening</li>")}</ul><div class="acts"><a class="btn" href="${RESUMEAI_URL}" target="_blank" rel="noopener">${t("Trier mes candidatures", "Sort my applications")}</a><a class="btn ghost" href="${href}">${t("En savoir plus", "Learn more")}</a></div></div>${promoArt(true)}</aside>`;
+  return `<aside class="promo" aria-label="${t("Outil CV avec IA", "AI CV tool")}"><div class="pc"><span class="tag">${t("Outil CV avec IA · 3 essais gratuits par jour", "AI CV tool · 3 free tries a day")}</span><h2>${t("CV + lettre de motivation, <em>prêts en quelques minutes</em>", "CV + cover letter, <em>ready in minutes</em>")}</h2><p>${t("Adaptés à chaque offre : collez l'annonce, l'IA met en avant vos vraies expériences et rédige la lettre.", "Tailored to each offer: paste the posting, the AI highlights your real experience and writes the letter.")}</p><ul>${t("<li>CV relu, remis en forme et compatible avec les logiciels de tri</li><li>Lettre de motivation adressée à l'employeur</li><li>Questions d'entretien probables et traduction du CV</li>", "<li>CV proofread, reformatted and ATS-friendly</li><li>Cover letter addressed to the employer</li><li>Likely interview questions and CV translation</li>")}</ul><div class="acts"><a class="btn" href="${RESUMEAI_URL}" target="_blank" rel="noopener">${t("Créer mon CV", "Create my CV")}</a><a class="btn ghost" href="${href}">${t("Recruteurs et RH : trier vos candidatures", "Recruiters and HR: sort applications")}</a></div></div>${promoArt(false)}</aside>`;
+}
+
 const sideBar = (open) => {
   const soon = open.filter((o) => { const n = daysLeft(o); return n !== null && n <= 14; }).slice(0, 8);
   return `<aside>
@@ -256,7 +279,7 @@ ${showTabs ? `<div role="group" aria-label="${t("Type d'offre", "Offer type")}" 
 <input type="search" id="q" placeholder="${t("Rechercher : pays, organisme, niveau…", "Search: country, organization, profile…")}" aria-label="${t("Rechercher une offre", "Search offers")}">
 </div></div>
 <main class="wrap layout"><section aria-label="${t("Offres", "Offers")}"><div class="list">
-${items.map((o) => offerCard(o)).join("\n")}
+${items.map((o, i) => offerCard(o) + (i === 5 ? promoCV("cand") : i === 17 ? promoCV("rh") : "")).join("\n")}
 </div><p class="empty" id="empty" ${items.length ? "hidden" : ""}>${t("Aucune offre ne correspond. Essayez un autre mot-clé.", "No matching offer. Try another keyword.")}</p>${seoBlock}</section>
 ${sideBar(all.filter(isOpen))}</main>${filterScript}`;
   return layout({
@@ -335,6 +358,7 @@ ${n !== null && n < 0 ? `<p class="notice">${t("Cette offre est clôturée depui
 <h2>${t("Présentation", "Overview")}</h2><p>${esc(F(o, "description"))}</p>
 <h2>${t("Comment postuler", "How to apply")}</h2><p>${t(`La candidature se fait directement auprès de l'organisme, sur la page officielle ci-dessous. ${NAME} ne collecte aucun dossier et ne demande aucun paiement.`, `You apply directly to the organization, on the official page below. ${NAME} does not collect applications and never asks for payment.`)}</p>
 <p><a class="btn primary" href="${esc(o.lien)}" target="_blank" rel="noopener nofollow">${t("Voir l'offre officielle", "View the official posting")}</a></p>
+${promoCV(o.type === "emploi" && /recrut|rh|ressources humaines|human resources/i.test(F(o, "titre")) ? "rh" : "cand")}
 <h2>${t("Nos conseils pour cette candidature", "Our tips for this application")}</h2><ul>${tips.map((x) => `<li>${x}</li>`).join("")}<li>${t("Besoin d'un CV ou d'une lettre adaptés ?", "Need a tailored CV or cover letter?")} <a href="${RESUMEAI_URL}" target="_blank" rel="noopener">ResumeAI Pro</a> ${t("vous aide à les préparer.", "helps you prepare them.")}</li></ul>
 <p class="notice">${t("Les dates et conditions peuvent changer. Vérifiez-les sur le site officiel avant d'envoyer votre dossier.", "Dates and conditions may change. Check them on the official website before sending your application.")}</p>
 <div class="share"><a class="btn ghost" href="https://wa.me/?text=${encodeURIComponent(shareText)}" target="_blank" rel="noopener">${t("Partager sur WhatsApp", "Share on WhatsApp")}</a><a class="btn ghost" href="https://t.me/share/url?url=${encodeURIComponent(`${SITE}${LANG === "en" ? "/en" : ""}/offres/${o.id}/`)}&text=${encodeURIComponent(F(o, "titre"))}" target="_blank" rel="noopener">${t("Partager sur Telegram", "Share on Telegram")}</a></div>
@@ -484,6 +508,8 @@ ${p.portails ? `<h2 style="font-family:var(--display);margin:22px 0 10px">🔎 $
 <li><b>Time saved</b> on screening when you receive dozens of applications.</li>
 <li>You keep the final decision: the tool helps you sort, it does not replace the interview.</li>`)}</ul><p><a class="btn primary" href="${RESUMEAI_URL}" target="_blank" rel="noopener">${t("Essayer pour mon recrutement", "Try it for my hiring")}</a></p></div>
 </div>
+${promoCV("rh")}
+<article class="page" style="max-width:none">${t(`<h2>Pour les RH : à quoi sert l'outil au quotidien ?</h2><ul><li><b>ONG et projets</b> : une annonce de chargé de suivi-évaluation reçoit souvent plus de cent dossiers ; l'outil propose un premier classement selon les critères de la fiche de poste.</li><li><b>Cabinets de recrutement</b> : préparez en quelques minutes une liste courte argumentée pour votre client.</li><li><b>PME et commerces</b> : sans service RH, vous comparez rapidement les candidatures reçues par e-mail ou WhatsApp.</li><li><b>Équité</b> : les mêmes critères sont appliqués à tous les CV ; vous restez responsable de la décision et de l'entretien.</li></ul><p>Un <b>Pass Recruteur</b> est proposé dans l'application pour trier de nombreuses candidatures.</p>`, `<h2>For HR: what is the tool used for day to day?</h2><ul><li><b>NGOs and projects</b>: a monitoring and evaluation job ad often receives over a hundred applications; the tool proposes a first ranking based on the job description's criteria.</li><li><b>Recruitment agencies</b>: prepare a reasoned shortlist for your client in minutes.</li><li><b>Small businesses</b>: without an HR department, quickly compare applications received by e-mail or WhatsApp.</li><li><b>Fairness</b>: the same criteria are applied to every CV; you remain responsible for the decision and the interview.</li></ul><p>A <b>Recruiter Pass</b> is available in the app for sorting large numbers of applications.</p>`)}</article>
 <article class="page" style="max-width:none">${t(`<h2>Tarifs</h2><p>3 actions IA gratuites par jour. Pour un usage intensif (candidat très actif, cabinet de recrutement, ONG, entreprise), un Pass à petit prix est disponible directement dans l'application.</p><h2>Honnêteté et confidentialité</h2><p>L'outil n'invente pas d'expériences : il reformule ce que vous avez réellement fait. Les recruteurs restent responsables de leurs décisions et doivent traiter les candidats de façon équitable.</p><h2>Comment l'utiliser pour une offre précise</h2><p>Ouvrez une offre sur Opportunité d'Emplois, copiez la description du poste, puis collez-la dans l'outil avec votre CV. Il repère les compétences demandées, propose de mettre en avant vos expériences les plus proches et rédige une lettre de motivation adaptée à l'organisme. Relisez toujours le résultat et corrigez-le avec vos propres mots avant de l'envoyer.</p>`, `<h2>Pricing</h2><p>3 free AI actions per day. For heavy use (very active candidate, recruitment agency, NGO, company), a low-cost Pass is available directly in the app.</p><h2>Honesty and privacy</h2><p>The tool does not invent experience: it rewords what you have actually done. Recruiters remain responsible for their decisions and must treat candidates fairly.</p><h2>How to use it for a specific offer</h2><p>Open an offer on Opportunité d'Emplois, copy the job description, then paste it into the tool with your CV. It spots the skills required, suggests which of your experiences to highlight and drafts a cover letter tailored to the organization. Always reread the result and adjust it in your own words before sending it.</p>`)}</article></main>` }));
 
   for (const c of COUNTRY_PAGES) {
@@ -581,29 +607,77 @@ write("whatsapp.txt", waParts.join("\n\n━━━━━━━━━━ partie su
 // chaque matin et publie l'article sur les pages, sans Claude. Le guid (date) empêche les doublons.
 const xmlEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const SOCIAL_MAX = 6;
-function socialPost(day) {
+// Afrique (hors Togo) d'abord, puis le Togo, puis le reste du monde : les pages LinkedIn et Facebook
+// touchent toute l'Afrique francophone, pas seulement le Togo.
+const AFRIQUE = /^(Afrique|Algérie|Angola|Bénin|Botswana|Burkina Faso|Burundi|Cameroun|Cap-Vert|Centrafrique|République centrafricaine|Comores|Congo|RD Congo|République démocratique du Congo|Côte d'Ivoire|Djibouti|Égypte|Érythrée|Eswatini|Éthiopie|Gabon|Gambie|Ghana|Guinée|Guinée-Bissau|Guinée équatoriale|Kenya|Lesotho|Libéria|Libye|Madagascar|Malawi|Mali|Maroc|Maurice|Mauritanie|Mozambique|Namibie|Niger|Nigeria|Nigéria|Ouganda|Rwanda|Sao Tomé|Sénégal|Seychelles|Sierra Leone|Somalie|Soudan|Soudan du Sud|Tanzanie|Tchad|Tunisie|Zambie|Zimbabwe|Afrique du Sud|Afrique de l'Ouest|Afrique centrale|Sahel)\b/i;
+const isTogo = (o) => /^Togo/.test(o.pays || "");
+const isAfrique = (o) => !isTogo(o) && AFRIQUE.test(o.pays || "");
+const JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
+function socialPick(day) {
   const fresh = open.filter((o) => o.publie === day);
-  if (!fresh.length) return null;
-  const togo = (o) => /^Togo/.test(o.pays);
-  const rang = (o) => (togo(o) ? 0 : isInternational(o) ? 1 : isOng(o) ? 2 : 3);
-  // Jusqu'à 4 offres du Togo, puis l'international, les ONG et le reste pour compléter
+  const rang = (o) => (isAfrique(o) ? 0 : isTogo(o) ? 1 : isInternational(o) ? 2 : 3);
   const tri = [...fresh].sort((a, b) => rang(a) - rang(b) || (a.dateLimite || "9999").localeCompare(b.dateLimite || "9999"));
-  const autres = tri.filter((o) => !togo(o));
-  const pick = [...tri.filter(togo).slice(0, Math.max(4, SOCIAL_MAX - autres.length)), ...autres].slice(0, SOCIAL_MAX);
-  const nTogo = fresh.filter(togo).length;
+  // Jusqu'à 3 offres d'Afrique et 2 du Togo, puis on complète dans l'ordre
+  const base = [...tri.filter(isAfrique).slice(0, 3), ...tri.filter(isTogo).slice(0, 2)];
+  const pick = [...base, ...tri.filter((o) => !base.includes(o))].slice(0, SOCIAL_MAX).sort((a, b) => rang(a) - rang(b));
+  return { fresh, pick };
+}
+// Visuel du jour (1200 × 630) : date, nombre d'offres et premiers postes, couleur qui change chaque jour.
+// Dessiné avec @resvg/resvg-js s'il est installé (npm install sur Render) ; sinon, pas d'image.
+let Resvg = null;
+try { const m = await import("@resvg/resvg-js"); Resvg = m.Resvg ?? m.default?.Resvg ?? null; } catch { Resvg = null; }
+const PALETTES = [["#0B2A24", "#1d5a46", "#F2B734"], ["#10243f", "#1f4e8c", "#F2B734"], ["#2a0f24", "#7a2357", "#FFD166"], ["#1f1606", "#7a5410", "#FFE08A"], ["#0d2b2f", "#127a80", "#FFD166"], ["#241a3d", "#4b3a8f", "#F7C948"], ["#2b1410", "#9a3b1f", "#FFE08A"]];
+const svgEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const cut = (x, n) => (x.length > n ? x.slice(0, n - 1).replace(/[\s,–-]+\S*$/, "") + "…" : x);
+function socialImage(day) {
+  if (!Resvg) return null;
+  const { fresh, pick } = socialPick(day);
+  if (!fresh.length) return null;
+  const dt = new Date(day + "T00:00:00Z");
+  const [bg, mid, acc] = PALETTES[Math.floor(dt.getTime() / 86400000) % PALETTES.length];
+  const jour = `${JOURS[dt.getUTCDay()]} ${fmt(day)}`;
+  const nAf = fresh.filter(isAfrique).length, nTg = fresh.filter(isTogo).length;
+  const sous = [nAf ? `${nAf} en Afrique` : "", nTg ? `${nTg} au Togo` : "", fresh.length - nAf - nTg > 0 ? `${fresh.length - nAf - nTg} à l'international` : ""].filter(Boolean).join(" · ");
+  const rows = pick.slice(0, 4).map((o, i) => {
+    const y = 300 + i * 64;
+    return `<rect x="60" y="${y - 38}" width="1080" height="54" rx="12" fill="#ffffff" fill-opacity="0.08"/><circle cx="88" cy="${y - 11}" r="7" fill="${acc}"/><text x="110" y="${y - 2}" font-family="DejaVu Sans" font-weight="bold" font-size="25" fill="#ffffff">${svgEsc(cut(F(o, "titre"), 52))}</text><text x="1120" y="${y - 2}" text-anchor="end" font-family="DejaVu Sans" font-size="21" fill="${acc}">${svgEsc(cut(countryOf(o), 18))}</text>`;
+  }).join("");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${mid}"/><stop offset="0.65" stop-color="${bg}"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/><circle cx="1130" cy="40" r="190" fill="${acc}" fill-opacity="0.10"/>
+<text x="60" y="78" font-family="DejaVu Sans" font-weight="bold" font-size="24" letter-spacing="3" fill="${acc}">OPPORTUNITÉ D'EMPLOIS</text>
+<text x="60" y="140" font-family="DejaVu Sans" font-weight="bold" font-size="50" fill="#ffffff">${svgEsc(jour.charAt(0).toUpperCase() + jour.slice(1))}</text>
+<text x="60" y="196" font-family="DejaVu Sans" font-size="30" fill="#ffffff"><tspan font-weight="bold" fill="${acc}">${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} offre${fresh.length > 1 ? "s" : ""}</tspan>${sous ? ` · ${svgEsc(sous)}` : ""}</text>
+${rows}
+${fresh.length > 4 ? `<text x="60" y="${300 + 4 * 64 - 4}" font-family="DejaVu Sans" font-size="22" fill="#dfeee8">+ ${fresh.length - 4} autre${fresh.length - 4 > 1 ? "s" : ""} offre${fresh.length - 4 > 1 ? "s" : ""} vérifiée${fresh.length - 4 > 1 ? "s" : ""} sur le site</text>` : ""}
+<rect x="0" y="566" width="1200" height="64" fill="#000000" fill-opacity="0.25"/>
+<text x="60" y="607" font-family="DejaVu Sans" font-size="23" fill="#ffffff">Offres vérifiées · lien officiel · postuler est gratuit</text>
+<text x="1140" y="607" text-anchor="end" font-family="DejaVu Sans" font-weight="bold" font-size="25" fill="${acc}">opportunite-emplois.org</text>
+</svg>`;
+  const png = new Resvg(svg, { fitTo: { mode: "width", value: 1200 }, font: { fontFiles: ["fonts/DejaVuSans.ttf", "fonts/DejaVuSans-Bold.ttf"], loadSystemFonts: false, defaultFontFamily: "DejaVu Sans" } }).render().asPng();
+  const rel = `social/jour-${day}.png`;
+  fs.mkdirSync(path.join(OUT, "social"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, rel), png);
+  return `${SITE}/${rel}`;
+}
+function socialPost(day) {
+  const { fresh, pick } = socialPick(day);
+  if (!fresh.length) return null;
+  const nTogo = fresh.filter(isTogo).length, nAf = fresh.filter(isAfrique).length;
   // Pas de parenthèses : LinkedIn les traite comme des caractères réservés
   const np = (x) => String(x).replace(/\(([a-zè]{1,6})\)/g, "·$1").replace(/\s*\(([^)]*)\)/g, " – $1").replace(/[()]/g, "");
   const lines = pick.map((o) => `🔹 ${np(o.titre)}\n📍 ${np(o.pays)}${o.dateLimite ? ` · jusqu'au ${fmt(o.dateLimite)}` : ""}\n👉 ${SITE}/offres/${o.id}/`);
-  const titre = `Offres d'emploi du ${fmt(day)} : Togo, Afrique et international`;
+  const titre = `Offres d'emploi du ${fmt(day)} : Afrique, Togo et international`;
+  const detail = [nAf ? `${nAf} en Afrique` : "", nTogo ? `${nTogo} au Togo` : ""].filter(Boolean).join(" et ");
   const texte = `💼 ${titre}\n\n` +
     `Chaque matin, nous vérifions les nouvelles offres et vous donnons le lien officiel pour postuler. ` +
-    `Aujourd'hui : ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} opportunité${fresh.length > 1 ? "s" : ""}${nTogo ? `, dont ${nTogo} au Togo` : ""}.\n\n` +
+    `Aujourd'hui : ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} opportunité${fresh.length > 1 ? "s" : ""}${detail ? `, dont ${detail}` : ""}.\n\n` +
     lines.join("\n\n") +
     `\n\n📋 Les ${open.length} offres ouvertes : ${SITE}\n` +
     `📄 Un CV et une lettre adaptés à ces offres avec notre IA, 3 essais gratuits par jour : ${SITE}/outil-cv/\n` +
     `✅ Postuler est toujours gratuit : ne payez jamais de « frais de dossier ».\n\n` +
-    `#EmploiTogo #Recrutement #Lomé #OffresDEmploi #Afrique #ONG #Stage`;
-  return { day, titre, texte, lien: SITE + "/", guid: `oe-social-${day}`, heure: "06:00" };
+    `#EmploiAfrique #Recrutement #OffresDEmploi #ONG #EmploiTogo #Afrique #Stage`;
+  return { day, titre, texte, lien: SITE + "/", guid: `oe-social-${day}`, heure: "06:00", image: socialImage(day) };
 }
 // Post « Outil CV avec IA » le mercredi et le samedi, à midi (UTC), avec l'image social-outil-cv.png.
 // Trois textes en alternance : candidats, méthode pas à pas, recruteurs.
