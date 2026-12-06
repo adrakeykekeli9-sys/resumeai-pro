@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "offres": [
   {
    "id": "jobrelais-nsct-classeur-junior-coton",
@@ -6095,7 +6095,7 @@
    "pays": "Canada (Chicoutimi, QC)",
    "niveau": "Voir les exigences sur l'annonce officielle",
    "financement": "21,91 $ CA de l'heure",
-   "dateLimite": "2026-12-03",
+   "dateLimite": "2026-12-17",
    "publie": "2026-12-01",
    "international": true,
    "description": "Poste en français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
@@ -6968,6 +6968,36 @@
    "lien": "https://portail.croix-rouge.lu/carrieres/offres/7084",
    "secteur": "ong",
    "international": true
+  },
+  {
+   "id": "comite-international-de-la-croix-rouge-assistant-e-administratif-ve",
+   "type": "emploi",
+   "titre": "Assistant(e) administratif(ve)",
+   "organisme": "Comité international de la Croix-Rouge (CICR)",
+   "pays": "Bénin (Cotonou)",
+   "niveau": "Bac+2 en comptabilité, finance, gestion ou administration, au moins 3 ans d'expérience en comptabilité, trésorerie ou administration financière, excellent français",
+   "financement": "Contrat national, grade B1 (rémunération non précisée), prise de fonction le 4 janvier 2027",
+   "dateLimite": "2026-12-16",
+   "publie": "2026-12-06",
+   "description": "Le CICR recrute un(e) assistant(e) administratif(ve) basé(e) à Cotonou pour appuyer la gestion financière, comptable et administrative de sa mission, notamment les paiements, la trésorerie et les démarches liées au personnel expatrié. Le poste est proposé sous contrat national. Les candidatures se font en ligne sur la plateforme Impactpool avec un CV à jour et une lettre de motivation indiquant la prétention salariale.",
+   "lien": "https://www.impactpool.org/jobs/1251351",
+   "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "comite-international-de-la-croix-rouge-manager-technologies-de-l-infor",
+   "type": "emploi",
+   "titre": "Manager Technologies de l'Information et de la Communication (TIC)",
+   "organisme": "Comité international de la Croix-Rouge (CICR)",
+   "pays": "Bénin (Cotonou)",
+   "niveau": "Bac+4/5 en informatique, systèmes et réseaux ou domaine connexe, au moins 5 ans d'expérience en TIC dont 3 ans en poste de spécialiste TIC, maîtrise du français exigée.",
+   "financement": "Contrat national, grade B3, prise de fonction en janvier 2027 (rémunération non précisée).",
+   "dateLimite": "2026-12-16",
+   "publie": "2026-12-06",
+   "description": "Le CICR recrute un Manager TIC basé à Cotonou pour superviser les infrastructures, la sécurité informatique et l'équipe TIC couvrant le Bénin et la Côte d'Ivoire. Les candidatures se font en ligne sur la plateforme Impactpool avec un CV à jour et une lettre de motivation indiquant la prétention salariale, avant le 16 décembre 2026.",
+   "lien": "https://www.impactpool.org/jobs/1251350",
+   "secteur": "ong",
+   "international": false
   }
  ]
 }
