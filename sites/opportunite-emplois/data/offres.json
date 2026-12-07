@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "offres": [
   {
    "id": "jobrelais-nsct-classeur-junior-coton",
@@ -6997,6 +6997,34 @@
    "description": "Le CICR recrute un Manager TIC basé à Cotonou pour superviser les infrastructures, la sécurité informatique et l'équipe TIC couvrant le Bénin et la Côte d'Ivoire. Les candidatures se font en ligne sur la plateforme Impactpool avec un CV à jour et une lettre de motivation indiquant la prétention salariale, avant le 16 décembre 2026.",
    "lien": "https://www.impactpool.org/jobs/1251350",
    "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "organisation-internationale-du-travail-assistant-e-administratif-ve-et",
+   "type": "emploi",
+   "titre": "Assistant(e) administratif(ve) et financier(ère) de projet – G5",
+   "organisme": "Organisation internationale du Travail (OIT)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Études secondaires achevées ; un diplôme en comptabilité est demandé (exigences complètes non visibles dans l'annonce)",
+   "financement": "Contrat à durée déterminée, grade G5 (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2026-12-19",
+   "publie": "2026-12-07",
+   "description": "L'Organisation internationale du Travail recrute un(e) assistant(e) administratif(ve) et financier(ère) pour appuyer deux projets de l'équipe d'appui technique au travail décent pour l'Afrique de l'Ouest à Dakar. Le poste consiste à tenir les documents financiers, vérifier les paiements et apporter un soutien administratif aux coordonnateurs nationaux. Les candidatures se font exclusivement via le portail officiel de recrutement de l'OIT, à l'adresse indiquée.",
+   "lien": "https://jobs.ilo.org/job/Assistante-Administratifve-et-Financiere-de-projet-G5/13983-fr_FR",
+   "secteur": "onu"
+  },
+  {
+   "id": "institut-international-d-agriculture-tropicale-responsable-des-operati",
+   "type": "emploi",
+   "titre": "Responsable des opérations techniques",
+   "organisme": "Institut international d'agriculture tropicale (IITA)",
+   "pays": "Madagascar (Antananarivo)",
+   "niveau": "Master ou équivalent en agriculture, agronomie, développement rural ou domaine apparenté, avec au moins 10 ans d'expérience dont plusieurs années à un poste de direction ou de gestion de programmes",
+   "financement": "Contrat de deux ans renouvelable, salaire non précisé (présenté comme très compétitif)",
+   "dateLimite": "2026-12-10",
+   "publie": "2026-12-07",
+   "description": "L'Institut international d'agriculture tropicale (IITA), station de Madagascar, recrute un responsable chargé de piloter le portefeuille de projets et programmes agricoles du pays sous l'autorité du Représentant pays. Le poste, basé à Antananarivo, couvre la planification opérationnelle, le suivi des risques et la coordination avec les partenaires. Les candidatures se font en ligne sur le portail de recrutement officiel de l'IITA avant le 10 décembre 2026, et sont réservées aux ressortissants malgaches.",
+   "lien": "https://apply.workable.com/iita/j/560A1154C2/",
    "international": false
   }
  ]
