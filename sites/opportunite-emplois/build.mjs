@@ -10,7 +10,7 @@ const INDEXNOW_KEY = "8d0b67d7ae314909a0223224053424d1";
 const BING_VERIFY = "8F13515009356F42FB1F821FA0E54B49";
 // Statistiques de visites GoatCounter (gratuit, sans cookie, sans données personnelles) : compte https://opportunite-emplois.goatcounter.com
 const GOATCOUNTER = "opportunite-emplois";
-const ADSENSE = (process.env.ADSENSE_CLIENT || "").trim(); // ex : ca-pub-1234567890123456
+const ADSENSE = (process.env.ADSENSE_CLIENT || "ca-pub-9452279158712237").trim(); // ex : ca-pub-1234567890123456
 const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "";
 const CONTACT_WHATSAPP = process.env.CONTACT_WHATSAPP || "";
 const RESUMEAI_URL = process.env.RESUMEAI_URL || "https://resumeai-pro-bqsb.onrender.com";
@@ -189,6 +189,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="stylesheet" href="/style.css">
 ${BING_VERIFY ? `<meta name="msvalidate.01" content="${esc(BING_VERIFY)}">` : ""}
 ${GOATCOUNTER ? `<script data-goatcounter="https://${GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : ""}
+${ADSENSE ? `<meta name="google-adsense-account" content="${esc(ADSENSE)}">` : ""}
 ${ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE)}" crossorigin="anonymous"></script>` : ""}
 ${(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head>
