@@ -188,7 +188,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="/style.css">
 ${BING_VERIFY ? `<meta name="msvalidate.01" content="${esc(BING_VERIFY)}">` : ""}
-${GOATCOUNTER ? `<script data-goatcounter="https://${GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : ""}
+${GOATCOUNTER ? `<script data-goatcounter="https://${GOATCOUNTER}.goatcounter.com/count" async src="/count.min.js"></script>` : ""}
 ${ADSENSE ? `<meta name="google-adsense-account" content="${esc(ADSENSE)}">` : ""}
 ${ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADSENSE)}" crossorigin="anonymous"></script>` : ""}
 ${(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
@@ -442,7 +442,7 @@ const COUNTRY_PAGES = Object.entries(countryCounts).filter(([, n]) => n >= 2).so
 const countryPage = (o) => COUNTRY_PAGES.find((c) => c.name === countryOf(o));
 
 // Fichiers communs (une seule fois).
-write("style.css", CSS);
+write("style.css", CSS.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}").trim());
 if (fs.existsSync("static")) for (const f of fs.readdirSync("static")) fs.copyFileSync(path.join("static", f), path.join(OUT, f));
 write("favicon.svg", LOGO.replace('width="30" height="30" ', 'xmlns="http://www.w3.org/2000/svg" '));
 const intl = open.filter(isInternational);
@@ -604,7 +604,8 @@ ${waParts.map((txt, i) => `<h2>Partie ${i + 1} / ${waParts.length}</h2>
 </script>`, { noindex: true, enAvailable: false }));
 // Anciennes adresses d'offres retirées comme doublons mais déjà partagées : redirection vers l'offre gardée
 const ALIASES = { "canada-jobbank-50787348": "canada-cuisinier-trois-rivieres-takotako" };
-for (const [from, to] of Object.entries(ALIASES)) if (all.some((o) => o.id === to) && !all.some((o) => o.id === from)) write(`offres/${from}/index.html`, `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Offre déplacée</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}/offres/${to}/"><meta http-equiv="refresh" content="0;url=/offres/${to}/"></head><body><p><a href="/offres/${to}/">Voir l'offre</a></p></body></html>`);
+// Redirection 301 gérée par une règle Render (routes), plus de page HTML de 4 mots.
+if (false) for (const [from, to] of Object.entries(ALIASES)) if (all.some((o) => o.id === to) && !all.some((o) => o.id === from)) write(`offres/${from}/index.html`, `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Offre déplacée</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}/offres/${to}/"><meta http-equiv="refresh" content="0;url=/offres/${to}/"></head><body><p><a href="/offres/${to}/">Voir l'offre</a></p></body></html>`);
 write("whatsapp.txt", waParts.join("\n\n━━━━━━━━━━ partie suivante ━━━━━━━━━━\n\n"));
 
 // ─── Publication quotidienne sur LinkedIn et Facebook (via Zapier, flux RSS social.xml) ───
