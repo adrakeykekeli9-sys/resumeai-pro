@@ -1316,13 +1316,6 @@
   "financement": "Online volunteering (unpaid)",
   "pays": "Online (Dakar regional office)"
  },
- "ima-corus-rdc-finance-officer-rise": {
-  "titre": "Finance Officer – RISE project",
-  "description": "IMA World Health, part of Corus International, is hiring a finance officer in Goma for the RISE project (local recruitment). No deadline is given: apply on the official Corus portal.",
-  "niveau": "Background in finance or accounting",
-  "financement": "Paid position",
-  "pays": "DR Congo (Goma)"
- },
  "canada-jobbank-50769015": {
   "titre": "Operations Officer – administration, Montréal",
   "description": "Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. English-language position in Montréal; the work permit must be obtained after hiring.",
@@ -3601,5 +3594,40 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "18,25 CA$ per hour"
+ },
+ "alima-coordinateur-urgence-ituri-rdc": {
+  "titre": "Emergency Coordinator, Ituri (DRC) – ALIMA",
+  "niveau": "Proven experience coordinating humanitarian emergency projects",
+  "description": "Medical NGO ALIMA is hiring an emergency coordinator for Ituri province, DR Congo, to lead its rapid-response operations for displaced people. Apply online (CV in PDF and cover letter) on ALIMA's portal before 10 January 2027; applications are reviewed as they arrive and the vacancy may close early. Women are encouraged to apply."
+ },
+ "intersos-directeur-pays-tchad": {
+  "titre": "Country Director, Chad – INTERSOS (N'Djamena)",
+  "niveau": "Higher education (international affairs, development…), 8 years' humanitarian experience, French and English",
+  "description": "Humanitarian NGO INTERSOS is recruiting its Country Director for Chad, based in N'Djamena with regular visits to its eastern and Lake Chad bases supporting displaced people and Sudanese refugees. Requires 8 years' humanitarian experience, managing large teams and donor grants, and French and English. One-year renewable contract from 1 January 2027; apply online before 23 December 2026."
+ },
+ "appel-de-geneve-programme-officer-bunia-goma-rdc": {
+  "titre": "Programme Officer, Bunia or Goma (DRC) – Geneva Call",
+  "niveau": "5 years' humanitarian protection experience, project cycle management",
+  "description": "Geneva Call, an NGO promoting respect for humanitarian law by armed groups, is hiring two Programme Officers in DR Congo: one in Ituri (Bunia or Mambasa) and one in North Kivu (Goma or Walikale), to run training, awareness and dialogue activities on civilian protection. At least 5 years' humanitarian protection and project management experience required. Apply online before 8 January 2027, stating your preferred location in the cover letter."
+ },
+ "medecins-du-monde-coordinateur-programmes-dssr-cote-divoire": {
+  "titre": "Sexual and Reproductive Health Programme Coordinator – Médecins du Monde, Côte d'Ivoire",
+  "niveau": "Experience coordinating sexual and reproductive health programmes",
+  "description": "Médecins du Monde is hiring a coordinator for its sexual and reproductive health and rights (SRHR) programmes in Côte d'Ivoire, managing projects, teams and partner relations. A role for experienced public health professionals with project coordination experience. Apply online on Médecins du Monde's recruitment platform before 2 February 2027."
+ },
+ "solidarites-international-responsable-rh-yaounde": {
+  "titre": "HR Department Manager – Solidarités International, Yaoundé",
+  "niveau": "Law or business school degree with HR major, 3 to 4 years' humanitarian experience in a similar role",
+  "description": "Solidarités International is recruiting an HR department manager for its Cameroon mission in Yaoundé, for a 6-month assignment starting mid-February 2027. Requires a law or business degree with an HR major and 3 to 4 years as HR manager on a humanitarian mission. Submit CV and cover letter on the NGO's website before 25 February 2027 (may close early)."
+ },
+ "nrc-education-project-manager-bouar-centrafrique": {
+  "titre": "Education Project Manager – NRC, Bouar (Central African Republic)",
+  "niveau": "3 to 4 years' experience managing education projects",
+  "description": "The Norwegian Refugee Council (NRC) is hiring an Education Project Manager in Bouar, Central African Republic, to run its education-in-emergencies programmes for displaced children and host communities. Requires 3 to 4 years managing education projects. Apply on NRC's official recruitment portal before 21 December 2026."
+ },
+ "croix-rouge-belgique-project-manager-senegal": {
+  "titre": "Project Manager Senegal – Belgian Red Cross (Flanders)",
+  "niveau": "Master's (science, economics, management, international development), 5 years' project management",
+  "description": "The Belgian Red Cross–Flanders is hiring a Project Manager for Senegal to manage its projects and develop partnerships, including private ones. Requires a master's in science, economics, management or international development and at least 5 years of project management; knowledge of first aid, blood services or data management is a plus. Submit CV and letter on the official recruitment site before 24 December 2026."
  }
 }
