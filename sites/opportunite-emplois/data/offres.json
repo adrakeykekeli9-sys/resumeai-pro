@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "offres": [
   {
    "id": "jobrelais-nsct-classeur-junior-coton",
@@ -7533,6 +7533,59 @@
    "lien": "https://humanitairehub.com/emploi/charge-e-de-projet-chef%c2%b7fe-dequipe-100-h-f/",
    "secteur": "ong",
    "international": false
+  },
+  {
+   "id": "asky-airlines-agent-escale-accra-douala",
+   "type": "emploi",
+   "titre": "Agent d'escale à Accra et Douala – ASKY Airlines",
+   "organisme": "ASKY Airlines",
+   "pays": "Cameroun (Douala)",
+   "niveau": "Bac, formation d'agent d'opération ou d'exploitation appréciée, 3 ans d'expérience",
+   "dateLimite": "2026-12-14",
+   "lien": "https://www.emploitogo.info/asky-recrute-14-12-2026-02-postes/",
+   "international": false,
+   "description": "Avis de recrutement d'ASKY Airlines, la compagnie aérienne basée à Lomé : deux agents d'escale sont recherchés, l'un à Douala (Cameroun) et l'autre à Accra (Ghana), pour suivre le traitement des vols et gérer la relation avec les passagers. Il faut le Bac, au moins 3 ans d'expérience en compagnie aérienne ou en assistance aéroportuaire, l'anglais et le français courants, la maîtrise des logiciels d'escale (DCS/SITA) et avoir entre 25 et 35 ans. Dossier (lettre, CV, certificats de naissance et de nationalité, diplômes) à envoyer par e-mail à ASKY avant le 14 décembre 2026. Annonce relayée par EmploiTogo.",
+   "publie": "2026-12-10"
+  },
+  {
+   "id": "africsearch-togo-responsables-rh-manutention-portuaire-lome",
+   "type": "emploi",
+   "titre": "Responsables RH (recrutement, carrières, formation) – Lomé",
+   "organisme": "AfricSearch Togo (pour une société de manutention portuaire)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+3 à Bac+5 en gestion des ressources humaines, 5 à 10 ans d'expérience",
+   "dateLimite": "2026-12-18",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b193bda1ccb1-africsearch-togo-recrute",
+   "international": false,
+   "description": "Le cabinet AfricSearch Togo recrute pour une société de manutention portuaire à Lomé un responsable recrutement, un responsable gestion des carrières et un responsable formation. Ces trois postes demandent un Bac+3 à Bac+5 en gestion des ressources humaines (ou en ingénierie de la formation) et 5 à 10 ans d'expérience. Dossier complet à envoyer par e-mail au cabinet avant le 18 décembre 2026, en précisant le poste visé. Annonce relayée par JobRelais.",
+   "publie": "2026-12-10"
+  },
+  {
+   "id": "africsearch-togo-agents-entretien-port-lome",
+   "type": "emploi",
+   "titre": "Agents d'entretien (4 postes) – manutention portuaire, Lomé",
+   "organisme": "AfricSearch Togo (pour une société de manutention portuaire)",
+   "pays": "Togo (Lomé)",
+   "niveau": "CEPD minimum, 1 à 2 ans d'expérience",
+   "dateLimite": "2026-12-18",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b193ccc6ed52-recrutement-agents-dentretien-04-postes",
+   "international": false,
+   "description": "Recrutement à Lomé : AfricSearch Togo cherche quatre agents d'entretien pour une structure de manutention portuaire, chargés du nettoyage des équipements et de l'atelier et du signalement des anomalies. Le niveau CEPD et 1 à 2 ans d'expérience sur un poste similaire suffisent ; connaître l'environnement portuaire est un atout. CV, lettre et attestations à envoyer par e-mail au cabinet avant le 18 décembre 2026 à 18 h. Annonce relayée par JobRelais.",
+   "publie": "2026-12-10"
+  },
+  {
+   "id": "astrazeneca-young-health-bourses-afs-youth-assembly-2027",
+   "type": "bourse",
+   "titre": "Bourses AstraZeneca Young Health pour l'AFS Youth Assembly 2027",
+   "organisme": "AFS Youth Assembly et AstraZeneca Young Health Programme",
+   "pays": "États-Unis (New York) ou Suisse (Genève)",
+   "niveau": "18 à 35 ans, engagé dans la santé ou le climat",
+   "financement": "Frais d'inscription, remboursement du voyage et 3 nuits d'hôtel",
+   "dateLimite": "2026-12-15",
+   "lien": "https://www.youthassembly.org/scholarships/astrazeneca-2027/",
+   "international": true,
+   "description": "Le programme AstraZeneca Young Health finance la participation de jeunes leaders de 18 à 35 ans à l'AFS Youth Assembly 2027, à New York (24-25 février) ou à Genève (11-13 août). La bourse couvre l'inscription, le voyage (remboursé) et trois nuits d'hôtel. Elle s'adresse à ceux qui travaillent, étudient ou font de la recherche sur l'équité en santé, la résilience des systèmes de santé ou le climat, et qui n'ont jamais participé à l'Assemblée. Candidature gratuite en ligne avant le 15 décembre 2026.",
+   "publie": "2026-12-10"
   }
  ]
 }
