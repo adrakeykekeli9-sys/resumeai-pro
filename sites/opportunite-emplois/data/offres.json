@@ -2857,7 +2857,7 @@
    "pays": "Royaume-Uni (Cambridge)",
    "niveau": "Jeunes Africains admis en master à Cambridge",
    "financement": "Bourse complète (frais, logement, voyage)",
-   "dateLimite": null,
+   "dateLimite": "2027-01-06",
    "publie": "2026-11-22",
    "description": "La Fondation Mastercard finance des masters à l'Université de Cambridge pour de jeunes Africains engagés. La date limite dépend du master choisi : vérifiez-la sur la page officielle du programme.",
    "lien": "https://www.mastercardfoundation.fund.cam.ac.uk/news/2027-applications-now-open",
@@ -7789,12 +7789,14 @@
    "titre": "Responsable régional (Head of Region)",
    "organisme": "Yas Togo",
    "pays": "Togo (En région)",
-   "niveau": "Minimum 10 ans d'expérience en vente et distribution, dont 4 ans comme manager vente et distribution ; maîtrise du français et de l'anglais ; Bac + 5 en commerce, marketing, gestion ou diplôme universitaire équivalent",
-   "financement": "CDI",
+   "niveau": "Bac+5 (commerce, marketing ou gestion), 10 ans d'expérience en vente et distribution",
+   "financement": "Salaire non précisé",
    "dateLimite": null,
    "publie": "2026-12-11",
-   "description": "Yas Togo, filiale de l'groupe Axian, recrute un Head of Region pour piloter la stratégie de distribution et les canaux de vente à l'échelle régionale. Le poste en CDI couvre aussi la disponibilité des produits, la planification commerciale et l'optimisation des coûts. Les candidatures se font sur le portail de recrutement officiel d'Axian Group.",
-   "lien": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5962?c=axian-group&country=tg&referralToken=%3F"
+   "description": "Yas Togo, filiale du groupe Axian, recrute un Head of Region pour piloter la stratégie de distribution et les canaux de vente à l'échelle régionale. Le poste en CDI couvre aussi la disponibilité des produits, la planification commerciale et l'optimisation des coûts. Les candidatures se font sur le portail de recrutement officiel d'Axian Group.",
+   "lien": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5962?c=axian-group&country=tg",
+   "contrat": "CDI",
+   "international": false
   },
   {
    "id": "ong-it-village-chauffeur-h-f",
@@ -7809,22 +7811,8 @@
    "description": "L'ONG IT Village, basée à Dapaong dans la région des Savanes, recrute un chauffeur pour assurer le transport du personnel et des biens de l'organisation ainsi que l'entretien courant de ses véhicules. Les candidatures complètes (CV, lettre de motivation indiquant la prétention salariale et la disponibilité, copie légalisée du permis de conduire) doivent être envoyées par e-mail à l'adresse indiquée dans l'annonce, avant le 30 décembre 2026. Annonce relayée par JobRelais.",
    "lien": "https://www.jobrelais.com/opportunities/jobs/6b1ac01f2620d-ong-it-village-recrute",
    "secteur": "ong",
-   "international": false
-  },
-  {
-   "id": "ong-it-village-chauffeur-f-h",
-   "type": "emploi",
-   "titre": "Chauffeur (F/H)",
-   "organisme": "ONG IT Village",
-   "pays": "Togo (Dapaong)",
-   "niveau": "BEPC ou niveau secondaire, expérience professionnelle en conduite de véhicules de transport de marchandises, permis B et C exigés",
-   "financement": "CDD de 12 mois, temps plein, renouvelable (rémunération non précisée)",
-   "dateLimite": "2026-12-30",
-   "publie": "2026-12-11",
-   "description": "L'ONG IT Village, basée à Dapaong dans la région des Savanes, recrute un chauffeur (F/H) pour assurer le transport du personnel et des biens ainsi que l'entretien et le suivi administratif des véhicules. Les candidatures se font par e-mail avec CV, lettre de motivation précisant la prétention salariale et la disponibilité, et copie légalisée du permis de conduire, avant le 30/12/2026. Annonce relayée par EmploiTogo.",
-   "lien": "https://www.emploitogo.info/long-it-village-recrute-30-12-2026/",
-   "secteur": "ong",
-   "international": false
+   "international": false,
+   "contrat": "CDD"
   },
   {
    "id": "groupe-eddap-community-manager-experimente-e-cdd-de-3-mois",
@@ -7838,7 +7826,8 @@
    "publie": "2026-12-11",
    "description": "GROUPE EDDAP, entreprise de nettoyage professionnel, traitements anti-nuisibles et placement de personnel, recrute un(e) Community Manager pour une mission de trois mois à Lomé (Agoè-Cacavéli), à partir de janvier 2027. Le poste vise à développer la présence digitale de l'entreprise et à attirer de nouveaux clients via les réseaux sociaux. Les candidatures (CV, portfolio) s'envoient par e-mail ou WhatsApp selon les coordonnées de l'annonce, avant le 25 décembre 2026. Annonce relayée par EmploiTogo.",
    "lien": "https://www.emploitogo.info/une-community-manager-experimentee-25-12-2026/",
-   "international": false
+   "international": false,
+   "contrat": "CDD"
   },
   {
    "id": "unesco-agent-de-liaison-de-projet",
@@ -7980,6 +7969,35 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50891692"
+  },
+  {
+   "id": "inades-formation-togo-programme-rizao-2500-jeunes-riz",
+   "type": "formation",
+   "titre": "Programme RIZAO : 2 500 jeunes en production de riz",
+   "organisme": "INADES-Formation Togo et MEDA",
+   "pays": "Togo (Dapaong, Mango, Sotouboua)",
+   "niveau": "Jeunes de 18 à 35 ans (priorité aux femmes et aux filles)",
+   "financement": "Gratuit : formation, semences, engrais, labour et accompagnement",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-11",
+   "lien": "https://www.emploitogo.info/production-riz-togo-recrutement-2500-jeunes-programme-rizao/",
+   "international": false,
+   "description": "Dans le cadre du programme RIZAO, INADES-Formation Togo et MEDA lancent un appel à candidatures pour accompagner 2 500 jeunes de 18 à 35 ans, dont 2 000 femmes et filles, dans la production du riz. Les jeunes retenus reçoivent une formation pratique, des semences, des engrais, des services de labour et un appui en gestion et en vente. Les zones concernées sont Dapaong, Mango, Sotouboua, Apéssito et Agomé Glozou ; le dossier se dépose avant le 31 décembre 2026. Annonce relayée par EmploiTogo."
+  },
+  {
+   "id": "impact-initiatives-adjoint-representant-multi-pays-afrique-ouest-dakar",
+   "type": "emploi",
+   "titre": "Adjoint(e) représentant(e) multi-pays Afrique de l'Ouest",
+   "organisme": "IMPACT Initiatives",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Master, expérience confirmée en gestion de programmes humanitaires",
+   "financement": "Salaire selon la grille de l'organisation",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-11",
+   "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/adjoint-e-representant-e-multi-pays-pour-lafrique-de-louest-base-e-a-dakar-candidats-externes/",
+   "secteur": "ong",
+   "international": true,
+   "description": "IMPACT Initiatives, ONG humanitaire basée à Genève et partenaire d'ACTED pour l'initiative REACH, recrute à Dakar un(e) adjoint(e) représentant(e) multi-pays pour l'Afrique de l'Ouest. Le poste appuie la direction du hub régional, qui soutient les missions du Niger, du Cameroun, du Mali et du Burkina Faso en recherche, finances, partenariats et plaidoyer. Candidature en ligne sur le site de recrutement d'IMPACT avant le 31 décembre 2026."
   }
  ]
 }

@@ -3633,8 +3633,8 @@
  "yas-togo-responsable-regional-head-of-region": {
   "titre": "Regional Head (Head of Region)",
   "description": "Yas Togo, a subsidiary of Axian Group, is hiring a Head of Region to drive distribution strategy and sales channels at regional level. The permanent role also covers product availability, sales planning and cost optimisation. Applications are submitted through the official Axian Group recruitment portal.",
-  "niveau": "At least 10 years of sales and distribution experience, including 4 years as a Sales and Distribution Manager; fluent French and English; Master's degree (Bac + 5) in business, marketing, management or an equivalent university degree",
-  "financement": "Permanent contract (CDI)",
+  "niveau": "Master's degree (business, marketing or management), 10 years of sales and distribution experience",
+  "financement": "Salary not specified",
   "pays": "Togo (Regions)"
  },
  "ong-it-village-chauffeur-h-f": {
@@ -3642,13 +3642,6 @@
   "description": "IT Village, an NGO based in Dapaong in the Savanes region, is hiring a driver to transport staff and goods and to handle the day-to-day upkeep of the organisation's vehicles. Applications (CV, cover letter stating salary expectations and availability, and a certified copy of the driving licence) must be sent by email to the address given in the advertisement, no later than 30 December 2026. Advertisement relayed by JobRelais.",
   "niveau": "BEPC or secondary school level, professional experience driving goods transport vehicles, category B and C driving licence required",
   "financement": "12-month fixed-term contract, full-time, renewable (salary not specified)",
-  "pays": "Togo (Dapaong)"
- },
- "ong-it-village-chauffeur-f-h": {
-  "titre": "Driver (M/F)",
-  "description": "IT Village, an NGO based in Dapaong in the Savanes region, is recruiting a driver (M/F) to handle staff and goods transport as well as daily vehicle upkeep and administrative tracking. Applications are sent by e-mail with a CV, a cover letter stating salary expectations and availability, and a certified copy of the driving licence, by 30/12/2026. Announcement relayed by EmploiTogo.",
-  "niveau": "BEPC or secondary school level, professional experience driving goods transport vehicles, category B and C driving licence required",
-  "financement": "12-month fixed-term contract (CDD), full-time, renewable (salary not specified)",
   "pays": "Togo (Dapaong)"
  },
  "groupe-eddap-community-manager-experimente-e-cdd-de-3-mois": {
@@ -3724,5 +3717,17 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "18,65 CA$ per hour"
+ },
+ "inades-formation-togo-programme-rizao-2500-jeunes-riz": {
+  "titre": "RIZAO programme: 2,500 young people in rice farming",
+  "description": "Under the RIZAO programme, INADES-Formation Togo and MEDA are calling for applications to support 2,500 young people aged 18 to 35, including 2,000 women and girls, in rice production. Selected participants receive practical training, seeds, fertiliser, ploughing services and support in management and marketing. The target areas are Dapaong, Mango, Sotouboua, Apéssito and Agomé Glozou; applications close on 31 December 2026. Listing relayed by EmploiTogo.",
+  "niveau": "Young people aged 18 to 35 (priority to women and girls)",
+  "financement": "Free: training, seeds, fertiliser, ploughing and coaching"
+ },
+ "impact-initiatives-adjoint-representant-multi-pays-afrique-ouest-dakar": {
+  "titre": "Deputy Multi-Country Representative, West Africa",
+  "description": "IMPACT Initiatives, a Geneva-based humanitarian NGO and ACTED's partner in the REACH initiative, is recruiting a Deputy Multi-Country Representative for West Africa based in Dakar. The role supports the management of the regional hub, which assists the Niger, Cameroon, Mali and Burkina Faso missions with research, finance, partnerships and advocacy. Apply online on IMPACT's recruitment website before 31 December 2026.",
+  "niveau": "Master's degree, solid experience in humanitarian programme management",
+  "financement": "Salary according to the organisation's scale"
  }
 }
