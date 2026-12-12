@@ -1434,13 +1434,6 @@
   "financement": "6-month renewable contract",
   "pays": "Central African Republic (Ndélé)"
  },
- "ima-corus-rdc-chef-projet-var-cdc": {
-  "titre": "Project Manager (Var-CDC) – immunisation and health security",
-  "description": "IMA World Health, part of Corus International, is hiring a project manager in Kinshasa for its immunisation and global health security programmes. No deadline is given: apply soon on the official portal.",
-  "niveau": "Experience managing immunisation programmes",
-  "financement": "Paid position",
-  "pays": "DR Congo (Kinshasa)"
- },
  "wcs-tchad-directeur-parc-sena-oura": {
   "titre": "Director, Sena Oura National Park",
   "description": "WCS Chad is recruiting the director of Sena Oura National Park. Apply on WCS's official portal.",
@@ -3733,9 +3726,8 @@
  "banque-atlantique-gestionnaire-immobilier": {
   "titre": "Real Estate Manager",
   "description": "Banque Atlantique (BACI) is recruiting a Real Estate Manager to support its branch network in processing and structuring home loan applications. Candidates must send their CV and cover letter by e-mail to the address given in the advertisement, using the exact subject line \"GESTIONNAIRE IMMOBILIER\", by 18 December 2026. Advertisement relayed by JobRelais.",
-  "niveau": "BAC+4/5 in banking, finance, management, commerce or accounting, with at least 4 years of banking experience",
-  "financement": "Not specified",
-  "pays": "Not specified"
+  "niveau": "Bachelor's/Master's degree (banking, finance, management), 4 years of banking experience",
+  "financement": "Not specified"
  },
  "plan-international-specialiste-en-conception-graphique-remplacement-co": {
   "titre": "Graphic Design Specialist (maternity cover)",

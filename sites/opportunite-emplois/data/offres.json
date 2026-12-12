@@ -3328,20 +3328,6 @@
    "international": true
   },
   {
-   "id": "ima-corus-rdc-chef-projet-var-cdc",
-   "type": "emploi",
-   "titre": "Chef de projet (Var-CDC) – vaccination et sécurité sanitaire",
-   "organisme": "IMA World Health (Corus International)",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Expérience en gestion de programmes de vaccination",
-   "financement": "Poste rémunéré",
-   "dateLimite": null,
-   "publie": "2026-11-25",
-   "description": "IMA World Health, filiale de Corus International, recrute à Kinshasa un chef de projet pour ses programmes de vaccination et de sécurité sanitaire mondiale. Aucune date limite n'est indiquée : postulez rapidement sur le portail officiel.",
-   "lien": "https://corus.applicantpro.com/jobs/4285581",
-   "secteur": "ong"
-  },
-  {
    "id": "wcs-tchad-directeur-parc-sena-oura",
    "type": "emploi",
    "titre": "Directeur(trice) du parc national de Sena Oura",
@@ -8004,13 +7990,14 @@
    "type": "emploi",
    "titre": "Gestionnaire Immobilier",
    "organisme": "Banque Atlantique (BACI)",
-   "pays": "Non précisé",
-   "niveau": "BAC+4/5 en banque, finance, gestion, commerce ou comptabilité, avec au moins 4 ans d'expérience dans le domaine bancaire",
+   "pays": "Côte d'Ivoire",
+   "niveau": "Bac+4/5 (banque, finance, gestion), 4 ans d'expérience bancaire",
    "financement": "Non précisé",
    "dateLimite": "2026-12-18",
    "publie": "2026-12-12",
    "description": "La Banque Atlantique (BACI) recrute un gestionnaire immobilier chargé d'appuyer le réseau d'agences dans l'instruction et le montage des dossiers de crédit immobilier. Les candidats doivent envoyer leur CV et leur lettre de motivation par e-mail à l'adresse indiquée dans l'annonce, avec l'objet exact « GESTIONNAIRE IMMOBILIER », avant le 18 décembre 2026. Annonce relayée par JobRelais.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b1c050556333-banque-atlantique-recrute"
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b1c050556333-banque-atlantique-recrute",
+   "international": false
   },
   {
    "id": "plan-international-specialiste-en-conception-graphique-remplacement-co",
