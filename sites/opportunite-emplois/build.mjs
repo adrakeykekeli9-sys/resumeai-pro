@@ -11,7 +11,7 @@ const BING_VERIFY = "8F13515009356F42FB1F821FA0E54B49";
 // Statistiques de visites GoatCounter (gratuit, sans cookie, sans données personnelles) : compte https://opportunite-emplois.goatcounter.com
 const GOATCOUNTER = "opportunite-emplois";
 const ADSENSE = (process.env.ADSENSE_CLIENT || "ca-pub-9452279158712237").trim(); // ex : ca-pub-1234567890123456
-const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "";
+const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "contact@opportunite-emplois.org";
 const CONTACT_WHATSAPP = process.env.CONTACT_WHATSAPP || "";
 const RESUMEAI_URL = process.env.RESUMEAI_URL || "https://resumeai-pro-bqsb.onrender.com";
 const NAME = "Opportunité d'Emplois";
