@@ -17,7 +17,7 @@ const RESUMEAI_URL = process.env.RESUMEAI_URL || "https://resumeai-pro-bqsb.onre
 const NAME = "Opportunité d'Emplois";
 // Page LinkedIn officielle (lien en pied de page + sameAs pour Google)
 const LINKEDIN = "https://www.linkedin.com/company/opportunite-emplois/";
-const FACEBOOK = "https://www.facebook.com/profile.php?id=61596950050839";
+const FACEBOOK = "https://www.facebook.com/opportuniteemplois/";
 const OUT = "dist";
 
 const data = JSON.parse(fs.readFileSync("data/offres.json", "utf8"));
