@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "offres": [
   {
    "id": "jobrelais-nsct-classeur-junior-coton",
@@ -8183,6 +8183,79 @@
    "international": true,
    "description": "Poste en français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50898209"
+  },
+  {
+   "id": "one-acre-fund-superviseur-de-secteur-contrat-a-duree-determinee",
+   "type": "emploi",
+   "titre": "Superviseur de secteur (contrat à durée déterminée)",
+   "organisme": "One Acre Fund",
+   "pays": "Rwanda (Bugesera, Karongi, Nyamasheke, Rwamagana)",
+   "niveau": "Baccalauréat ou diplôme d'études supérieures en agriculture, agronomie, agroforesterie ou développement rural, avec 1 à 3 ans d'expérience de terrain et expérience de gestion d'équipe",
+   "financement": "Contrat à durée déterminée de 2 ans, assurance maladie et congés payés",
+   "dateLimite": "2027-02-19",
+   "publie": "2026-12-13",
+   "description": "One Acre Fund, qui accompagne les petits exploitants agricoles, recrute un superviseur de secteur pour diriger son programme arboricole et de restauration des paysages forestiers dans deux secteurs du Rwanda. Le poste consiste à encadrer une équipe de 10 à 12 superviseurs et agents de terrain, à former les agriculteurs et à coordonner la logistique. Réservé aux citoyens ou résidents permanents rwandais, il se postule en ligne sur le portail officiel de l'organisation avant le 19 février 2027.",
+   "lien": "https://job-boards.greenhouse.io/oneacrefundrwanda/jobs/8405525",
+   "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "monusco-chauffeur-e",
+   "type": "emploi",
+   "titre": "Chauffeur(e)",
+   "organisme": "MONUSCO",
+   "pays": "RD Congo (Goma)",
+   "niveau": "Baccalauréat ou équivalent, permis de conduire valide obligatoire, au moins 2 ans d'expérience en services de transport, bon niveau de français exigé",
+   "financement": "Contrat local ONU, grade G-3 (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2026-12-14",
+   "publie": "2026-12-13",
+   "description": "La MONUSCO, mission de stabilisation des Nations Unies en RD Congo, recrute un(e) chauffeur(e) basé(e) à Goma pour le bureau du Représentant Spécial Adjoint chargé de la Protection et des Opérations. Le poste consiste à conduire en sécurité les responsables et équipes, et à assurer l'entretien courant des véhicules. La candidature se fait uniquement en ligne sur le portail officiel careers.un.org, sans frais à aucune étape.",
+   "lien": "https://careers.un.org/jobSearchDescription/290021?language=fr",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "monusco-specialiste-des-operations-conjointes",
+   "type": "emploi",
+   "titre": "Spécialiste des opérations conjointes",
+   "organisme": "MONUSCO",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master en sciences politiques, sciences sociales, relations internationales, droit ou domaine connexe (licence avec 2 ans d'expérience supplémentaires acceptée), au moins 5 ans d'expérience à responsabilités, anglais niveau III et français niveau II exigés",
+   "financement": "Poste temporaire de grade P-3 jusqu'au 30 juin 2027 (rémunération non précisée)",
+   "dateLimite": "2026-12-14",
+   "publie": "2026-12-13",
+   "description": "La MONUSCO recrute un spécialiste des opérations conjointes pour son Centre d'opérations conjoint à Kinshasa, chargé de fournir une vision commune de la situation et d'appuyer la coordination, la planification et la gestion des crises. Le poste est temporaire jusqu'au 30 juin 2027. La candidature se fait en ligne sur le portail officiel careers.un.org (offre 290026), sans aucun frais à payer.",
+   "lien": "https://careers.un.org/jobSearchDescription/290026?language=fr",
+   "secteur": "onu"
+  },
+  {
+   "id": "monusco-assistant-e-a-la-gestion-de-programme",
+   "type": "emploi",
+   "titre": "Assistant(e) à la gestion de programme",
+   "organisme": "MONUSCO (Mission de l'ONU pour la stabilisation en RD Congo)",
+   "pays": "RD Congo (Goma)",
+   "niveau": "Baccalauréat (Diplôme d'État) ou équivalent, au moins 5 ans d'expérience en affaires civiles, affaires humanitaires ou administration publique, maîtrise du français et de l'anglais",
+   "financement": "Poste de grade G-5 (personnel recruté localement), contrat de l'ONU",
+   "dateLimite": "2026-12-15",
+   "publie": "2026-12-13",
+   "description": "La MONUSCO, mission de stabilisation des Nations Unies en RD Congo, recrute un(e) assistant(e) à la gestion de programme pour sa Section des affaires civiles basée à Goma. Le poste consiste à assurer le suivi de l'exécution des programmes, la consolidation des données et l'appui administratif et budgétaire. La candidature se fait uniquement en ligne sur le portail officiel careers.un.org, en indiquant l'offre 290053.",
+   "lien": "https://careers.un.org/jobSearchDescription/290053?language=fr",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "monusco-agent-de-gestion-de-l-information-p-3",
+   "type": "emploi",
+   "titre": "Agent de gestion de l'information (P-3)",
+   "organisme": "MONUSCO",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master ou équivalent en gestion de l'information ou domaine connexe (l'annonce est tronquée sur ce point), avec compétences en gestion documentaire, archivage et formation des utilisateurs.",
+   "financement": "Poste de grade P-3 au sein de l'ONU ; rémunération non précisée dans l'annonce.",
+   "dateLimite": "2026-12-24",
+   "publie": "2026-12-13",
+   "description": "La MONUSCO, Mission de l'ONU pour la stabilisation en RDC, recrute un responsable de la gestion de l'information rattaché à la Section de la technologie de terrain, basé à Kinshasa. Le poste englobe la gestion des archives et documents, la formation du personnel et la conception de programmes de sensibilisation. La candidature se fait uniquement via le portail officiel de recrutement de l'ONU.",
+   "lien": "https://careers.un.org/jobSearchDescription/290186?language=fr",
+   "secteur": "onu"
   }
  ]
 }

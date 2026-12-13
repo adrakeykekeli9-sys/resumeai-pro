@@ -3817,5 +3817,40 @@
   "description": "French-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "20,00 CA$ per hour"
+ },
+ "one-acre-fund-superviseur-de-secteur-contrat-a-duree-determinee": {
+  "titre": "Sector Supervisor (fixed-term contract)",
+  "description": "One Acre Fund, which supports smallholder farmers, is hiring a sector supervisor to lead its tree-planting and forest landscape restoration programme in two sectors of Rwanda. The role involves managing a team of 10 to 12 site supervisors and field agents, training farmers and coordinating logistics. Open only to Rwandan citizens or permanent residents, it is applied for online through the organization's official portal before 19 February 2027.",
+  "niveau": "Bachelor's or higher degree in agriculture, agronomy, agroforestry, rural development or a related field, with 1 to 3 years of relevant field experience and proven team management experience",
+  "financement": "2-year fixed-term contract, health insurance and paid leave",
+  "pays": "Rwanda (Bugesera, Karongi, Nyamasheke, Rwamagana)"
+ },
+ "monusco-chauffeur-e": {
+  "titre": "Driver",
+  "description": "MONUSCO, the United Nations stabilization mission in the DR Congo, is recruiting a driver based in Goma for the Office of the Deputy Special Representative for Protection and Operations. The role involves safely driving officials and teams and carrying out routine vehicle maintenance. Applications must be submitted online through the official portal careers.un.org, and the UN charges no fees at any stage.",
+  "niveau": "High school diploma (baccalauréat) or equivalent, valid driving licence required, at least 2 years of experience in transport services, French proficiency required",
+  "financement": "Local UN contract, grade G-3 (salary not specified in the announcement)",
+  "pays": "DR Congo (Goma)"
+ },
+ "monusco-specialiste-des-operations-conjointes": {
+  "titre": "Joint Operations Specialist",
+  "description": "MONUSCO is recruiting a Joint Operations Specialist for its Joint Operations Centre in Kinshasa, responsible for providing a common operational picture and supporting coordination, planning and crisis management. The post is temporary until 30 June 2027. Applications are submitted online through the official careers.un.org portal (job 290026), and the UN charges no fees at any stage.",
+  "niveau": "Master's degree in political science, social sciences, international relations, law or a related field (a first degree with 2 additional years of experience may be accepted), at least 5 years of progressive responsibility experience, English level III and French level II required",
+  "financement": "Temporary P-3 post until 30 June 2027 (salary not specified)",
+  "pays": "DR Congo (Kinshasa)"
+ },
+ "monusco-assistant-e-a-la-gestion-de-programme": {
+  "titre": "Programme Management Assistant",
+  "description": "MONUSCO, the United Nations stabilization mission in the DR Congo, is recruiting a Programme Management Assistant for its Civil Affairs Section based in Goma. The role involves monitoring programme implementation, consolidating data and providing administrative and budget support. Applications must be submitted online only through the official portal careers.un.org, referencing vacancy 290053.",
+  "niveau": "Bachelor's degree (Diplôme d'État) or equivalent, at least 5 years of experience in civil affairs, humanitarian affairs or public administration, working knowledge of French and English",
+  "financement": "G-5 grade (locally recruited staff), UN contract",
+  "pays": "DR Congo (Goma)"
+ },
+ "monusco-agent-de-gestion-de-l-information-p-3": {
+  "titre": "Information Management Officer (P-3)",
+  "description": "MONUSCO, the UN Stabilization Mission in the DR Congo, is recruiting an Information Management Officer for its Field Technology Section, based in Kinshasa. The role covers records and archives management, staff training and the design of awareness programmes. Applications must be submitted through the UN official recruitment portal only.",
+  "niveau": "Master's degree or equivalent in information management or a related field (the announcement is truncated on this point), with skills in records management, archiving and user training.",
+  "financement": "P-3 grade UN post; salary not specified in the announcement.",
+  "pays": "DR Congo (Kinshasa)"
  }
 }
