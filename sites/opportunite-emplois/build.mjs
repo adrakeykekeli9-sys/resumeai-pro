@@ -16,7 +16,7 @@ const CONTACT_WHATSAPP = process.env.CONTACT_WHATSAPP || "";
 const RESUMEAI_URL = process.env.RESUMEAI_URL || "https://resumeai-pro-bqsb.onrender.com";
 const NAME = "Opportunité d'Emplois";
 // Page LinkedIn officielle (lien en pied de page + sameAs pour Google)
-const LINKEDIN = "https://www.linkedin.com/company/opportunite-emplois/";
+const LINKEDIN = "https://www.linkedin.com/company/147052865/";
 const FACEBOOK = "https://www.facebook.com/profile.php?id=61596950050839";
 const OUT = "dist";
 
