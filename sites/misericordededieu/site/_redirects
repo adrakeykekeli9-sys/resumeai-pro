@@ -1,0 +1,9 @@
+/journal              /enseignements  301
+/journal.html         /enseignements  301
+/journal-en           /teachings      301
+/journal-en.html      /teachings      301
+/meditations          /enseignements  301
+/meditations/*        /enseignements  301
+/meditations-en       /teachings      301
+/meditations-en/*     /teachings      301
+/sante                /               301

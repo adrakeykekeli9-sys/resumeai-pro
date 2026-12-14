@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /netlify/
+Disallow: /sante
+
+Sitemap: https://misericordededieu.com/sitemap.xml

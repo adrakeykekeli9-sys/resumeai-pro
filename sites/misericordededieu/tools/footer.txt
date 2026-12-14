@@ -1,0 +1,13 @@
+<footer>
+  Miséricorde de DIEU — <a href="https://www.youtube.com/channel/UC7iMNhxC_LV6hUlZhu3qFQw" target="_blank" rel="noopener">Autel de Prière</a>
+  · <a href="/prieres">Prières</a>
+  · <a href="/prayers">Prayers</a>
+  · <a href="/enseignements">Enseignements</a>
+  · <a href="/teachings">Teachings</a>
+  · <a href="/temoignages">Témoignages</a>
+  · <a href="/testimonies">Testimonies</a>
+  · <a href="/livres">Livres</a>
+  · <a href="/a-propos">À propos</a>
+  · <a href="/contact">Contact</a>
+  · <a href="/confidentialite">Politique de confidentialité</a>
+</footer>
