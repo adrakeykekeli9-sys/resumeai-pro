@@ -750,17 +750,28 @@ function socialPost(day) {
   const nTogo = fresh.filter(isTogo).length, nAf = fresh.filter(isAfrique).length;
   // Pas de parenthèses : LinkedIn les traite comme des caractères réservés
   const np = (x) => String(x).replace(/\(([a-zè]{1,6})\)/g, "·$1").replace(/\s*\(([^)]*)\)/g, " – $1").replace(/[()]/g, "");
-  const lines = pick.map((o) => `🔹 ${np(o.titre)}\n📍 ${np(o.pays)}${o.dateLimite ? ` · jusqu'au ${fmt(o.dateLimite)}` : ""}\n👉 ${SITE}/offres/${o.id}/`);
+  // Format optimisé pour LinkedIn/Facebook (analyse des pages concurrentes, déc. 2026) :
+  // un seul lien (les posts remplis de liens externes sont moins diffusés), l'organisme dans chaque ligne,
+  // une question qui invite à commenter, 3 hashtags.
+  const org = (o) => np(String(o.organisme || "").split(" (")[0]);
+  const lines = pick.map((o) => `🔹 ${np(o.titre)}${np(o.titre).toLowerCase().includes(org(o).toLowerCase()) ? "" : ` – ${org(o)}`}\n📍 ${np(o.pays)}${o.dateLimite ? ` · jusqu'au ${fmt(o.dateLimite)}` : ""}`);
   const titre = `Offres d'emploi du ${fmt(day)} : Afrique, Togo et international`;
   const detail = [nAf ? `${nAf} en Afrique` : "", nTogo ? `${nTogo} au Togo` : ""].filter(Boolean).join(" et ");
-  const texte = `💼 ${titre}\n\n` +
-    `Chaque matin, nous vérifions les nouvelles offres et vous donnons le lien officiel pour postuler. ` +
-    `Aujourd'hui : ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} opportunité${fresh.length > 1 ? "s" : ""}${detail ? `, dont ${detail}` : ""}.\n\n` +
+  const QUESTIONS = [
+    "💬 Quel pays voulez-vous voir plus souvent dans notre sélection ? Dites-le en commentaire.",
+    "💬 Vous cherchez dans quel domaine : santé, finance, logistique, ONG, informatique ? Répondez en commentaire.",
+    "💬 Une de ces offres peut intéresser un ami : identifiez-le en commentaire.",
+    "💬 Quelle est la plus grande difficulté dans vos candidatures : le CV, la lettre ou l'entretien ?",
+    "💬 Vous avez déjà postulé à une ONG ou à une agence des Nations Unies ? Partagez votre conseil en commentaire.",
+  ];
+  const question = QUESTIONS[Math.floor(Date.parse(day + "T00:00:00Z") / 864e5) % QUESTIONS.length];
+  const texte = `💼 ${fresh.length} nouvelle${fresh.length > 1 ? "s" : ""} offre${fresh.length > 1 ? "s" : ""} ce matin${detail ? `, dont ${detail}` : ""}\n\n` +
+    `Emplois, stages et bourses vérifiés sur les sites officiels. La sélection du ${fmt(day)} :\n\n` +
     lines.join("\n\n") +
-    `\n\n📋 Les ${open.length} offres ouvertes : ${SITE}\n` +
-    `📄 Un CV et une lettre adaptés à ces offres avec notre IA, 3 essais gratuits par jour : ${SITE}/outil-cv/\n` +
+    `\n\n👉 Toutes les fiches, avec le lien officiel pour postuler : ${SITE}/\n\n` +
+    `${question}\n\n` +
     `✅ Postuler est toujours gratuit : ne payez jamais de « frais de dossier ».\n\n` +
-    `#EmploiAfrique #Recrutement #OffresDEmploi #ONG #EmploiTogo #Afrique #Stage`;
+    `#EmploiAfrique #Recrutement #EmploiTogo`;
   return { day, titre, texte, lien: SITE + "/", guid: `oe-social-${day}`, heure: "06:00", image: socialImage(day) };
 }
 // Post « Outil CV avec IA » le mercredi et le samedi, à midi (UTC), avec l'image social-outil-cv.png.
