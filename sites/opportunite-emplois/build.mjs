@@ -371,9 +371,11 @@ ${related.length ? `<h2 style="font-family:var(--display);margin:28px 0 12px">${
     title: (() => {
       // En anglais, un intitulé non traduit reprend le type d'offre pour ne pas doubler le titre français
       const tt = LANG === "en" && F(o, "titre") === o.titre ? `${TYPES[o.type]}: ${o.titre}` : F(o, "titre");
-      const a = `${tt} – ${o.organisme.split(" (")[0]}`;
+      // Le nom de l'organisme n'est ajouté que s'il n'est pas déjà dans l'intitulé (évite « Comptable – CGCINT Togo… – CGCINT Togo »)
+      const withOrg = (tx, x) => { const org = x.organisme.split(" (")[0]; return tx.toLowerCase().includes(org.toLowerCase()) ? tx : `${tx} – ${org}`; };
+      const a = withOrg(tt, o);
       // Deux offres ouvertes avec le même titre (même poste, même organisme) : on ajoute le lieu
-      const baseOf = (x) => { const tx = LANG === "en" && F(x, "titre") === x.titre ? `${TYPES[x.type]}: ${x.titre}` : F(x, "titre"); return `${tx} – ${x.organisme.split(" (")[0]}`; };
+      const baseOf = (x) => { const tx = LANG === "en" && F(x, "titre") === x.titre ? `${TYPES[x.type]}: ${x.titre}` : F(x, "titre"); return withOrg(tx, x); };
       const clash = isOpen(o) && all.some((x) => x.id !== o.id && isOpen(x) && baseOf(x) === a);
       if (a.length <= 60 && !clash) return a;
       // Titre trop long : on garde le lieu à la fin pour que deux offres du même poste restent distinctes

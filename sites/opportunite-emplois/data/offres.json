@@ -2,6 +2,35 @@
  "maj": "2026-12-14",
  "offres": [
   {
+   "id": "alima-rdc-coordinateur-urgence-ituri",
+   "type": "emploi",
+   "titre": "Coordinateur(trice) urgence, Ituri",
+   "organisme": "ALIMA",
+   "pays": "RD Congo (Ituri)",
+   "niveau": "Expérience confirmée en coordination de réponses d'urgence médicale",
+   "financement": "Poste rémunéré",
+   "dateLimite": "2027-01-10",
+   "publie": "2026-12-14",
+   "description": "L'ONG médicale ALIMA recrute un(e) coordinateur(trice) urgence pour piloter ses interventions dans la province de l'Ituri, en RD Congo. Candidature en ligne sur le portail de recrutement d'ALIMA avec CV et lettre de motivation en PDF avant le 10 janvier 2027 ; les dossiers sont traités au fil de l'eau.",
+   "lien": "https://alliance.alima.ngo/jobs/coordinateur-rice-urgence-ituri-h-f-535",
+   "secteur": "ong",
+   "international": true
+  },
+  {
+   "id": "tdh-mali-grants-reporting-officer-jpo",
+   "type": "emploi",
+   "titre": "Grants & Reporting Officer (JPO), Mali",
+   "organisme": "Terre des hommes (Tdh)",
+   "pays": "Mali (Bamako)",
+   "niveau": "Formation en gestion de projets, finances ou sciences sociales",
+   "financement": "Poste rémunéré",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-14",
+   "description": "Terre des hommes recrute au Mali un(e) chargé(e) des subventions et du reporting pour suivre les financements des bailleurs et préparer les rapports des projets. Seuls les dossiers complets (CV et lettre de motivation) déposés sur le site officiel de recrutement de Tdh sont étudiés, avant le 3 janvier 2027.",
+   "lien": "https://jobs.tdh.org/jobs/8837264-grants-reporting-officer-jpo-mali",
+   "secteur": "ong"
+  },
+  {
    "id": "oms-congo-charge-plaidoyer-espen-p3",
    "type": "emploi",
    "titre": "Chargé(e) de plaidoyer (P3), programme ESPEN",
@@ -815,7 +844,7 @@
    "pays": "Sénégal (Dakar)",
    "niveau": "Professionnel (communication)",
    "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-04",
+   "dateLimite": "2026-12-20",
    "publie": "2026-11-14",
    "description": "Communication sur les opérations médicales et les campagnes d'ALIMA, au siège de Dakar. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://alliance.alima.ngo/jobs/charge-e-de-communication-operations-et-campagnes-siege-dakar-h-f-557"
@@ -2361,7 +2390,7 @@
    "pays": "Centrafrique (Bangui)",
    "niveau": "Expérience en coordination financière en ONG",
    "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-03",
+   "dateLimite": "2026-12-20",
    "publie": "2026-11-20",
    "description": "ALIMA recrute un(e) coordinateur(trice) financier(ère) pour sa mission en République centrafricaine, basée à Bangui. Candidature sur le portail officiel d'ALIMA.",
    "lien": "https://alliance.alima.ngo/jobs/coordinateur-trice-financier-e-republique-centrafricaine-h-f-564",
