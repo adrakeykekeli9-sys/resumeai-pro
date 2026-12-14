@@ -39,3 +39,16 @@ node cli.mjs https://opportunite-emplois.org 200
 ## Mettre en ligne (facultatif)
 
 Si vous l'hébergez (par exemple sur Render), protégez-le par un mot de passe avec la variable d'environnement `VIGIE_PASSWORD`. Les audits sont stockés dans `data/` : prévoyez un disque persistant, sinon l'historique repart à zéro à chaque redémarrage.
+
+## Garder les données sur un hébergement sans disque (Render gratuit)
+
+Sur Render gratuit, le dossier `data/` est effacé à chaque redémarrage. Deux réglages (variables d'environnement) l'évitent :
+
+- `VIGIE_SEED_PROJECTS` : liste JSON des projets à recréer au démarrage, avec des identifiants fixes, par exemple
+  `[{"id":"opportunite-emplois","name":"Opportunité d'Emplois","url":"https://opportunite-emplois.org","maxPages":300}]`.
+  Un projet sans audit est audité automatiquement au démarrage. Aucun secret nécessaire.
+- Sauvegarde complète (historique des audits, concurrents) dans un **dépôt GitHub privé** :
+  - `VIGIE_GITHUB_REPO` : `proprietaire/depot` (dépôt privé, vide au départ) ;
+  - `VIGIE_GITHUB_TOKEN` : jeton GitHub « fine-grained » limité à ce seul dépôt, permission *Contents : Read and write*.
+  Au démarrage, `data/` est restauré depuis ce dépôt ; chaque audit, projet ou suppression y est recopié.
+  Ne mettez jamais ce jeton dans le code : seulement dans les variables d'environnement de l'hébergeur.

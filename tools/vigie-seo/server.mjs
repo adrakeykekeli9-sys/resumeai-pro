@@ -9,6 +9,7 @@ import dns from "node:dns/promises";
 import net from "node:net";
 import { audit, scores, checkPage, CHECKS } from "./crawler.mjs";
 import { suggestions, competitor } from "./insights.mjs";
+import { restore, saved, removed, removedDir, seedProjects, remoteEnabled } from "./persist.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.VIGIE_DATA || path.join(HERE, "data");
@@ -18,7 +19,8 @@ fs.mkdirSync(path.join(DATA, "audits"), { recursive: true });
 
 const projectsFile = path.join(DATA, "projects.json");
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return d; } };
-const writeJSON = (f, v) => fs.writeFileSync(f, JSON.stringify(v, null, 1));
+const writeJSON = (f, v) => { fs.writeFileSync(f, JSON.stringify(v, null, 1)); saved(f); };
+const unlink = (f) => { fs.unlinkSync(f); removed(f); };
 const projects = () => readJSON(projectsFile, []);
 const auditDir = (id) => path.join(DATA, "audits", id);
 const listAudits = (id) => (fs.existsSync(auditDir(id)) ? fs.readdirSync(auditDir(id)).filter((f) => f.endsWith(".json")).sort().reverse() : []);
@@ -78,7 +80,7 @@ async function runAudit(p) {
     fs.mkdirSync(auditDir(p.id), { recursive: true });
     writeJSON(path.join(auditDir(p.id), `${r.date.replace(/[:.]/g, "-")}.json`), r);
     // On garde les 20 derniers audits
-    for (const f of listAudits(p.id).slice(20)) fs.unlinkSync(path.join(auditDir(p.id), f));
+    for (const f of listAudits(p.id).slice(20)) unlink(path.join(auditDir(p.id), f));
   } catch (e) {
     console.error("Audit échoué", p.url, e);
   } finally {
@@ -126,6 +128,7 @@ const server = http.createServer(async (req, res) => {
     if (parts[1] === "projects" && parts[2] && !p) return send(res, 404, { error: "Projet introuvable" });
     if (p && req.method === "DELETE" && !parts[3]) {
       writeJSON(projectsFile, projects().filter((x) => x.id !== p.id));
+      removedDir(auditDir(p.id)); removedDir(compDir(p.id));
       fs.rmSync(auditDir(p.id), { recursive: true, force: true });
       fs.rmSync(compDir(p.id), { recursive: true, force: true });
       return send(res, 200, { ok: true });
@@ -177,7 +180,7 @@ const server = http.createServer(async (req, res) => {
     if (p && parts[3] === "competitors" && parts[4]) {
       const f = path.join(compDir(p.id), `${parts[4].replace(/[^a-z0-9.-]/gi, "")}.json`);
       if (!fs.existsSync(f)) return send(res, 404, { error: "Analyse introuvable" });
-      if (req.method === "DELETE") { fs.unlinkSync(f); return send(res, 200, { ok: true }); }
+      if (req.method === "DELETE") { unlink(f); return send(res, 200, { ok: true }); }
       return send(res, 200, readJSON(f, {}));
     }
     if (parts[1] === "checks") return send(res, 200, CHECKS);
@@ -197,4 +200,15 @@ setInterval(() => {
   }
 }, 36e5);
 
-server.listen(PORT, () => console.log(`Vigie SEO : http://localhost:${PORT}${PASSWORD ? " (mot de passe actif)" : ""}`));
+// Démarrage : restauration des données sauvegardées, projets de départ, puis ouverture du serveur
+(async () => {
+  try { const r = await restore(DATA); if (r.remote) console.log(`Vigie SEO : ${r.restored} fichier(s) restauré(s) depuis GitHub`); }
+  catch (e) { console.error("Restauration GitHub impossible :", e.message); }
+  const have = projects();
+  const missing = seedProjects().filter((s) => !have.some((x) => x.id === s.id))
+    .map((s) => ({ id: s.id, name: String(s.name || new URL(s.url).hostname).slice(0, 80), url: new URL(s.url).origin + "/", maxPages: Math.min(2000, Math.max(10, Number(s.maxPages) || 200)), created: new Date().toISOString() }));
+  if (missing.length) { writeJSON(projectsFile, [...have, ...missing]); console.log(`Vigie SEO : ${missing.length} projet(s) de départ recréé(s)`); }
+  server.listen(PORT, () => console.log(`Vigie SEO : http://localhost:${PORT}${PASSWORD ? " (mot de passe actif)" : ""}${remoteEnabled ? " (sauvegarde GitHub active)" : ""}`));
+  // Projet sans aucun audit (serveur neuf ou redémarré) : on l'audite tout de suite, un à la fois
+  for (const p of projects()) if (!listAudits(p.id).length) await runAudit(p);
+})();
