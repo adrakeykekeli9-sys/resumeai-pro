@@ -117,6 +117,7 @@ pre.wa{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);bo
 .pays{background:var(--surface);border-bottom:1px solid var(--line)}.pays .wrap{padding-block:14px}
 .pays h2{font:800 1rem var(--display);margin:0 0 10px;color:var(--fg)}
 .pays ul{list-style:none;margin:0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+ul.recruteurs{list-style:none;padding:0;columns:2 260px;gap:18px}ul.recruteurs li{padding:6px 0;border-bottom:1px solid #e6e1d6;break-inside:avoid}ul.recruteurs b{float:right;color:#1d5a46}
 .pays a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;font:700 .95rem var(--body);text-decoration:none;color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.15);transition:transform .1s}
 .pays a:hover{transform:translateY(-1px);text-decoration:underline}
 .pays a b{background:rgba(255,255,255,.25);border-radius:999px;padding:0 8px;font-size:.82rem}
@@ -179,7 +180,7 @@ function layout({ title, description, pathname, body, jsonld, noindex = false, o
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">${alt}
-${noindex ? '<meta name="robots" content="noindex">' : ""}
+${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">'}
 <meta property="og:type" content="${ogType}"><meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="${NAME}"><meta property="og:locale" content="${t("fr_FR", "en_US")}"><meta property="og:image" content="${SITE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${NAME} : ${t("emplois, stages et bourses d'études en Afrique francophone", "jobs, internships and scholarships in Africa and abroad")}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(fullTitle)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${SITE}/og.png">
 <meta name="theme-color" content="#0B2A24">
@@ -198,7 +199,7 @@ ${(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []).map((j) => `<script 
 <nav class="top" aria-label="${t("Menu principal", "Main menu")}"><a href="/bourses/">${t("Bourses", "Scholarships")}</a><a href="/emplois/">${t("Emplois", "Jobs")}</a><a href="/stages/">${t("Stages", "Internships")}</a><a href="/formations/">${t("Formations", "Training")}</a><a href="/concours/">${t("Concours", "Competitions")}</a><a href="/ong/">${t("ONG", "NGOs")}</a><a href="/consultances/">${t("Consultances", "Consultancies")}</a><a href="/international/">International</a><a href="/etranger/">${t("Travailler à l'étranger", "Work abroad")}</a><a href="/outil-cv/" class="cv-link">${t("Outil CV", "CV tool")}</a><a href="/guides/">${t("Conseils", "Advice")}</a>${LANG === "fr" ? '<a href="/whatsapp/" class="wa-link">Message du jour</a>' : ""}${sw}</nav></div></header>
 ${body}
 <footer class="site"><div class="wrap">
-<nav aria-label="${t("Pages du site", "Site pages")}"><a href="/a-propos/">${t("À propos", "About")}</a><a href="/a-propos/#verification">${t("Comment nous vérifions les offres", "How we check offers")}</a><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Éviter les arnaques", "Avoid scams")}</a><a href="/contact/">Contact</a><a href="/confidentialite/">${t("Confidentialité et cookies", "Privacy and cookies")}</a><a href="/mentions-legales/">${t("Mentions légales", "Legal notice")}</a><a href="/guides/">${t("Conseils", "Advice")}</a><a href="${LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a><a href="${FACEBOOK}" rel="me noopener" target="_blank">Facebook</a></nav>
+<nav aria-label="${t("Pages du site", "Site pages")}"><a href="/a-propos/">${t("À propos", "About")}</a><a href="/a-propos/#verification">${t("Comment nous vérifions les offres", "How we check offers")}</a><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Éviter les arnaques", "Avoid scams")}</a><a href="/recruteurs/">${t("Qui recrute ?", "Who is hiring?")}</a><a href="/contact/">Contact</a><a href="/confidentialite/">${t("Confidentialité et cookies", "Privacy and cookies")}</a><a href="/mentions-legales/">${t("Mentions légales", "Legal notice")}</a><a href="/guides/">${t("Conseils", "Advice")}</a><a href="${LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a><a href="${FACEBOOK}" rel="me noopener" target="_blank">Facebook</a></nav>
 ${COUNTRY_PAGES.length ? `<nav aria-label="${t("Offres par pays", "Jobs by country")}">${t("Offres par pays", "Jobs by country")} : ${COUNTRY_PAGES.map((c) => `<a href="/pays/${c.slug}/">${esc(cname(c.name))}</a>`).join("")}</nav>` : ""}
 <div><b>${t("Une opportunité peut changer une vie.", "One opportunity can change a life.")}</b></div>
 <div><b>${NAME}</b> ${t("recense chaque jour des offres d'emploi, de stage et des bourses d'études ouvertes aux jeunes et aux professionnels d'Afrique francophone. Service gratuit : postuler ne doit jamais coûter d'argent.", "(\"Job Opportunities\") lists, every day, jobs, internships and scholarships open to young people and professionals in Africa and abroad. Free service: applying should never cost money.")}</div>
@@ -285,7 +286,7 @@ ${items.map((o, i) => offerCard(o) + (i === 5 ? promoCV("cand") : i === 17 ? pro
 </div><p class="empty" id="empty" ${items.length ? "hidden" : ""}>${t("Aucune offre ne correspond. Essayez un autre mot-clé.", "No matching offer. Try another keyword.")}</p>${seoBlock}</section>
 ${sideBar(all.filter(isOpen))}</main>${filterScript}`;
   return layout({
-    title, description: lede.replace(/<[^>]+>/g, ""), pathname, body,
+    title, description: lede.replace(/<[^>]+>/g, "").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&"), pathname, body,
     jsonld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: title, url: SITE + (LANG === "en" ? enPath(pathname) : pathname), inLanguage: LANG, dateModified: data.maj,
       mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.slice(0, 50).map((o, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}${LANG === "en" ? "/en" : ""}/offres/${o.id}/`, name: F(o, "titre") })) } }, ...extraLd],
   });
@@ -350,13 +351,13 @@ function offerPage(o, all) {
     stage: ["Vérifiez la durée, la rémunération et le niveau d'études demandé.", "Joignez une lettre courte qui explique ce que vous voulez apprendre.", "Demandez une lettre de recommandation à un enseignant ou un ancien encadrant."],
   }[o.type];
   const body = `<main class="wrap layout"><div>
-<nav class="crumbs" aria-label="${t("Fil d'Ariane", "Breadcrumb")}"><a href="/">${t("Accueil", "Home")}</a> › <a href="${typeLink}">${TYPES_PL[o.type]}</a>${countryPage(o) ? ` › <a href="/pays/${countryPage(o).slug}/">${esc(cname(countryPage(o).name))}</a>` : ""} › ${esc(o.organisme)}</nav>
+<nav class="crumbs" aria-label="${t("Fil d'Ariane", "Breadcrumb")}"><a href="/">${t("Accueil", "Home")}</a> › <a href="${typeLink}">${TYPES_PL[o.type]}</a>${countryPage(o) ? ` › <a href="/pays/${countryPage(o).slug}/">${esc(cname(countryPage(o).name))}</a>` : ""} › ${recruiterPage(o) ? `<a href="/recruteurs/${recruiterPage(o).slug}/">${esc(o.organisme)}</a>` : esc(o.organisme)}</nav>
 <article class="page">
 <div class="chips"><span class="chip ${o.type}">${TYPES[o.type]}</span>${isOng(o) ? `<span class="chip ong">${t("ONG", "NGO")}</span>` : ""}${F(o, "financement") ? `<span class="chip full">${esc(F(o, "financement"))}</span>` : ""}</div>
 <h1>${esc(F(o, "titre"))}</h1>
 ${LANG === "en" && !hasEN(o) ? `<p class="notice">The details of this offer are only available in French for now. The official posting is linked below.</p>` : ""}
 ${n !== null && n < 0 ? `<p class="notice">${t("Cette offre est clôturée depuis le", "This offer closed on")} ${fmt(o.dateLimite)}. ${t("Consultez les", "See the")} <a href="${typeLink}">${t("offres ouvertes", "open offers")}</a>.</p>` : ""}
-<dl class="facts"><dt>${t("Organisme", "Organization")}</dt><dd>${esc(o.organisme)}</dd><dt>${t("Pays / lieu", "Country / location")}</dt><dd>${esc(F(o, "pays"))}</dd>${contratTxt(o) ? `<dt>${t("Type de contrat", "Contract type")}</dt><dd>${esc(contratTxt(o))}</dd>` : ""}<dt>${t("Niveau d'études / profil", "Education / profile")}</dt><dd>${esc(F(o, "niveau"))}</dd><dt>${t("Financement", "Pay / funding")}</dt><dd>${esc(F(o, "financement") || t("Non précisé", "Not specified"))}</dd><dt>${t("Date limite", "Deadline")}</dt><dd>${fmt(o.dateLimite)} ${badge(o)}</dd><dt>${t("Vérifiée et publiée le", "Checked and published on")}</dt><dd>${fmt(o.publie)}</dd></dl>
+<dl class="facts"><dt>${t("Organisme", "Organization")}</dt><dd>${esc(o.organisme)}${recruiterPage(o) ? ` · <a href="/recruteurs/${recruiterPage(o).slug}/">${t(`Toutes les offres ${esc(recruiterPage(o).short)}`, `All ${esc(recruiterPage(o).short)} jobs`)}</a>` : ""}</dd><dt>${t("Pays / lieu", "Country / location")}</dt><dd>${esc(F(o, "pays"))}</dd>${contratTxt(o) ? `<dt>${t("Type de contrat", "Contract type")}</dt><dd>${esc(contratTxt(o))}</dd>` : ""}<dt>${t("Niveau d'études / profil", "Education / profile")}</dt><dd>${esc(F(o, "niveau"))}</dd><dt>${t("Financement", "Pay / funding")}</dt><dd>${esc(F(o, "financement") || t("Non précisé", "Not specified"))}</dd><dt>${t("Date limite", "Deadline")}</dt><dd>${fmt(o.dateLimite)} ${badge(o)}</dd><dt>${t("Vérifiée et publiée le", "Checked and published on")}</dt><dd>${fmt(o.publie)}</dd></dl>
 <h2>${t("Présentation", "Overview")}</h2><p>${esc(F(o, "description"))}</p>
 <h2>${t("Comment postuler", "How to apply")}</h2><p>${t(`La candidature se fait directement auprès de l'organisme, sur la page officielle ci-dessous. ${NAME} ne collecte aucun dossier et ne demande aucun paiement.`, `You apply directly to the organization, on the official page below. ${NAME} does not collect applications and never asks for payment.`)}</p>
 <p><a class="btn primary" href="${esc(o.lien)}" target="_blank" rel="noopener nofollow">${t("Voir l'offre officielle", "View the official posting")}</a></p>
@@ -445,6 +446,46 @@ const countryCounts = {};
 open.forEach((o) => { const c = countryOf(o); if (DE[c]) countryCounts[c] = (countryCounts[c] || 0) + 1; });
 const COUNTRY_PAGES = Object.entries(countryCounts).filter(([, n]) => n >= 2).sort((a, b) => (b[0] === "Togo") - (a[0] === "Togo") || b[1] - a[1]).map(([name, count]) => ({ name, count, slug: slug(name), de: DE[name] }));
 const countryPage = (o) => COUNTRY_PAGES.find((c) => c.name === countryOf(o));
+
+// Pages « Recrutement <organisation> » : la plupart des recherches qui mènent au site sont « <organisme> recrutement »
+// (GSC : oim recrutement, world vision recrutement, cofina togo recrutement…). Une page par employeur ayant au moins
+// une offre ouverte et au moins deux offres connues. Les variantes de nom sont regroupées.
+const ORG_GROUPS = [
+  ["PAM", "Programme alimentaire mondial", ["programme alimentaire mondial", "pam", "wfp", "world food programme"]],
+  ["OIM", "Organisation internationale pour les migrations", ["organisation internationale pour les migrations", "oim", "iom"]],
+  ["OMS", "Organisation mondiale de la Santé", ["organisation mondiale de la santé", "oms", "who"]],
+  ["UNHCR", "Haut-Commissariat des Nations Unies pour les réfugiés", ["haut-commissariat des nations unies pour les réfugiés", "hcr", "unhcr"]],
+  ["PNUD", "Programme des Nations Unies pour le développement", ["pnud", "undp", "programme des nations unies pour le développement"]],
+  ["OIT", "Organisation internationale du Travail", ["organisation internationale du travail", "oit", "ilo"]],
+  ["FAO", "Organisation des Nations Unies pour l'alimentation et l'agriculture", ["fao"]],
+  ["VNU", "Programme des Volontaires des Nations Unies", ["programme des volontaires des nations unies", "vnu", "unv"]],
+  ["World Vision", "World Vision", ["world vision", "world vision international"]],
+  ["IRC", "International Rescue Committee", ["international rescue committee", "irc"]],
+  ["DRC", "Conseil danois pour les réfugiés (Danish Refugee Council)", ["danish refugee council", "conseil danois pour les réfugiés", "drc"]],
+  ["NRC", "Conseil norvégien pour les réfugiés", ["conseil norvégien pour les réfugiés", "norwegian refugee council", "nrc"]],
+  ["MSF", "Médecins Sans Frontières", ["médecins sans frontières", "msf"]],
+  ["ACF", "Action contre la Faim", ["action contre la faim", "acf"]],
+  ["CICR", "Comité international de la Croix-Rouge", ["comité international de la croix-rouge", "cicr", "icrc"]],
+  ["FICR", "Fédération internationale de la Croix-Rouge", ["fédération internationale de la croix-rouge", "fédération internationale des sociétés de la croix-rouge et du croissant-rouge", "ficr", "ifrc"]],
+  ["UNICEF", "Fonds des Nations Unies pour l'enfance", ["unicef", "fonds des nations unies pour l'enfance"]],
+  ["Save the Children", "Save the Children", ["save the children", "save the children international"]],
+  ["CRS", "Catholic Relief Services", ["catholic relief services", "crs"]],
+  ["HI", "Humanité & Inclusion (Handicap International)", ["humanité & inclusion", "handicap international", "humanity & inclusion"]],
+  ["Banque mondiale", "Banque mondiale", ["banque mondiale", "world bank", "groupe de la banque mondiale"]],
+];
+const ORG_ALIAS = new Map(ORG_GROUPS.flatMap(([short, full, keys]) => keys.map((k) => [k, { short, full }])));
+const orgOf = (o) => {
+  const base = String(o.organisme || "").split(" (")[0].replace(/\s+/g, " ").trim();
+  const g = ORG_ALIAS.get(base.toLowerCase());
+  return g ? { short: g.short, full: g.full } : { short: base, full: base };
+};
+const orgGroups = {};
+for (const o of all) { const g = orgOf(o); (orgGroups[g.short] ||= { ...g, items: [] }).items.push(o); }
+const RECRUITER_PAGES = Object.values(orgGroups)
+  .map((g) => ({ ...g, slug: slug(g.short), open: g.items.filter(isOpen) }))
+  .filter((g) => g.slug && g.open.length >= 1 && g.items.length >= 2)
+  .sort((a, b) => b.open.length - a.open.length || a.short.localeCompare(b.short));
+const recruiterPage = (o) => RECRUITER_PAGES.find((r) => r.short === orgOf(o).short);
 
 // Fichiers communs (une seule fois).
 write("style.css", CSS.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}").trim());
@@ -571,6 +612,27 @@ ${promoCV("rh")}
     extraLd: [breadcrumbLd([[t("Accueil", "Home"), "/"], [t("Consultances", "Consultancies"), "/consultances/"]])] }));
   write("ong/index.html", listPage({ pathname: "/ong/", title: t(`Emploi ONG en Afrique et au Togo (${MOIS_MAJ()})`, `NGO jobs in Africa and Togo (${MOIS_MAJ()})`), h1: t("Emplois et stages dans les <em>ONG</em>", "Jobs and internships with <em>NGOs</em>"), lede: t(`${open.filter(isOng).length} offres ouvertes dans les ONG humanitaires et de développement au Togo et en Afrique : santé, éducation, protection, agriculture, eau. Lien officiel sur chaque fiche.`, `${open.filter(isOng).length} open jobs with humanitarian and development NGOs in Togo and Africa: health, education, protection, agriculture, water. Official link on every listing.`), items: open.filter(isOng), all, showTabs: true }));
   for (const o of all) write(`offres/${o.id}/index.html`, offerPage(o, all));
+  // Pages « Recrutement <organisation> » et page d'index des recruteurs.
+  const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+  for (const r of RECRUITER_PAGES) {
+    const p = `/recruteurs/${r.slug}/`;
+    const name = r.full !== r.short ? `${r.short} (${r.full})` : r.short;
+    const pays = [...new Set(r.open.map((o) => cname(countryOf(o))).filter(Boolean))];
+    const hosts = Object.entries(r.items.reduce((m, o) => { const h = hostOf(o.lien); if (h) m[h] = (m[h] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]).map(([h]) => h).slice(0, 2);
+    const closed = r.items.filter((o) => !isOpen(o)).sort((a, b) => (b.dateLimite || "").localeCompare(a.dateLimite || "")).slice(0, 10);
+    const nType = (k) => r.open.filter((o) => o.type === k).length;
+    const typesTxt = ALL_TYPES.filter((k) => nType(k)).map((k) => `${nType(k)} ${(nType(k) > 1 ? TYPES_PL[k] : TYPES[k]).toLowerCase()}`).join(", ");
+    const next = r.open.filter((o) => o.dateLimite)[0];
+    const n = r.open.length, pl = n > 1 ? "s" : "";
+    const seoBlock = `<section class="page" style="margin-top:28px"><h2>${t(`${esc(r.short)} recrute : ce qu'il faut savoir`, `${esc(r.short)} recruitment: what to know`)}</h2><p>${t(`Aujourd'hui, ${esc(name)} a <b>${n}</b> offre${pl} ouverte${pl} relayée${pl} sur ${NAME} (${typesTxt})${pays.length ? `, dans les pays suivants : ${esc(pays.join(", "))}` : ""}.${next ? ` La prochaine date limite est le <b>${fmt(next.dateLimite)}</b>.` : ""} Chaque fiche résume le poste et renvoie vers l'annonce officielle.`, `Today ${esc(name)} has <b>${n}</b> open offer${pl} listed on ${NAME} (${typesTxt})${pays.length ? `, in: ${esc(pays.join(", "))}` : ""}.${next ? ` The next deadline is <b>${fmt(next.dateLimite)}</b>.` : ""} Each listing summarises the job and links to the official posting.`)}</p><h3>${t("Comment postuler", "How to apply")}</h3><p>${t(`La candidature se fait uniquement sur le portail officiel de l'organisation${hosts.length ? ` (${hosts.map(esc).join(", ")})` : ""}. Lisez si le poste est ouvert aux candidats internationaux ou réservé aux nationaux du pays, préparez un CV adapté à l'offre et respectez la date limite. Un recrutement ne demande jamais de payer des frais : méfiez-vous de toute annonce « ${esc(r.short)} recrute » qui réclame de l'argent ou passe par un numéro WhatsApp privé.`, `Applications are made only on the organization's official portal${hosts.length ? ` (${hosts.map(esc).join(", ")})` : ""}. Check whether the job is open to international candidates or reserved for nationals, tailor your CV to the offer and meet the deadline. A genuine recruitment never asks for fees: beware of any "${esc(r.short)} is hiring" message asking for money or using a private WhatsApp number.`)}</p>${closed.length ? `<h3>${t(`Recrutements ${esc(r.short)} récemment clôturés`, `Recently closed ${esc(r.short)} jobs`)}</h3><ul>${closed.map((o) => `<li><a href="/offres/${o.id}/">${esc(F(o, "titre"))}</a> – ${esc(F(o, "pays"))} (${t("clôturé le", "closed")} ${fmt(o.dateLimite)})</li>`).join("")}</ul><p>${t("Ces postes sont fermés : ils montrent les profils que l'organisation recrute régulièrement.", "These jobs are closed: they show the profiles the organization hires regularly.")}</p>` : ""}<p>${t(`Voir aussi : <a href="/recruteurs/">tous les recruteurs</a>, <a href="/ong/">emplois dans les ONG</a>, <a href="/international/">emplois à l'international</a> et notre <a href="/outil-cv/">outil CV</a>.`, `See also: all recruiters, NGO jobs, international jobs and our CV tool.`)}</p></section>`;
+    write(`recruteurs/${r.slug}/index.html`, listPage({ pathname: p,
+      title: t(`${r.short} recrutement : offres ouvertes (${MOIS_MAJ()})`, `${r.short} jobs and recruitment (${MOIS_MAJ()})`),
+      h1: t(`${esc(r.short)} recrute : <em>offres d'emploi ouvertes</em>`, `${esc(r.short)} jobs: <em>open vacancies</em>`),
+      lede: t(`${n} offre${pl} ouverte${pl} chez ${esc(name)}${pays.length ? ` (${esc(pays.slice(0, 3).join(", "))}${pays.length > 3 ? "…" : ""})` : ""} : lien officiel et date limite, vérifiés chaque matin.`, `${n} open offer${pl} at ${esc(name)}${pays.length ? ` (${esc(pays.slice(0, 3).join(", "))}${pays.length > 3 ? "…" : ""})` : ""}: official link and deadline, checked every morning.`),
+      items: r.open, all, showTabs: r.open.length > 3, seoBlock,
+      extraLd: [breadcrumbLd([[t("Accueil", "Home"), "/"], [t("Recruteurs", "Recruiters"), "/recruteurs/"], [r.short, p]])] }));
+  }
+  write("recruteurs/index.html", simplePage("/recruteurs/", t(`Qui recrute en ce moment ? Organisations et entreprises (${MOIS_MAJ()})`, `Who is hiring now? Organizations and companies (${MOIS_MAJ()})`), t(`${RECRUITER_PAGES.length} organisations qui recrutent en ce moment au Togo et en Afrique : agences des Nations Unies, ONG et entreprises, avec leurs offres ouvertes.`, `${RECRUITER_PAGES.length} organizations hiring now in Togo and Africa: UN agencies, NGOs and companies, with their open offers.`), `<p>${t("Cliquez sur une organisation pour voir toutes ses offres ouvertes, vérifiées chaque matin, avec le lien officiel pour postuler.", "Click an organization to see all its open offers, checked every morning, with the official link to apply.")}</p><ul class="recruteurs">${RECRUITER_PAGES.map((r) => `<li><a href="/recruteurs/${r.slug}/">${esc(r.full !== r.short ? `${r.short} – ${r.full}` : r.short)}</a> <b>${r.open.length}</b></li>`).join("")}</ul>`, { h1: t("Qui recrute en ce moment ?", "Who is hiring now?") }));
 
   write("guides/index.html", simplePage("/guides/", t("Conseils pour réussir vos candidatures", "Advice for successful applications"), t("Guides pratiques pour postuler aux bourses, stages et emplois et éviter les arnaques.", "Practical guides to apply for scholarships, internships and jobs and avoid scams."), `<p>${t(`Des guides pratiques, rédigés par l'équipe ${NAME}, pour préparer vos candidatures.`, `Practical guides written by the ${NAME} team to prepare your applications. These guides are currently in French.`)}</p><div class="list">${articles.map((a) => `<div class="card"><h2><a href="/guides/${a.slug}/">${esc(a.titre)}</a></h2><p style="margin:0">${esc(a.resume)}</p></div>`).join("")}</div>${t(`<h2>Les 5 règles d'une bonne candidature</h2><ol><li><b>Lisez l'offre en entier</b> : notez les diplômes, l'expérience et les langues demandés, puis vérifiez que vous les avez avant de postuler.</li><li><b>Adaptez votre CV à chaque offre</b> : mettez en avant les compétences et les résultats qui correspondent au poste, avec des chiffres quand c'est possible.</li><li><b>Écrivez une lettre courte et précise</b> : expliquez pourquoi ce poste, pourquoi cette organisation et ce que vous apporterez.</li><li><b>Respectez la date limite</b> : envoyez votre dossier quelques jours avant, car certaines offres ferment plus tôt que prévu.</li><li><b>Méfiez-vous des arnaques</b> : une vraie offre ne demande jamais de payer pour postuler, pour un visa garanti ou pour un entretien.</li></ol><p>Pour préparer un CV clair et une lettre adaptée, utilisez notre <a href="/outil-cv/">outil CV</a>. Pour trouver des offres vérifiées, consultez les <a href="/pays/togo/">offres d'emploi au Togo</a>, les <a href="/stages/">stages</a> et les <a href="/bourses/">bourses d'études</a>, mis à jour chaque matin.</p>`, `<h2>5 rules for a good application</h2><ol><li><b>Read the whole posting</b>: note the degrees, experience and languages required, and check you have them before applying.</li><li><b>Tailor your CV to each offer</b>: highlight the skills and results that match the job, with figures where possible.</li><li><b>Write a short, precise cover letter</b>: explain why this job, why this organization and what you will bring.</li><li><b>Respect the deadline</b>: send your application a few days early, as some offers close sooner than planned.</li><li><b>Beware of scams</b>: a real offer never asks you to pay to apply, for a guaranteed visa or for an interview.</li></ol><p>To prepare a clear CV and a tailored cover letter, use our <a href="/en/outil-cv/">CV tool</a>. For verified offers, browse jobs in Togo, internships and scholarships, updated every morning.</p>`)}`, { h1: t("Guides et conseils pour postuler", "Guides and tips to apply") }));
   if (LANG === "fr") for (const a of articles) {
@@ -767,6 +829,8 @@ const urls = [
   ["/outil-cv/", data.maj, true],
   ...(PROG.length ? [["/etranger/", data.maj, true], ...PROG.map((p) => [`/etranger/${p.slug}/`, data.maj, true])] : []),
   ...COUNTRY_PAGES.map((c) => [`/pays/${c.slug}/`, data.maj, true]),
+  ["/recruteurs/", data.maj, true],
+  ...RECRUITER_PAGES.map((r) => [`/recruteurs/${r.slug}/`, data.maj, true]),
 ];
 const alts = (u) => `<xhtml:link rel="alternate" hreflang="fr" href="${SITE}${u}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}${enPath(u)}"/>`;
 const entries = urls.flatMap(([u, dt, both]) => {
