@@ -1,6 +1,36 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "offres": [
+  {
+   "id": "oms-congo-charge-plaidoyer-espen-p3",
+   "type": "emploi",
+   "titre": "Chargé(e) de plaidoyer (P3), programme ESPEN",
+   "organisme": "Organisation mondiale de la Santé (OMS)",
+   "pays": "Congo (Brazzaville)",
+   "niveau": "Niveau P3, au moins 5 ans d'expérience, français et anglais",
+   "financement": "Poste rémunéré, nomination temporaire de 12 mois",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-14",
+   "description": "L'OMS recrute à Brazzaville un(e) chargé(e) de plaidoyer pour le projet ESPEN contre les maladies tropicales négligées, avec la gestion du programme de mentorat Mwele Malecela destiné aux femmes africaines. Poste P3 de 12 mois ouvert à toutes les nationalités. Candidature sur le portail carrières officiel de l'OMS (2604927).",
+   "lien": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604927",
+   "secteur": "onu",
+   "international": true,
+   "contrat": "CDD"
+  },
+  {
+   "id": "cabinet-lucreatif-superviseurs-isp-lome",
+   "type": "emploi",
+   "titre": "Superviseurs ISP / FTTH (2 postes, réf. SUPBI)",
+   "organisme": "Cabinet LUCREATIF (pour une société de la place)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+2 minimum en télécoms, réseaux ou électronique, 2 ans d'expérience en déploiement ou maintenance FTTH",
+   "financement": "Selon profil",
+   "dateLimite": "2026-12-27",
+   "publie": "2026-12-14",
+   "description": "Recrutement à Lomé : le cabinet LUCREATIF recherche deux superviseurs ISP pour coordonner les équipes de techniciens fibre optique (FTTH), suivre les tickets et la production et produire les rapports quotidiens. Candidature par e-mail à l'adresse indiquée dans l'annonce avec la référence SUPBI, avant le 27 décembre 2026. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b1f2d8ae8fc1-le-cabinet-lucreatif-recrute",
+   "international": false
+  },
   {
    "id": "jobrelais-nsct-classeur-junior-coton",
    "type": "emploi",
