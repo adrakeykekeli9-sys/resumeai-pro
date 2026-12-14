@@ -3878,5 +3878,40 @@
   "description": "Job in Lomé: the LUCREATIF recruitment firm is looking for two ISP supervisors to coordinate fibre-optic (FTTH) technician teams, track tickets and output, and produce daily reports. Apply by e-mail to the address given in the ad, quoting SUPBI, before 27 December 2026. Ad relayed by JobRelais.",
   "niveau": "At least 2 years of higher education in telecoms, networks or electronics, 2 years of FTTH deployment or maintenance experience",
   "financement": "Depending on profile"
+ },
+ "nigeria-lng-limited-bourse-de-premier-cycle-nlng-2026-2027-ugss": {
+  "titre": "NLNG 2026/2027 Undergraduate Scholarship (UGSS)",
+  "description": "Nigeria LNG Limited (NLNG) funds first-year undergraduate studies in Nigeria through its Undergraduate Scholarship Scheme. Applications are free and must be submitted only through the official scholarship portal before 31 December 2026 at 23:59 (WAT). Shortlisted candidates will sit a proctored online selection test.",
+  "niveau": "Nigerian first-year undergraduate student (100 level) at a federal or state university, aged 16 to 25, with five O-Level credits including mathematics and English and at least 200 points in the 2026 UTME",
+  "financement": "Indicative scholarship of about 300,000 naira per academic year (amount to be confirmed with NLNG)",
+  "pays": "Nigeria"
+ },
+ "taiwanicdf-bourse-d-etudes-a-taiwan-en-licence-master-ou-doctorat-2027": {
+  "titre": "Scholarship to study in Taiwan at bachelor's, master's or doctoral level (2027)",
+  "description": "TaiwanICDF, Taiwan's international development cooperation agency, funds studies in Taiwan at bachelor's, master's and doctoral level in English-taught programmes linked to the development needs of partner countries. Only ten African countries are eligible in 2027 (South Africa, Côte d'Ivoire, Djibouti, Eswatini, Ethiopia, Kenya, Uganda, Senegal, Somaliland, Tanzania); Togo is not on the list. Applications are filed online through the official TaiwanICDF system, after applying to the university.",
+  "niveau": "Bachelor's, master's or doctoral degree, in a programme taught in English; degree certificate to be submitted by 31 July 2027 at the latest",
+  "financement": "Fully funded scholarship: tuition, accommodation, round-trip economy flight, health insurance, books and a monthly allowance of NT$15,000 to NT$20,000 depending on the level",
+  "pays": "Taiwan"
+ },
+ "pnud-analyste-de-projet-biofin": {
+  "titre": "BIOFIN Project Analyst",
+  "description": "UNDP is recruiting a project analyst for the BIOFIN project in Djibouti, responsible for overseeing the preparation of the country's first national biodiversity finance plan under the GEF8 programme. Based at the UNDP office in Djibouti, the role involves managing the national team, budgets and partnerships with ministries. Applications are submitted online through UNDP's official recruitment portal before the deadline.",
+  "niveau": "Master's degree in finance, economics, administration, environmental or natural resource management, biodiversity or public policy (no experience required), or a bachelor's degree in these fields with at least 2 years of experience; fluent French required, English an asset",
+  "financement": "National NPSA contract (salary not specified in the announcement)",
+  "pays": "Djibouti (Djibouti)"
+ },
+ "hcdh-specialiste-informatique-volontaire-des-nations-unies": {
+  "titre": "IT Specialist (United Nations Volunteer)",
+  "description": "The UN Human Rights Office (OHCHR) West Africa regional office in Dakar is recruiting an IT specialist to maintain equipment, software and networks and support the office's digital transformation. The position is open to nationals of countries other than Senegal. Applications must be submitted online through the United Nations Volunteers platform before 16 December 2026.",
+  "niveau": "At least 3 years of relevant experience, including at least 2 years in first- and second-level IT support, a master's degree in computer science or a related field, fluent French and English required, proficiency in Microsoft 365, Active Directory, Azure and Wi-Fi network administration.",
+  "financement": "UN International Volunteer, full-time on site, 12 months renewable, expected start date 2 February 2027 (compensation not specified in the announcement).",
+  "pays": "Senegal (Dakar)"
+ },
+ "banque-mondiale-economiste-principal-en-agriculture": {
+  "titre": "Senior Agricultural Economist",
+  "description": "The World Bank is recruiting a Senior Agricultural Economist based in Abidjan to lead policy dialogue on agriculture and private sector engagement across the West Africa and Sahel units of the SAWA4 unit. The role covers lending operations design, mobilizing private capital under AgriConnect, and leading teams. Applications must be submitted online through the World Bank Group careers portal before the deadline of 15 December 2026.",
+  "niveau": "Master's degree required (PhD preferred) and at least 12 years of experience in agricultural economics, value chains, or agro-industry finance; fluency in English and French required.",
+  "financement": "Permanent position (grade GH), international recruitment; salary not specified in the announcement.",
+  "pays": "Côte d'Ivoire (Abidjan)"
  }
 }
