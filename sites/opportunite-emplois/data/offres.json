@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "offres": [
   {
    "id": "alima-rdc-coordinateur-urgence-ituri",
@@ -8579,6 +8579,104 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50902144"
+  },
+  {
+   "id": "mutuelle-akwaba-gestionnaires-de-portefeuille-controleur-permanent-tec",
+   "type": "emploi",
+   "titre": "Gestionnaires de portefeuille, contrôleur permanent, technicien agricole et agents promoteurs tontine (11 postes)",
+   "organisme": "Mutuelle AKWABA",
+   "pays": "Togo (Tsévié)",
+   "niveau": "BAC+2 pour les gestionnaires de portefeuille et le contrôleur permanent ; diplôme de technicien agricole (INFA de Tové ou équivalent) ; baccalauréat pour les agents promoteurs tontine ; permis moto exigé pour certains postes",
+   "financement": "CDD d'1 an après une période d'essai de 6 mois, sous réserve d'évaluation satisfaisante (rémunération non précisée)",
+   "dateLimite": "2026-12-25",
+   "publie": "2026-12-16",
+   "description": "La Mutuelle AKWABA, système financier décentralisé basé à Tsévié, recrute onze collaborateurs pour renforcer ses activités de crédit, de contrôle interne, de financement agricole et de tontine. Les candidatures se font par e-mail à l'adresse indiquée dans l'annonce, avant le 25 décembre 2026 à 17h00 GMT. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b212cadedd8d-la-mutuelle-akwaba-recrute",
+   "international": false
+  },
+  {
+   "id": "cabinet-lucreatif-senior-office-manager-h-f",
+   "type": "emploi",
+   "titre": "Senior Office Manager (H/F)",
+   "organisme": "Cabinet LUCREATIF (pour une société étrangère, projet avicole)",
+   "pays": "Togo",
+   "niveau": "Bac+3 minimum en gestion, administration, RH ou domaine pertinent, au moins 5 ans d'expérience en office management ou gestion administrative, très bonne maîtrise de l'anglais",
+   "financement": "Non précisé dans l'annonce (poste à temps plein)",
+   "dateLimite": "2026-12-27",
+   "publie": "2026-12-16",
+   "description": "Le Cabinet LUCREATIF, spécialisé en recrutement RH, recherche pour une société étrangère menant un projet avicole au Togo un Senior Office Manager chargé de la gestion administrative, logistique et organisationnelle de l'entreprise. Pour postuler, envoyez votre candidature par e-mail à l'adresse indiquée dans l'annonce avant le 27 décembre 2026. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b20f2a5af661-le-cabinet-lucreatif-recrute"
+  },
+  {
+   "id": "danish-refugee-council-chef-d-equipe-protection-prevention-vbg",
+   "type": "emploi",
+   "titre": "Chef d'équipe Protection – Prévention VBG",
+   "organisme": "Danish Refugee Council (DRC)",
+   "pays": "RD Congo (Ngoté)",
+   "niveau": "Expérience en prévention et programmation VBG, pilotage d'équipe et approche EMAP (profil détaillé non visible dans l'extrait)",
+   "financement": "CDD de 6 mois, début janvier 2027 (rémunération non précisée)",
+   "dateLimite": "2026-12-23",
+   "publie": "2026-12-16",
+   "description": "Le Danish Refugee Council recrute un chef d'équipe chargé de piloter la prévention des violences basées sur le genre à Ngoté, en RD Congo, notamment la mise en œuvre de l'approche EMAP et la mobilisation communautaire. Le poste est ouvert aux candidatures nationales et internationales et se postule via le portail officiel de DRC avant le 23 décembre 2026.",
+   "lien": "https://drc.ngo/jobs/job/?id=177413",
+   "secteur": "ong",
+   "international": true
+  },
+  {
+   "id": "unfpa-assistant-e-au-programme-gs5",
+   "type": "emploi",
+   "titre": "Assistant(e) au programme (GS5)",
+   "organisme": "UNFPA",
+   "pays": "Togo (Lomé)",
+   "niveau": "Licence (Bac+3) en administration, santé publique, gestion de projet ou discipline connexe, deux ans d'expérience en gestion de programmes/projets, maîtrise du français",
+   "financement": "Contrat à durée déterminée (CDD), grade GS5",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-16",
+   "description": "L'UNFPA, agence des Nations Unies pour la santé sexuelle et reproductive, recrute un(e) assistant(e) au programme pour son bureau de pays à Lomé. Le poste appuie la conception, la planification, le suivi des projets en population, santé reproductive et genre, ainsi que la logistique et la mobilisation des ressources. La candidature se fait en ligne sur le portail de recrutement officiel de l'UNFPA avant le 7 janvier 2027, sans frais.",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38575",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "programme-alimentaire-mondial-adjoint-e-aux-programmes-nutrition",
+   "type": "emploi",
+   "titre": "Adjoint(e) aux programmes (Nutrition)",
+   "organisme": "Programme alimentaire mondial (PAM)",
+   "pays": "RD Congo (Bukavu)",
+   "niveau": "Achèvement des études secondaires minimum, au moins six ans d'expérience pertinente en nutrition, santé publique ou gestion de programmes, excellente maîtrise du français",
+   "financement": "CDD de 12 mois, grade G6, temps plein (rémunération non précisée)",
+   "dateLimite": "2026-12-28",
+   "publie": "2026-12-16",
+   "description": "Le Programme alimentaire mondial recrute un(e) adjoint(e) aux programmes en nutrition pour son sous-bureau de Bukavu, afin d'appuyer la prise en charge de la malnutrition aiguë modérée et l'intégration de la nutrition dans les autres programmes d'assistance alimentaire. Le poste est basé à Bukavu, en RD Congo, pour un contrat de 12 mois. La candidature se fait en ligne sur le portail de recrutement officiel du PAM avant le 28 décembre 2026, sans frais à aucune étape.",
+   "lien": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Bukavu-Congo-The-Dem-RepOf/Programme-Associate--Nutrition---G-6--FT--Bukavu--Rep-Dem-du-Congo_JR129295-1",
+   "secteur": "onu"
+  },
+  {
+   "id": "luxdev-assistant-technique-en-genie-mecanique-industriel",
+   "type": "emploi",
+   "titre": "Assistant technique en génie mécanique/industriel",
+   "organisme": "LuxDev (Agence luxembourgeoise pour la coopération au développement)",
+   "pays": "Rwanda (Kigali)",
+   "niveau": "Ingénieur(e) en génie mécanique ou industriel, profil détaillé dans l'annonce",
+   "financement": "CDD d'un an à temps plein, début le 1er février 2027",
+   "dateLimite": "2026-12-28",
+   "publie": "2026-12-16",
+   "description": "LuxDev, l'agence de coopération luxembourgeoise, recrute un assistant technique en génie mécanique ou industriel pour le projet RWA/030 ISHEMA à Kigali. Le poste consiste à superviser la construction, l'équipement et la maintenance des infrastructures de centres d'excellence en formation agricole. Pour postuler, il faut passer par le portail de recrutement officiel de LuxDev avant le 28 décembre 2026.",
+   "lien": "https://career55.sapsf.eu/careers?company=luxdevelop"
+  },
+  {
+   "id": "intersos-responsable-de-programme",
+   "type": "emploi",
+   "titre": "Responsable de programme",
+   "organisme": "INTERSOS",
+   "pays": "Centrafrique (Kabo)",
+   "niveau": "Non précisé dans l'annonce relayée (fonction de gestion de programme humanitaire)",
+   "financement": "CDD de 11 mois, renouvelable, prise de fonction le 1er janvier 2027 (rémunération non précisée)",
+   "dateLimite": "2026-12-30",
+   "publie": "2026-12-16",
+   "description": "INTERSOS recrute un responsable de programme pour son projet de suivi de la protection et de réponse aux violences basées sur le genre dans les préfectures de Ouham-Fafa (Kabo, Batangafo, Sido, Bouca) et de Haute-Kotto (Yalinga) en Centrafrique. Le poste couvre la planification, le suivi budgétaire, la qualité des rapports aux bailleurs et la coordination avec les équipes terrain, avec des déplacements à Bangui et dans les zones d'intervention. La candidature doit être déposée avant le 30 décembre 2026 sur le portail officiel de recrutement d'INTERSOS.",
+   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6aba58689e9386f37291667c/",
+   "secteur": "ong"
   }
  ]
 }
