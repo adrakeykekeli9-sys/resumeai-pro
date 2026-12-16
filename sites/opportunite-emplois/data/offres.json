@@ -2,6 +2,21 @@
  "maj": "2026-12-16",
  "offres": [
   {
+   "id": "flash-orientation-benevoles-edition-3-lome",
+   "type": "emploi",
+   "titre": "Bénévoles pour l'édition 3 de Flash Orientation (10 profils)",
+   "organisme": "Flash Orientation",
+   "pays": "Togo (Lomé)",
+   "niveau": "Étudiants en fin de formation, jeunes diplômés, professionnels et experts (marketing, psychologie, orientation, numérique, finance, suivi-évaluation…)",
+   "financement": "Bénévolat non rémunéré de 12 mois à partir de mars 2027, avec attestation de bénévolat",
+   "dateLimite": "2027-01-30",
+   "publie": "2026-12-16",
+   "contrat": "Volontariat",
+   "description": "Le projet Flash Orientation lance un appel à bénévoles à Lomé pour sa troisième édition, qui accompagnera les élèves de 10 établissements du Grand Lomé dans la découverte des métiers. Dix commissions recrutent : communication, orientation et psychologie, innovation, relations entreprises, logistique, finance, suivi-évaluation, etc. Candidature par e-mail (CV et lettre de motivation) avant le 30 janvier 2027. Annonce relayée par EmploiTogo.",
+   "lien": "https://www.emploitogo.info/flash-orientation-lance-un-appel-a-benevoles-pour-sa-3%e1%b5%89-edition-au-togo/",
+   "international": false
+  },
+  {
    "id": "alima-rdc-coordinateur-urgence-ituri",
    "type": "emploi",
    "titre": "Coordinateur(trice) urgence, Ituri",

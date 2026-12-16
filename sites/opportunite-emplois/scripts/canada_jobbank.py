@@ -5,7 +5,7 @@ Usage : python3 -I scripts/canada_jobbank.py sortie.json [max_offres]"""
 import html, json, re, subprocess, sys, time
 
 BASE = "https://www.guichetemplois.gc.ca"
-UA = "Mozilla/5.0 (X11; Linux x86_64) Chrome/120"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 def get(url, tries=3):
     for k in range(tries):
