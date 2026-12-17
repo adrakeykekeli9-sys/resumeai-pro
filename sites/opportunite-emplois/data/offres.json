@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "offres": [
   {
    "id": "unicef-tchad-education-manager-p4",
@@ -8931,6 +8931,21 @@
    "lien": "https://apply.workable.com/hi-jobs/j/F31127D6D1/",
    "description": "HI recrute à Bagasola (province du Lac) un(e) chargé(e) de gestion financière et RH : suivi budgétaire des financements bailleurs, application des règles financières de HI, paie et versements du personnel. Poste en contrat national. Candidature en ligne sur le portail officiel de HI jusqu'au dimanche 20 décembre 2026 à 16h30.",
    "publie": "2026-12-16"
+  },
+  {
+   "id": "ong-scdi-dapaong-4-postes-sante",
+   "type": "emploi",
+   "secteur": "ong",
+   "titre": "Comptable junior, caissière, infirmier et sage-femme (4 postes)",
+   "organisme": "ONG SCDI (via le cabinet CPRESAUDIT Consulting)",
+   "pays": "Togo (Dapaong)",
+   "niveau": "Licence minimum ou diplôme équivalent dans le domaine du poste, avec une expérience prouvée dans le domaine de la santé",
+   "financement": "Prise de service rapide ; conditions à préciser par l'employeur",
+   "dateLimite": "2026-12-21",
+   "international": false,
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b22689c1dd85-ong-scdi-recrute",
+   "description": "L'ONG SCDI recrute pour sa structure de santé de Dapaong (quartier Komboloaga) un comptable junior, une caissière, un infirmier et une sage-femme. Les dossiers sont reçus par le cabinet CPRESAUDIT Consulting, par e-mail ou à son siège d'Agoè Togomé, en mettant le poste en objet, au plus tard le lundi 21 décembre 2026 à 17h00. Annonce relayée par JobRelais.",
+   "publie": "2026-12-17"
   }
  ]
 }
