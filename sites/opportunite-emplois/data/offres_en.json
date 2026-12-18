@@ -4219,5 +4219,47 @@
   "niveau": "Experienced profiles depending on the position (engineers, technicians, workers, driver)",
   "financement": "State your expected salary in the cover letter",
   "pays": "Togo (Avétonou, Agou)"
+ },
+ "international-rescue-committee-charge-e-principal-e-de-protection-inte": {
+  "titre": "Senior Integrated Protection Officer",
+  "description": "The IRC is recruiting a Senior Integrated Protection Officer for its Ebola virus disease response in Mabalako. The role covers oversight of GBV, child protection, MHPSS and community risk reduction activities, plus field supervision of social workers. To apply, use the IRC's official recruitment portal before 25 December 2026.",
+  "niveau": "Senior profile in integrated protection (GBV, child protection, MHPSS) with team supervision and field coordination",
+  "financement": "Full-time, on-site; pay not specified in the advert",
+  "pays": "DR Congo (Mabalako)"
+ },
+ "onu-femmes-consultant-e-national-e-pour-une-analyse-sensible-au-genre-": {
+  "titre": "National Consultant to Conduct a Gender and Human Rights-Sensitive Analysis of the Impacts of the Middle East Crisis",
+  "description": "UN Women is recruiting a national consultant to analyse the impacts of the Middle East crisis on women and other groups at risk of being left behind in Senegal, with indicators and safeguard measures. Based in Dakar, the work will feed a policy brief and a national workshop, in coordination with OHCHR, UNDP and the Resident Coordinator's Office. Applications are submitted through UN Women's official recruitment portal via the link provided.",
+  "niveau": "National consultant with expertise in gender analysis and human rights; detailed profile in the original posting",
+  "financement": "40-day part-time consultancy over 5 months (remuneration not specified)",
+  "pays": "Senegal (Dakar)"
+ },
+ "impact-initiatives-charge-e-de-finance-pour-l-afrique-centrale-rdc-et-": {
+  "titre": "Finance Officer for Central Africa (DRC and CAR)",
+  "description": "IMPACT Initiatives, a Swiss humanitarian organisation specialised in data collection and analysis, is recruiting a Finance Officer to manage budgets for its DRC and CAR missions for 6 months. Based in Bangui or Dakar depending on the profile, the role covers reconciling accounts with Acted, monthly budget reviews and preparing financial reports. To apply, use IMPACT Initiatives' official recruitment portal before 31 December 2026.",
+  "niveau": "Bachelor's or master's degree in finance, accounting, management or economics, with at least two years of financial management experience on humanitarian or development projects, advanced Excel skills and knowledge of donor rules",
+  "financement": "6-month contract starting as soon as possible (salary not specified)",
+  "pays": "Central African Republic (Bangui) or Senegal (Dakar)"
+ },
+ "onu-femmes-expert-e-national-e-en-communication": {
+  "titre": "National Expert in Communication",
+  "description": "UN Women Mali is recruiting a national communication expert on an individual consultancy basis, part-time, in Bamako. The role involves developing a five-year communication strategy, strengthening media and partner relations, and promoting the country office's results. Applications must be submitted through the official UN recruitment portal before 31 December 2026.",
+  "niveau": "Communication and advocacy expert, grade NPSA-10, with experience in communication strategy, media relations and resource mobilization",
+  "financement": "Individual consultant, part-time, 90 working days over about five months",
+  "pays": "Mali (Bamako)"
+ },
+ "enabel-stagiaire-aux-finances": {
+  "titre": "Finance Intern",
+  "description": "Enabel is recruiting a finance intern for a 6-month internship based in Gemena, DR Congo, starting February 2027. The intern will support archiving of files, preparation of payment and Mobile Money records. Applications must be submitted online through the official Enabel portal by 31 December 2026, with a CV, cover letter, transcript certificate and fitness-to-work certificate, followed by a mandatory eliminatory test.",
+  "niveau": "BAC+3 minimum in economics, accounting, finance or administration; Congolese nationality; under 30 years old as of 12/02/2027",
+  "financement": "6-month internship agreement with a flat monthly allowance for transport and a daily snack",
+  "pays": "DR Congo (Gemena)"
+ },
+ "enabel-stagiaire-en-agroforesterie-et-foresterie": {
+  "titre": "Agroforestry and Forestry Intern",
+  "description": "Enabel, the Belgian development agency, is recruiting an intern to support its forestry and agroforestry team in Mbujimayi, DR Congo. The internship covers nursery and plantation monitoring, promotion of non-timber forest products and documentation of field good practices. Applications must be submitted online through the official Enabel portal by 31 December 2026, with a CV, cover letter, academic transcript certificate and an eliminatory online test. Listing relayed by HumanitaireHub.",
+  "niveau": "BAC+3 in agronomy, forestry, agroforestry, environment or related fields; Congolese nationality; under 30 years old; excellent French",
+  "financement": "6-month internship agreement with a monthly lump-sum allowance (transport and daily snack)",
+  "pays": "DR Congo (Mbujimayi)"
  }
 }
