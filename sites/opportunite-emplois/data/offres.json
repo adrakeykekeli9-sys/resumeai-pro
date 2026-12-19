@@ -1,6 +1,20 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "offres": [
+  {
+   "id": "ocdi-caritas-togo-charge-animation-logistique",
+   "type": "emploi",
+   "titre": "Chargé(e) d'animation et de logistique",
+   "organisme": "OCDI/Caritas Togo",
+   "pays": "Togo",
+   "niveau": "Bac+3",
+   "financement": "Poste rémunéré",
+   "dateLimite": "2026-12-21",
+   "publie": "2026-12-19",
+   "description": "L'OCDI/Caritas Togo, organisation de la Conférence des évêques du Togo, recrute un(e) chargé(e) d'animation et de logistique pour organiser ses activités de sensibilisation et appuyer la logistique de ses projets. Annonce relayée par JobRelais ; le dossier, en un seul fichier, s'envoie par e-mail à l'adresse indiquée avant le 21 décembre à 16 h.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b2571bd68bcc-ocdi-caritas-togo-recrute",
+   "secteur": "ong"
+  },
   {
    "id": "unicef-tchad-education-manager-p4",
    "type": "emploi",
