@@ -511,19 +511,6 @@
    "lien": "https://www.jobrelais.com/opportunities/jobs/6b0f56f1924c5-recrutement-auditeur-interne-hf"
   },
   {
-   "id": "tomorrows-leaders",
-   "type": "bourse",
-   "titre": "Programme Tomorrow's Leaders 2027-2028 : licence à l'AUB ou à la LAU (Liban)",
-   "organisme": "MEPI Tomorrow's Leaders",
-   "pays": "Liban",
-   "niveau": "Licence",
-   "financement": "Entièrement financée",
-   "dateLimite": "2026-11-18",
-   "publie": "2026-11-06",
-   "description": "Bourse complète de licence à l'Université américaine de Beyrouth ou à la LAU, avec un volet leadership et engagement civique. Réservée aux jeunes de la région Moyen-Orient et Afrique du Nord : vérifiez que votre pays est éligible. La date du 18 novembre 2026 vient de plusieurs sites tiers ; la candidature se fait sur le site du programme.",
-   "lien": "https://www.aub.edu.lb/mepi/Pages/MEPI-TLU.aspx"
-  },
-  {
    "id": "onu-ypp-2026",
    "type": "emploi",
    "titre": "Programme Jeunes Professionnels de l'ONU (YPP) 2026 : examen « Développement et durabilité »",
@@ -990,19 +977,6 @@
    "publie": "2026-11-13",
    "description": "Constitution d'un vivier de chauffeurs pour des besoins ponctuels ou permanents. Annonce relayée par EmploiTogo et JobRelais ; candidature par e-mail à l'adresse RH de La Chaîne de l'Espoir Togo indiquée dans l'annonce.",
    "lien": "https://www.emploitogo.info/long-internationale-la-chaine-de-lespoir-recrute-25-11-2026/"
-  },
-  {
-   "id": "nsia-banque-chef-agence-togo",
-   "type": "emploi",
-   "titre": "Chef d'agence (H/F)",
-   "organisme": "NSIA Banque Togo",
-   "pays": "Togo",
-   "niveau": "Bac+4/5, 3 ans comme chef d'agence ou 5 ans comme gestionnaire de comptes",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-18",
-   "publie": "2026-11-13",
-   "description": "Pilotage commercial et administratif d'une agence bancaire. Annonce relayée par EmploiTogo ; candidature (CV et lettre) par e-mail à l'adresse de recrutement de NSIA Banque Togo indiquée dans l'annonce.",
-   "lien": "https://www.emploitogo.info/nsia-banque-togo-recrute-18-11-2026/"
   },
   {
    "id": "bidc-charge-communication-anglais",
@@ -9403,6 +9377,64 @@
    "lien": "https://careers.icrc.org/job/Geneva-%28GVA%29-Kinyarwanda-Interpreter-33451/1442373233/",
    "description": "Le CICR recrute des interprètes kinyarwanda-français pour ses opérations, notamment liées à la RD Congo : visites de détenus, rétablissement des liens familiaux et dialogue avec les autorités. Le poste demande le français et le kinyarwanda au niveau C1 et deux ans d'expérience. Le CICR n'affecte pas un agent dans son propre pays. Candidature sur le portail officiel du CICR.",
    "publie": "2026-12-18"
+  },
+  {
+   "id": "alima-coordinateur-de-projet-ebola",
+   "type": "emploi",
+   "titre": "Coordinateur de projet Ebola",
+   "organisme": "ALIMA",
+   "pays": "RD Congo (Bunia)",
+   "niveau": "Profil non précisé dans l'extrait ; poste de coordination opérationnelle de la riposte Ebola 2026",
+   "financement": "CDD de droit français de 3 mois, prolongeable ; prise de poste dès que possible",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-19",
+   "description": "ALIMA recrute un coordinateur de projet pour piloter la riposte à l'épidémie d'Ebola à Bunia, en Ituri, en assurant la coordination opérationnelle, les partenariats et le suivi des financements. Le poste est un CDD de droit français de 3 mois, prolongeable, avec candidatures traitées par ordre d'arrivée. Pour postuler, utilisez le portail de recrutement officiel d'ALIMA.",
+   "lien": "https://alliance.alima.ngo/odoo/recruitment/589/action-547",
+   "secteur": "ong"
+  },
+  {
+   "id": "medair-gestionnaire-de-projet-mhpss-d-urgence-reponse-a-ebola",
+   "type": "emploi",
+   "titre": "Gestionnaire de projet MHPSS d'urgence, réponse à Ebola",
+   "organisme": "Medair",
+   "pays": "RD Congo (Bunia)",
+   "niveau": "Diplôme en psychologie, santé mentale ou domaine connexe (master fortement privilégié) ; 3 ans d'expérience MHPSS à l'international dont au moins 1 an en urgence humanitaire ; maîtrise du français",
+   "financement": "Contrat initial d'un an, début prévu le 1er mars 2027 (rémunération non précisée)",
+   "dateLimite": "2027-01-29",
+   "publie": "2026-12-19",
+   "description": "Medair recrute un gestionnaire de projet chargé de piloter l'intégration du soutien psychosocial et de la santé mentale dans la réponse à l'épidémie d'Ebola en Ituri. Le poste, basé à Bunia avec des déplacements sur le terrain, couvre la formation des équipes, la gestion de cas et l'engagement communautaire. Pour postuler, il faut passer par la page de l'offre sur le site de recrutement officiel de Medair avant le 29 janvier 2027.",
+   "lien": "https://www.medair.org/jobs/emergency-mhpss-project-manager---ebola-response",
+   "secteur": "ong"
+  },
+  {
+   "id": "danish-refugee-council-assistant-e-securite-et-acces-humanitaire",
+   "type": "emploi",
+   "titre": "Assistant.e sécurité et accès humanitaire",
+   "organisme": "Danish Refugee Council (DRC)",
+   "pays": "RD Congo (Beni)",
+   "niveau": "Diplôme d'études supérieures ou universitaires (communication, sciences sociales, relations internationales, sciences politiques ou domaine similaire) et 1 à 2 ans d'expérience dans un rôle similaire en ONG internationale ou humanitaire, avec une très bonne connaissance du contexte sécuritaire du Grand Nord-Kivu",
+   "financement": "CDD de 6 mois renouvelable sous réserve de financement et de performance, statut local, début en janvier 2027 (rémunération non précisée)",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-19",
+   "description": "Le Danish Refugee Council recrute un(e) Assistant.e sécurité et accès humanitaire basé(e) à Beni pour assurer la sécurité du personnel, des biens et des programmes et maintenir l'accès aux zones vulnérables. Le poste couvre la veille sécuritaire, la coordination avec les autorités et les acteurs locaux, ainsi que le suivi des procédures de sécurité. Pour postuler, il faut passer par le portail officiel de recrutement de DRC avant le 31 décembre 2026.",
+   "lien": "https://drc.ngo/jobs/job/?id=177440",
+   "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "organisation-des-nations-unies-pour-l-alimentation-et-l-agriculture-ex",
+   "type": "emploi",
+   "titre": "Expert(e) en Sauvegardes Environnementale et Sociale",
+   "organisme": "Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO)",
+   "pays": "Burundi (Bujumbura)",
+   "niveau": "Bac+5 en agronomie, sciences de l'environnement ou discipline connexe, au moins 5 ans d'expérience en gestion environnementale et sociale, français courant et anglais moyen",
+   "financement": "Accord de services personnels (PSA), 90 jours par an selon les besoins",
+   "dateLimite": "2026-12-30",
+   "publie": "2026-12-19",
+   "description": "La FAO recrute un(e) expert(e) en sauvegardes environnementales et sociales pour appuyer le Projet de Résilience Climatique des Collines du Burundi, financé par la Banque mondiale, à Bujumbura. Le poste porte sur le suivi des risques environnementaux et sociaux, la gestion des plaintes et la prévention des violences basées sur le genre. Annonce relayée par HumanitaireHub ; la candidature se fait en ligne sur le portail de recrutement officiel de la FAO (poste 2602552) avant le 30 décembre 2026.",
+   "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602552",
+   "secteur": "onu",
+   "international": true
   }
  ]
 }
