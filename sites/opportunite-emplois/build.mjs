@@ -15,9 +15,10 @@ const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "contact@opportunite-emplois.
 const CONTACT_WHATSAPP = process.env.CONTACT_WHATSAPP || "";
 const RESUMEAI_URL = process.env.RESUMEAI_URL || "https://resumeai-pro-bqsb.onrender.com";
 const NAME = "Opportunité d'Emplois";
-// Page LinkedIn officielle (lien en pied de page + sameAs pour Google)
-const LINKEDIN = "https://www.linkedin.com/company/opportunite-emplois/";
-const FACEBOOK = "https://www.facebook.com/opportuniteemplois/";
+// Groupe LinkedIn (la page entreprise est restreinte depuis le 18/12/2026, LinkedIn a conseillé un groupe)
+const LINKEDIN = "https://www.linkedin.com/groups/40981764/";
+// Page Facebook : l'ancienne adresse facebook.com/opportuniteemplois/ est introuvable ; à remettre quand la vraie adresse sera connue
+const FACEBOOK = "";
 const OUT = "dist";
 
 const data = JSON.parse(fs.readFileSync("data/offres.json", "utf8"));
@@ -201,7 +202,7 @@ ${(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []).map((j) => `<script 
 <nav class="top" aria-label="${t("Menu principal", "Main menu")}"><a href="/bourses/">${t("Bourses", "Scholarships")}</a><a href="/emplois/">${t("Emplois", "Jobs")}</a><a href="/stages/">${t("Stages", "Internships")}</a><a href="/formations/">${t("Formations", "Training")}</a><a href="/concours/">${t("Concours", "Competitions")}</a><a href="/ong/">${t("ONG", "NGOs")}</a><a href="/consultances/">${t("Consultances", "Consultancies")}</a><a href="/international/">International</a><a href="/etranger/">${t("Travailler à l'étranger", "Work abroad")}</a><a href="/outil-cv/" class="cv-link">${t("Outil CV", "CV tool")}</a><a href="/guides/">${t("Conseils", "Advice")}</a>${LANG === "fr" ? '<a href="/whatsapp/" class="wa-link">Message du jour</a>' : ""}${sw}</nav></div></header>
 ${body}
 <footer class="site"><div class="wrap">
-<nav aria-label="${t("Pages du site", "Site pages")}"><a href="/a-propos/">${t("À propos", "About")}</a><a href="/a-propos/#verification">${t("Comment nous vérifions les offres", "How we check offers")}</a><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Éviter les arnaques", "Avoid scams")}</a><a href="/recruteurs/">${t("Qui recrute ?", "Who is hiring?")}</a><a href="/contact/">Contact</a><a href="/confidentialite/">${t("Confidentialité et cookies", "Privacy and cookies")}</a><a href="/mentions-legales/">${t("Mentions légales", "Legal notice")}</a><a href="/guides/">${t("Conseils", "Advice")}</a><a href="${LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a><a href="${FACEBOOK}" rel="me noopener" target="_blank">Facebook</a></nav>
+<nav aria-label="${t("Pages du site", "Site pages")}"><a href="/a-propos/">${t("À propos", "About")}</a><a href="/a-propos/#verification">${t("Comment nous vérifions les offres", "How we check offers")}</a><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Éviter les arnaques", "Avoid scams")}</a><a href="/recruteurs/">${t("Qui recrute ?", "Who is hiring?")}</a><a href="/contact/">Contact</a><a href="/confidentialite/">${t("Confidentialité et cookies", "Privacy and cookies")}</a><a href="/mentions-legales/">${t("Mentions légales", "Legal notice")}</a><a href="/guides/">${t("Conseils", "Advice")}</a><a href="${LINKEDIN}" rel="noopener" target="_blank">${t("Groupe LinkedIn", "LinkedIn group")}</a>${FACEBOOK ? `<a href="${FACEBOOK}" rel="me noopener" target="_blank">Facebook</a>` : ""}</nav>
 ${COUNTRY_PAGES.length ? `<nav aria-label="${t("Offres par pays", "Jobs by country")}">${t("Offres par pays", "Jobs by country")} : ${COUNTRY_PAGES.map((c) => `<a href="/pays/${c.slug}/">${esc(cname(c.name))}</a>`).join("")}</nav>` : ""}
 <div><b>${t("Une opportunité peut changer une vie.", "One opportunity can change a life.")}</b></div>
 <div><b>${NAME}</b> ${t("recense chaque jour des offres d'emploi, de stage et des bourses d'études ouvertes aux jeunes et aux professionnels d'Afrique francophone. Service gratuit : postuler ne doit jamais coûter d'argent.", "(\"Job Opportunities\") lists, every day, jobs, internships and scholarships open to young people and professionals in Africa and abroad. Free service: applying should never cost money.")}</div>
@@ -430,7 +431,7 @@ function whatsappParts(open) {
       if (title !== section) { t += `\n${title}\n`; section = title; }
       t += `\n${line(o)}\n`;
     }
-    if (k === total - 1) t += `\n📋 Toutes les offres ouvertes (${open.length}) :\n${SITE}\n\n⚠️ Postuler est toujours GRATUIT. Ne payez jamais de « frais de dossier ».\n📲 Partagez ce message à vos amis : une opportunité peut changer une vie !`;
+    if (k === total - 1) t += `\n📋 Toutes les offres ouvertes (${open.length}) :\n${SITE}\n\n⚠️ Postuler est toujours GRATUIT. Ne payez jamais de « frais de dossier ».\n💼 Rejoignez notre groupe LinkedIn :\n${LINKEDIN}\n📲 Partagez ce message à vos amis : une opportunité peut changer une vie !`;
     else t += `\n➡️ Suite dans le message ${k + 2}/${total}`;
     return t;
   });
@@ -521,7 +522,7 @@ function buildLang() {
   write("index.html", listPage({ pathname: "/", title: t(`Emploi Togo, Sénégal, Abidjan et stages (${MOIS_MAJ()})`, `Jobs in Togo and Africa, scholarships (${MOIS_MAJ()})`), h1: t("Emplois, stages et <em>bourses d'études</em>, mis à jour chaque jour.", "Jobs, internships and <em>scholarships</em>, updated every day."), lede: t(`${open.length} offres d'emploi, stages, bourses et concours au Togo et en Afrique, vérifiés chaque matin, avec le lien officiel. Gratuit, sans inscription.<br>Accès rapide : <a href="/pays/togo/" style="color:#F2B734">Togo</a> · <a href="/pays/senegal/" style="color:#F2B734">Sénégal (Dakar)</a> · <a href="/pays/cote-d-ivoire/" style="color:#F2B734">Côte d'Ivoire (Abidjan)</a> · <a href="/stages/" style="color:#F2B734">Stages</a>`, "Open offers for young people and professionals in Africa and abroad, each with a link to the official source. Free service, no sign-up."), items: open, all, showTabs: true, seoBlock: homeFaqHtml, extraLd: [
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: homeFaq.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: r } })) },
     { "@context": "https://schema.org", "@type": "WebSite", name: NAME, url: SITE + t("/", "/en/"), inLanguage: LANG },
-    { "@context": "https://schema.org", "@type": "Organization", name: NAME, url: SITE + "/", logo: SITE + "/og.png", sameAs: [LINKEDIN, FACEBOOK], ...(CONTACT_EMAIL ? { email: CONTACT_EMAIL } : {}) }] }));
+    { "@context": "https://schema.org", "@type": "Organization", name: NAME, url: SITE + "/", logo: SITE + "/og.png", ...(FACEBOOK ? { sameAs: [FACEBOOK] } : {}), ...(CONTACT_EMAIL ? { email: CONTACT_EMAIL } : {}) }] }));
   write("international/index.html", listPage({ pathname: "/international/", title: t(`Emplois et bourses à l'international (${MOIS_MAJ()})`, `International jobs and scholarships (${MOIS_MAJ()})`), h1: t(`Emplois, stages et bourses <em>à l'international</em>`, `International <em>jobs, internships and scholarships</em>`), lede: t(`${intl.length} offres ouvertes aux candidats de toutes nationalités, y compris du Togo et de toute l'Afrique francophone : postes internationaux des Nations Unies et des ONG, missions dans d'autres pays, bourses d'études à l'étranger. Les postes réservés aux nationaux d'un autre pays et les recrutements locaux sont exclus. Vérifiez toujours les conditions de nationalité sur la fiche officielle.`, `${intl.length} offers open to candidates of all nationalities, including from Togo and all of Africa: international UN and NGO positions, assignments in other countries and scholarships abroad. Positions reserved for nationals of another country and local hires are excluded. Always check nationality requirements on the official posting.`), items: intl, all, showTabs: true, extraLd: [breadcrumbLd([[t("Accueil", "Home"), "/"], ["International", "/international/"]])] }));
 
   // ─── Travailler à l'étranger ───
