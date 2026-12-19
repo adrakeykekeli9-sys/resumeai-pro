@@ -223,12 +223,6 @@
   "niveau": "Category B licence, primary school certificate, 2 years' experience, age 25-45, Togolese nationality",
   "financement": "Paid position"
  },
- "bidc-charge-communication-anglais": {
-  "titre": "English Communications Officer (P3)",
-  "description": "English-language communication for the ECOWAS Bank for Investment and Development (EBID): content, media relations and brand image. Ad relayed by JobRelais; apply to the EBID recruitment address given in the ad.",
-  "niveau": "Experienced professional, ECOWAS national",
-  "financement": "Paid position"
- },
  "drc-subventions-partenariats-tchad": {
   "titre": "Grants and Partnerships Officer",
   "description": "Managing donor grants and partnerships for the Danish Refugee Council in Chad. Read the official posting for the exact profile and how to apply.",
@@ -3213,7 +3207,22 @@
  "emploitogo-lamesin-nyo-medecin-conseil": {
   "titre": "Medical advisor, quality-of-care project lead – Lomé",
   "description": "The Lamesin Nyo health mutual, supported by the French NGO ATIA, is hiring a medical advisor in Lomé on a one-year fixed-term contract, with a permanent contract possible. Half of the time goes to the Doua Dador Nyoé peer-learning project on quality of care, the other half to the mutual's network of health facilities; fluent French and Ewe/Mina are required. Send your diploma, CV and cover letter to info@lamesinnyo.org with the subject « médecin conseil » before 30 December 2026. Ad relayed by EmploiTogo.",
-  "niveau": "Medical doctor"
+  "niveau": "Medical doctor",
+  "missions": [
+   "Design and run the DOUA DADOR NYOE (DDN) peer-learning project on quality of care, three sessions a week",
+   "Analyse reimbursed prescriptions to choose topics and prepare modules",
+   "Track results, write activity reports for partners and prepare the project's extension to other regions",
+   "Manage the network of partner health facilities of the LAMESIN NYO health mutual (agreements, training, quality monitoring)",
+   "Support members: claim validation, phone helpline, field visits"
+  ],
+  "profil": [
+   "Medical doctor (state diploma)",
+   "At least 4 years of experience in the Togolese health system; community health experience is a plus",
+   "Excellent French and Mina/Ewe",
+   "Group facilitation skills, listening and diplomacy; frequent travel within Greater Lomé"
+  ],
+  "postuler": "Send your diploma, a CV of 2 pages maximum and a one-page cover letter to info@lamesinnyo.org, subject \"médecin conseil\", by midnight on 30 December 2026. Applications are reviewed as they arrive, so do not wait for the deadline. Selection by test and interview.",
+  "conseil": "This job combines medicine and group facilitation: in your letter, give an example where you trained colleagues or helped change their practice. Apply early, as applications are reviewed on arrival."
  },
  "intersos-chef-de-projet-srf-securite-alimentaire-et-moyens-d-existence": {
   "titre": "Food security project manager – INTERSOS, Chad",
@@ -3322,7 +3331,22 @@
   "description": "Desk Conseil is recruiting an accountant to handle the daily accounting of a company based in Adidogomé, Lomé, including sales controls and bookkeeping. Applications are sent by email as a single PDF file combining CV, cover letter and diploma, no later than 16 February 2027 at 7 p.m. Announcement relayed by EmploiTogo.",
   "niveau": "Bachelor's degree in accounting and two years of practical experience in a company",
   "financement": "Salary to be discussed at the interview",
-  "pays": "Togo (Lomé)"
+  "pays": "Togo (Lomé)",
+  "missions": [
+   "Visit the company's sites every day to record sales and report to the managing director",
+   "Check sales counts and report any discrepancy in writing",
+   "Keep the accounts up to date in Sage Saari Compta 100, never posting an entry without a voucher",
+   "Carry out reconciliations, track the budget and analyse the general ledger and trial balance",
+   "Prepare petty cash vouchers and the Saturday weekly reconciliation"
+  ],
+  "profil": [
+   "Bachelor's in accounting and two years of practical experience in a company",
+   "Good command of Sage Saari Compta 100",
+   "Rigour, organisation, discretion and ability to work under pressure",
+   "Available to answer the managing director's requests quickly"
+  ],
+  "postuler": "Send a single PDF (CV, cover letter, diploma or certificate) to deskconseil02@gmail.com, subject \"Candidature – Comptable\", by 16 February 2027 at 7 pm. Selection includes an interview and a practical test on the same day.",
+  "conseil": "Brush up on Sage Saari Compta 100 and practise a bank reconciliation: the practical test takes place on the day of the interview. The job is in Adidogomé, and recruitment is entirely free."
  },
  "federation-lutherienne-mondiale-chef-fe-de-projet-d-urgence": {
   "titre": "Emergency Project Manager",
@@ -3748,7 +3772,22 @@
   "description": "The consulting firm CREDO CONSEILS is recruiting, on behalf of a metallurgy company setting up an industrial plant in Lomé, a project manager to oversee the construction of the site's buildings and utility networks. Applications are sent by email to the address given in the advert, including CV, diplomas, certificates and references, with POSTE 0003E in the subject line, before 20 January 2027. Announcement relayed by EmploiTogo.",
   "niveau": "Engineering degree or minimum Bac+3 in civil engineering, building or electrical and climate engineering, with 5 to 8 years of experience in building construction and industrial networks, fluent in French and English",
   "financement": "Attractive salary depending on profile and experience, fixed-term or permanent contract with probation period",
-  "pays": "Togo (Lomé)"
+  "pays": "Togo (Lomé)",
+  "missions": [
+   "Define the plant's building programme (halls, crane runways, press foundations, galvanising pits)",
+   "Design and deliver the infrastructure: HV/LV power, gas, compressed air, water, drainage, roads and storage areas",
+   "Manage the project managers, design offices and contractors",
+   "Handle permits (building permit, classified installation file)",
+   "Align the works schedule with machine deliveries and track budget, site meetings, handover and site safety"
+  ],
+  "profil": [
+   "Engineering degree or at least a bachelor's in civil engineering, building or electrical and HVAC engineering",
+   "5 to 8 years of experience building industrial buildings and networks; having worked on a new industrial site is a plus",
+   "Strong site management skills, utilities and industrial regulations (classified installations)",
+   "Fluent French and English, written and spoken"
+  ],
+  "postuler": "Send an up-to-date CV, copies of diplomas, work certificates, a letter stating your notice period and relocation time, and a list of references to credorecrute@gmail.com, with only \"POSTE 0003E\" in the subject, before 20 January 2027. Open to candidates in Togo, the region and internationally.",
+  "conseil": "The recruiter asks for a letter on your notice period and relocation time: be precise, as the plant is due to start in February 2027. Describe one industrial project you followed from design to handover."
  },
  "programme-des-volontaires-des-nations-unies-coordonnateur-trice-pays": {
   "titre": "Country Coordinator",
@@ -3877,7 +3916,22 @@
   "titre": "ISP / FTTH Supervisors (2 posts, ref. SUPBI)",
   "description": "Job in Lomé: the LUCREATIF recruitment firm is looking for two ISP supervisors to coordinate fibre-optic (FTTH) technician teams, track tickets and output, and produce daily reports. Apply by e-mail to the address given in the ad, quoting SUPBI, before 27 December 2026. Ad relayed by JobRelais.",
   "niveau": "At least 2 years of higher education in telecoms, networks or electronics, 2 years of FTTH deployment or maintenance experience",
-  "financement": "Depending on profile"
+  "financement": "Depending on profile",
+  "missions": [
+   "Monitor the daily planning and deployment of ISP (FTTH fibre) technician teams",
+   "Make sure teams leave on time and tickets start on schedule",
+   "Spot overloaded or underloaded schedules and work with Dispatch to reassign tickets",
+   "Track technician output, check tickets in the tracking tools and correct performance gaps",
+   "Handle field blockages, carry out inspections and produce the daily report"
+  ],
+  "profil": [
+   "At least a two-year post-secondary diploma in telecoms, IT networks, electronics or a similar technical field",
+   "At least 2 years of telecom experience, ideally in FTTH network roll-out and maintenance",
+   "Good command of fibre connection and after-sales work, and experience supervising field teams",
+   "Leadership, rigour, responsiveness and good organisation"
+  ],
+  "postuler": "Send a full application (cover letter, CV, copies of diplomas and work certificates, ID) preferably by email to jobs@lucreatif.com, with the subject \"Candidature au poste de Superviseur ISP\" and the reference SUPBI, by 27 December 2026.",
+  "conseil": "Give concrete figures in your CV: team size, connections or tickets handled per day, resolution rate. Do not forget the reference SUPBI in the email subject."
  },
  "nigeria-lng-limited-bourse-de-premier-cycle-nlng-2026-2027-ugss": {
   "titre": "NLNG 2026/2027 Undergraduate Scholarship (UGSS)",
@@ -4364,7 +4418,21 @@
   "titre": "Community outreach and logistics officer",
   "description": "OCDI/Caritas Togo, an organisation of the Togo Bishops' Conference, is hiring a community outreach and logistics officer to run its awareness activities and support project logistics. Ad relayed by JobRelais; send your application as a single file by e-mail to the address in the ad before 21 December at 16:00.",
   "niveau": "Bachelor's degree (3 years)",
-  "financement": "Paid position"
+  "financement": "Paid position",
+  "missions": [
+   "Prepare and lead information, awareness and community mobilisation sessions",
+   "Help organise meetings, workshops, trainings and campaigns, and design simple facilitation materials",
+   "Identify logistics needs for activities and missions, and prepare venues and equipment",
+   "Track supplies, equipment use and maintenance needs, working with suppliers",
+   "Keep the organisation's asset inventory, tag equipment and track where it is assigned"
+  ],
+  "profil": [
+   "At least a bachelor's in socio-cultural facilitation, communication, social sciences, development or a related field",
+   "Experience in community facilitation and logistics support",
+   "Good organisation, rigour in tracking equipment, and ease with communities and partners"
+  ],
+  "postuler": "Send a single file containing all required documents to recrutementcaritastg@gmail.com, subject \"Candidature au poste de Chargé(e) d'Animation et de Logistique\", before 4 pm on 21 December 2026.",
+  "conseil": "The job combines two roles: in your letter, show both an activity you facilitated and an inventory or event logistics you managed. Follow the single-file instruction carefully."
  },
  "alima-coordinateur-de-projet-ebola": {
   "titre": "Ebola Project Coordinator",
@@ -4398,12 +4466,41 @@
   "titre": "Information Systems Officer, ASYCUDA Programme (P-3)",
   "description": "UNCTAD is recruiting an information systems officer in Kinshasa for its ASYCUDA programme, the automated customs data system used by the Congolese customs administration. The officer supports deployment and maintenance of the system under the regional coordinator. Open to candidates of all nationalities. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in computer science, information systems, mathematics, statistics or a related field (bachelor's + 2 years of experience accepted)",
-  "financement": "International post at grade P-3"
+  "financement": "International post at grade P-3",
+  "missions": [
+   "Provide technical support to the DRC national customs services and the national ASYCUDA project team",
+   "Analyse user requirements and turn them into new applications, with technical documentation",
+   "Maintain and upgrade ASYCUDA systems, including the Single Window, ensuring data security",
+   "Organise testing and support users during acceptance tests",
+   "Write manuals, train customs staff and prepare disaster recovery plans"
+  ],
+  "profil": [
+   "Master's in computer science, information systems, mathematics or statistics (bachelor's + 2 years of experience accepted)",
+   "Experience in systems analysis, databases and programming, ideally in customs or international trade",
+   "Ability to advise public administrations and guide junior staff",
+   "French and English: check the exact level required on the official posting"
+  ],
+  "postuler": "Apply only online on the official UN careers portal (careers.un.org), by 16 January 2027.",
+  "conseil": "UN interviews are competency-based: prepare 3 or 4 concrete examples using the STAR method (situation, task, action, result), especially about an IT system you rolled out for a public administration."
  },
  "monusco-officier-adjoint-coordination-securite-no-b-bunia": {
   "titre": "Associate Security Coordination Officer (NO-B)",
   "description": "MONUSCO is recruiting an associate security coordination officer in Bunia, Ituri, to support the area security adviser in protecting UN staff, property and projects. National post open to Congolese nationals. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in security management, information management, business administration, political science or international relations (bachelor's + 2 years of experience accepted)",
-  "financement": "National Professional Officer post at grade NO-B"
+  "financement": "National Professional Officer post at grade NO-B",
+  "missions": [
+   "Support the safety and security coordination of UN staff, property and projects in the Bunia area",
+   "Contribute to security risk management and update the area security plan",
+   "Liaise with host country security services and share information among UN agencies",
+   "Assess evacuation routes, run fire drills and inspect offices and residences",
+   "Keep staff informed about their security and report incidents"
+  ],
+  "profil": [
+   "Master's in security management, information management, administration or international relations (bachelor's + 2 years of experience accepted)",
+   "Experience in security, risk management or a related field",
+   "National post: open to DR Congo nationals only"
+  ],
+  "postuler": "Apply only online on the official UN careers portal (careers.un.org), by 1 January 2027.",
+  "conseil": "Show your knowledge of the Ituri context and how you would work with local authorities, since liaison with host country services is central to the job. Prepare precise examples of incident management."
  }
 }

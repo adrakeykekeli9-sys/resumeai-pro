@@ -57,3 +57,12 @@ Claude est épuisé.
   réécrire leur description en 2 à 4 phrases originales et leur version anglaise, puis retirer le champ.
 - Modèle : `claude-haiku-5-5` par défaut (le moins cher) ; la variable GitHub `CLAUDE_MODEL` peut le changer.
 - `data/vus.json` garde les annonces déjà examinées.
+
+## Fiches enrichies (depuis le 19/12/2026, pour AdSense)
+
+Champs facultatifs d'une offre, affichés en rubriques sur sa page :
+- `missions` : liste de 3 à 6 missions principales, reformulées à partir de l'annonce officielle ;
+- `profil` : liste de 3 à 5 points du profil recherché ;
+- `postuler` : comment postuler (pièces, adresse, objet, date limite) ;
+- `conseil` : un conseil original et propre au poste.
+Même champs traduits dans `data/offres_en.json` (listes en anglais). Ne jamais inventer : tout doit venir de l'annonce officielle.
