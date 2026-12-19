@@ -9435,6 +9435,36 @@
    "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602552",
    "secteur": "onu",
    "international": true
+  },
+  {
+   "id": "cnuced-asycuda-administrateur-systemes-information-p-3-kinshasa",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Administrateur des systèmes d'information, programme SYDONIA (P-3)",
+   "organisme": "CNUCED (Conférence des Nations Unies sur le commerce et le développement)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master en informatique, systèmes d'information, mathématiques, statistiques ou domaine proche (licence + 2 ans d'expérience acceptée)",
+   "financement": "Poste international de grade P-3 à l'ONU",
+   "dateLimite": "2027-01-16",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/288163?language=fr",
+   "description": "La CNUCED recrute à Kinshasa un administrateur des systèmes d'information pour son programme SYDONIA (ASYCUDA), le système informatisé de gestion des données douanières utilisé par la douane congolaise. Il appuie le déploiement et la maintenance du système sous la supervision du coordinateur régional. Poste ouvert aux candidats de toutes nationalités. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
+   "publie": "2026-12-19"
+  },
+  {
+   "id": "monusco-officier-adjoint-coordination-securite-no-b-bunia",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Officier adjoint de coordination de la sécurité (NO-B)",
+   "organisme": "MONUSCO",
+   "pays": "RD Congo (Bunia)",
+   "niveau": "Master en gestion de la sécurité, gestion de l'information, administration des affaires, sciences politiques ou relations internationales (licence + 2 ans d'expérience acceptée)",
+   "financement": "Poste d'administrateur national de grade NO-B",
+   "dateLimite": "2027-01-01",
+   "international": false,
+   "lien": "https://careers.un.org/jobSearchDescription/290373?language=fr",
+   "description": "La MONUSCO recrute à Bunia, en Ituri, un officier adjoint de coordination de la sécurité. Il appuie le conseiller sécurité de zone dans la protection du personnel, des biens et des projets de l'ONU. Poste national réservé aux ressortissants congolais. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
+   "publie": "2026-12-19"
   }
  ]
 }
