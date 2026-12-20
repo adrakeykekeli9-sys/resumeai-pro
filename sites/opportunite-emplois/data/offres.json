@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "offres": [
   {
    "id": "ocdi-caritas-togo-charge-animation-logistique",
@@ -9555,6 +9555,61 @@
    ],
    "postuler": "Candidature uniquement en ligne sur le portail officiel de l'ONU (careers.un.org), au plus tard le 1er janvier 2027.",
    "conseil": "Montrez votre connaissance du contexte de l'Ituri et vos contacts possibles avec les autorités locales : la liaison avec les services du pays hôte est au cœur du poste. Préparez des exemples précis de gestion d'incident."
+  },
+  {
+   "id": "cabinet-icc-sas-community-manager-h-f",
+   "type": "emploi",
+   "titre": "Community manager (H/F)",
+   "organisme": "Cabinet ICC SAS (pour le compte d'une société partenaire)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+2 minimum en communication, marketing digital, audiovisuel ou domaine similaire ; bonne maîtrise des réseaux sociaux et des outils de création graphique et vidéo ; une première expérience en communication digitale appréciée",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2026-12-24",
+   "publie": "2026-12-20",
+   "description": "Le cabinet de recrutement ICC SAS, basé à Lomé, recrute pour une société partenaire un ou une community manager chargé d'animer les réseaux sociaux de l'entreprise et de créer ses contenus. Le candidat postule par e-mail avec CV et lettre de motivation (adresse indiquée dans l'annonce), par WhatsApp ou en déposant son dossier au siège du cabinet. Annonce relayée par EmploiTogo.",
+   "lien": "https://www.emploitogo.info/une-community-manager-24-12-2026/",
+   "international": false
+  },
+  {
+   "id": "asky-agent-de-centre-d-appels",
+   "type": "emploi",
+   "titre": "Agent de centre d'appels",
+   "organisme": "ASKY",
+   "pays": "Togo",
+   "niveau": "Bac+2 ou Licence, certificat en billetterie, voyages et tourisme ou vente, au moins un an d'expérience en centre d'appels ou télévente, maîtrise du français et de l'anglais",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-05",
+   "publie": "2026-12-20",
+   "description": "La compagnie aérienne ASKY recrute un agent de centre d'appels chargé de répondre aux clients par téléphone et par e-mail, d'émettre les billets et de gérer les réservations et remboursements. Le poste inclut aussi des objectifs commerciaux liés à ASKY Club. Pour postuler, envoyer une lettre de motivation, un CV et les pièces demandées à l'adresse e-mail indiquée dans l'annonce, avant le 5 janvier 2027. Annonce relayée par EmploiTogo.",
+   "lien": "https://www.emploitogo.info/asky-is-recruiting-a-call-center-agent/"
+  },
+  {
+   "id": "unicef-specialiste-de-l-approvisionnement-et-de-la-logistique-p-3",
+   "type": "emploi",
+   "titre": "Spécialiste de l'approvisionnement et de la logistique (P-3)",
+   "organisme": "UNICEF",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Master ou équivalent en gestion, logistique, approvisionnement ou domaine connexe; au moins 5 ans d'expérience pertinente; maîtrise du français et bonne connaissance de l'anglais",
+   "financement": "Nomination temporaire de 6 mois, grade P-3, au Bureau régional de Dakar",
+   "dateLimite": "2026-12-25",
+   "publie": "2026-12-20",
+   "description": "L'UNICEF recrute un spécialiste de l'approvisionnement et de la logistique pour son Bureau régional de Dakar, pour une nomination temporaire de six mois. Le poste pilote la gestion des chaînes d'approvisionnement et les opérations d'urgence, et appuie les services du Centre de services communs. Pour postuler, il faut passer par le portail de recrutement officiel de l'UNICEF avant le 25 décembre 2026.",
+   "lien": "https://jobs.unicef.org/jobs/supply-logistics-specialist-p-3-ta-6-months-00139953-dakar-regional-office-senegal-west-and-central-africa-region-wcar-senegal-dakar",
+   "secteur": "onu"
+  },
+  {
+   "id": "canada-jobbank-50901021",
+   "type": "emploi",
+   "titre": "Cuisinier/cuisinière, Burlington",
+   "organisme": "Thai Senses Restaurant",
+   "pays": "Canada (Burlington, ON)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "36,92 $ CA de l'heure",
+   "dateLimite": "2027-01-01",
+   "publie": "2026-12-20",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50901021"
   }
  ]
 }
