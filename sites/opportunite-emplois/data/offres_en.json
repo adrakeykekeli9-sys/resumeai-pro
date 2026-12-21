@@ -3948,7 +3948,21 @@
   "description": "MONUSCO, the UN Stabilization Mission in the DR Congo, is recruiting an Information Management Officer for its Field Technology Section, based in Kinshasa. The role covers records and archives management, staff training and the design of awareness programmes. Applications must be submitted through the UN official recruitment portal only.",
   "niveau": "Master's degree or equivalent in information management or a related field (the announcement is truncated on this point), with skills in records management, archiving and user training.",
   "financement": "P-3 grade UN post; salary not specified in the announcement.",
-  "pays": "DR Congo (Kinshasa)"
+  "pays": "DR Congo (Kinshasa)",
+  "missions": [
+   "Lead information management projects: documents, data, web content, records.",
+   "Build dashboards and monitoring tools.",
+   "Organise data collection and analysis with visualisations.",
+   "Promote exchange standards and information sharing."
+  ],
+  "profil": [
+   "Master's in information management, information systems or social sciences (or a bachelor's with 2 more years of experience).",
+   "At least 5 years of experience in information or data management.",
+   "Records management, classification schemes and electronic document management experience required.",
+   "English required, French desirable; Microsoft Power Platform is an asset."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290186) before 24 December 2026, 11:59 pm New York time.",
+  "conseil": "Records management is a mandatory requirement often overlooked: describe precisely a classification scheme or document management system you set up. Closes on 24 December."
  },
  "mdm-coordinateur-programmes-dssr-cote-divoire": {
   "titre": "Sexual and Reproductive Health and Rights (SRHR) Programme Coordinator",
@@ -4355,7 +4369,22 @@
   "titre": "E-commerce sales manager",
   "description": "YASEMAKE, an online retail company in Lomé (Sagbado), is recruiting a sales manager to turn leads into delivered orders and build customer loyalty. Recruitment is handled by the firm ZIRCON SUPPLY: send a CV with photo by e-mail with the subject \"GESTIONNAIRE COMMERCIAL- ECOMMERCE\" before 26 December 2026. Listing relayed by EmploiTogo.",
   "niveau": "Hands-on sales and customer relations experience, proficiency in Office tools",
-  "financement": "Full time, 3-month trial period, salary based on experience"
+  "financement": "Full time, 3-month trial period, salary based on experience",
+  "missions": [
+   "Turn leads into confirmed and delivered orders.",
+   "Improve order confirmation and delivery rates.",
+   "Follow each customer before, during and after delivery.",
+   "Re-engage past customers and offer add-on sales.",
+   "Reduce cancellations and keep clear records of all sales operations."
+  ],
+  "profil": [
+   "Practical experience in sales and customer relations.",
+   "Command of Office tools.",
+   "Persuasive, comfortable speaking, results-driven.",
+   "Organised, thorough, a good listener and team player."
+  ],
+  "postuler": "Send a CV with photo to contactzirconsupply@gmail.com, writing \"GESTIONNAIRE COMMERCIAL- ECOMMERCE\" in the CV and as the email subject, by 26 December 2026.",
+  "conseil": "This job is judged on numbers: put a precise result in your CV (orders confirmed per day, delivery rate, loyal customers). Use the exact subject line requested; badly titled emails are often discarded."
  },
  "icc-sas-responsable-ressources-humaines-bilingue-lome": {
   "titre": "Bilingual human resources manager (industrial sector)",
@@ -4429,7 +4458,21 @@
   "titre": "Public Information Officer, Radio Okapi (NO-C)",
   "description": "MONUSCO is recruiting a public information officer in Kinshasa to run the daily newsroom of Radio Okapi, the UN radio station in the DRC. The role also covers outreach to local media and civil society. Open to Congolese nationals only. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in communication, journalism, international relations or a related field (bachelor's + 2 years of experience accepted)",
-  "financement": "National Professional Officer post at grade NO-C"
+  "financement": "National Professional Officer post at grade NO-C",
+  "missions": [
+   "Supervise Radio Okapi's daily production and broadcasting in French and national languages.",
+   "Exercise first-level editorial control over news and programmes before broadcast.",
+   "Prepare press briefings, press releases and interviews.",
+   "Maintain relations with local media, civil society, government and national NGOs."
+  ],
+  "profil": [
+   "Master's in communication, journalism, international relations or public administration (or a bachelor's with 2 more years of experience).",
+   "At least 5 years of experience in public information or journalism, including managing a newsroom.",
+   "French required, English desirable.",
+   "National Officer post: open to nationals of DR Congo."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290578) before 31 December 2026, 11:59 pm New York time.",
+  "conseil": "Highlight your experience as an editor or editor-in-chief: the job involves clearing sensitive content before broadcast. An example of a difficult editorial decision will make the difference."
  },
  "monusco-charge-adjoint-information-publique-radio-okapi-no-b-kinshasa": {
   "titre": "Associate Public Information Officer, Radio Okapi (NO-B)",
@@ -4441,7 +4484,21 @@
   "titre": "Public Information Officer (P-4)",
   "description": "The UN Regional Office for Central Africa (UNOCA), based in Libreville, is recruiting a P-4 public information officer. The role leads communications for the political mission supporting conflict prevention across the 11 ECCAS member states. Open to candidates of all nationalities. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in communication, journalism, international relations or digital communications",
-  "financement": "International post at grade P-4"
+  "financement": "International post at grade P-4",
+  "missions": [
+   "Act as UNOCA's spokesperson with national, regional and international media.",
+   "Advise the Special Representative and senior management on public messaging, including in crises.",
+   "Design and evaluate communication strategies supporting good offices, preventive diplomacy and mediation.",
+   "Monitor political and security news and perceptions of the UN to alert leadership."
+  ],
+  "profil": [
+   "Master's in communication, journalism, international relations or digital communication (or a bachelor's with extra experience).",
+   "At least 7 years of experience in public information, journalism or international relations.",
+   "English required, French desirable.",
+   "Training in data analytics is an asset."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 289863) before 28 December 2026, 11:59 pm New York time.",
+  "conseil": "A spokesperson job is won with examples: describe a media crisis you handled and the messages you carried. The deadline falls on 28 December, during the holidays: do not wait."
  },
  "pnue-stage-appui-programme-communication-nairobi": {
   "titre": "Programme and Communication Support Internship (2 positions)",
@@ -4465,7 +4522,21 @@
   "titre": "Executive Assistant (G-6), Resident Coordinator Office",
   "description": "The UN Resident Coordinator Office in Chad is recruiting an executive assistant at grade G-6 in N'Djamena. At least seven years supporting senior officials is required. Local recruitment. Applications are accepted only through the official UN careers portal.",
   "niveau": "High school diploma minimum; a bachelor's in business administration, office management or communication is an asset; at least 7 years supporting senior officials",
-  "financement": "General Service post at grade G-6 (local recruitment)"
+  "financement": "General Service post at grade G-6 (local recruitment)",
+  "missions": [
+   "Manage the Resident Coordinator's calendar, appointments and protocol.",
+   "Prepare briefing packs and check correspondence.",
+   "Draft letters, minutes and notes verbales, and translate official correspondence.",
+   "Organise travel and event logistics."
+  ],
+  "profil": [
+   "High school diploma; a bachelor's or master's in administration, office management or communication is an asset.",
+   "At least 7 years of experience supporting senior officials (5 with a bachelor's).",
+   "Experience with the diplomatic community and senior authorities.",
+   "French and English required."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 289734) before 28 December 2026, 11:59 pm New York time.",
+  "conseil": "Show your rigour and discretion with a concrete example: an official trip or high-level visit you organised from start to finish. Your written English will be tested."
  },
  "unowas-charge-droits-humains-no-d-dakar": {
   "titre": "Human Rights Officer (NO-D)",
@@ -4477,25 +4548,81 @@
   "titre": "Human Rights Officer (NO-C)",
   "description": "MONUSCO is recruiting a human rights officer in Kinshasa for the UN Joint Human Rights Office, contributing to the protection and promotion of human rights in the DRC. Open to Congolese nationals. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in law, political science, international relations or social sciences (bachelor's + 2 years of experience accepted)",
-  "financement": "National Professional Officer post at grade NO-C"
+  "financement": "National Professional Officer post at grade NO-C",
+  "missions": [
+   "Assess human rights risks linked to MONUSCO support to security forces (HRDDP policy).",
+   "Support compliance reviews and monitor mitigation measures.",
+   "Maintain HRDDP information systems and contribute to reporting and analysis.",
+   "Advise and train military, police and civilian components and national partners."
+  ],
+  "profil": [
+   "Master's in law, political science, international relations or social sciences (or a bachelor's with 2 more years of experience).",
+   "At least 5 years of experience in human rights, rule of law, protection or humanitarian law, half of it in human rights.",
+   "French and English required.",
+   "National Officer post (NO-C) in Kinshasa."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290314) before 27 December 2026, 11:59 pm New York time.",
+  "conseil": "The job centres on the Human Rights Due Diligence Policy (HRDDP): even if you have not applied it, show with a precise example that you can assess a risk and follow up a recommendation with security forces."
  },
  "monusco-officier-coordination-securite-no-c-kinshasa": {
   "titre": "Security Coordination Officer (NO-C)",
   "description": "MONUSCO is recruiting a security coordination officer in Kinshasa for its Security and Safety Section. The mainly operational role supports the mission's security measures. Open to Congolese nationals. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in administration, political or social science, law, international relations, security management or a related field",
-  "financement": "National Professional Officer post at grade NO-C"
+  "financement": "National Professional Officer post at grade NO-C",
+  "missions": [
+   "Analyse the evolving security environment and anticipate UN responses.",
+   "Contribute to risk management strategies and detect early warning signals.",
+   "Prepare and review security plans and risk management documents.",
+   "Support the mission's operational planning."
+  ],
+  "profil": [
+   "Master's in administration, political science, law, international relations, security management or a related field (or a bachelor's with 2 years of experience; a 3-year police or military academy diploma may replace the bachelor's).",
+   "At least 5 years of experience in security, risk management, conflict prevention or emergencies.",
+   "French and English required.",
+   "Field and humanitarian access experience valued."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290350) before 28 December 2026, 11:59 pm New York time.",
+  "conseil": "Show your analytical skills: describe a situation where you spotted a risk in time and the measure you proposed. Candidates from police or military backgrounds should translate their experience into risk management terms."
  },
  "monusco-charge-droits-humains-p-3-goma": {
   "titre": "Human Rights Officer (P-3)",
   "description": "MONUSCO is recruiting a P-3 human rights officer in Goma, eastern DRC, to help protect human rights and represent the Joint Office in technical meetings. Open to candidates of all nationalities. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in law, political science, international relations or social sciences",
-  "financement": "International post at grade P-3"
+  "financement": "International post at grade P-3",
+  "missions": [
+   "Monitor the human rights situation, investigate violations and write reports.",
+   "Represent the mission on technical human rights matters.",
+   "Build the capacity of authorities and civil society.",
+   "Advocate for the protection of civilians and refer victims to legal, medical or protection services."
+  ],
+  "profil": [
+   "Master's in law, political science, international relations or social sciences (or a bachelor's with 2 more years of experience).",
+   "At least 5 years of human rights experience, including at least 1 year of monitoring and reporting.",
+   "French and English required.",
+   "Child protection or gender-based violence experience valued."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290285) before 25 December 2026, 11:59 pm New York time.",
+  "conseil": "Monitoring and reporting are required: cite a report or investigation you carried out, with the method and the follow-up. The deadline is Christmas Day: apply by the 24th."
  },
  "monusco-officier-logistique-p-4-goma": {
   "titre": "Logistics Officer, Chief of Planning (P-4)",
   "description": "MONUSCO is recruiting a P-4 logistics officer in Goma to lead the planning unit of the Mission Support Centre. Open to candidates of all nationalities with solid logistics experience. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in logistics, business or public administration, engineering or a related field",
-  "financement": "International post at grade P-4"
+  "financement": "International post at grade P-4",
+  "missions": [
+   "Plan major logistics operations: evacuation, troop redeployment, mission drawdown or closure.",
+   "Coordinate logistics support with Mission Support sections.",
+   "Liaise with Force Headquarters and police units.",
+   "Prepare logistics plans, policies and procedures."
+  ],
+  "profil": [
+   "Master's in logistics, business or public administration, or engineering (or a bachelor's with 2 more years of experience).",
+   "At least 7 years of experience in transport or logistics operations (military, commercial or international).",
+   "Experience in a UN Mission Support Centre or comparable organisation required.",
+   "English required."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290363) before 28 December 2026, 11:59 pm New York time.",
+  "conseil": "The job requires prior experience in a mission support centre: detail the size of operations you managed (staff, assets, budget) and any experience closing or opening an operation."
  },
  "pnue-consultant-partenariats-mobilisation-ressources-nairobi": {
   "titre": "Partnerships and Resource Mobilization Consultant",
@@ -4697,33 +4824,27 @@
   "postuler": "Apply on the Government of Canada Job Bank (job 50901021) before 1 January 2027. The employer has requested an LMIA: the work permit must be obtained after hiring.",
   "conseil": "The employer wants Thai cuisine experience: state clearly in your English CV the Asian dishes you master and your exact years of experience, since the screening question is about experience."
  },
- "cabinet-zircon-supply-gestionnaire-commercial-e-commerce": {
-  "titre": "E-commerce sales manager (M/F)",
-  "description": "The ZIRCON SUPPLY recruitment firm is hiring a sales manager in Lomé (Sagbado) for YASEMAKE, an online shop. The job is to turn leads into delivered orders, follow up customers and grow repeat sales. Apply by email before 26 December 2026. Listing shared by JobRelais.",
-  "niveau": "Hands-on sales and customer relations experience, good command of Office tools",
-  "financement": "Salary based on experience; 3-month trial, full time Monday to Saturday",
-  "missions": [
-   "Turn leads into confirmed and delivered orders.",
-   "Improve order confirmation and delivery rates.",
-   "Follow each customer before, during and after delivery.",
-   "Re-engage past customers and offer add-on sales.",
-   "Reduce cancellations and keep clear records of all sales operations."
-  ],
-  "profil": [
-   "Practical experience in sales and customer relations.",
-   "Command of Office tools.",
-   "Persuasive, comfortable speaking, results-driven.",
-   "Organised, thorough, a good listener and team player."
-  ],
-  "postuler": "Send a CV with photo to contactzirconsupply@gmail.com, writing \"GESTIONNAIRE COMMERCIAL- ECOMMERCE\" in the CV and as the email subject, by 26 December 2026.",
-  "conseil": "This job is judged on numbers: put a precise result in your CV (orders confirmed per day, delivery rate, loyal customers). Use the exact subject line requested; badly titled emails are often discarded."
- },
  "fao-agent-forestier": {
   "titre": "Forestry Officer",
   "description": "The FAO Sub-regional Office for Central Africa is recruiting a Forestry Officer based in Libreville, Gabon, to support countries in the sustainable management of forests, landscape restoration and biodiversity conservation. The role includes providing hands-on technical support to field projects, designing monitoring tools and promoting forest value chains. Applications must be submitted only through FAO's official recruitment portal before the deadline.",
   "niveau": "P-4 professional staff in forestry, with expertise in sustainable forest management, restoration and biodiversity (detailed profile on the FAO portal)",
   "financement": "Two-year fixed-term contract, renewable (P-4 grade)",
-  "pays": "Gabon (Libreville)"
+  "pays": "Gabon (Libreville)",
+  "missions": [
+   "Advise FAO country offices in Central Africa on sustainable forest management, landscape restoration and wildlife.",
+   "Support the design and monitoring of forestry projects: nurseries, silviculture, reforestation, community forestry.",
+   "Advise on timber, non-timber forest product and forest bioeconomy value chains.",
+   "Produce technical guidance and run regional knowledge-sharing workshops.",
+   "Take part in resource mobilisation for forestry programmes."
+  ],
+  "profil": [
+   "Master's in forestry, natural resource management, environmental sciences or a related field.",
+   "Seven years of experience in forestry, landscape restoration and forestry programme implementation.",
+   "Fluent English and French (level C).",
+   "Field experience across several countries or tropical forest types is desirable."
+  ],
+  "postuler": "Apply on the FAO portal (jobs.fao.org, P-4 post in Libreville, two-year renewable contract) before 8 January 2027, 10:59 pm. The time shown depends on your device settings: do not aim for the last minute.",
+  "conseil": "The job is highly technical: quantify your results (hectares restored, nurseries set up, communities supported) and name the countries and forest types you worked in. Congo Basin experience will be a real asset."
  },
  "expertise-france-expert-e-en-finance-durable-et-accompagnement-institu": {
   "titre": "Sustainable Finance and Regional Institutional Support Expert",
@@ -4772,5 +4893,68 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "20,80 CA$ per hour"
+ },
+ "monusco-assistant-information-radio-okapi-g4": {
+  "titre": "Public Information Assistant, Radio Okapi (G-4)",
+  "description": "MONUSCO is hiring Public Information Assistants in Kinshasa for Radio Okapi, the United Nations radio in DR Congo. The job combines radio reporting, multimedia content and website updates. French is required. Apply online on the UN careers portal until 30 December 2026.",
+  "niveau": "High school diploma, 3 years of experience in communication or radio",
+  "financement": "UN locally recruited post (G-4)",
+  "pays": "DR Congo (Kinshasa)",
+  "missions": [
+   "Research information and write scripts, reports, news briefs and web articles.",
+   "Help produce and edit programmes, and present news bulletins on air.",
+   "Cover events in the field and file reports.",
+   "Produce photos, short videos and audio, and enrich Radio Okapi's website and social media."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "At least 3 years of experience in public communication or broadcasting, including radio journalism.",
+   "Photography and multimedia production skills.",
+   "French required; English is an asset."
+  ],
+  "postuler": "Create your profile and apply on careers.un.org (job opening 290517) before 30 December 2026, 11:59 pm New York time.",
+  "conseil": "Add links to radio reports you have produced and describe one field report you carried out from start to finish: that is the core of the job at Radio Okapi."
+ },
+ "monusco-information-systems-officer-p3-kinshasa": {
+  "titre": "Information Systems Officer (P-3), Kinshasa",
+  "description": "MONUSCO is hiring an Information Systems Officer (P-3) in Kinshasa to lead its IT service management unit. The post is open to candidates of all nationalities; English is required and French is an asset. Apply on the UN careers portal until 25 December 2026.",
+  "niveau": "Master's in computer science, information systems or telecoms, 5 years of experience, ITIL, PRINCE2 and ISO 20000 certificates",
+  "financement": "UN international post (P-3)",
+  "pays": "DR Congo (Kinshasa)",
+  "missions": [
+   "Lead the Service Management Unit and the mission's digital service improvement projects.",
+   "Advise on enterprise system analysis, integration and configuration.",
+   "Coordinate implementation: technical requirements, integration, testing, deployment.",
+   "Track project progress with indicators and dashboards."
+  ],
+  "profil": [
+   "Master's in computer science, information systems, software engineering or telecommunications (or a bachelor's with extra experience).",
+   "ITIL, PRINCE2 and ISO 20000 certificates required.",
+   "At least 5 years of experience in IT service management.",
+   "English required, French desirable."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290265) before 25 December 2026, 11:59 pm New York time.",
+  "conseil": "The three certificates (ITIL, PRINCE2, ISO 20000) are mandatory: list them clearly with the dates obtained. Apply by the 24th, since the deadline falls on Christmas Day."
+ },
+ "monusco-telecommunications-assistant-fs5-kinshasa": {
+  "titre": "Telecommunications Assistant (FS-5), Kinshasa",
+  "description": "MONUSCO is hiring a Telecommunications Assistant (Field Service, FS-5) in Kinshasa to supervise phone billing, equipment management and the mission's telecoms infrastructure planning. Open to candidates of all nationalities. Apply on the UN careers portal until 24 December 2026.",
+  "niveau": "High school diploma and telecoms training, 8 years of experience including 5 in international operations, PRINCE2 or PMP certification",
+  "financement": "UN Field Service post (FS-5)",
+  "pays": "DR Congo (Kinshasa)",
+  "missions": [
+   "Supervise the Telephone Billing Unit and compliance with control rules.",
+   "Prepare cost reports, estimates and budget requirements.",
+   "Manage the mission's stock of satellite and mobile phones.",
+   "Supervise asset management: stores, inventory, warehouses.",
+   "Direct junior staff in the unit."
+  ],
+  "profil": [
+   "High school diploma plus telecommunications training or certificate.",
+   "Project management certification (PRINCE2, PMP or equivalent) required.",
+   "At least 8 years of experience in telecoms or ICT infrastructure, including 5 in international operations in conflict or post-conflict settings."
+  ],
+  "postuler": "Apply on careers.un.org (job opening 290199) before 24 December 2026, 11:59 pm New York time.",
+  "conseil": "Conflict or post-conflict experience is required: for each job, state the country, the mission and the duration. Do not wait, the post closes on 24 December."
  }
 }

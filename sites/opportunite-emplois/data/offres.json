@@ -2,33 +2,91 @@
  "maj": "2026-12-21",
  "offres": [
   {
-   "id": "cabinet-zircon-supply-gestionnaire-commercial-e-commerce",
+   "id": "monusco-telecommunications-assistant-fs5-kinshasa",
    "type": "emploi",
-   "titre": "Gestionnaire commercial e-commerce (H/F)",
-   "organisme": "YASEMAKE (recrutement par le cabinet ZIRCON SUPPLY)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Expérience directe en vente et relation client, maîtrise des outils Office",
-   "financement": "Salaire selon l'expérience ; essai de 3 mois, temps plein du lundi au samedi",
-   "dateLimite": "2026-12-26",
+   "secteur": "onu",
+   "titre": "Telecommunications Assistant (FS-5), Kinshasa",
+   "organisme": "MONUSCO (Mission de l'ONU en RD Congo)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Diplôme secondaire et formation en télécommunications, 8 ans d'expérience dont 5 en opérations internationales, certification PRINCE2 ou PMP",
+   "financement": "Poste du Service mobile de l'ONU (FS-5)",
+   "dateLimite": "2026-12-24",
    "publie": "2026-12-21",
-   "description": "Le cabinet ZIRCON SUPPLY recrute à Lomé (Sagbado) un gestionnaire commercial pour YASEMAKE, une boutique de vente en ligne. Le poste consiste à transformer les prospects en commandes livrées, suivre les clients et développer les ventes répétées. Candidature par e-mail avant le 26 décembre 2026. Annonce relayée par JobRelais.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b282be32258d-le-cabinet-zircon-supply-recrute",
-   "international": false,
+   "international": true,
+   "description": "La MONUSCO recrute à Kinshasa un assistant en télécommunications (Service mobile, FS-5) pour superviser la facturation téléphonique, la gestion des équipements et la planification des infrastructures télécoms de la mission. Poste ouvert aux candidats de toutes nationalités. Candidature sur le portail de l'ONU jusqu'au 24 décembre 2026.",
+   "lien": "https://careers.un.org/jobSearchDescription/290199",
    "missions": [
-    "Transformer les prospects en commandes confirmées puis livrées.",
-    "Améliorer les taux de confirmation et de livraison des commandes.",
-    "Suivre chaque client avant, pendant et après la livraison.",
-    "Relancer les anciens clients et proposer des ventes additionnelles.",
-    "Réduire les annulations et tenir une trace claire de toutes les opérations."
+    "Superviser l'unité de facturation téléphonique et le respect des règles de contrôle.",
+    "Préparer les rapports de coûts, estimations et besoins budgétaires.",
+    "Gérer le stock de téléphones satellites et mobiles de la mission.",
+    "Superviser la gestion des biens : magasins, inventaire, entrepôts.",
+    "Encadrer le personnel subalterne de l'unité."
    ],
    "profil": [
-    "Expérience concrète en vente et en relation client.",
-    "Maîtrise des outils Office.",
-    "Sens de la persuasion, aisance à l'oral et goût du résultat.",
-    "Organisation, rigueur, écoute et esprit d'équipe."
+    "Diplôme de fin d'études secondaires et formation ou certificat en télécommunications.",
+    "Certification en gestion de projet (PRINCE2, PMP ou équivalent) exigée.",
+    "Au moins 8 ans d'expérience en télécoms ou infrastructures TIC, dont 5 en opérations internationales en zone de conflit ou post-conflit."
    ],
-   "postuler": "Envoyez un CV avec photo à contactzirconsupply@gmail.com, en écrivant « GESTIONNAIRE COMMERCIAL- ECOMMERCE » dans le CV et en objet de l'e-mail, au plus tard le 26 décembre 2026.",
-   "conseil": "Le poste se juge aux chiffres : indiquez dans votre CV un résultat précis (nombre de commandes confirmées par jour, taux de livraison, clients fidélisés). Respectez à la lettre l'objet demandé, le cabinet écarte souvent les e-mails mal intitulés."
+   "postuler": "Postulez sur careers.un.org (offre 290199) avant le 24 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "L'expérience en zone de conflit ou post-conflit est exigée : précisez pour chaque poste le pays, la mission et la durée. Ne tardez pas, l'offre ferme le 24 décembre."
+  },
+  {
+   "id": "monusco-information-systems-officer-p3-kinshasa",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Information Systems Officer (P-3), Kinshasa",
+   "organisme": "MONUSCO (Mission de l'ONU en RD Congo)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master en informatique, systèmes d'information ou télécoms, 5 ans d'expérience, certificats ITIL, PRINCE2 et ISO 20000",
+   "financement": "Poste international de l'ONU (P-3)",
+   "dateLimite": "2026-12-25",
+   "publie": "2026-12-21",
+   "international": true,
+   "description": "La MONUSCO recrute à Kinshasa un administrateur des systèmes d'information (P-3) pour diriger son unité de gestion des services informatiques. Le poste est ouvert aux candidats de toutes nationalités ; l'anglais est exigé et le français est un atout. Candidature sur le portail de l'ONU jusqu'au 25 décembre 2026.",
+   "lien": "https://careers.un.org/jobSearchDescription/290265",
+   "missions": [
+    "Diriger l'unité de gestion des services et les projets d'amélioration des services numériques de la mission.",
+    "Conseiller sur l'analyse, l'intégration et la configuration des systèmes d'entreprise.",
+    "Coordonner la mise en œuvre : exigences techniques, intégration, tests, déploiement.",
+    "Suivre l'avancement des projets avec des indicateurs et tableaux de bord."
+   ],
+   "profil": [
+    "Master en informatique, systèmes d'information, génie logiciel ou télécommunications (ou licence avec expérience supplémentaire).",
+    "Certificats ITIL, PRINCE2 et ISO 20000 exigés.",
+    "Au moins 5 ans d'expérience en gestion de services informatiques.",
+    "Anglais exigé, français souhaité."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290265) avant le 25 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Les trois certificats (ITIL, PRINCE2, ISO 20000) sont éliminatoires : mentionnez-les clairement avec leur date d'obtention. Postulez avant le 24, la clôture tombant le jour de Noël."
+  },
+  {
+   "id": "monusco-assistant-information-radio-okapi-g4",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Assistant(e) d'information publique, Radio Okapi (G-4)",
+   "organisme": "MONUSCO (Mission de l'ONU en RD Congo)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Diplôme de fin d'études secondaires, 3 ans d'expérience en communication ou radio",
+   "financement": "Poste de recrutement local de l'ONU (G-4)",
+   "dateLimite": "2026-12-30",
+   "publie": "2026-12-21",
+   "international": false,
+   "description": "La MONUSCO recrute à Kinshasa des assistants d'information publique pour Radio Okapi, la radio des Nations Unies en RD Congo. Le poste combine reportage radio, contenus multimédias et mise à jour du site web. Le français est exigé. Candidature en ligne sur le portail de l'ONU jusqu'au 30 décembre 2026.",
+   "lien": "https://careers.un.org/jobSearchDescription/290517",
+   "missions": [
+    "Rechercher l'information et rédiger scripts, reportages, brèves et articles web.",
+    "Aider à produire et monter les émissions, et présenter des journaux à l'antenne.",
+    "Couvrir des événements sur le terrain et envoyer des reportages.",
+    "Produire photos, courtes vidéos et sons, et enrichir le site et les réseaux sociaux de Radio Okapi."
+   ],
+   "profil": [
+    "Diplôme de fin d'études secondaires ou équivalent.",
+    "Au moins 3 ans d'expérience en communication publique ou en radiodiffusion, dont du journalisme radio.",
+    "Compétences en photo et production multimédia.",
+    "Français exigé ; l'anglais est un atout."
+   ],
+   "postuler": "Créez votre profil et postulez sur careers.un.org (offre 290517) avant le 30 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Joignez dans votre profil des exemples écoutables ou lisibles de vos reportages radio (liens), et décrivez un reportage de terrain que vous avez mené de bout en bout : c'est le cœur du travail à Radio Okapi."
   },
   {
    "id": "ocdi-caritas-togo-charge-animation-logistique",
@@ -8655,7 +8713,21 @@
    "publie": "2026-12-13",
    "description": "La MONUSCO, Mission de l'ONU pour la stabilisation en RDC, recrute un responsable de la gestion de l'information rattaché à la Section de la technologie de terrain, basé à Kinshasa. Le poste englobe la gestion des archives et documents, la formation du personnel et la conception de programmes de sensibilisation. La candidature se fait uniquement via le portail officiel de recrutement de l'ONU.",
    "lien": "https://careers.un.org/jobSearchDescription/290186?language=fr",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Piloter les projets de gestion de l'information : documents, données, contenus web, archives.",
+    "Concevoir des tableaux de bord et des outils de suivi.",
+    "Organiser la collecte et l'analyse des données avec des visualisations.",
+    "Promouvoir les normes d'échange et le partage de l'information."
+   ],
+   "profil": [
+    "Master en gestion de l'information, systèmes d'information ou sciences sociales (ou licence avec 2 ans d'expérience en plus).",
+    "Au moins 5 ans d'expérience en gestion de l'information ou des données.",
+    "Expérience exigée en archivage, plans de classement et gestion électronique des documents.",
+    "Anglais exigé, français souhaité ; Microsoft Power Platform est un atout."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290186) avant le 24 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "L'archivage est une exigence éliminatoire souvent négligée : décrivez précisément un plan de classement ou un système de gestion documentaire que vous avez mis en place. Clôture le 24 décembre."
   },
   {
    "id": "mdm-coordinateur-programmes-dssr-cote-divoire",
@@ -9183,7 +9255,22 @@
    "international": false,
    "lien": "https://www.emploitogo.info/yasemake-recrute-26-12-2026/",
    "description": "YASEMAKE, entreprise de vente en ligne à Lomé (Sagbado), recrute un gestionnaire commercial chargé de transformer les prospects en commandes livrées et de fidéliser les clients. Le recrutement est mené par le cabinet ZIRCON SUPPLY : CV avec photo à envoyer par e-mail avec l'objet « GESTIONNAIRE COMMERCIAL- ECOMMERCE » avant le 26 décembre 2026. Annonce relayée par EmploiTogo.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Transformer les prospects en commandes confirmées puis livrées.",
+    "Améliorer les taux de confirmation et de livraison des commandes.",
+    "Suivre chaque client avant, pendant et après la livraison.",
+    "Relancer les anciens clients et proposer des ventes additionnelles.",
+    "Réduire les annulations et tenir une trace claire de toutes les opérations."
+   ],
+   "profil": [
+    "Expérience concrète en vente et en relation client.",
+    "Maîtrise des outils Office.",
+    "Sens de la persuasion, aisance à l'oral et goût du résultat.",
+    "Organisation, rigueur, écoute et esprit d'équipe."
+   ],
+   "postuler": "Envoyez un CV avec photo à contactzirconsupply@gmail.com, en écrivant « GESTIONNAIRE COMMERCIAL- ECOMMERCE » dans le CV et en objet de l'e-mail, au plus tard le 26 décembre 2026.",
+   "conseil": "Le poste se juge aux chiffres : indiquez dans votre CV un résultat précis (nombre de commandes confirmées par jour, taux de livraison, clients fidélisés). Respectez à la lettre l'objet demandé, le cabinet écarte souvent les e-mails mal intitulés."
   },
   {
    "id": "icc-sas-responsable-ressources-humaines-bilingue-lome",
@@ -9325,7 +9412,21 @@
    "international": false,
    "lien": "https://careers.un.org/jobSearchDescription/290578?language=fr",
    "description": "La MONUSCO recrute à Kinshasa un chargé de l'information publique pour diriger au quotidien la rédaction de Radio Okapi, la radio de l'ONU en RDC. Il gère aussi les relations avec les médias locaux et la société civile. Poste réservé aux candidats de nationalité congolaise. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Superviser la production et la diffusion quotidienne de Radio Okapi en français et en langues nationales.",
+    "Assurer le premier contrôle éditorial des journaux et émissions avant diffusion.",
+    "Préparer points de presse, communiqués et interviews.",
+    "Entretenir les relations avec les médias locaux, la société civile, le gouvernement et les ONG nationales."
+   ],
+   "profil": [
+    "Master en communication, journalisme, relations internationales ou administration publique (ou licence avec 2 ans d'expérience en plus).",
+    "Au moins 5 ans d'expérience en information publique ou journalisme, dont la gestion d'une rédaction.",
+    "Français exigé, anglais souhaité.",
+    "Poste d'administrateur national : réservé aux ressortissants de la RD Congo."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290578) avant le 31 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Mettez en avant votre expérience de chef d'édition ou de rédacteur en chef : le poste demande de valider des contenus sensibles avant diffusion. Un exemple de décision éditoriale difficile fera la différence."
   },
   {
    "id": "monusco-charge-adjoint-information-publique-radio-okapi-no-b-kinshasa",
@@ -9355,7 +9456,21 @@
    "international": true,
    "lien": "https://careers.un.org/jobSearchDescription/289863?language=fr",
    "description": "Le Bureau régional des Nations Unies pour l'Afrique centrale (UNOCA), basé à Libreville, recrute un chargé de l'information publique de grade P-4. Ce poste couvre la communication de la mission politique qui accompagne la prévention des conflits dans les 11 pays de la CEEAC. Il est ouvert aux candidats de toutes nationalités. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Être le porte-parole de l'UNOCA auprès des médias nationaux, régionaux et internationaux.",
+    "Conseiller le Représentant spécial et la direction sur les messages publics, y compris en situation de crise.",
+    "Concevoir et évaluer la stratégie de communication liée aux bons offices, à la diplomatie préventive et à la médiation.",
+    "Suivre l'actualité politique et sécuritaire et la perception de l'ONU pour alerter la direction."
+   ],
+   "profil": [
+    "Master en communication, journalisme, relations internationales ou communication numérique (ou licence avec expérience supplémentaire).",
+    "Au moins 7 ans d'expérience en information publique, journalisme ou relations internationales.",
+    "Anglais exigé, français souhaité.",
+    "Une formation en analyse de données est un atout."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 289863) avant le 28 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Un poste de porte-parole se gagne sur des exemples : citez une crise médiatique que vous avez gérée et les messages que vous avez portés. La clôture tombe le 28 décembre, pendant les fêtes : n'attendez pas."
   },
   {
    "id": "pnue-stage-appui-programme-communication-nairobi",
@@ -9415,7 +9530,21 @@
    "international": false,
    "lien": "https://careers.un.org/jobSearchDescription/289734?language=fr",
    "description": "Le Bureau du Coordonnateur résident des Nations Unies au Tchad recrute à N'Djamena un(e) assistant(e) exécutif(ve) de grade G-6. Le poste demande au moins sept ans d'expérience auprès de hauts responsables. Recrutement local. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Gérer l'agenda du Coordonnateur résident, ses rendez-vous et le protocole.",
+    "Préparer les dossiers de briefing et contrôler la correspondance.",
+    "Rédiger courriers, comptes rendus et notes verbales, et traduire la correspondance officielle.",
+    "Organiser les déplacements et la logistique des événements."
+   ],
+   "profil": [
+    "Diplôme de fin d'études secondaires ; une licence ou un master en administration, gestion de bureau ou communication est un atout.",
+    "Au moins 7 ans d'expérience auprès de hauts responsables (5 ans avec une licence).",
+    "Expérience avec le corps diplomatique et les hautes autorités.",
+    "Français et anglais exigés."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 289734) avant le 28 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Montrez votre rigueur et votre discrétion avec un exemple concret : un déplacement officiel ou une visite de haut niveau que vous avez organisés de bout en bout. Votre niveau d'anglais écrit sera testé."
   },
   {
    "id": "unowas-charge-droits-humains-no-d-dakar",
@@ -9445,7 +9574,21 @@
    "international": false,
    "lien": "https://careers.un.org/jobSearchDescription/290314?language=fr",
    "description": "La MONUSCO recrute à Kinshasa un chargé des droits humains pour son Bureau conjoint des Nations Unies aux droits de l'homme. Le poste contribue à la protection et à la promotion des droits humains en RDC. Réservé aux ressortissants congolais. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Évaluer les risques en matière de droits humains liés à l'appui de la MONUSCO aux forces de sécurité (politique HRDDP).",
+    "Appuyer les contrôles de conformité et suivre les mesures d'atténuation.",
+    "Tenir les bases d'information HRDDP et contribuer aux rapports et analyses.",
+    "Conseiller et former les composantes militaire, police et civile ainsi que les partenaires nationaux."
+   ],
+   "profil": [
+    "Master en droit, science politique, relations internationales ou sciences sociales (ou licence avec 2 ans d'expérience en plus).",
+    "Au moins 5 ans d'expérience en droits humains, état de droit, protection ou droit humanitaire, dont la moitié en droits humains.",
+    "Français et anglais exigés.",
+    "Poste d'administrateur national (NO-C) à Kinshasa."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290314) avant le 27 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Le poste porte sur la politique de diligence voulue (HRDDP) : même sans l'avoir appliquée, montrez que vous savez évaluer un risque et suivre une recommandation auprès de forces de sécurité, avec un exemple précis."
   },
   {
    "id": "monusco-officier-coordination-securite-no-c-kinshasa",
@@ -9460,7 +9603,21 @@
    "international": false,
    "lien": "https://careers.un.org/jobSearchDescription/290350?language=fr",
    "description": "La MONUSCO recrute à Kinshasa un officier de coordination de la sécurité pour sa Section sûreté et sécurité. Le poste, surtout opérationnel, appuie la mise en œuvre des mesures de sécurité de la mission. Réservé aux ressortissants congolais. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Analyser l'évolution de la sécurité et anticiper les réponses de l'ONU.",
+    "Contribuer aux stratégies de gestion des risques et repérer les signaux d'alerte.",
+    "Préparer et réviser les plans de sécurité et documents de gestion des risques.",
+    "Appuyer la planification opérationnelle de la mission."
+   ],
+   "profil": [
+    "Master en administration, science politique, droit, relations internationales, gestion de la sécurité ou domaine proche (ou licence avec 2 ans d'expérience ; un diplôme d'école de police ou militaire de 3 ans peut remplacer la licence).",
+    "Au moins 5 ans d'expérience en sécurité, gestion des risques, prévention des conflits ou des urgences.",
+    "Français et anglais exigés.",
+    "Expérience de terrain et d'accès humanitaire appréciée."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290350) avant le 28 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Montrez votre capacité d'analyse : décrivez une situation où vous avez repéré un risque à temps et la mesure que vous avez proposée. Les candidats issus de la police ou de l'armée doivent traduire leur expérience en termes de gestion des risques."
   },
   {
    "id": "monusco-charge-droits-humains-p-3-goma",
@@ -9475,7 +9632,21 @@
    "international": true,
    "lien": "https://careers.un.org/jobSearchDescription/290285?language=fr",
    "description": "La MONUSCO recrute à Goma, dans l'est de la RDC, un chargé des droits humains de grade P-3. Il contribue à la protection des droits humains et représente le Bureau conjoint dans les réunions techniques. Poste ouvert aux candidats de toutes nationalités. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Surveiller la situation des droits humains, enquêter sur les violations et rédiger des rapports.",
+    "Représenter la mission sur les questions techniques de droits humains.",
+    "Renforcer les capacités des autorités et de la société civile.",
+    "Plaider pour la protection des civils et orienter les victimes vers l'aide juridique, médicale ou de protection."
+   ],
+   "profil": [
+    "Master en droit, science politique, relations internationales ou sciences sociales (ou licence avec 2 ans d'expérience en plus).",
+    "Au moins 5 ans d'expérience en droits humains, dont au moins 1 an de surveillance et de rapports.",
+    "Français et anglais exigés.",
+    "Expérience en protection de l'enfance ou violences basées sur le genre appréciée."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290285) avant le 25 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "La surveillance et les rapports sont exigés : citez un rapport ou une enquête que vous avez menés, avec la méthode et la suite donnée. Clôture le jour de Noël : postulez avant le 24."
   },
   {
    "id": "monusco-officier-logistique-p-4-goma",
@@ -9490,7 +9661,21 @@
    "international": true,
    "lien": "https://careers.un.org/jobSearchDescription/290363?language=fr",
    "description": "La MONUSCO recrute à Goma un officier de logistique de grade P-4. Il dirigera l'unité de planification du Centre d'appui à la mission. Poste ouvert aux candidats de toutes nationalités ayant une solide expérience en logistique. La candidature se fait uniquement en ligne sur le portail officiel de recrutement de l'ONU.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Planifier les grandes opérations logistiques : évacuation, redéploiement de troupes, réduction ou fermeture de la mission.",
+    "Coordonner l'appui logistique avec les sections de l'appui à la mission.",
+    "Assurer la liaison avec le quartier général de la force et les unités de police.",
+    "Préparer plans, politiques et procédures logistiques."
+   ],
+   "profil": [
+    "Master en logistique, administration, gestion publique ou ingénierie (ou licence avec 2 ans d'expérience en plus).",
+    "Au moins 7 ans d'expérience en transport ou opérations logistiques (militaire, commercial ou international).",
+    "Expérience exigée dans un centre d'appui de mission de l'ONU ou organisation comparable.",
+    "Anglais exigé."
+   ],
+   "postuler": "Postulez sur careers.un.org (offre 290363) avant le 28 décembre 2026 à 23 h 59, heure de New York.",
+   "conseil": "Le poste demande une expérience déjà acquise dans un centre d'appui de mission : détaillez la taille des opérations gérées (personnel, moyens, budget) et toute expérience de fermeture ou d'ouverture d'opération."
   },
   {
    "id": "pnue-consultant-partenariats-mobilisation-ressources-nairobi",
@@ -9798,7 +9983,22 @@
    "publie": "2026-12-21",
    "description": "Le Bureau sous-régional de la FAO pour l'Afrique centrale recrute un agent forestier basé à Libreville, au Gabon, pour appuyer les pays de la sous-région dans la gestion durable des forêts, la restauration des paysages et la conservation de la biodiversité. Le poste comprend un appui technique aux projets de terrain, la conception d'outils de suivi et la promotion des chaînes de valeur forestières. La candidature se fait uniquement via le portail officiel de recrutement de la FAO avant la date limite.",
    "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602559",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Conseiller les bureaux pays de la FAO en Afrique centrale sur la gestion durable des forêts, la restauration des paysages et la faune.",
+    "Appuyer la conception et le suivi des projets forestiers : pépinières, sylviculture, reboisement, foresterie communautaire.",
+    "Conseiller sur les filières du bois, des produits forestiers non ligneux et de la bioéconomie forestière.",
+    "Produire des guides techniques et animer des ateliers régionaux de partage de connaissances.",
+    "Participer à la mobilisation de ressources pour les programmes forestiers."
+   ],
+   "profil": [
+    "Master en foresterie, gestion des ressources naturelles, sciences de l'environnement ou domaine proche.",
+    "Sept ans d'expérience en foresterie, restauration des paysages et mise en œuvre de programmes forestiers.",
+    "Français et anglais courants (niveau C).",
+    "Une expérience de terrain dans plusieurs pays ou types de forêts tropicales est souhaitée."
+   ],
+   "postuler": "Postulez sur le portail de la FAO (jobs.fao.org, poste P-4 à Libreville, contrat de deux ans renouvelable) avant le 8 janvier 2027 à 22 h 59. L'heure affichée dépend du réglage de votre appareil : ne visez pas la dernière minute.",
+   "conseil": "Le poste est très technique : chiffrez vos résultats (hectares restaurés, pépinières créées, communautés accompagnées) et citez les pays et types de forêts où vous avez travaillé. Une expérience dans le bassin du Congo sera un vrai atout."
   },
   {
    "id": "expertise-france-expert-e-en-finance-durable-et-accompagnement-institu",
