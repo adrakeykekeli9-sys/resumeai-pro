@@ -384,10 +384,15 @@ ${related.length ? `<h2 style="font-family:var(--display);margin:28px 0 12px">${
       // Deux offres ouvertes avec le même titre (même poste, même organisme) : on ajoute le lieu
       const baseOf = (x) => { const tx = LANG === "en" && F(x, "titre") === x.titre ? `${TYPES[x.type]}: ${x.titre}` : F(x, "titre"); return withOrg(tx, x); };
       const clash = isOpen(o) && all.some((x) => x.id !== o.id && isOpen(x) && baseOf(x) === a);
-      if (a.length <= 60 && !clash) return a;
       // Titre trop long : on garde le lieu à la fin pour que deux offres du même poste restent distinctes
       const lieu = (F(o, "pays") || "").replace(/\s*\(([^)]*)\).*/, (m, v) => ` (${v.split(",")[0]})`).trim();
       const place = lieu.length <= 28 ? lieu : lieu.split(" (")[0];
+      // Intitulé qui contient déjà l'organisme : on ajoute le lieu pour que le titre ne soit pas identique au H1
+      if (a === tt && !clash) {
+        const suf = place && !tt.toLowerCase().includes(place.split(" (")[0].toLowerCase()) ? place : t("recrutement", "job opening");
+        if (`${tt} – ${suf}`.length <= 60) return `${tt} – ${suf}`;
+      }
+      if (a.length <= 60 && !clash) return a;
       const room = 60 - place.length - 3;
       if (tt.length <= room) return `${tt} – ${place}`;
       let c = tt.slice(0, room - 1); const k = c.lastIndexOf(" "); if (k > room * 0.5) c = c.slice(0, k);
