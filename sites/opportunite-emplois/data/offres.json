@@ -835,19 +835,6 @@
    "lien": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
   },
   {
-   "id": "bad-mo-ibrahim-fellowship-2027",
-   "type": "emploi",
-   "titre": "Fellowship en leadership de la Fondation Mo Ibrahim à la BAD (Abidjan), 2027",
-   "organisme": "Banque Africaine de Développement / Fondation Mo Ibrahim",
-   "pays": "Côte d'Ivoire (Abidjan)",
-   "niveau": "Jeune professionnel (voir conditions)",
-   "financement": "Fellowship (voir conditions)",
-   "dateLimite": "2026-11-20",
-   "publie": "2026-11-11",
-   "description": "Programme de fellowship en leadership de la Fondation Mo Ibrahim, accueilli au siège de la Banque africaine de développement à Abidjan. Il s'adresse aux jeunes professionnels africains qui veulent travailler sur les politiques publiques et le développement du continent. Lisez les conditions d'éligibilité sur l'annonce officielle de la BAD.",
-   "lien": "https://www.afdb.org/en/vacancy/2027-mo-ibrahim-foundation-leadership-fellowship-program-96407"
-  },
-  {
    "id": "commonwealth-shared-2027",
    "type": "bourse",
    "titre": "Bourses partagées du Commonwealth 2027-2028 : master d'un an au Royaume-Uni",
@@ -1944,19 +1931,6 @@
    "lien": "https://app.unv.org/opportunities/1784888021273936"
   },
   {
-   "id": "unv-unicef-donateurs-conakry",
-   "type": "emploi",
-   "titre": "Spécialiste relations avec les donateurs et rapports, UNICEF (volontaire)",
-   "organisme": "UNICEF / Volontaires des Nations Unies (VNU)",
-   "pays": "Guinée (Conakry)",
-   "niveau": "Volontaire (rapports, partenariats)",
-   "financement": "Volontariat indemnisé",
-   "dateLimite": "2026-11-20",
-   "publie": "2026-11-18",
-   "description": "Mission de volontariat au bureau de l'UNICEF à Conakry, consacrée aux rapports destinés aux bailleurs et au suivi des partenariats.",
-   "lien": "https://app.unv.org/opportunities/1784888021273907"
-  },
-  {
    "id": "wateraid-people-hub-lead",
    "type": "emploi",
    "secteur": "ong",
@@ -1996,19 +1970,6 @@
    "publie": "2026-11-18",
    "description": "Gestion des achats, des stocks, du matériel et du parc de véhicules de l'Agence nationale pour l'emploi. Annonce relayée par JobRelais ; candidature par e-mail à l'adresse de recrutement de l'ANPE indiquée dans l'annonce.",
    "lien": "https://www.jobrelais.com/opportunities/jobs/6afc5d131f23c-anpe-togo-un-01-logisticien-hf"
-  },
-  {
-   "id": "rmo-chef-juridique-lome",
-   "type": "emploi",
-   "titre": "Chef(fe) du département juridique (CDI)",
-   "organisme": "RMO Togo (pour un client)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Juriste expérimenté(e)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-20",
-   "publie": "2026-11-18",
-   "description": "Poste en CDI rattaché à la direction générale d'une entreprise de distribution, recruté par le cabinet RMO. Annonce relayée par JobRelais ; candidature par e-mail à l'adresse de RMO indiquée dans l'annonce.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6afc5916ad18b-rmo-togo-recrute"
   },
   {
    "id": "unicef-urgence-cotonou",
@@ -9824,6 +9785,116 @@
    ],
    "postuler": "Postulez sur le Guichet-Emplois du gouvernement du Canada (offre 50901021) avant le 1er janvier 2027. L'employeur a demandé une EIMT : le permis de travail est à obtenir après l'embauche.",
    "conseil": "L'employeur cherche une expérience en cuisine thaïe : précisez dans votre CV, en anglais, les plats asiatiques que vous maîtrisez et vos années d'expérience exactes, car la question de sélection porte sur l'expérience."
+  },
+  {
+   "id": "fao-agent-forestier",
+   "type": "emploi",
+   "titre": "Agent forestier",
+   "organisme": "FAO (Organisation des Nations Unies pour l'alimentation et l'agriculture)",
+   "pays": "Gabon (Libreville)",
+   "niveau": "Personnel professionnel de grade P-4 en foresterie, expertise en gestion durable des forêts, restauration et biodiversité (profil détaillé sur le portail FAO)",
+   "financement": "Contrat à durée déterminée de deux ans, renouvelable (grade P-4)",
+   "dateLimite": "2027-01-08",
+   "publie": "2026-12-21",
+   "description": "Le Bureau sous-régional de la FAO pour l'Afrique centrale recrute un agent forestier basé à Libreville, au Gabon, pour appuyer les pays de la sous-région dans la gestion durable des forêts, la restauration des paysages et la conservation de la biodiversité. Le poste comprend un appui technique aux projets de terrain, la conception d'outils de suivi et la promotion des chaînes de valeur forestières. La candidature se fait uniquement via le portail officiel de recrutement de la FAO avant la date limite.",
+   "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602559",
+   "secteur": "onu"
+  },
+  {
+   "id": "expertise-france-expert-e-en-finance-durable-et-accompagnement-institu",
+   "type": "emploi",
+   "titre": "Expert.e en finance durable et accompagnement institutionnel régional",
+   "organisme": "Expertise France (programme WASOP, UE)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Expertise en financement climatique et durable, connaissance des institutions financières régionales et des mécanismes de programmation de la CEDEAO, capacité d'accompagnement opérationnel de proximité",
+   "financement": "Prestation de service, expert individuel, 90 hommes-jours maximum sur 6 mois (début janvier 2027)",
+   "dateLimite": "2027-01-15",
+   "publie": "2026-12-21",
+   "description": "Expertise France, dans le cadre du programme WASOP financé par l'Union européenne, recherche un expert individuel en finance durable pour renforcer l'appui de la Facilité Bleue auprès de la BIDC et de la CEDEAO. La mission, basée à Lomé avec d'éventuels déplacements en Afrique de l'Ouest, porte sur la stratégie climat/océan de la BIDC et la préparation de projets régionaux d'économie bleue. Les candidatures se déposent exclusivement sur le portail officiel de recrutement d'Expertise France.",
+   "lien": "https://expertise-france.gestmax.fr/16955/1/x/fr_FR"
+  },
+  {
+   "id": "pnud-analyste-des-achats-et-de-la-gestion-des-stocks",
+   "type": "emploi",
+   "titre": "Analyste des achats et de la gestion des stocks",
+   "organisme": "PNUD (Programme des Nations Unies pour le développement)",
+   "pays": "Tunisie (Tunis)",
+   "niveau": "Maîtrise du français et de l'arabe exigée ; ouvert aux candidats des niveaux 1 et 2 (grade NPSA-9)",
+   "financement": "Contrat d'un an, grade NPSA-9 selon l'accord national de service du personnel",
+   "dateLimite": "2026-12-28",
+   "publie": "2026-12-21",
+   "description": "Le PNUD recrute un analyste chargé d'élaborer et de suivre le plan d'achat de produits pharmaceutiques et médicaux, ainsi que la gestion des stocks, dans le cadre du projet régional VIH Tunisie–Algérie financé par le Fonds mondial. Le poste est basé en Tunisie, avec une unité de gestion de projet couvrant aussi l'Algérie. Les candidatures se font exclusivement via le portail de recrutement officiel du PNUD.",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38678",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "unicef-tunisie-consultant-e-en-animation-educative-et-culturelle-aupre",
+   "type": "emploi",
+   "titre": "Consultant(e) en animation éducative et culturelle auprès des enfants",
+   "organisme": "UNICEF Tunisie",
+   "pays": "Tunisie (Tunis, Sidi Bouzid, Sfax, Sousse)",
+   "niveau": "Licence minimum en éducation spécialisée, psychologie, sciences sociales ou animation, avec au moins deux ans d'expérience auprès d'enfants vulnérables; maîtrise obligatoire de l'arabe et du français",
+   "financement": "Contrat de consultant de 11 mois, 18 heures par semaine (rémunération non précisée)",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-21",
+   "description": "L'UNICEF Tunisie, en partenariat avec le Ministère des Affaires sociales, recrute un consultant en animation éducative et culturelle par centre de protection sociale à Tunis, Sidi Bouzid, Sfax et Sousse. Le poste vise à concevoir et animer des activités pour les enfants et adolescents accueillis dans ces structures. La candidature se fait en ligne sur le portail TMS de l'UNICEF avant le 3 janvier 2027, avec CV, lettre de motivation, proposition financière et note méthodologique.",
+   "lien": "https://jobs.unicef.org/jobs/consultant-e-en-animation-educative-et-culturelle-aupres-des-enfants-centres-de-protection-sociale-des-enfants-cpse-de-tunis-et-de-sidi-bouzid-et-centres-d-encadrement-et-d-orientation-social",
+   "secteur": "onu"
+  },
+  {
+   "id": "expertise-france-evaluateur-3-expert-e-en-marches-publics-evaluation-m",
+   "type": "emploi",
+   "titre": "Évaluateur 3 – Expert.e en marchés publics, évaluation MAPS module achats publics durables",
+   "organisme": "Expertise France",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Expert.e en marchés publics pour l'évaluation MAPS APD du système national de passation des marchés publics du Sénégal ; candidature individuelle.",
+   "financement": "Prestation de service, expertise individuelle (accord-cadre à marchés subséquents) ; rémunération non précisée.",
+   "dateLimite": "2027-01-29",
+   "publie": "2026-12-21",
+   "description": "Expertise France recrute un expert en marchés publics pour participer à l'évaluation du système national de passation des marchés publics du Sénégal selon le module MAPS APD, aux côtés de l'ARCOP. La mission, réalisée à distance et sur place à Dakar, comprend la revue de la législation, les ateliers avec les parties prenantes et la contribution aux rapports. Les candidatures se font exclusivement via le portail de recrutement officiel d'Expertise France, accessible par le lien fourni.",
+   "lien": "https://expertise-france.gestmax.fr/16956/1/x/fr_FR"
+  },
+  {
+   "id": "expertise-france-evaluateur-4-expert-e-en-environnement-evaluation-map",
+   "type": "emploi",
+   "titre": "Évaluateur 4 – Expert.e en environnement, évaluation MAPS module Achats publics durables (H/F)",
+   "organisme": "Expertise France",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Expert.e en environnement ayant une expertise en achats publics durables et en évaluation MAPS ; profil détaillé dans les termes de référence",
+   "financement": "Prestation de service, expertise individuelle dans le cadre d'un accord-cadre à marchés subséquents ; rémunération non précisée dans l'annonce",
+   "dateLimite": "2027-01-29",
+   "publie": "2026-12-21",
+   "description": "Expertise France, dans le cadre du projet European Procurement Partnership, recrute un expert en environnement pour appuyer l'évaluation du système national de passation des marchés publics du Sénégal selon le module MAPS APD. La mission, en prestations perlées à distance et à Dakar auprès de l'ARCOP, porte sur les considérations environnementales, sociales et économiques des achats publics. Les candidatures se font exclusivement via le portail officiel de recrutement d'Expertise France.",
+   "lien": "https://expertise-france.gestmax.fr/16958/1/x/fr_FR"
+  },
+  {
+   "id": "programme-alimentaire-mondial-charge-e-de-budget-et-de-programmation",
+   "type": "emploi",
+   "titre": "Chargé(e) de budget et de programmation",
+   "organisme": "Programme alimentaire mondial (PAM)",
+   "pays": "Algérie (Alger)",
+   "niveau": "Poste SSA-L8 en budgétisation et programmation ; profil détaillé non visible dans l'extrait de l'annonce",
+   "financement": "Contrat de services spéciaux (SSA), 8 mois",
+   "dateLimite": "2027-01-02",
+   "publie": "2026-12-21",
+   "description": "Le Programme alimentaire mondial recrute un(e) chargé(e) de budget et de programmation basé(e) à Alger, pour un contrat de services spéciaux de 8 mois au sein de l'unité Gestion budgétaire. Le poste consiste notamment à piloter les plans budgétaires des plans stratégiques de pays, à suivre la performance financière des opérations et à coordonner la gestion des ressources et des financements. La candidature se fait uniquement sur le portail officiel de recrutement du PAM avant le 2 janvier 2027.",
+   "lien": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings/job/Algiers-Algeria-The-People-DemRe/Budget---Programming-Officer-SSA-8_JR129459",
+   "secteur": "onu"
+  },
+  {
+   "id": "canada-jobbank-50895792",
+   "type": "emploi",
+   "titre": "Aide de maintien à domicile, Saint-Laurent",
+   "organisme": "Jasmin espinosa",
+   "pays": "Canada (Saint-Laurent, QC)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "20,80 $ CA de l'heure",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-21",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50895792"
   }
  ]
 }

@@ -112,12 +112,6 @@
   "niveau": "Master's / PhD",
   "financement": "Monthly allowance + extra costs"
  },
- "bad-mo-ibrahim-fellowship-2027": {
-  "titre": "Mo Ibrahim Foundation Leadership Fellowship at the AfDB (Abidjan), 2027",
-  "description": "Mo Ibrahim Foundation leadership fellowship hosted at the African Development Bank headquarters in Abidjan. It is aimed at young African professionals who want to work on public policy and the continent's development. Read the eligibility conditions on the official AfDB posting.",
-  "niveau": "Young professional (see conditions)",
-  "financement": "Fellowship (see conditions)"
- },
  "commonwealth-shared-2027": {
   "titre": "Commonwealth Shared Scholarships 2027-2028: one-year master's in the UK",
   "description": "About 180 full scholarships for a one-year master's at a UK university, from September 2027. You must be a citizen and permanent resident of an eligible Commonwealth country, hold at least the equivalent of a 2:1, and also apply to the chosen master's. Closes 8 December 2026 at 4 p.m. GMT, references included.",
@@ -606,12 +600,6 @@
   "niveau": "National volunteer (communication)",
   "financement": "Volunteer assignment with allowance"
  },
- "unv-unicef-donateurs-conakry": {
-  "titre": "Donor Relations and Reporting Specialist, UNICEF (volunteer)",
-  "description": "Volunteer assignment at the UNICEF office in Conakry, focused on donor reporting and partnership follow-up.",
-  "niveau": "Volunteer (reporting, partnerships)",
-  "financement": "Volunteer assignment with allowance"
- },
  "wateraid-people-hub-lead": {
   "titre": "People Hub Lead (Africa)",
   "description": "Hybrid HR role at WaterAid, based in one of its African offices, including Kigali and Accra. Read the official posting for the exact profile and how to apply. Posting in English.",
@@ -629,12 +617,6 @@
   "titre": "Logistician",
   "description": "Managing purchasing, stock, equipment and the vehicle fleet of Togo's National Employment Agency (ANPE). Ad relayed by JobRelais; apply by email to the ANPE recruitment address given in the ad.",
   "niveau": "Bachelor's in logistics or transport",
-  "financement": "Paid position"
- },
- "rmo-chef-juridique-lome": {
-  "titre": "Head of Legal Department (permanent contract)",
-  "description": "Permanent role reporting to the general management of a distribution company, recruited by the RMO firm. Ad relayed by JobRelais; apply by email to the RMO address given in the ad.",
-  "niveau": "Experienced lawyer",
   "financement": "Paid position"
  },
  "unicef-urgence-cotonou": {
@@ -4735,5 +4717,60 @@
   ],
   "postuler": "Send a CV with photo to contactzirconsupply@gmail.com, writing \"GESTIONNAIRE COMMERCIAL- ECOMMERCE\" in the CV and as the email subject, by 26 December 2026.",
   "conseil": "This job is judged on numbers: put a precise result in your CV (orders confirmed per day, delivery rate, loyal customers). Use the exact subject line requested; badly titled emails are often discarded."
+ },
+ "fao-agent-forestier": {
+  "titre": "Forestry Officer",
+  "description": "The FAO Sub-regional Office for Central Africa is recruiting a Forestry Officer based in Libreville, Gabon, to support countries in the sustainable management of forests, landscape restoration and biodiversity conservation. The role includes providing hands-on technical support to field projects, designing monitoring tools and promoting forest value chains. Applications must be submitted only through FAO's official recruitment portal before the deadline.",
+  "niveau": "P-4 professional staff in forestry, with expertise in sustainable forest management, restoration and biodiversity (detailed profile on the FAO portal)",
+  "financement": "Two-year fixed-term contract, renewable (P-4 grade)",
+  "pays": "Gabon (Libreville)"
+ },
+ "expertise-france-expert-e-en-finance-durable-et-accompagnement-institu": {
+  "titre": "Sustainable Finance and Regional Institutional Support Expert",
+  "description": "Expertise France, under the EU-funded WASOP programme, is recruiting an individual sustainable finance expert to strengthen the Blue Facility's support to the BOAD and ECOWAS bank (BIDC). The assignment is based in Lomé with possible missions across West Africa, focusing on the BIDC climate/ocean strategy and the preparation of regional blue economy projects. Applications must be submitted through Expertise France's official recruitment portal.",
+  "niveau": "Expertise in climate and sustainable finance mechanisms, knowledge of regional development finance institutions and ECOWAS public programming mechanisms, and capacity for hands-on operational support",
+  "financement": "Service contract, individual expert, up to 90 man-days over 6 months (starting January 2027)",
+  "pays": "Togo (Lomé)"
+ },
+ "pnud-analyste-des-achats-et-de-la-gestion-des-stocks": {
+  "titre": "Procurement and Stock Management Analyst",
+  "description": "UNDP is recruiting an analyst to develop and monitor the procurement plan for pharmaceutical and medical products, and to manage supply chain stock, under the Global Fund-financed regional HIV project for Tunisia and Algeria. The position is based in Tunisia, with the project management unit also covering Algeria. Applications must be submitted through UNDP's official recruitment portal.",
+  "niveau": "Fluency in French and Arabic required; open to level 1 and 2 candidates (NPSA-9 grade)",
+  "financement": "One-year contract, NPSA-9 grade under the national personnel service agreement",
+  "pays": "Tunisia (Tunis)"
+ },
+ "unicef-tunisie-consultant-e-en-animation-educative-et-culturelle-aupre": {
+  "titre": "Educational and Cultural Activities Facilitator for Children (Consultant)",
+  "description": "UNICEF Tunisia, in partnership with the Ministry of Social Affairs, is recruiting a consultant for educational and cultural activities in child protection centres in Tunis, Sidi Bouzid, Sfax and Sousse, one per centre. The role involves designing and running activities for children and adolescents in these facilities. Applications must be submitted online through UNICEF's TMS recruitment portal before 3 January 2027, including a CV, cover letter, financial proposal and methodology note.",
+  "niveau": "Bachelor's degree minimum in special education, psychology, social sciences or youth/cultural facilitation, with at least two years' experience working with vulnerable children; mandatory mastery of Arabic and French",
+  "financement": "11-month consultancy contract, 18 hours per week (remuneration not specified)",
+  "pays": "Tunisia (Tunis, Sidi Bouzid, Sfax, Sousse)"
+ },
+ "expertise-france-evaluateur-3-expert-e-en-marches-publics-evaluation-m": {
+  "titre": "Evaluator 3 – Public Procurement Expert, MAPS assessment of sustainable public procurement module, Senegal",
+  "description": "Expertise France is recruiting a public procurement expert to take part in the MAPS APD assessment of Senegal's national public procurement system, working with ARCOP. The assignment, carried out remotely and on site in Dakar, includes reviewing legislation, running stakeholder workshops and contributing to the reports. Applications must be submitted through Expertise France's official recruitment portal, via the link provided.",
+  "niveau": "Public procurement expert for the MAPS APD assessment of Senegal's national public procurement system; individual consultancy.",
+  "financement": "Service contract, individual expertise (framework agreement with subsequent contracts); remuneration not specified.",
+  "pays": "Senegal (Dakar)"
+ },
+ "expertise-france-evaluateur-4-expert-e-en-environnement-evaluation-map": {
+  "titre": "Evaluator 4 – Environment Expert, MAPS Sustainable Public Procurement Module Assessment (M/F)",
+  "description": "Expertise France, under the European Procurement Partnership project, is recruiting an environment expert to support the assessment of Senegal's national public procurement system against the MAPS APD module. The mission, carried out in staggered assignments remotely and in Dakar with ARCOP, focuses on the environmental, social and economic dimensions of public procurement. Applications must be submitted exclusively through Expertise France's official recruitment portal.",
+  "niveau": "Environment expert with expertise in sustainable public procurement and MAPS assessment; detailed profile in the terms of reference",
+  "financement": "Service contract, individual expertise under a framework agreement with subsequent contracts; remuneration not specified in the announcement",
+  "pays": "Senegal (Dakar)"
+ },
+ "programme-alimentaire-mondial-charge-e-de-budget-et-de-programmation": {
+  "titre": "Budget and Programming Officer",
+  "description": "The World Food Programme is recruiting a Budget and Programming Officer based in Algiers, on an 8-month Special Service Agreement within its Budget Management unit. The role mainly involves leading country strategic plan budgets, monitoring financial performance against budgets, and coordinating resource and funding management. Applications must be submitted only through WFP's official recruitment portal before 2 January 2027.",
+  "niveau": "SSA-L8 level budgeting and programming role; detailed profile not visible in the announcement excerpt",
+  "financement": "Special Service Agreement (SSA) contract, 8 months",
+  "pays": "Algeria (Algiers)"
+ },
+ "canada-jobbank-50895792": {
+  "titre": "Home support worker, Saint-Laurent",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "20,80 CA$ per hour"
  }
 }
