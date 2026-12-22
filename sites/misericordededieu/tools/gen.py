@@ -226,6 +226,12 @@ def patch(rel, fn):
     p = os.path.join(OUT, rel); s = open(p).read(); n = fn(s)
     if n != s: open(p, "w").write(n); written.append(rel + " (maj)")
 
+# Motion design : feuille motion.css sur toutes les pages
+for f in glob.glob(os.path.join(OUT, "**/*.html"), recursive=True):
+    rel = os.path.relpath(f, OUT)
+    if rel.startswith("google"): continue
+    patch(rel, lambda s: s if "/motion.css" in s else s.replace("</head>", '<link rel="stylesheet" href="/motion.css" />\n</head>', 1))
+
 # Pied de page : lien Programme partout
 for f in glob.glob(os.path.join(OUT, "**/*.html"), recursive=True):
     rel = os.path.relpath(f, OUT)

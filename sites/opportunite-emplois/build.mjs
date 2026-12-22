@@ -145,6 +145,32 @@ nav.top a.cv-link{background:#F2B734;color:#1b1200;padding:2px 10px;border-radiu
 .promo.rhp{background:radial-gradient(120% 140% at 100% 0%,#5a3d0b 0%,#1f1606 65%)}
 @media (max-width:720px){.promo{grid-template-columns:1fr}.promo .art{min-height:190px;order:-1}}
 .cvband{background:linear-gradient(90deg,#F2B734,#FFD873);color:#1b1200}.cvband .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:12px;font-weight:700}.cvband a{background:#0B2A24;color:#fff;padding:8px 14px;border-radius:10px;text-decoration:none}.pays .intl b{background:rgba(0,0,0,.12)}
+/* Motion design : seulement transform/opacity, désactivé si « réduire les animations », jamais sur les annonces (.ad) */
+@media (prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.hero{position:relative;overflow:hidden;isolation:isolate}.hero .wrap{position:relative;z-index:1}
+.hero::before{content:"";position:absolute;z-index:0;inset:-40% -20%;pointer-events:none;background:radial-gradient(40% 50% at 20% 30%,rgba(63,196,149,.22),transparent 70%),radial-gradient(35% 45% at 80% 60%,rgba(242,183,52,.16),transparent 70%);animation:oe-aurora 18s ease-in-out infinite alternate}
+@keyframes oe-aurora{from{transform:translate3d(-4%,-2%,0) rotate(0deg)}to{transform:translate3d(4%,3%,0) rotate(8deg)}}
+.hero h1,.hero .lede,.hero .stats{animation:oe-rise .8s cubic-bezier(.2,.7,.2,1) both}.hero .lede{animation-delay:.08s}.hero .stats{animation-delay:.16s}
+@keyframes oe-rise{from{translate:0 16px}to{translate:0 0}}
+h1 em{background:linear-gradient(90deg,#F2B734,#FFE29A,#F2B734);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:oe-shine 6s linear infinite}
+@keyframes oe-shine{to{background-position:-200% 0}}
+.card,.panel,.dest-grid a,.prog,.cv-box{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.card:hover,.dest-grid a:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(10,107,79,.14);border-color:var(--brand)}
+.btn,.tab,.cvband a,nav.top a.cv-link{transition:transform .2s cubic-bezier(.2,.7,.2,1),box-shadow .2s,background-color .2s}
+.btn:hover,.cvband a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.15)}.btn:active,.tab:active{transform:scale(.97)}
+.btn.primary,.promo .btn{position:relative;overflow:hidden}.btn.primary::after,.promo .btn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease}.btn.primary:hover::after,.promo .btn:hover::after{transform:translateX(120%)}
+.chip.new{animation:oe-glow 2.4s ease-in-out infinite}
+@keyframes oe-glow{0%,100%{box-shadow:0 0 0 0 rgba(242,183,52,0)}50%{box-shadow:0 0 0 4px rgba(242,183,52,.25)}}
+.left.soon{animation:oe-tick 1.6s ease-in-out infinite}
+@keyframes oe-tick{0%,100%{opacity:1}50%{opacity:.65}}
+.promo .doc.cv{animation:oe-float 7s ease-in-out infinite}.promo .doc.lm{animation:oe-float 7s ease-in-out -3.5s infinite}.promo .rank{animation:oe-float 6s ease-in-out -1.5s infinite}
+@keyframes oe-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.dest-grid .flag{transition:transform .3s}.dest-grid a:hover .flag{transform:scale(1.15) rotate(-6deg)}
+@supports (animation-timeline:view()){.list .card,.panel,.dest-grid a,.prog,.cv-box,.promo,article.page h2{animation:oe-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 20%}
+@keyframes oe-reveal{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}}
+}
 `;
 
 const LOGO = `<svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#F2B734"/><path d="M9 22V14h16v8a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2Z" fill="#0B2A24"/><path d="M13 14v-2.5A1.5 1.5 0 0 1 14.5 10h5a1.5 1.5 0 0 1 1.5 1.5V14" stroke="#0B2A24" stroke-width="2" fill="none"/></svg>`;

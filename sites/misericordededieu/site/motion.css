@@ -1,0 +1,94 @@
+/* Motion design – Miséricorde de DIEU.
+   Uniquement transform et opacity (fluide sur mobile), rien si l'utilisateur
+   a demandé moins d'animations, et affichage normal sur les navigateurs anciens. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Transition douce entre les pages (Chrome, Edge, Android) */
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
+
+  /* Accueil : rayons de lumière dorée qui tournent lentement */
+  .hero { overflow: hidden; isolation: isolate; }
+  .hero > * { position: relative; z-index: 1; }
+  .hero::before {
+    content: ""; position: absolute; z-index: 0; left: 50%; top: 42%;
+    width: min(1000px, 115vmin); aspect-ratio: 1; translate: -50% -50%; pointer-events: none;
+    background: repeating-conic-gradient(from 0deg at 50% 50%,
+      rgba(201,168,76,.06) 0deg 5deg, transparent 5deg 20deg);
+    -webkit-mask-image: radial-gradient(closest-side, #000 10%, transparent 85%);
+            mask-image: radial-gradient(closest-side, #000 10%, transparent 85%);
+    animation: mdd-rays 120s linear infinite;
+  }
+  /* Poussière de lumière qui monte doucement */
+  .hero::after {
+    content: ""; position: absolute; z-index: 0; inset: 0 0 -100% 0; pointer-events: none;
+    background-image:
+      radial-gradient(1.5px 1.5px at 12% 18%, rgba(232,201,106,.55), transparent 60%),
+      radial-gradient(1px 1px at 72% 34%, rgba(255,255,255,.45), transparent 60%),
+      radial-gradient(1.5px 1.5px at 38% 62%, rgba(232,201,106,.4), transparent 60%),
+      radial-gradient(1px 1px at 86% 78%, rgba(255,255,255,.35), transparent 60%),
+      radial-gradient(2px 2px at 24% 88%, rgba(232,201,106,.35), transparent 60%),
+      radial-gradient(1px 1px at 55% 8%, rgba(255,255,255,.4), transparent 60%);
+    background-size: 100% 50%;
+    animation: mdd-dust 40s linear infinite;
+  }
+  @keyframes mdd-rays { to { transform: rotate(360deg); } }
+  @keyframes mdd-dust { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+
+  /* Entrée en douceur du haut de l'accueil (sans masquer le titre) */
+  .hero-logos, .hero-badge, .hero h1, .hero-sub, .hero-cta {
+    animation: mdd-rise .9s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .hero-badge { animation-delay: .08s; } .hero h1 { animation-delay: .14s; }
+  .hero-sub { animation-delay: .22s; } .hero-cta { animation-delay: .3s; }
+  @keyframes mdd-rise { from { translate: 0 18px; } to { translate: 0 0; } }
+
+  /* Logo : halo qui respire */
+  .nav-logo .logo-icon, .hero-logos img { animation: mdd-breathe 5s ease-in-out infinite; }
+  @keyframes mdd-breathe { 0%, 100% { scale: 1; } 50% { scale: 1.05; } }
+
+  /* Boutons : léger soulèvement et reflet de lumière au survol */
+  .btn-primary, .btn { position: relative; overflow: hidden; transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
+  .btn-primary::after, .btn::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.45) 50%, transparent 70%);
+    transform: translateX(-120%); transition: transform .7s ease;
+  }
+  .btn-primary:hover::after, .btn:hover::after { transform: translateX(120%); }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(201,168,76,.28); }
+  .btn-primary:active, .btn:active { transform: translateY(0) scale(.98); }
+
+  /* Cartes : soulèvement et bordure dorée au survol */
+  .channel-card, .cta-box, .founder, .prayer {
+    transition: transform .35s cubic-bezier(.2,.7,.2,1), border-color .35s, box-shadow .35s;
+  }
+  .channel-card:hover, .cta-box:hover {
+    transform: translateY(-4px); border-color: rgba(201,168,76,.35);
+    box-shadow: 0 18px 40px rgba(0,0,0,.35);
+  }
+  .channel-card::before { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+  .channel-card:hover::before { transform: translate(-30px, 30px) scale(1.4); }
+  .topic-pill { display: inline-block; transition: transform .2s, background-color .2s, border-color .2s; }
+  .topic-pill:hover { transform: translateY(-2px); background-color: rgba(201,168,76,.16); border-color: rgba(201,168,76,.5); }
+  .archive h2 a, .pager a, .daynav a { transition: color .2s; }
+
+  /* Versets : le filet doré se dessine à l'apparition */
+  blockquote.verse { position: relative; }
+
+  /* Apparition au défilement, sans JavaScript (navigateurs récents) */
+  @supports (animation-timeline: view()) {
+    .channel-card, .topic-pill, .founder, .cta-box, .cta-final, blockquote.verse, .prayer,
+    .archive li, article.entry h2, .section-title, .section-tag, .section-desc, ul.horaire li, .psalm p {
+      animation: mdd-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+    @keyframes mdd-reveal {
+      from { opacity: 0; translate: 0 26px; scale: .985; }
+      to { opacity: 1; translate: 0 0; scale: 1; }
+    }
+    .divider {
+      animation: mdd-draw linear both; animation-timeline: view(); animation-range: entry 0% cover 30%;
+    }
+    @keyframes mdd-draw { from { scale: 0 1; } to { scale: 1 1; } }
+  }
+}
