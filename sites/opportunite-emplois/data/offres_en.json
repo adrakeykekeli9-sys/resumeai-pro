@@ -266,12 +266,6 @@
   "niveau": "Senior professional",
   "financement": "Paid position"
  },
- "wv-assistant-sante-bunia": {
-  "titre": "Health Assistant (Ebola response), Bunia",
-  "description": "Supporting World Vision's health activities in the Ebola response in Bunia. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Health professional",
-  "financement": "Paid position"
- },
  "crs-responsable-administratif-kinshasa": {
   "titre": "Administrative Manager, Kinshasa",
   "description": "Administrative management of the CRS office in Kinshasa. Read the official posting for the exact profile and how to apply.",
@@ -398,18 +392,6 @@
   "titre": "Junior Accountant, Accounts Receivable",
   "description": "Junior accountant at One Acre Fund's Rwanda headquarters, with health insurance. Read the official posting for the exact profile and how to apply.",
   "niveau": "Recent accounting graduate",
-  "financement": "Paid position"
- },
- "wv-assistant-wash-bunia": {
-  "titre": "WASH Assistant, Bunia",
-  "description": "Local fixed-term contract supporting World Vision's water, sanitation and hygiene activities in Ituri. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Water, sanitation and hygiene technician",
-  "financement": "Paid position"
- },
- "wv-coordinateur-rh-bunia": {
-  "titre": "People & Culture (HR) Coordinator, Bunia",
-  "description": "Local fixed-term contract coordinating World Vision's human resources management in Ituri. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Experienced professional (HR)",
   "financement": "Paid position"
  },
  "action-education-directeur-niger": {
@@ -4972,5 +4954,73 @@
   ],
   "postuler": "Send a CV and cover letter to rh@dkomgroup.com with the subject \"Candidature au poste d'Assistante comptable\", by 30 December 2026.",
   "conseil": "The group runs several businesses: show in your letter that you can keep separate cash and bank accounts without mixing them. Name the accounting software you use and give an example of a bank reconciliation you completed."
+ },
+ "expertise-france-expert-e-en-finance-durable-et-accompagnement-institu-2": {
+  "titre": "Sustainable Finance Expert and Regional Institutional Support (WASOP SBE)",
+  "description": "Expertise France is recruiting a sustainable finance expert to support the BIDC and ECOWAS in implementing the WASOP blue economy programme, particularly the BIDC climate/ocean strategy. The assignment is based in Lomé on site for up to six months. Applications must be submitted through Expertise France's official recruitment portal before 15 January 2027 at 12:00 UTC.",
+  "niveau": "Sustainable finance expert: mastery of climate and sustainable finance mechanisms, good knowledge of regional development finance institutions and ECOWAS public programming mechanisms",
+  "financement": "Service contract (individual expert), maximum 90 person-days over 6 months, starting January 2027",
+  "pays": "Togo (Lomé)"
+ },
+ "catholic-relief-services-responsable-des-produits-pharmaceutiques-et-m": {
+  "titre": "Pharmaceutical and Medical Supplies Manager",
+  "description": "Catholic Relief Services is recruiting a Pharmaceutical and Medical Supplies Manager for its Global Fund malaria project in Niger. The role oversees procurement, storage, distribution and inventory management of health products, in coordination with national health authorities. Applications must be submitted online through CRS's official recruitment portal before 11 January 2027. Announcement relayed by HumanitaireHub.",
+  "niveau": "Bachelor's degree in pharmacy, supply chain management or a related field, at least 5 years of experience managing pharmaceutical and/or medical products, working proficiency in French and English",
+  "financement": "Full-time, Global Fund malaria project, supervisory position, travel up to 20%",
+  "pays": "Niger"
+ },
+ "conseil-norvegien-pour-les-refugies-responsable-rh-et-administration-c": {
+  "titre": "HR and Administration Manager Cameroon & CAR",
+  "description": "The Norwegian Refugee Council is recruiting an HR and Administration Manager for its merged national office covering Cameroon and the Central African Republic, based in Yaoundé. The role covers HR strategy, recruitment, performance management and harmonising processes across both countries. Applications must be submitted online through the NRC's official recruitment portal before 8 January 2027; email applications are not accepted.",
+  "niveau": "Master's degree in human resources management, business administration or a related field, at least 5 years' experience as a senior HR manager in a humanitarian or recovery context, fluent in English and French",
+  "financement": "12-month fixed-term contract, renewable, full-time, NRC national salary scale grade 9",
+  "pays": "Cameroon (Yaoundé)"
+ },
+ "plan-international-facilitateur-technique-senior-tsfp": {
+  "titre": "Senior TSFP Technical Facilitator",
+  "description": "Plan International is recruiting a senior technical facilitator to coordinate the daily running of the Targeted Supplementary Feeding Programme across the Borena and neighbouring woredas in Oromia. The role involves supporting food distribution points, quality monitoring and reporting in line with IMAM guidelines and WFP requirements. Applications must be submitted online through Plan International's careers portal by 26 December 2026.",
+  "niveau": "Bachelor's degree or diploma in nursing, public health or a related health field, with 2 to 3 years of relevant nutrition programme experience (TSFP, CMAM or MHNT), practical knowledge of the national IMAM protocol, good English and mandatory fluency in the local language Afar Oromo.",
+  "financement": "Fixed-term contract, full-time",
+  "pays": "Ethiopia (Borena, Oromia)"
+ },
+ "unicef-consultant-senior-en-appui-au-pilotage-strategique-et-a-la-coor": {
+  "titre": "Senior Consultant for Strategic Steering Support and Coordination of Programme Budget Implementation",
+  "description": "UNICEF is recruiting a senior consultant to be placed with the Cabinet of the Minister of Economy, Finance and Budget in Conakry, Guinea. The role supports strategic steering and coordination of the programme budget reform. Applications must be submitted online through the UNICEF careers portal before 27 December 2026.",
+  "niveau": "Master's degree in public finance, economics or public administration (doctorate accepted) and at least 15 years of experience in public finance management and programme budgeting; French required, English an asset",
+  "financement": "5.5-month consultancy based in the office in Conakry (remuneration not specified in the advertisement)",
+  "pays": "Guinea (Conakry)"
+ },
+ "programme-des-volontaires-des-nations-unies-agent-de-protection-de-l-e": {
+  "titre": "Child Protection Officer (International Volunteer)",
+  "description": "The United Nations Volunteers programme, host entity for MINUSCA, is recruiting a child protection officer for an on-site post in Birao, Central African Republic. The volunteer will advise the mission on child protection, monitor and report grave violations against children, and coordinate liaison with local authorities and partners. Applications must be submitted online through the official United Nations Volunteers portal before 5 January 2027.",
+  "niveau": "Bachelor's degree in law, social sciences, international relations or a similar field; 5 years of experience in human rights and child protection; international experience required; fluent French, working English, fluent Arabic",
+  "financement": "UN Volunteers international volunteer assignment, from 1 February to 30 June 2027 (extendable depending on mission mandate), on-site post, family not permitted",
+  "pays": "Central African Republic (Birao)"
+ },
+ "coopi-cooperation-internationale-chef-de-projet": {
+  "titre": "Project Manager",
+  "description": "COOPI, an NGO present in the Central African Republic since 1974, is recruiting a project manager based in Bozoum to lead implementation, administrative and financial management, security and team coordination for a humanitarian and development project. The role also involves relations with donors, the consortium and local authorities. Applications must be submitted online through COOPI's official careers portal before 11 January 2027.",
+  "niveau": "Degree in political science, development, humanitarian aid or a related field, with at least 3 years of field experience in development cooperation and humanitarian aid; excellent French required, English a plus.",
+  "financement": "12-month contract, starting mid-January 2027, with round-trip flights, health and accident insurance, visa and work permit costs covered, and 5 days of rest and recuperation (R&R) every three months.",
+  "pays": "Central African Republic (Bozoum)"
+ },
+ "world-vision-international-stagiaire-en-affaires-humanitaires": {
+  "titre": "Humanitarian Affairs Intern",
+  "description": "World Vision International is recruiting an intern for its Humanitarian Affairs department covering West Africa, based in Dakar. The role involves tracking early warning data, updating information on humanitarian actors, and supporting workshop logistics. Applications must be submitted online through World Vision's official recruitment portal by 4 January 2027, and the position is open to local candidates only.",
+  "niveau": "University degree in management, political science, community development, business administration or technical fields (health, WASH, agronomy); excellent French, good English; prior humanitarian experience is an asset",
+  "financement": "Full-time internship, salary not specified",
+  "pays": "Senegal (Dakar)"
+ },
+ "canada-jobbank-50938012": {
+  "titre": "Maintenance mechanic, Edmonton",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "45,73 CA$ à 51,27 CA$ per hour"
+ },
+ "canada-jobbank-50894861": {
+  "titre": "Cafeteria supervisor, Yamachiche",
+  "description": "French-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "17,50 CA$ à 20,00 CA$ per hour"
  }
 }
