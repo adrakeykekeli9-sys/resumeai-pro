@@ -2,6 +2,34 @@
  "maj": "2026-12-22",
  "offres": [
   {
+   "id": "core-mh-atelier-migration-sante-addis-abeba-2027",
+   "type": "formation",
+   "titre": "Atelier « Migration et santé » pour jeunes chercheurs africains, Addis-Abeba 2027",
+   "organisme": "CoRE-MH, avec l'Université d'Uppsala et l'Université d'Addis-Abeba (co-organisé par le centre collaborateur OMS et UNU Global Health)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "niveau": "Doctorant (au moins 2 ans de thèse), postdoctorant, jeune enseignant-chercheur ou chercheur en début de carrière ; moins de 36 ans",
+   "financement": "Atelier de 5 jours en présentiel, mars 2027 ; candidature gratuite (les candidats européens couvrent leurs propres frais)",
+   "dateLimite": "2026-12-30",
+   "publie": "2026-12-22",
+   "international": true,
+   "lien": "https://migration.org.za/call-for-applications-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+   "description": "Le CoRE-MH organise en mars 2027 à Addis-Abeba un atelier de dialogue politique et de formation de 5 jours sur la migration et la santé en Afrique, avec l'Université d'Uppsala et l'Université d'Addis-Abeba. Il est co-organisé par le centre collaborateur de l'OMS sur les données de migration et santé et par UNU Global Health, avec l'ACSRM de l'Union africaine, l'OIM, l'ACMS (Wits) et l'OMS. Candidatures jusqu'au 30 décembre 2026, appel publié par l'ACMS.",
+   "missions": [
+    "Participer aux 5 jours complets de l'atelier à Addis-Abeba (Éthiopie) en mars 2027.",
+    "Échanger avec des chercheurs et des responsables politiques sur la migration et la santé en Afrique.",
+    "Rédiger un article de blog pour le site du CoRE-MH après l'atelier."
+   ],
+   "profil": [
+    "Chercheur en début de carrière, doctorant ayant au moins 2 ans de thèse, postdoctorant ou jeune enseignant-chercheur rattaché à une institution africaine.",
+    "Passeport d'un pays africain, ou résidence de longue durée en Afrique.",
+    "Moins de 36 ans.",
+    "Travaux de recherche sur la migration et la santé en Afrique.",
+    "Maîtrise de l'anglais."
+   ],
+   "postuler": "Lisez l'appel sur le site de l'ACMS puis remplissez le formulaire en ligne de l'Université d'Uppsala (lien « apply here » de l'appel) avant le 30 décembre 2026. Questions : info@migration.org.za.",
+   "conseil": "L'atelier relie la recherche et les politiques publiques : présentez votre recherche en une phrase et dites quelle décision politique elle pourrait éclairer. L'anglais est exigé, rédigez la candidature en anglais soigné. Les candidatures de communautés sous-représentées sont fortement encouragées."
+  },
+  {
    "id": "monusco-senior-ddr-officer-p5-kinshasa",
    "type": "emploi",
    "secteur": "onu",
