@@ -1,6 +1,38 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "offres": [
+  {
+   "id": "dkom-group-assistante-comptable-lome",
+   "type": "emploi",
+   "titre": "Assistante comptable (H/F)",
+   "organisme": "DKOM GROUP",
+   "pays": "Togo (Lomé)",
+   "contrat": "CDI",
+   "niveau": "Bac+2 en comptabilité, finance ou gestion",
+   "financement": "CDI à pourvoir immédiatement ou à convenir",
+   "dateLimite": "2026-12-30",
+   "publie": "2026-12-22",
+   "international": false,
+   "lien": "https://www.emploitogo.info/dkom-group-recrute-30-12-2026/",
+   "description": "DKOM GROUP recrute à Lomé une assistante comptable en CDI pour renforcer son équipe administrative et financière. Le poste couvre la saisie comptable, le suivi des caisses et des banques, la facturation et l'appui à la paie. Avis de recrutement ouvert jusqu'au 30 décembre 2026, candidature par e-mail. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Saisir et suivre les opérations comptables du quotidien, recettes et dépenses comprises.",
+    "Suivre les caisses et les mouvements bancaires, et faire les rapprochements bancaires.",
+    "Préparer et contrôler les factures des clients et des fournisseurs.",
+    "Suivre les paiements, les créances et les dettes.",
+    "Préparer les éléments de paie et contribuer aux rapports financiers périodiques.",
+    "Classer et archiver les pièces comptables."
+   ],
+   "profil": [
+    "Bac+2 au minimum en comptabilité, finance ou gestion.",
+    "Idéalement un an d'expérience à un poste similaire.",
+    "Bonne connaissance du référentiel SYSCOHADA.",
+    "Maîtrise d'Excel, de la bureautique et d'un logiciel de comptabilité.",
+    "Rigueur, discrétion, intégrité et sens de l'organisation."
+   ],
+   "postuler": "Envoyez un CV et une lettre de motivation à rh@dkomgroup.com avec l'objet « Candidature au poste d'Assistante comptable », au plus tard le 30 décembre 2026.",
+   "conseil": "Le groupe a plusieurs activités : montrez dans votre lettre que vous savez tenir des caisses et des comptes bancaires séparés sans les mélanger. Citez le logiciel comptable que vous utilisez et un exemple de rapprochement bancaire que vous avez bouclé."
+  },
   {
    "id": "monusco-telecommunications-assistant-fs5-kinshasa",
    "type": "emploi",
