@@ -2,6 +2,126 @@
  "maj": "2026-12-22",
  "offres": [
   {
+   "id": "intersos-coordinateur-protection-bamako",
+   "type": "emploi",
+   "titre": "Coordinateur(trice) de protection, INTERSOS Mali",
+   "organisme": "INTERSOS",
+   "pays": "Mali (Bamako)",
+   "contrat": "CDD, poste national à temps plein",
+   "niveau": "Licence (sciences sociales, psychologie, travail social, droits humains, DIH…) et 8 ans d'expérience en ONG",
+   "financement": "Début le 1er février 2027 ; candidatures internes et externes",
+   "dateLimite": "2027-01-01",
+   "publie": "2026-12-22",
+   "international": false,
+   "lien": "https://fongim.org/offres-emploi-detail/recrutement-dune-coordinateurtrice-de-protection",
+   "description": "INTERSOS recrute un(e) coordinateur(trice) de protection basé(e) à Bamako, avec des missions dans ses zones d'intervention au Mali (avis CDM/INTERSOS/MALI-047/12/2026). Le poste définit et coordonne la stratégie et le programme de protection de la mission, et encadre l'équipe de protection. CDD, poste national, début le 1er février 2027. Candidature en ligne jusqu'au 1er janvier 2027 à 17 h. Annonce relayée par le FONGIM (Forum des ONG internationales au Mali).",
+   "missions": [
+    "Concevoir la stratégie de protection de la mission et la théorie du changement, alignées sur la stratégie mondiale d'INTERSOS.",
+    "Rédiger les procédures (gestion de cas, monitoring de protection, cash, juridique, MHPSS, protection communautaire) et veiller à leur respect.",
+    "Former et encadrer l'équipe de protection : audits de cas, formations, évaluations de performance.",
+    "Analyser chaque trimestre les données de protection et produire les rapports mensuels et périodiques.",
+    "Intégrer le genre, l'inclusion, le handicap et l'âge, et la protection dans les autres secteurs.",
+    "Représenter INTERSOS dans les groupes de travail protection et VBG et auprès des bailleurs et partenaires."
+   ],
+   "profil": [
+    "Licence en sciences sociales, psychologie, travail social, droits humains, droit international humanitaire ou domaine proche ; master souhaité.",
+    "Au moins 8 ans d'expérience en ONG dans des pays en développement, dont 5 ans dans des rôles techniques de protection.",
+    "Expérience de la gestion de cas et de la protection communautaire, et des urgences avec déplacements internes.",
+    "Français parlé et écrit obligatoire ; langues locales (bambara, sonrhaï, peulh…) souhaitées.",
+    "Maîtrise de Word, Excel et Internet, et bonnes capacités de rapportage et d'analyse de données."
+   ],
+   "postuler": "Candidature uniquement en ligne, avec le lien « Postuler » de l'avis publié sur le site du FONGIM, avant le vendredi 1er janvier 2027 à 17 h. Joignez un CV avec au moins 3 références, une lettre de motivation et une copie de la carte d'identité ou du passeport. Aucun frais de dossier.",
+   "conseil": "L'avis insiste sur les procédures et la qualité technique : citez les SOP que vous avez rédigées (gestion de cas, monitoring de protection) et le nombre de personnes que vous avez encadrées. Préparez vos 3 références à l'avance, elles sont obligatoires dans le CV."
+  },
+  {
+   "id": "ville-de-paris-10-doctorats-cifre-2027",
+   "type": "emploi",
+   "titre": "10 contrats doctoraux Cifre à la Ville de Paris (toutes disciplines)",
+   "organisme": "Ville de Paris",
+   "pays": "France (Paris)",
+   "contrat": "Contrat Cifre de 3 ans à temps plein (agent contractuel de droit privé)",
+   "niveau": "Master (toutes disciplines) et projet de thèse lié aux missions de la Ville de Paris",
+   "financement": "29 046 € bruts par an (barème 2026), frais d'inscription universitaire inclus ; début le 1er novembre 2027",
+   "dateLimite": "2027-03-01",
+   "publie": "2026-12-22",
+   "international": true,
+   "lien": "https://www.paris.fr/pages/cifre-un-dispositif-d-accueil-de-doctorants-a-paris-candidatez-en-ligne-4222",
+   "description": "La Ville de Paris recrute 10 doctorant(e)s en contrat Cifre pour une thèse de trois ans débutant le 1er novembre 2027, au sein de ses services. Toutes les disciplines sont éligibles : on peut choisir un sujet dans la revue des sujets proposés par la Ville ou proposer un sujet libre lié à ses missions. Rémunération de 29 046 € bruts par an. Dossier en ligne jusqu'au lundi 1er mars 2027 à midi.",
+   "missions": [
+    "Préparer une thèse de doctorat sur un sujet qui intéresse la Ville de Paris, au sein d'un service municipal.",
+    "Partager 35 heures par semaine entre les locaux de la Ville et ceux du laboratoire de rattachement.",
+    "Réaliser des missions confiées par la Ville en lien avec la recherche et participer aux événements recherche.",
+    "Remplir les formulaires de suivi de 1re et 2e année (ANRT et direction de rattachement).",
+    "Produire un livrable opérationnel pour la direction d'accueil avant la fin de la 3e année."
+   ],
+   "profil": [
+    "Toutes disciplines de recherche (la revue des sujets 2027 n'est pas limitative).",
+    "Un sujet de thèse en lien avec les missions et compétences de la Ville de Paris.",
+    "Un laboratoire de rattachement et un encadrement de thèse (la Ville ne verse rien aux laboratoires)."
+   ],
+   "postuler": "Déposez le dossier en ligne avec le formulaire indiqué sur la page de la Ville de Paris (teleservices.paris.fr), avant le lundi 1er mars 2027 à 12 h. Lisez d'abord l'appel à candidatures et la revue des sujets (PDF sur la même page). Questions : dae-recherche@paris.fr.",
+   "conseil": "Partez de la revue des sujets 2027 et montrez à quel service municipal votre thèse sera utile et quel livrable concret vous lui laisserez. Contactez tôt un directeur de thèse : sans laboratoire d'accueil, le dossier Cifre ne tient pas."
+  },
+  {
+   "id": "saferworld-senior-programme-lead-afrique-ouest",
+   "type": "emploi",
+   "titre": "Responsable principal(e) de programme, Afrique de l'Ouest (Senior Programme Lead)",
+   "organisme": "Saferworld",
+   "pays": "Afrique de l'Ouest (Ghana, Côte d'Ivoire ou Bénin)",
+   "contrat": "Contrat temporaire à temps plein, grade F",
+   "niveau": "Profil senior : sensibilité aux conflits et liens environnement, conflits et paix",
+   "financement": "Rémunération selon le grade F et le lieu d'affectation",
+   "dateLimite": "2027-01-11",
+   "publie": "2026-12-22",
+   "international": true,
+   "lien": "https://saferworld-global.current-vacancies.com/Jobs/Advert/4415872?cid=3345",
+   "description": "Saferworld recrute un(e) responsable principal(e) de programme au sein de son unité de conseil sur les conflits, basé(e) au Ghana, en Côte d'Ivoire ou au Bénin. Le poste accompagne le lancement d'un programme de quatre ans (consortium Saferworld, Nitidae, Global Shea Alliance) sur la sensibilité aux conflits et l'économie verte dans les paysages de conservation PoMoCo et WAP (Bénin, Niger, Ghana, Burkina Faso), lié au programme NaturAfrica de l'Union européenne. Candidature en ligne jusqu'au 11 janvier 2027.",
+   "missions": [
+    "Piloter, côté Saferworld, la mise en place d'un nouveau programme de quatre ans sur la sensibilité aux conflits, l'économie verte et la conservation.",
+    "Développer des approches intégrées pour les paysages de conservation PoMoCo et WAP (Bénin, Niger, Ghana, Burkina Faso).",
+    "Apporter conseil et appui technique aux institutions pour intégrer la sensibilité aux conflits, notamment par l'accompagnement et le renforcement des capacités.",
+    "Contribuer aux approches utiles au programme NaturAfrica de l'Union européenne."
+   ],
+   "profil": [
+    "Solide expertise technique en sensibilité aux conflits.",
+    "Expérience des questions croisant environnement, conflits et paix.",
+    "Profil expérimenté, capable d'installer un nouveau programme.",
+    "Dossier de candidature à rédiger en anglais."
+   ],
+   "postuler": "Postulez en ligne sur la page de recrutement de Saferworld avant le 11 janvier 2027 à 23 h 59 (heure de Londres). Questions : people@saferworld.org.uk.",
+   "conseil": "Le recrutement passe par un entretien vidéo puis un entretien final avec exercice. Préparez un exemple concret où votre analyse de sensibilité aux conflits a changé la façon dont un projet environnemental ou de développement a été mené."
+  },
+  {
+   "id": "luxdev-programme-officers-rof-cotonou-lome",
+   "type": "emploi",
+   "titre": "Chargés de programme (Programme Officers), bureau régional de Cotonou",
+   "organisme": "LuxDev (Agence luxembourgeoise pour la coopération au développement)",
+   "pays": "Bénin (Cotonou) et Togo (Lomé)",
+   "contrat": "Contrat à durée illimitée",
+   "niveau": "Diplôme universitaire (économie, droit, sociologie, agronomie, ingénierie…) et 5 ans d'expérience en gestion de projets",
+   "financement": "2 postes (un à Cotonou, un à Lomé), démarrage le 1er mars 2027",
+   "dateLimite": "2027-01-17",
+   "publie": "2026-12-22",
+   "international": false,
+   "lien": "https://careers.luxdev.lu/job/Programme-Officers-ROF-Cotonou/1381883455/",
+   "description": "LuxDev recrute deux chargés de programme pour son bureau régional de Cotonou : un poste basé à Cotonou (Bénin) et un à Lomé (Togo). Sous la direction du représentant régional, ils appuient la formulation, l'exécution, le suivi et la clôture des projets de la coopération luxembourgeoise. Contrat à durée illimitée, démarrage le 1er mars 2027, candidature en ligne jusqu'au 17 janvier 2027.",
+   "missions": [
+    "Analyser le contexte du pays partenaire : situation socio-économique et politique, risques, systèmes nationaux et capacités des partenaires.",
+    "Appuyer la formulation des projets : collecte de données, comité de formulation, document technique et financier.",
+    "Appuyer l'exécution : démarrage des programmes, programmation, comités de pilotage, rapports périodiques et clôture.",
+    "Renforcer la gestion axée sur les résultats et le dispositif de suivi (indicateurs, tableaux de bord, évaluations).",
+    "Organiser des expertises thématiques pour les projets et contribuer à la gestion des connaissances.",
+    "Veiller à la qualité, aux audits et au respect des règles de communication de l'Agence."
+   ],
+   "profil": [
+    "Formation universitaire en économie, droit, sociologie, agronomie, ingénierie ou dans un secteur prioritaire de LuxDev.",
+    "Cinq ans d'expérience en gestion de projets ou dans une fonction similaire.",
+    "Dont au moins deux ans dans un pays en développement."
+   ],
+   "postuler": "Candidature uniquement en ligne, avec le bouton « Postuler » de l'offre sur le site carrières de LuxDev, avant le 17 janvier 2027. Indiquez si vous visez le poste de Cotonou ou celui de Lomé.",
+   "conseil": "LuxDev cherche surtout des gens du cycle de projet : citez un projet que vous avez suivi de la formulation à la clôture, avec un document technique et financier ou un cadre logique que vous avez rédigé. Montrez aussi votre maîtrise du suivi par indicateurs."
+  },
+  {
    "id": "core-mh-atelier-migration-sante-addis-abeba-2027",
    "type": "formation",
    "titre": "Atelier « Migration et santé » pour jeunes chercheurs africains, Addis-Abeba 2027",
