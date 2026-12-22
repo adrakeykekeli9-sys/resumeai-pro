@@ -1524,7 +1524,22 @@
   "description": "Solar energy start-up JAZA is hiring six field engineers in Togo through Talents Plus Conseils. Ad relayed by JobRelais; apply by email to the address given.",
   "niveau": "Electrical or solar energy engineer",
   "financement": "Paid positions",
-  "pays": "Togo"
+  "pays": "Togo",
+  "missions": [
+   "Troubleshoot faulty battery packs in the region to keep defects below 2%, and log data correctly.",
+   "Monitor solar hub energy and metrics to prevent downtime, and travel to hubs for repairs.",
+   "Test new products and firmware, and commission new hubs.",
+   "Send daily, weekly and monthly reports on hub status.",
+   "Plan weekly field visits and keep the equipment inventory."
+  ],
+  "profil": [
+   "Bachelor's degree in renewable energy engineering, electrical engineering or a related field.",
+   "Two to three years of experience troubleshooting and maintaining electronic devices.",
+   "Bilingual French-English.",
+   "Skilled with diagnostic tools and data analysis.",
+   "Independent, able to prioritise and a team player."
+  ],
+  "conseil": "The ad sets numeric targets (under 2% defective packs): show a measurable troubleshooting or maintenance result in your CV, and add a short paragraph in English since bilingualism is required."
  },
  "enabel-cote-ivoire-project-event-officer": {
   "titre": "Project and Event Officer – CALAO programme",
@@ -1574,13 +1589,6 @@
   "niveau": "Rights defenders, journalists, technologists and researchers",
   "financement": "Stipend of US$500 per month",
   "pays": "International (online)"
- },
- "pnue-stage-nairobi-gouvernance-environnementale": {
-  "titre": "UNEP Internship – Environmental Governance and Peacebuilding",
-  "description": "UNEP offers an internship in Nairobi on environmental governance and peacebuilding in Somalia. Check the deadline on the official UN careers portal (288670).",
-  "niveau": "Master's student or recent graduate",
-  "financement": "Unpaid internship",
-  "pays": "Kenya (Nairobi)"
  },
  "canada-jobbank-50707901": {
   "titre": "Pharmacy Technical Assistant, Québec City",
@@ -3684,14 +3692,44 @@
   "description": "IT Village, an NGO based in Dapaong in the Savanes region, is hiring a driver to transport staff and goods and to handle the day-to-day upkeep of the organisation's vehicles. Applications (CV, cover letter stating salary expectations and availability, and a certified copy of the driving licence) must be sent by email to the address given in the advertisement, no later than 30 December 2026. Advertisement relayed by JobRelais.",
   "niveau": "BEPC or secondary school level, professional experience driving goods transport vehicles, category B and C driving licence required",
   "financement": "12-month fixed-term contract, full-time, renewable (salary not specified)",
-  "pays": "Togo (Dapaong)"
+  "pays": "Togo (Dapaong)",
+  "missions": [
+   "Transport ONG IT VILLAGE staff and goods.",
+   "Run internal errands and deliver outgoing mail.",
+   "Carry out daily vehicle care and oversee repairs.",
+   "Track oil-change, roadworthiness test and insurance deadlines.",
+   "Keep the vehicle logbook and dashboard records up to date."
+  ],
+  "profil": [
+   "Lower-secondary (BEPC) or secondary level.",
+   "B and C driving licences required.",
+   "Work experience, including driving goods vehicles.",
+   "Punctual, good eyesight, knows road-safety rules and stays calm at the wheel."
+  ],
+  "postuler": "Send a CV, a cover letter stating expected salary and availability, and a certified copy of your licence to grh@hopitalbrauncinkasse.com, subject \"Recrutement Chauffeur\", by 30 December 2026.",
+  "conseil": "The job is based in Dapaong with town and rural trips: mention the Savanes region roads you know and the type of truck you have driven. Do not forget the certified licence copy, which is often missing."
  },
  "groupe-eddap-community-manager-experimente-e-cdd-de-3-mois": {
   "titre": "Experienced Community Manager (3-month fixed-term contract)",
   "description": "GROUPE EDDAP, a company providing professional cleaning, pest control and staff placement services, is recruiting an experienced Community Manager for a three-month assignment in Lomé (Agoè-Cacavéli), starting January 2027. The role aims to grow the company's digital presence and attract new clients through social media. Applications (CV and portfolio) should be sent by email or WhatsApp as listed in the advert, before 25 December 2026. Announcement relayed by EmploiTogo.",
   "niveau": "At least 5 years of community management experience; strong command of social media (Facebook, TikTok, Instagram, WhatsApp Business), advertising copywriting, Canva, Photoshop, CapCut",
   "financement": "3-month fixed-term contract starting January 2027; salary not specified",
-  "pays": "Togo (Lomé)"
+  "pays": "Togo (Lomé)",
+  "missions": [
+   "Define and run a digital communication strategy tied to the company's business goals.",
+   "Manage Facebook, TikTok, Instagram and other pages following an editorial calendar.",
+   "Create visuals, posters and promotional videos on cleaning and pest-control services.",
+   "Launch and monitor sponsored campaigns to generate leads and convert them into customers.",
+   "Answer messages and comments, monitor competitors and deliver regular reports with figures."
+  ],
+  "profil": [
+   "At least five years of community management experience.",
+   "Excellent command of Facebook, TikTok, Instagram and WhatsApp Business.",
+   "Skilled with Canva, Photoshop, CapCut or similar, plus scheduling and analytics tools.",
+   "Strong writing and online advertising knowledge.",
+   "A plus: experience in service businesses (cleaning, hygiene, real estate)."
+  ],
+  "conseil": "A portfolio is required: pick three projects with results (followers gained, leads, sales) and, if possible, a short before/after video of a service, the ideal format for a cleaning company."
  },
  "unesco-agent-de-liaison-de-projet": {
   "titre": "Project Liaison Officer",
@@ -3764,7 +3802,20 @@
   "titre": "RIZAO programme: 2,500 young people in rice farming",
   "description": "Under the RIZAO programme, INADES-Formation Togo and MEDA are calling for applications to support 2,500 young people aged 18 to 35, including 2,000 women and girls, in rice production. Selected participants receive practical training, seeds, fertiliser, ploughing services and support in management and marketing. The target areas are Dapaong, Mango, Sotouboua, Apéssito and Agomé Glozou; applications close on 31 December 2026. Listing relayed by EmploiTogo.",
   "niveau": "Young people aged 18 to 35 (priority to women and girls)",
-  "financement": "Free: training, seeds, fertiliser, ploughing and coaching"
+  "financement": "Free: training, seeds, fertiliser, ploughing and coaching",
+  "missions": [
+   "Hands-on training in rice production.",
+   "Seeds, fertiliser and ploughing services.",
+   "Support in farm management and agricultural entrepreneurship.",
+   "Help selling the harvest."
+  ],
+  "profil": [
+   "Young people aged 18 to 35 who want to start in rice farming.",
+   "Strong priority for women and girls (2,000 of the 2,500 places).",
+   "Living in or moving to Dapaong, Mango, Sotouboua, Apéssito or Agomé Glozou."
+  ],
+  "postuler": "Request the terms of reference and form from procurement.togo@inadesfo.net or download them at www.inadesformation.net, then submit before 31 December 2026 at 11 pm (tel. +228 91 38 53 32).",
+  "conseil": "Fill in the \"new young farmers – 2027-2028 season\" form and describe the plot you can farm precisely (location, size, water access). Women hold most places: do apply."
  },
  "impact-initiatives-adjoint-representant-multi-pays-afrique-ouest-dakar": {
   "titre": "Deputy Multi-Country Representative, West Africa",
@@ -4127,7 +4178,22 @@
   "description": "Mutuelle AKWABA, a decentralized financial system based in Tsévié, is recruiting eleven staff to strengthen its credit, internal control, agricultural financing and tontine activities. Applications are sent by e-mail to the address given in the advertisement, before 25 December 2026 at 17:00 GMT. Advertisement relayed by JobRelais.",
   "niveau": "BAC+2 for portfolio managers and permanent controller; agricultural technician diploma (INFA Tové or equivalent); baccalauréat for tontine promoters; motorcycle licence required for some positions",
   "financement": "One-year fixed-term contract after a 6-month probation period, subject to satisfactory evaluation (salary not specified)",
-  "pays": "Togo (Tsévié)"
+  "pays": "Togo (Tsévié)",
+  "missions": [
+   "Portfolio managers: canvass markets to find new borrowing members.",
+   "Welcome and advise members on the Mutual's credit products.",
+   "Analyse loan applications (business visit, repayment capacity) and present them to the credit committee.",
+   "Monitor disbursed loans and collect instalments and arrears.",
+   "Improve portfolio quality (outstanding loans, number of borrowers, PAR) and report on activity."
+  ],
+  "profil": [
+   "Portfolio managers: at least a two-year degree in finance, accounting, management, banking or microfinance.",
+   "Relevant experience, ideally in microfinance.",
+   "Command of financial analysis, credit risk and debt collection.",
+   "Word, Excel and microfinance software; able to ride a motorbike.",
+   "Honest, thorough and comfortable in the field."
+  ],
+  "conseil": "For credit jobs, give figures on your past portfolio (number of clients, outstanding loans, PAR rate): that is what a mutual looks at. Say whether you have a motorbike and licence, since the work is in the field."
  },
  "cabinet-lucreatif-senior-office-manager-h-f": {
   "titre": "Senior Office Manager (M/F)",
@@ -4453,7 +4519,23 @@
   "titre": "Associate Public Information Officer, Radio Okapi (NO-B)",
   "description": "MONUSCO is recruiting associate public information officers in Kinshasa to supervise a newsroom shift at Radio Okapi, under the national public information officer. Open to Congolese nationals only. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's in communication, journalism or a related field (bachelor's with experience accepted)",
-  "financement": "National Professional Officer post at grade NO-B"
+  "financement": "National Professional Officer post at grade NO-B",
+  "missions": [
+   "Supervise a Radio Okapi newsroom shift and check stories for accuracy and balance before broadcast.",
+   "Produce radio content in French and national languages, and maintain links with local media, civil society and authorities.",
+   "Monitor news and public opinion and prepare notes for management.",
+   "Train and coach Radio Okapi journalists, interns and correspondents.",
+   "Write human-interest stories and content for the radio's website and social media."
+  ],
+  "profil": [
+   "Master's degree in communication, journalism, international relations or public administration (bachelor's with experience accepted).",
+   "At least two years of experience in public information or journalism.",
+   "Radio journalism and team coordination experience required.",
+   "French required, English desirable.",
+   "National position open to nationals of the DR Congo only."
+  ],
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 31 December 2026.",
+  "conseil": "The panel wants a shift editor, not just a reporter: describe a time you corrected or reframed a colleague's story before broadcast, and name the national languages you use on air."
  },
  "unoca-charge-information-publique-p-4-libreville": {
   "titre": "Public Information Officer (P-4)",
@@ -4479,19 +4561,66 @@
   "titre": "Programme and Communication Support Internship (2 positions)",
   "description": "UNEP is offering two 6-month internships in Nairobi supporting programme management and communication. Physical presence at the duty station is required. A good opportunity to discover the UN's environmental work. Applications are accepted only through the official UN careers portal.",
   "niveau": "Master's student or recent graduate, under the UN internship programme conditions",
-  "financement": "6-month internship in Nairobi, on-site presence required"
+  "financement": "6-month internship in Nairobi, on-site presence required",
+  "missions": [
+   "Support partnership management for the UN Decade on Ecosystem Restoration (due diligence, guidelines, partner communication).",
+   "Help organise meetings and events, prepare background materials and write reports.",
+   "Handle the team's daily correspondence and official mailbox.",
+   "Communication role: update decadeonrestoration.org and compile the monthly newsletter.",
+   "Coordinate translation needs for communication materials."
+  ],
+  "profil": [
+   "Enrolled in a master's programme, in the final year of a bachelor's, or already graduated.",
+   "Studies in environmental science or policy, communications, international relations, law or development.",
+   "Fluent English required; another UN language is an asset.",
+   "Good command of office software.",
+   "Unpaid, full-time 6-month internship with mandatory presence in Nairobi."
+  ],
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. State which role you want (programme or communication). Deadline: 4 January 2027.",
+  "conseil": "Two profiles are sought: pick programme or communication clearly in your letter. For the communication role, add a link to a website, newsletter or social account you have managed."
  },
  "onu-habitat-stage-urbaniste-nairobi": {
   "titre": "Urban Planner Internship",
   "description": "UN-Habitat, the UN agency for sustainable cities, is offering a 6-month in-person urban planning internship at its Nairobi headquarters. It suits students and recent graduates in urban planning who want to work on inclusive, resilient cities. Applications are accepted only through the official UN careers portal.",
   "niveau": "Student or recent graduate in urban planning or a related field",
-  "financement": "6-month in-person internship in Nairobi"
+  "financement": "6-month in-person internship in Nairobi",
+  "missions": [
+   "Provide technical support to the Urban Lab's land-use plans, strategic plans and urban diagnostics.",
+   "Draft plans, maps and technical drawings, and contribute to urban planning reports.",
+   "Carry out desk and field research, collect and analyse data and enter it into GIS.",
+   "Produce graphic materials, reports and publications.",
+   "Help draft and edit the lab's documents."
+  ],
+  "profil": [
+   "Enrolled in a master's programme, in the final year of a bachelor's, or already graduated.",
+   "Background in urban planning, architecture or a related field.",
+   "Command of GIS and office tools; a good eye for visual communication.",
+   "Fluent written and spoken English; another UN language is an asset.",
+   "Unpaid 6-month internship, in person in Nairobi."
+  ],
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 30 December 2026.",
+  "conseil": "The Urban Lab stresses visual communication: prepare a short portfolio (maps, plans, diagrams) and link it in your profile. Name the software you master (QGIS, ArcGIS, AutoCAD, Illustrator…)."
  },
  "pnue-stage-juridique-droit-environnement-nairobi": {
   "titre": "Legal Internship in Environmental Law",
   "description": "UNEP's Law Division is offering a 6-month legal internship in Nairobi. The intern supports work on international environmental law and multilateral environmental agreements. A great entry point for lawyers interested in climate and the environment. Applications are accepted only through the official UN careers portal.",
   "niveau": "Law student or recent law graduate",
-  "financement": "6-month internship in Nairobi"
+  "financement": "6-month internship in Nairobi",
+  "missions": [
+   "Support UNEP's Law Division in its role as secretariat to UNEP's governing bodies.",
+   "Prepare documents, background notes and legal opinions on procedural questions.",
+   "Carry out in-depth legal research and present findings in writing or orally.",
+   "Help organise trainings, meetings and workshops of the Director's office.",
+   "Contribute to publications on UNEP's legal framework and to the Division's communication materials."
+  ],
+  "profil": [
+   "Enrolled in or recently graduated from a postgraduate law programme.",
+   "Focus on public international law, the law of international organisations or a related area.",
+   "Strong research, drafting and summarising skills.",
+   "Unpaid 6-month internship in Nairobi; travel, visa and housing are the intern's responsibility."
+  ],
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 31 December 2026.",
+  "conseil": "Highlight a thesis or research paper in international or environmental law, and show you can sum up a procedural question on one clear page."
  },
  "onu-bureau-coordonnateur-resident-assistant-executif-g-6-ndjamena": {
   "titre": "Executive Assistant (G-6), Resident Coordinator Office",
@@ -4602,8 +4731,23 @@
  "pnue-consultant-partenariats-mobilisation-ressources-nairobi": {
   "titre": "Partnerships and Resource Mobilization Consultant",
   "description": "UNEP is hiring a consultant for six months in Nairobi to structure partnerships and resource mobilization for its digital transformation portfolio. The work covers donor intelligence, funding proposals and partner follow-up. Applications are accepted only through the official UN careers portal.",
-  "niveau": "Experience in partnerships and fundraising; details on the official portal",
-  "financement": "6-month in-person consultancy in Nairobi"
+  "niveau": "Master's in international relations, development, business, economics or communications and 9 years in partnerships and fundraising",
+  "financement": "6-month in-person consultancy in Nairobi",
+  "missions": [
+   "Identify and assess prospective partners (States, UN agencies, donors, foundations, private sector) for UNEP's digital transformation.",
+   "Prepare partner meetings (briefing notes, materials) and follow up on commitments.",
+   "Contribute to drafting and monitoring partnership agreements.",
+   "Track donor priorities and funding calls and keep the resource mobilization pipeline up to date.",
+   "Draft concept notes, project proposals and donor reports."
+  ],
+  "profil": [
+   "Master's in international relations, development, business, economics, communications or environment (bachelor's plus two extra years accepted).",
+   "At least nine years of experience in partnerships, fundraising, donor relations or programme management.",
+   "English required; another UN language is an asset.",
+   "6-month consultancy, in person in Nairobi."
+  ],
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 7 January 2027.",
+  "conseil": "Put figures on your fundraising results (amounts raised, proposals funded, donors secured) and describe a digital or technology partnership you built from start to finish."
  },
  "minusca-assistant-administratif-consultant-bria": {
   "titre": "Administrative Assistant, Bria field office",
@@ -4955,13 +5099,6 @@
   "postuler": "Send a CV and cover letter to rh@dkomgroup.com with the subject \"Candidature au poste d'Assistante comptable\", by 30 December 2026.",
   "conseil": "The group runs several businesses: show in your letter that you can keep separate cash and bank accounts without mixing them. Name the accounting software you use and give an example of a bank reconciliation you completed."
  },
- "expertise-france-expert-e-en-finance-durable-et-accompagnement-institu-2": {
-  "titre": "Sustainable Finance Expert and Regional Institutional Support (WASOP SBE)",
-  "description": "Expertise France is recruiting a sustainable finance expert to support the BIDC and ECOWAS in implementing the WASOP blue economy programme, particularly the BIDC climate/ocean strategy. The assignment is based in Lomé on site for up to six months. Applications must be submitted through Expertise France's official recruitment portal before 15 January 2027 at 12:00 UTC.",
-  "niveau": "Sustainable finance expert: mastery of climate and sustainable finance mechanisms, good knowledge of regional development finance institutions and ECOWAS public programming mechanisms",
-  "financement": "Service contract (individual expert), maximum 90 person-days over 6 months, starting January 2027",
-  "pays": "Togo (Lomé)"
- },
  "catholic-relief-services-responsable-des-produits-pharmaceutiques-et-m": {
   "titre": "Pharmaceutical and Medical Supplies Manager",
   "description": "Catholic Relief Services is recruiting a Pharmaceutical and Medical Supplies Manager for its Global Fund malaria project in Niger. The role oversees procurement, storage, distribution and inventory management of health products, in coordination with national health authorities. Applications must be submitted online through CRS's official recruitment portal before 11 January 2027. Announcement relayed by HumanitaireHub.",
@@ -5022,5 +5159,175 @@
   "description": "French-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "17,50 CA$ à 20,00 CA$ per hour"
+ },
+ "monusco-chargee-droits-humains-noc-beni": {
+  "titre": "Human Rights Officer (NO-C), Beni",
+  "description": "MONUSCO is hiring a Human Rights Officer (NO-C) in Beni within the UN Joint Human Rights Office, as team leader for the Goma field office based in Beni. The role covers monitoring, investigating violations and building the capacity of authorities and civil society. National position for DR Congo nationals only; apply on the UN portal.",
+  "niveau": "Master's in law, political science, international relations or social sciences and 5 years in human rights",
+  "financement": "UN National Officer position, grade NO-C",
+  "missions": [
+   "Monitor the human rights situation, investigate violations of international humanitarian law and write reports.",
+   "Advocate with authorities to stop and prevent violations, including conflict-related sexual violence.",
+   "Train State officials and civil society, and advise authorities on UN human rights recommendations.",
+   "Refer victims to legal, medical or protection services.",
+   "Lead the field team: work plan, gender mainstreaming, resource management."
+  ],
+  "profil": [
+   "Master's in law, political science, international relations or social sciences (bachelor's plus two extra years accepted).",
+   "At least five years in human rights, including one year of monitoring and reporting.",
+   "Experience in investigations, training, child protection or GBV is valued.",
+   "French and English required.",
+   "Congolese nationality (National Officer position)."
+  ],
+  "conseil": "Describe an investigation or verification mission you led in eastern DRC: method, cross-checked sources, report and follow-up. This is also a team-lead role, so show you have supervised investigators.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 27 December 2026."
+ },
+ "monusco-security-coordination-officer-p3-goma-beni": {
+  "titre": "Security Coordination Officer (P-3), Goma and Beni",
+  "description": "MONUSCO is hiring Security Coordination Officers (P-3) in Goma and Beni within its Security and Safety Section. They prepare security plans, assess risks and advise managers so UN activities can continue safely in eastern DRC. Open to all nationalities; French and English required.",
+  "niveau": "Master's in security, law, international relations or a related field and 5 years of experience",
+  "financement": "International Professional position, grade P-3",
+  "missions": [
+   "Draft and update the area security plan, including air, land and river evacuation routes.",
+   "Carry out physical security inspections, access control and guard force management.",
+   "Check that emergency communications work properly.",
+   "Analyse security trends, report incidents and give briefings.",
+   "Conduct security assessments and train staff."
+  ],
+  "profil": [
+   "Master's in business or public administration, political or social science, criminal justice, law, international relations or security management (bachelor's plus two years accepted; a three-year police or military academy diploma may replace the bachelor's).",
+   "At least five years in security, risk or emergency management.",
+   "Field and international experience desirable.",
+   "French and English required."
+  ],
+  "conseil": "Give a concrete example of a security or evacuation plan you prepared and tested. If you come from the police or the army, translate your duties into civilian terms: risk assessment, coordination, training.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 28 December 2026."
+ },
+ "monusco-logistics-officer-p4-beni": {
+  "titre": "Logistics Officer (P-4), Beni",
+  "description": "MONUSCO is hiring a Logistics Officer (P-4) in Beni to head the logistics operations unit of the Mission Support Centre. The role coordinates support plans, air, land and river transport assets, and support to ceasefire monitoring operations. Open to all nationalities; English required.",
+  "niveau": "Master's in logistics, business or public administration or engineering and 7 years of experience",
+  "financement": "International Professional position, grade P-4",
+  "missions": [
+   "Coordinate all mission logistics operations with supply chain and service delivery units.",
+   "Prepare and monitor logistics support plans: forecasts, supply schedules, urgent needs.",
+   "Prioritise air, land and river transport assets for staff and cargo.",
+   "Approve cargo and personnel movement requests.",
+   "Support ceasefire monitoring and verification operations and brief the centre chief daily."
+  ],
+  "profil": [
+   "Master's in logistics, business or public administration or engineering (bachelor's plus two extra years accepted).",
+   "At least seven years in transport and logistics operations (military, commercial or international organisation).",
+   "Required experience supervising logistics in a UN mission support centre or equivalent.",
+   "English required; French is very useful in the DRC."
+  ],
+  "conseil": "The panel expects proof of field-mission experience: quote volumes (tonnes, flights, convoys), a logistics crisis you solved and your knowledge of UN procedures (CMRs, air tasking requests).",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 28 December 2026."
+ },
+ "monusco-assistant-tv-video-g6-goma-bunia-beni": {
+  "titre": "TV/Video Assistant (G-6), Goma, Bunia and Beni",
+  "description": "MONUSCO is hiring TV/Video Assistants (G-6) in Goma, Bunia and Beni for its Multimedia Unit. They film, edit and archive reports on the mission's work for TV, the web and social media. Local recruitment, French required; apply on the UN portal by 4 January 2027.",
+  "niveau": "Secondary school diploma, training in video techniques and 7 years of experience",
+  "financement": "General Service position (G-6), local recruitment",
+  "missions": [
+   "Plan and carry out video coverage of mission activities: interviews, reports, events, field work.",
+   "Operate cameras, sound and lighting while respecting security rules and informed consent.",
+   "Edit videos: sound, colour correction, subtitles, graphics and formats for each platform.",
+   "Prepare content for the website, social media and partner TV channels.",
+   "Catalogue and archive the mission's footage and answer media requests."
+  ],
+  "profil": [
+   "Secondary school diploma.",
+   "Required training in film and video techniques and knowledge of TV and web media.",
+   "At least seven years of experience, including two operating and maintaining video equipment.",
+   "Proficient in video editing and compression software.",
+   "French required, English desirable."
+  ],
+  "conseil": "Add a link to two or three reports you filmed and edited, stating your exact role. Experience filming in sensitive areas while respecting safety and consent rules will make the difference.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 4 January 2027."
+ },
+ "onu-rco-centrafrique-partnerships-officer-p4-bangui": {
+  "titre": "Partnerships Officer (P-4), Bangui",
+  "description": "The UN Resident Coordinator Office in the Central African Republic is hiring a Partnerships Officer (P-4) in Bangui. The role leads the UN country team's partnership strategy, resource mobilization and pooled funds for the Sustainable Development Goals. Open to all nationalities; French and English required; apply by 19 January 2027.",
+  "niveau": "Master's in business or public administration, sustainable development or social sciences and 7 years of experience",
+  "financement": "International Professional position, grade P-4",
+  "missions": [
+   "Advise the Resident Coordinator and country team on a partnership strategy aligned with the Cooperation Framework.",
+   "Lead the country team's partnership working group and monitor strategy implementation.",
+   "Build partnerships with the private sector, civil society and non-traditional partners.",
+   "Analyse risks and due diligence for proposed partnerships.",
+   "Advise on resource mobilization and support UN pooled funds."
+  ],
+  "profil": [
+   "Master's in business or public administration, sustainable development, social sciences or education (bachelor's plus two extra years accepted).",
+   "At least seven years in partnerships, programme management, resource mobilization or development finance.",
+   "Required experience drafting project proposals and partnership strategies.",
+   "French and English required; a data analytics certification is an asset."
+  ],
+  "conseil": "Show a partnership you built with a non-traditional actor (company, foundation, diaspora) and the funds raised. Knowledge of pooled funds (MPTF, Peacebuilding Fund) is a real plus for the Central African Republic.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 19 January 2027."
+ },
+ "onu-habitat-stage-communication-rabat": {
+  "titre": "Communication intern, UN-Habitat Rabat",
+  "description": "UN-Habitat's national office in Morocco offers a 6-month communication internship in Rabat. The intern supports events, social media and materials for the African Urban Agenda Platform. UN internship open to students and recent graduates; apply on careers.un.org by 30 December 2026.",
+  "niveau": "Master's student, final-year bachelor's student or recent graduate",
+  "financement": "Unpaid 6-month internship, in person in Rabat",
+  "missions": [
+   "Help plan and carry out UN-Habitat Morocco's communication activities, including events.",
+   "Support the communication strategy of the African Urban Agenda Platform (AF-UAP): channels, webinars, workshops.",
+   "Draft news articles, newsletters, reports and social media posts.",
+   "Design visuals and edit photos and videos (brochures, infographics, presentations).",
+   "Track channel metrics and cover events."
+  ],
+  "profil": [
+   "Enrolled in a master's, in the final year of a bachelor's, or holding a bachelor's, master's or PhD.",
+   "Preferred studies: architecture, urban planning, communication, graphic design or digital marketing.",
+   "Command of Microsoft Office.",
+   "Interest in the UN's work and comfortable in a multicultural setting."
+  ],
+  "conseil": "Prepare a mini-portfolio (visuals, videos, posts) and link it to your application. If you write in French and English, show it: the platform covers the whole continent.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 30 December 2026."
+ },
+ "onu-habitat-stage-appui-programme-rabat": {
+  "titre": "Programme support intern, UN-Habitat Rabat",
+  "description": "UN-Habitat Morocco offers a 6-month programme support internship in Rabat. The intern helps monitor sustainable urban development projects run with the Ministry of Territorial Planning, prepare reports and organise workshops. UN internship open to students and recent graduates; apply by 30 December 2026.",
+  "niveau": "Master's student, final-year bachelor's student or recent graduate",
+  "financement": "Unpaid 6-month internship, in person in Rabat",
+  "missions": [
+   "Help plan, coordinate and follow up the office's project activities.",
+   "Collect and analyse data and prepare reports, briefing notes and technical documents.",
+   "Draft concept notes, project proposals, presentations and minutes.",
+   "Organise meetings, workshops, webinars and trainings, including AF-UAP events.",
+   "Research urban planning, housing, climate resilience and the New Urban Agenda."
+  ],
+  "profil": [
+   "Enrolled in a master's, in the final year of a bachelor's, or holding a university degree.",
+   "Preferred studies: international relations or development, sustainable development, political science, urban planning or eco-management.",
+   "No work experience required, but a related field of study is mandatory.",
+   "Command of Microsoft Office."
+  ],
+  "conseil": "Mention a university project on cities, housing or climate and what you learned from it. A concept note or report you wrote is a good example to cite in your letter.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 30 December 2026."
+ },
+ "monusco-senior-ddr-officer-p5-kinshasa": {
+  "titre": "Senior DDR Officer (P-5), Kinshasa",
+  "description": "MONUSCO is hiring a Senior Disarmament, Demobilization and Reintegration Officer (P-5) in Kinshasa, deputy to the Principal Coordination Officer of the DDR and Stabilization Section. The role leads the design and monitoring of DDR programmes and advises national institutions. Open to all nationalities; French and English required.",
+  "niveau": "Master's in political science, social sciences, international law, management or economics and 10 years of experience",
+  "financement": "International Professional position, grade P-5",
+  "missions": [
+   "Deputise for the Principal Coordination Officer and manage the Section in their absence (staff, budget, resources).",
+   "Plan and supervise DDR activities in an area together with the mission's political, military and police components.",
+   "Maintain relations with senior government officials and local leaders.",
+   "Advise management on DDR policy and build the capacity of national DDR institutions.",
+   "Coordinate with UN agencies and supervise the team."
+  ],
+  "profil": [
+   "Master's in political science, social sciences, international law, management, economics, finance or development.",
+   "At least ten years in international affairs (peacekeeping or peacebuilding), ideally in DDR or small arms control.",
+   "At least two years managing DDR or stabilization programmes and two years in inter-agency coordination.",
+   "French and English required (one at a higher level, the other at a lower level)."
+  ],
+  "conseil": "At this level the panel wants results: number of ex-combatants demobilised or reintegrated in your programmes, budgets managed, agreements reached with authorities. Knowledge of the DRC's national P-DDRCS programme is an asset to highlight.",
+  "postuler": "Apply online only on the official UN portal (careers.un.org) with a complete profile; the UN never charges any fee. Deadline: 27 December 2026."
  }
 }
