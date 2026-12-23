@@ -341,18 +341,41 @@ function breadcrumbLd(trail) {
 
 
 const ISO = { "RD Congo": "CD", "Sénégal": "SN", "Tchad": "TD", "Rwanda": "RW", "Niger": "NE", "Togo": "TG", "Mali": "ML", "Cameroun": "CM", "Burkina Faso": "BF", "Madagascar": "MG", "Bénin": "BJ", "Afrique du Sud": "ZA", "Éthiopie": "ET", "France": "FR", "Côte d'Ivoire": "CI", "Burundi": "BI", "Mauritanie": "MR", "République centrafricaine": "CF", "Guinée": "GN", "Gabon": "GA", "Congo": "CG", "Kenya": "KE", "Nigeria": "NG", "Sierra Leone": "SL", "Ghana": "GH", "Maroc": "MA", "Tunisie": "TN", "Haïti": "HT", "Liban": "LB", "Centrafrique": "CF", "Guinée-Bissau": "GW", "République du Congo": "CG", "Congo-Brazzaville": "CG", "Djibouti": "DJ", "Canada": "CA", "Allemagne": "DE", "Luxembourg": "LU", "Belgique": "BE", "Royaume-Uni": "GB", "Portugal": "PT", "Gambie": "GM", "Égypte": "EG" };
+// Type d'emploi pour Google, déduit uniquement de ce que dit l'annonce (contrat, grade ONU, « temps plein »…). Rien n'est deviné.
+function employmentTypeOf(o) {
+  const c = contratOf(o) || "";
+  const txt = `${o.contrat || ""} ${o.titre} ${o.description || ""} ${o.financement || ""}`;
+  const out = new Set();
+  if (c === "Stage" || o.type === "stage") out.add("INTERN");
+  else if (/^Volontariat/.test(c) || /\bVNU\b|\bUNV\b|volontaire/i.test(txt)) out.add("VOLUNTEER");
+  else if (/^Consultance/.test(c)) out.add("CONTRACTOR");
+  else {
+    if (/^(CDD|Intérim)|temporaire|durée déterminée|temporary/i.test(c)) out.add("TEMPORARY");
+    if (/^CDI|durée (in)?déterminée illimitée|durée illimitée|indéterminée/i.test(c)) out.add("FULL_TIME");
+    if (/temps plein|full[- ]time/i.test(txt)) out.add("FULL_TIME");
+    if (/temps partiel|mi-temps|part[- ]time/i.test(txt)) out.add("PART_TIME");
+    // Postes de fonctionnaires ONU (grades P-, G-, D-, FS-, NO-) : contrats de travail à temps plein.
+    if (!out.has("PART_TIME") && /\((?:P|G|D|FS|GS|NO|SB|LICA)-?\s?\d|\((?:NO|NOA|NOB|NOC|NOD)-?[A-D]?\)|\bP-?[1-5]\b|\bG-?[2-7]\b|\bNO-?[A-D]\b/.test(o.titre)) out.add("FULL_TIME");
+  }
+  const a = [...out];
+  return a.length ? (a.length === 1 ? a[0] : a) : undefined;
+}
 function jobPosting(o) {
   if (!["emploi", "stage"].includes(o.type) || !o.dateLimite || !isOpen(o)) return null;
   const cc = ISO[countryOf(o)];
   if (!cc) return null;
   const city = (o.pays.match(/\(([^)]+)\)/) || [])[1];
+  // Une ou plusieurs villes, telles qu'écrites dans l'annonce (« Mali (Bamako, Mopti) » donne deux lieux). Aucune ville n'est inventée.
+  const cities = city && !/à définir|localités|plusieurs|divers/i.test(city) ? city.split(/,\s*|\s*\/\s*|\s+(?:et|ou)\s+/).map((c) => c.trim()).filter((c) => c && c.length < 40).slice(0, 6) : [];
+  const place = (loc) => ({ "@type": "Place", address: { "@type": "PostalAddress", addressCountry: cc, ...(loc ? { addressLocality: loc } : {}) } });
+  const places = cities.length ? cities.map(place) : [place(null)];
   return {
     "@context": "https://schema.org", "@type": "JobPosting",
     title: F(o, "titre"), description: `<p>${esc(F(o, "description"))}</p><p>${t("Niveau", "Profile")} : ${esc(F(o, "niveau"))}. ${esc(F(o, "financement") || "")}</p>`,
     datePosted: o.publie, validThrough: `${o.dateLimite}T23:59:00`,
-    employmentType: { Stage: "INTERN", Volontariat: "VOLUNTEER", Consultance: "CONTRACTOR", "Intérim": "TEMPORARY", CDD: "TEMPORARY", CDI: "FULL_TIME" }[contratOf(o)] || undefined,
+    employmentType: employmentTypeOf(o),
     hiringOrganization: { "@type": "Organization", name: o.organisme },
-    jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressCountry: cc, ...(city && !/,|ou | et |à définir|localités/.test(city) ? { addressLocality: city } : {}) } },
+    jobLocation: places.length > 1 ? places : places[0],
     directApply: false, url: `${SITE}${LANG === "en" ? "/en" : ""}/offres/${o.id}/`,
   };
 }
