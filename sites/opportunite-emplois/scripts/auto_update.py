@@ -186,12 +186,22 @@ def canada(d, en, maxn=6):
                  financement=sal or "Salaire indiqué sur l'annonce", dateLimite=dl, publie=AUJS,
                  international=True, description=lang_fr + D,
                  lien=f"https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/{x['jobbank_id']}")
+        if x.get("conditions"):
+            o["contrat"] = x["conditions"]
         d["offres"].append(o)
         en[oid] = dict(titre=f"{titre_en[0].upper() + titre_en[1:]}, {ville}", description=lang_en + DE,
                        niveau="See the requirements in the official posting",
                        financement=(sal.replace(" de l'heure", " per hour").replace("$ CA", "CA$") if sal
                                     else "Salary shown in the posting"))
         ajout.append(oid)
+    # Rattrapage : offres Canada déjà publiées sans conditions d'emploi (temps plein, permanent…).
+    sys.path.insert(0, ICI)
+    from canada_jobbank import conditions, text as jb_text
+    for o in [o for o in d["offres"] if o["id"].startswith("canada-jobbank-") and not o.get("contrat")
+              and (o.get("dateLimite") or "") >= AUJS][:30]:
+        c = conditions(jb_text(get(o["lien"])))
+        if c:
+            o["contrat"] = c
     return ajout
 
 

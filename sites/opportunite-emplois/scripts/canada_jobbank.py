@@ -15,6 +15,12 @@ def get(url, tries=3):
         time.sleep(4 * (k + 1))
     return ""
 
+# Conditions d'emploi telles qu'écrites sur l'annonce officielle (« Temps plein », « Emploi permanent »…).
+def conditions(s):
+    h = re.search(r"\b(Temps plein|Temps partiel)\b", s)
+    st = re.search(r"\b(Emploi permanent|Emploi temporaire|Emploi saisonnier|Emploi occasionnel|Durée déterminée)\b", s)
+    return ", ".join(x.group(1) for x in (h, st) if x)
+
 def text(p):
     p = re.sub(r"<(script|style).*?</\1>", "", p, flags=re.S)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p)))
@@ -49,6 +55,7 @@ def main():
             "salaire": m(r"Salaire\s*:?\s*(.+?(?:heure|année|semaine))"),
             "langue": m(r"Langues?\s+(Français|Anglais|Bilingue|Anglais ou français)"),
             "date_limite": m(r"Publiée jusqu’au (\d{4}-\d{2}-\d{2})"),
+            "conditions": conditions(s),
             "eimt": "approuvée" if "EIMT approuvée" in s else ("demandée" if "EIMT demandée" in s else ""),
             "extrait": s[s.find("Exigences"):s.find("Exigences") + 500] if "Exigences" in s else "",
         })

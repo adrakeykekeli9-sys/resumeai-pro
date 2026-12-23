@@ -258,7 +258,8 @@ function contratOf(o) {
   return null;
 }
 const CONTRAT_EN = { Stage: "Internship", Consultance: "Consultancy", Volontariat: "Volunteer", "Intérim": "Temporary", CDI: "Permanent", CDD: "Fixed-term" };
-const contratTxt = (o) => { const c = contratOf(o); return c ? (LANG === "en" ? CONTRAT_EN[c] || c : c) : ""; };
+const CONTRAT_MOTS_EN = { "Temps plein": "Full-time", "Temps partiel": "Part-time", "Emploi permanent": "permanent", "Emploi temporaire": "temporary", "Emploi saisonnier": "seasonal", "Emploi occasionnel": "casual", "Durée déterminée": "fixed-term" };
+const contratTxt = (o) => { const c = contratOf(o); return c ? (LANG === "en" ? CONTRAT_EN[c] || c.replace(/Temps plein|Temps partiel|Emploi permanent|Emploi temporaire|Emploi saisonnier|Emploi occasionnel|Durée déterminée/g, (m) => CONTRAT_MOTS_EN[m]) : c) : ""; };
 const isConsult = (o) => o.type === "emploi" && contratOf(o) === "Consultance";
 
 function offerCard(o, h = "h2") {
@@ -355,7 +356,10 @@ function employmentTypeOf(o) {
     if (/temps plein|full[- ]time/i.test(txt)) out.add("FULL_TIME");
     if (/temps partiel|mi-temps|part[- ]time/i.test(txt)) out.add("PART_TIME");
     // Postes de fonctionnaires ONU (grades P-, G-, D-, FS-, NO-) : contrats de travail à temps plein.
-    if (!out.has("PART_TIME") && /\((?:P|G|D|FS|GS|NO|SB|LICA)-?\s?\d|\((?:NO|NOA|NOB|NOC|NOD)-?[A-D]?\)|\bP-?[1-5]\b|\bG-?[2-7]\b|\bNO-?[A-D]\b/.test(o.titre)) out.add("FULL_TIME");
+    const grade = /\((?:P|G|D|FS|GS|NO|SB|LICA)-?\s?\d|\((?:NO|NOA|NOB|NOC|NOD)-?[A-D]?\)|\bP-?[1-5]\b|\bG-?[2-7]\b|\bD-?[12]\b|\bNO-?[A-D]\b|\bICS[- ]?\d/;
+    if (!out.has("PART_TIME") && (grade.test(o.titre) || grade.test(o.niveau || ""))) out.add("FULL_TIME");
+    if (/emploi permanent|permanent employment/i.test(c)) out.add("FULL_TIME");
+    if (/saisonnier|seasonal/i.test(c)) out.add("TEMPORARY");
   }
   const a = [...out];
   return a.length ? (a.length === 1 ? a[0] : a) : undefined;
@@ -366,8 +370,10 @@ function jobPosting(o) {
   if (!cc) return null;
   const city = (o.pays.match(/\(([^)]+)\)/) || [])[1];
   // Une ou plusieurs villes, telles qu'écrites dans l'annonce (« Mali (Bamako, Mopti) » donne deux lieux). Aucune ville n'est inventée.
-  const cities = city && !/à définir|localités|plusieurs|divers/i.test(city) ? city.split(/,\s*|\s*\/\s*|\s+(?:et|ou)\s+/).map((c) => c.trim()).filter((c) => c && c.length < 40).slice(0, 6) : [];
-  const place = (loc) => ({ "@type": "Place", address: { "@type": "PostalAddress", addressCountry: cc, ...(loc ? { addressLocality: loc } : {}) } });
+  // « Oakville, ON » (Canada) : une seule ville, suivie du code de la province.
+  const prov = city && city.match(/^(.+?),\s*([A-Z]{2})$/);
+  const cities = prov ? [prov[1].trim()] : city && !/à définir|localités|plusieurs|divers/i.test(city) ? city.split(/,\s*|\s*\/\s*|\s+(?:et|ou)\s+/).map((c) => c.trim()).filter((c) => c && c.length < 40).slice(0, 6) : [];
+  const place = (loc) => ({ "@type": "Place", address: { "@type": "PostalAddress", addressCountry: cc, ...(loc ? { addressLocality: loc } : {}), ...(loc && prov ? { addressRegion: prov[2] } : {}) } });
   const places = cities.length ? cities.map(place) : [place(null)];
   return {
     "@context": "https://schema.org", "@type": "JobPosting",
