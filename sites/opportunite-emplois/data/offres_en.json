@@ -363,18 +363,6 @@
   "niveau": "Senior (finance), international post",
   "financement": "Paid position"
  },
- "oim-coordonnateur-protection-kigali": {
-  "titre": "Protection Coordinator (P-3)",
-  "description": "IOM professional-category post in Kigali, focused on migrant protection. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Experienced professional (protection)",
-  "financement": "Paid position"
- },
- "oim-sante-mentale-kigali": {
-  "titre": "Mental Health and Psychosocial Support Officer (voluntary return)",
-  "description": "Psychosocial support for migrants in IOM's assisted voluntary return programme in Rwanda. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Professional (mental health, psychosocial)",
-  "financement": "Paid position"
- },
  "cbm-directeur-pays-rwanda": {
   "titre": "Country Director, Rwanda",
   "description": "Leading the country programme of CBM, an NGO specialised in disability and eye health. Read the official posting for the exact profile and how to apply.",
@@ -454,18 +442,6 @@
   "titre": "Programme Coordinator, Burkina Faso",
   "description": "Coordinating the health programmes of Médecins du Monde Spain in Burkina Faso. Posted by the organization on ReliefWeb; apply as instructed in the posting. Posting in Spanish.",
   "niveau": "Senior (programme management)",
-  "financement": "Paid position"
- },
- "memisa-responsable-pays-niger": {
-  "titre": "Country Manager, Niger",
-  "description": "Representing and managing the health programme of Belgian NGO Memisa in Niger. Posted by the organization on ReliefWeb; apply as instructed in the posting.",
-  "niveau": "Senior professional",
-  "financement": "Paid position"
- },
- "croix-rouge-espagnole-mali": {
-  "titre": "Head of Delegation, Mali",
-  "description": "Leading the Spanish Red Cross delegation in Mali. Read the official posting for the exact profile and how to apply. Posting in Spanish.",
-  "niveau": "Senior professional",
   "financement": "Paid position"
  },
  "luxdev-qualiso-lome": {
@@ -5451,5 +5427,80 @@
   ],
   "postuler": "Send an up-to-date CV, a copy of your diploma and experience certificates to secretariat_general@saphyto-togo.com with the subject \"Candidature – Électrotechnicien industriel\" or \"Candidature – Plombier-électricien industriel\", by 31 December 2026. Only shortlisted candidates will be contacted.",
   "conseil": "Experience must be proven: attach a certificate for each job you list and state in your CV the type of installations you worked on (factory, production line, switchboards, industrial water networks). A file without certificates may be rejected."
+ },
+ "conseil-norvegien-pour-les-refugies-gestionnaire-de-projet-protection-": {
+  "titre": "Violence Protection Project Manager",
+  "description": "The Norwegian Refugee Council (NRC) is recruiting a project manager for violence protection in Bouar, Central African Republic, supporting operations along the Cameroon East border. The role leads field teams and oversees project planning and monitoring, and is open only to Central African nationals. To apply, use NRC's official recruitment portal before the deadline of 5 January 2027.",
+  "niveau": "Master's degree in law or a related social science, minimum 5 years of protection experience, team management experience, excellent French",
+  "financement": "",
+  "pays": "Central African Republic (Bouar)"
+ },
+ "pnud-specialiste-national-e-en-changement-climatique": {
+  "titre": "National Specialist on Climate Change",
+  "description": "UNDP is recruiting a National Specialist on Climate Change in Bamako to coordinate a disaster risk prevention and urban resilience project in Mopti and Djenné, funded by European humanitarian aid. The role covers strategic coordination, supervision of project activities and management of partnerships with national institutions and UN agencies. To apply, use UNDP's official recruitment portal through the link provided.",
+  "niveau": "Profile of a national specialist in climate change for the Nexus project From Prevention to Action for Mopti and Djenné; full details are in the official job posting",
+  "financement": "Not specified in the posting",
+  "pays": "Mali (Bamako)"
+ },
+ "alima-charge-e-de-communication-operations": {
+  "titre": "Operations Communications Officer",
+  "description": "ALIMA, an NGO, is recruiting a communications officer for its Dakar headquarters, reporting to the Operations Communications Manager. The role covers 360-degree communication for several country portfolios, including communication plans, press relations, digital content and donor reporting. To apply, use ALIMA's official recruitment portal.",
+  "niveau": "Not specified in the advertisement",
+  "financement": "Not specified in the advertisement",
+  "pays": "Senegal (Dakar)"
+ },
+ "hcr-associe-e-de-programme": {
+  "titre": "Programme Associate",
+  "description": "UNHCR, through UNOPS, is recruiting a Programme Associate based in Dori to support protection and durable solutions for forcibly displaced people and people at risk of statelessness in the Liptako and Soum regions. The role involves partner oversight, monitoring indicators and budgets within operational plans, and coordination with field stakeholders. Applications must be submitted only through UNHCR's official Workday recruitment portal.",
+  "niveau": "At least 4 years of relevant programme experience, mainly in humanitarian contexts; fluent written and spoken French required, good English desirable, good knowledge of the local context.",
+  "financement": "UNOPS LICA6 contract (salary not specified in the advertisement)",
+  "pays": "Burkina Faso (Dori)"
+ },
+ "plan-international-assistant-e-de-projet-moyens-de-subsistance-hcr": {
+  "titre": "Livelihoods Project Assistant (UNHCR)",
+  "description": "Plan International Egypt, in partnership with UNHCR, is recruiting a project assistant for its livelihoods project serving vulnerable refugees and host communities in Aswan. The full-time, Aswan-based role covers training coordination, beneficiary follow-up and donor reporting. To apply, use Plan International's official portal before 5 January 2027.",
+  "niveau": "Profile not specified in the received announcement; the role supports the Project Manager in planning, coordinating, monitoring and reporting on project activities.",
+  "financement": "Not specified in the announcement",
+  "pays": "Egypt (Aswan)"
+ },
+ "conseil-norvegien-pour-les-refugies-responsable-de-terrain-field-offic": {
+  "titre": "Field Office Manager",
+  "description": "The Norwegian Refugee Council is recruiting a Field Office Manager to lead operations at its Kaga Bandoro office in the Central African Republic. The role covers staff management, programme coordination (ICLA, education, shelter, WASH, protection) and representation with local authorities. Applications must be submitted through NRC's official portal and are restricted to Central African nationals.",
+  "niveau": "Master's degree (Bac+4) in social sciences, project management or a relevant field; at least 2 years of humanitarian leadership experience in conflict settings in Africa; fluent French and ability to communicate in English.",
+  "financement": "7-month fixed-term contract, NRC salary scale 8 (amount not specified in the announcement)",
+  "pays": "Central African Republic (Kaga Bandoro)"
+ },
+ "pnud-associe-e-de-projet": {
+  "titre": "Project Associate",
+  "description": "UNDP is recruiting a Project Associate in Bamako to support the implementation of a project developing Mali's first national biodiversity finance plan under the GEF8 programme. The role sits within a national team working under the project coordinator. Applications must be submitted through the official UN recruitment portal, following the tiered application process described in the vacancy.",
+  "niveau": "",
+  "financement": "",
+  "pays": "Mali (Bamako)"
+ },
+ "hcr-associe-e-au-suivi-des-programmes": {
+  "titre": "Programme Monitoring Associate",
+  "description": "UNHCR is recruiting a Programme Monitoring Associate for its Iriba office in Chad, a non-family duty station. The role supports the design and implementation of the monitoring system for protection and solutions strategies, data collection and analysis, and guidance for UNHCR and partner staff. Applicants must apply through UNHCR's official recruitment portal before 5 January 2027.",
+  "niveau": "Three years of relevant experience with a secondary school diploma, or two years with a bachelor's degree or higher; proven programme monitoring experience, knowledge of results-based management, advanced Excel.",
+  "financement": "General Service position, grade GS6, expected start date 1 January 2027 (salary not stated in the listing).",
+  "pays": "Chad (Iriba)"
+ },
+ "unhcr-associe-e-de-terrain-field-associate": {
+  "titre": "Field Associate",
+  "description": "UNHCR is recruiting a Field Associate to monitor the humanitarian situation in Adré, Chad, and support reception, registration and assistance for persons of concern. The role includes site visits, project follow-up with partners and local authorities, and interpretation and reporting tasks. Applications must be submitted online through UNHCR's official recruitment portal before 5 January 2027.",
+  "niveau": "Three years of relevant experience with a secondary school diploma, or two years with a bachelor's degree or higher; assets in business administration, law or political science, writing and communication with partners, authorities and communities.",
+  "financement": "General Service position, grade GS6; expected start date 1 January 2027",
+  "pays": "Chad (Adré)"
+ },
+ "canada-jobbank-50975999": {
+  "titre": "Farm supervisor, Heffley Creek",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "24,50 CA$ per hour"
+ },
+ "canada-jobbank-50895786": {
+  "titre": "Child care provider, Saint-Laurent",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "20,00 CA$ per hour"
  }
 }
