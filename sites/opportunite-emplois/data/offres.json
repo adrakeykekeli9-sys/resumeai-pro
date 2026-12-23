@@ -2,6 +2,345 @@
  "maj": "2026-12-23",
  "offres": [
   {
+   "id": "fondation-paul-gerin-lajoie-consultance-evaluation-fieres-mali",
+   "type": "emploi",
+   "secteur": "ong",
+   "titre": "Consultance : évaluation finale du projet FIERES (Mali)",
+   "organisme": "Fondation Paul Gérin-Lajoie",
+   "pays": "Mali (Mopti, Tombouctou, San)",
+   "contrat": "Consultance",
+   "niveau": "Expertise en sciences sociales, évaluation de projet ou études de genre",
+   "financement": "Appel d'offres pour consultant(e) ou cabinet, offre financière à proposer",
+   "dateLimite": "2027-01-15",
+   "international": true,
+   "lien": "https://fongim.org/offres-emploi-detail/recrutement-dun-consultant-pour-levaluation-finale-du-projet-fieres-mali",
+   "description": "La Fondation Paul Gérin-Lajoie lance un appel d'offres pour l'évaluation finale du projet FIERES, qui favorise l'éducation des filles dans 70 écoles des régions de San, Mopti et Tombouctou au Mali. La mission comprend environ 700 entretiens et une analyse selon les critères de l'OCDE. Consultance ouverte aux consultants et cabinets, offres jusqu'au 15 janvier 2027. Annonce relayée par le FONGIM.",
+   "missions": [
+    "Évaluer la performance du projet selon les 6 critères de l'OCDE : pertinence, cohérence, efficacité, efficience, impact et durabilité.",
+    "Identifier les résultats atteints, les effets positifs et négatifs et les leçons apprises.",
+    "Réaliser la collecte finale de deux index (autonomisation des femmes et épanouissement scolaire des filles), soit environ 700 entretiens dans les 3 régions.",
+    "Produire les rapports de démarrage, provisoire et final, une synthèse de 3 à 4 pages, une présentation et un résumé visuel.",
+    "Livrer des bases de données nettoyées."
+   ],
+   "profil": [
+    "Expertise en sciences sociales, évaluation de projet ou études de genre.",
+    "Expérience significative en évaluation externe au cours des 5 dernières années.",
+    "Maîtrise de la gestion axée sur les résultats, de l'égalité de genre et de l'inclusion.",
+    "Connaissance du système éducatif malien et des régions concernées (atout) ; français et langues locales, ou appui d'interprètes."
+   ],
+   "postuler": "Envoyez une offre technique (méthodologie et calendrier), une offre financière détaillée, les CV (4 pages maximum par personne) et au moins deux preuves de mandats d'évaluation similaires à dsorne@fondationpgl.ca avec la mention « Recrutement - Évaluation finale FIERES », avant le 15 janvier 2027. Les termes de référence complets sont téléchargeables sur la page de l'annonce.",
+   "conseil": "Seules les offres qui atteignent 65 points sur le plan technique sont ouvertes : soignez la méthodologie d'échantillonnage pour les 700 entretiens et expliquez comment vous travaillerez en sécurité à Tombouctou et Mopti, avec des enquêtrices pour interroger les filles.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "weworld-responsable-logistique-approvisionnement-bamako",
+   "type": "emploi",
+   "secteur": "ong",
+   "titre": "Responsable logistique et approvisionnement, WeWorld Bamako",
+   "organisme": "WeWorld",
+   "pays": "Mali (Bamako)",
+   "contrat": "CDD",
+   "niveau": "Master en logistique, approvisionnement, ingénierie ou administration des affaires et 3 ans d'expérience humanitaire",
+   "financement": "CDD de 6 mois renouvelable, salaire selon la grille de WeWorld, prise de poste en février 2027",
+   "dateLimite": "2027-01-08",
+   "international": false,
+   "lien": "https://fongim.org/offres-emploi-detail/recrutement-dune-responsable-logistique-et-approvisionnement",
+   "description": "L'ONG italienne WeWorld recrute à Bamako un(e) responsable logistique et approvisionnement pour diriger ce département de sa mission au Mali. Le poste demande un master et au moins 3 ans en logistique humanitaire, dont 2 ans dans une ONG internationale. CDD de 6 mois renouvelable, candidature jusqu'au 8 janvier 2027. Annonce relayée par le FONGIM.",
+   "missions": [
+    "Gérer le département logistique et approvisionnement de la mission et superviser les logisticiens des bases.",
+    "Élaborer et mettre à jour le plan d'approvisionnement et suivre les achats sur le terrain.",
+    "Tenir à jour les outils de gestion (registre des demandes d'achat, des actifs, des contrats) et rendre compte chaque semaine.",
+    "Préparer les données d'achats pour les rapports aux bailleurs de fonds.",
+    "Organiser l'entretien des locaux, la gestion des clés et l'hébergement du personnel."
+   ],
+   "profil": [
+    "Master ou équivalent en logistique, approvisionnement, ingénierie ou administration des affaires.",
+    "Au moins 3 ans en logistique humanitaire, dont 2 ans à un poste similaire dans une ONG internationale.",
+    "Expérience des procédures logistiques des ONG, des plans d'approvisionnement et des budgets logistiques.",
+    "Français indispensable, bonne connaissance de l'anglais ; leadership et sens de la négociation."
+   ],
+   "postuler": "Envoyez un CV et une lettre de motivation à ml.hr@weworld.it avec la référence CountryLOG/WW0227 au plus tard le 8 janvier 2027, ET remplissez le formulaire en ligne indiqué dans l'annonce : la candidature n'est prise en compte que si les deux étapes sont faites.",
+   "conseil": "N'oubliez pas le formulaire en ligne en plus de l'e-mail, c'est éliminatoire. Dans la lettre, chiffrez votre expérience : volume d'achats géré, nombre de bases ou de logisticiens supervisés, bailleurs dont vous connaissez les règles (ECHO, USAID, AICS…).",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "nrc-30-stages-jeunes-femmes-mali-2027",
+   "type": "stage",
+   "secteur": "ong",
+   "titre": "30 stages rémunérés pour jeunes femmes diplômées, NRC Mali",
+   "organisme": "Conseil norvégien pour les réfugiés (NRC)",
+   "pays": "Mali (Bamako, Mopti, Tombouctou, Gao, Ménaka)",
+   "niveau": "BTS, Licence, Master ou Doctorat obtenu il y a moins de 2 ans",
+   "financement": "Programme de premier emploi « Musow ka ɲɛ taa » pour 30 jeunes femmes, en deux vagues jusqu'en décembre 2027",
+   "dateLimite": "2027-01-08",
+   "international": false,
+   "lien": "https://fongim.org/offres-emploi-detail/recrutement-dune-trente-30-stagiaires-feminins",
+   "description": "Le Conseil norvégien pour les réfugiés (NRC) recrute 30 jeunes femmes diplômées au Mali pour une première expérience professionnelle dans ses bureaux de Bamako, Mopti, Tombouctou, Gao et Ménaka. Les stages couvrent la finance, la logistique, les ressources humaines, l'informatique, la communication et les programmes. Candidatures jusqu'au 8 janvier 2027. Annonce relayée par le FONGIM.",
+   "missions": [
+    "Apprendre les méthodes et outils du département d'accueil (finance, logistique, RH, ICT, plaidoyer, communication…) en apportant un soutien concret à l'équipe.",
+    "Suivre les tâches confiées par le superviseur et participer aux réunions de suivi.",
+    "Respecter les horaires, les règles internes, les consignes de sécurité et les objectifs du plan de stage.",
+    "Développer des compétences de leadership, de prise de parole et de gestion de projet.",
+    "Noter ses apprentissages et préparer son projet professionnel en vue de l'évaluation de fin de stage."
+   ],
+   "profil": [
+    "Femme âgée de 20 à 35 ans.",
+    "Diplôme de BTS, Licence, Master ou Doctorat obtenu il y a moins de 2 ans.",
+    "Domaines : sociologie, droit, agronomie, hydraulique, construction, éducation, DSES, logistique, finance, IT, RH, communication, marketing…",
+    "Résider dans la localité du stage ; priorité aux jeunes femmes en situation de handicap et issues des zones affectées par la crise."
+   ],
+   "postuler": "Déposez un CV et une lettre de motivation adressée au Directeur Pays du NRC dans l'un des bureaux (Bamako, Mopti, Tombouctou, Gao ou Ménaka) ou envoyez-les à ml.recruitment@nrc.no avant le 8 janvier 2027 à 17h30. Une seule zone par candidate. Début souhaité : 18 janvier 2027.",
+   "conseil": "Indiquez clairement dans l'objet et la lettre la localité choisie et le département qui vous intéresse (par exemple « Stage finance – Mopti ») : une candidature qui vise plusieurs zones est écartée, et un choix précis montre que vous avez un projet professionnel.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "ocha-associate-officer-acces-civilo-militaire-p2-port-au-prince",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Associate Humanitarian Affairs Officer, accès et coordination civilo-militaire (P-2), Port-au-Prince",
+   "organisme": "OCHA (Bureau de la coordination des affaires humanitaires)",
+   "pays": "Haïti (Port-au-Prince)",
+   "contrat": "CDD",
+   "niveau": "Master en sciences politiques, sciences sociales, relations internationales ou domaine voisin et 2 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-2, financé pour un an",
+   "dateLimite": "2027-01-05",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290747?language=fr",
+   "description": "OCHA recrute à Port-au-Prince un Associate Humanitarian Affairs Officer (P-2) spécialisé dans l'accès humanitaire et la coordination civilo-militaire. Il analyse les contraintes d'accès, appuie les forums de coordination et contribue aux rapports et appels de fonds. Ouvert à toutes nationalités, français et anglais exigés, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Aider à préparer des études et analyses sur l'accès humanitaire et la coordination civilo-militaire.",
+    "Rechercher et présenter des informations issues de sources variées sur les thèmes confiés.",
+    "Coordonner avec les acteurs internes et externes et appuyer les forums animés par le bureau.",
+    "Rédiger des notes de fond, des parties d'études et des documents de politique.",
+    "Contribuer aux appels de fonds et au suivi de l'utilisation des contributions des bailleurs."
+   ],
+   "profil": [
+    "Master en sciences politiques, sciences sociales, relations internationales, administration publique, économie ou domaine voisin (licence acceptée avec 2 ans d'expérience de plus).",
+    "Deux ans d'expérience dans l'humanitaire, la préparation aux urgences ou le développement, ou réussite au concours YPP/NCRE.",
+    "Expérience de l'accès humanitaire et de la coordination civilo-militaire exigée.",
+    "Français et anglais exigés."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 290747 avant le 5 janvier 2027. Le poste est financé pour un an.",
+   "conseil": "Montrez que vous savez négocier l'accès : citez une situation où vous avez obtenu le passage d'un convoi ou l'ouverture d'une zone, avec qui vous avez discuté (autorités, forces armées, groupes locaux) et le résultat.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "ocha-humanitarian-affairs-officer-p3-port-au-prince",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Humanitarian Affairs Officer (P-3), OCHA Port-au-Prince",
+   "organisme": "OCHA (Bureau de la coordination des affaires humanitaires)",
+   "pays": "Haïti (Port-au-Prince)",
+   "contrat": "CDD",
+   "niveau": "Master en sciences politiques, sciences sociales, relations internationales, économie ou domaine voisin et 5 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-3, financé pour un an",
+   "dateLimite": "2027-01-05",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290706?language=fr",
+   "description": "OCHA recrute à Port-au-Prince un Humanitarian Affairs Officer (P-3) pour suivre la situation humanitaire en Haïti et appuyer la coordination de la réponse. Le poste demande 5 ans d'expérience dans l'humanitaire, la connaissance du cycle de programmation humanitaire et le français et l'anglais. Ouvert à toutes nationalités, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Suivre, analyser et rendre compte de l'évolution humanitaire et des situations d'urgence dans la zone assignée.",
+    "Appuyer la coordination stratégique et opérationnelle de la réponse au niveau national et local.",
+    "Préparer des études et organiser des réunions techniques interagences.",
+    "Participer aux missions d'évaluation et rédiger des rapports de situation sur les besoins non couverts.",
+    "Contribuer aux appels de fonds et à la planification avec les autres agences humanitaires."
+   ],
+   "profil": [
+    "Master en sciences politiques, sciences sociales, administration publique, relations internationales, économie ou domaine voisin (licence acceptée avec 2 ans d'expérience de plus).",
+    "Cinq ans d'expérience progressive dans l'humanitaire, la gestion des urgences ou le développement.",
+    "Expérience des groupes de coordination intersectoriels et du cycle de programmation humanitaire (HNO, HRP) ou de l'accès humanitaire.",
+    "Français et anglais exigés."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 290706 avant le 5 janvier 2027. Le poste est financé pour un an, renouvelable selon le mandat et les fonds.",
+   "conseil": "Le cycle HNO/HRP est une exigence : précisez dans votre profil les aperçus des besoins ou plans de réponse auxquels vous avez contribué, l'année et votre rôle exact (collecte de données, rédaction, coordination d'un cluster).",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "undrr-stage-communication-plaidoyer-le-caire",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage en plaidoyer et communication, UNDRR Le Caire",
+   "organisme": "UNDRR (Bureau des Nations Unies pour la réduction des risques de catastrophe)",
+   "pays": "Égypte (Le Caire)",
+   "niveau": "Étudiant(e) en dernière année de licence, en master ou doctorat, ou jeune diplômé(e)",
+   "financement": "Stage de 6 mois (1er février – 31 juillet 2027), hybride, non rémunéré",
+   "dateLimite": "2027-01-01",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/289463?language=fr",
+   "description": "Le bureau régional de l'UNDRR pour les États arabes propose au Caire un stage de 6 mois en plaidoyer et communication, du 1er février au 31 juillet 2027. Le stagiaire appuie la communication des conférences régionales, les relations presse et la rédaction de témoignages sur la réduction des risques de catastrophe. Stage de l'ONU non rémunéré, ouvert aux étudiants et jeunes diplômés de toutes nationalités.",
+   "missions": [
+    "Appuyer la planification et la coordination de la communication des conférences, ateliers et réunions régionales.",
+    "Préparer les pages et dossiers des événements et assurer leur visibilité avant, pendant et après.",
+    "Rédiger des histoires de réussite et documenter les bonnes pratiques des États et des partenaires.",
+    "Tenir à jour les listes de diffusion, suivre les enquêtes et compiler les résultats auprès des groupes d'acteurs.",
+    "Coordonner les relations avec les médias pour les activités au Caire (invitations, interviews, dossiers de presse)."
+   ],
+   "profil": [
+    "Être en dernière année de licence, inscrit(e) en master ou doctorat, ou titulaire d'un de ces diplômes.",
+    "Domaine d'études lié à la communication ou au plaidoyer.",
+    "Anglais courant à l'écrit et à l'oral ; l'arabe est un atout.",
+    "Bonne maîtrise des outils bureautiques."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 289463 avant le 1er janvier 2027, avec la preuve de votre inscription ou de votre diplôme. Le stage n'est pas rémunéré : voyage, visa et logement sont à la charge du stagiaire.",
+   "conseil": "Ajoutez à votre dossier deux ou trois exemples de vos écrits (article, post, communiqué) sur un sujet de développement ou d'environnement : pour un stage de communication, un échantillon concret vaut mieux qu'une longue lettre.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "monusco-chef-unite-enquetes-p4-beni",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Chef de l'unité des enquêtes (P-4), Beni",
+   "organisme": "MONUSCO",
+   "pays": "RD Congo (Beni)",
+   "contrat": "CDD",
+   "niveau": "Master en droit, enquêtes criminelles, études policières ou domaine voisin",
+   "financement": "Poste d'administrateur international de grade P-4 (fichier de candidats présélectionnés)",
+   "dateLimite": "2027-01-12",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290349?language=fr",
+   "description": "La MONUSCO recrute à Beni, en RD Congo, un chef de l'unité des enquêtes (P-4) de sa section sécurité. Il dirige les enquêtes sur les incidents touchant le personnel et les biens de l'ONU et sur les fraudes, et encadre une équipe d'enquêteurs. Ouvert à toutes nationalités, français ou anglais exigé ; l'offre sert aussi à constituer un fichier de candidats.",
+   "missions": [
+    "Planifier, mener et gérer les enquêtes sur les incidents de sécurité, les pertes ou dommages de biens de l'ONU et les fraudes dans la zone de la mission.",
+    "Diriger et superviser une ou plusieurs équipes d'enquêteurs.",
+    "Définir le cadre, le calendrier et les outils de chaque enquête et coordonner avec le BSCI (OIOS).",
+    "Mener des auditions, recueillir les déclarations et garantir la chaîne de conservation des preuves, y compris électroniques.",
+    "Formuler les conclusions et recommandations et conseiller sur la politique d'enquête."
+   ],
+   "profil": [
+    "Master en droit, droit international, enquêtes criminelles, études policières ou domaine voisin (licence acceptée avec certifications en enquêtes et expérience supplémentaire).",
+    "Qualifications ou certifications formelles en enquêtes (police, armée, services de renseignement).",
+    "Expérience solide de la conduite et de la supervision d'enquêtes.",
+    "Français ou anglais exigé."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 290349 avant le 12 janvier 2027. Le processus d'évaluation dure en moyenne six mois et les candidats retenus sont inscrits sur un fichier pour des postes similaires.",
+   "conseil": "Joignez la preuve de vos certifications d'enquêteur (école de police, académie militaire) et décrivez une enquête complexe que vous avez dirigée, de la collecte des preuves aux recommandations : c'est ce que vérifiera l'évaluation.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "onu-sustainable-development-officer-partenariats-p3-banjul",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Sustainable Development Officer, partenariats (P-3), Banjul",
+   "organisme": "Système des coordonnateurs résidents des Nations Unies",
+   "pays": "Gambie (Banjul)",
+   "contrat": "CDD",
+   "niveau": "Master en développement durable, économie, politiques publiques, finance ou domaine voisin et 5 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-3, contrat d'un an",
+   "dateLimite": "2027-01-09",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/289905?language=fr",
+   "description": "Le Bureau du Coordonnateur résident des Nations Unies en Gambie recrute à Banjul un Sustainable Development Officer (Partnerships), P-3. Il analyse les partenariats et les financements du développement, prépare des propositions de projets conjoints et entretient les relations avec le gouvernement, les bailleurs et le secteur privé. Ouvert à toutes nationalités, anglais exigé.",
+   "missions": [
+    "Constituer des bases de données et analyses sur le développement durable, les partenariats et les tendances de financement.",
+    "Rédiger des contributions à des études techniques et des cartographies des acteurs.",
+    "Identifier et analyser des propositions de projets, de programmes conjoints et de mobilisation de ressources.",
+    "Entretenir les relations avec le gouvernement, les bailleurs, les institutions financières, la société civile et le secteur privé.",
+    "Préparer des discours, notes et rapports pour la direction et les mécanismes interagences."
+   ],
+   "profil": [
+    "Master en développement durable, économie, politiques ou administration publiques, finance, gestion des ressources naturelles, droit ou sciences sociales (licence acceptée avec expérience).",
+    "Cinq ans d'expérience en gestion de projets ou de programmes ou en travail de politiques de développement.",
+    "Expérience des partenariats, de la mobilisation de ressources et des relations avec les bailleurs souhaitée.",
+    "Anglais exigé."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 289905 avant le 9 janvier 2027. Le recrutement reste soumis à l'approbation budgétaire du poste.",
+   "conseil": "Citez des propositions de financement que vous avez rédigées ou négociées avec leur montant et leur bailleur : pour un poste « partenariats », c'est la preuve la plus convaincante de votre capacité à mobiliser des ressources.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "onu-chef-bureau-coordonnateur-resident-p4-banjul",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Chef du Bureau du Coordonnateur résident (P-4), Banjul",
+   "organisme": "Système des coordonnateurs résidents des Nations Unies",
+   "pays": "Gambie (Banjul)",
+   "contrat": "CDD",
+   "niveau": "Master en administration, développement durable, sciences sociales ou domaine voisin et 7 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-4, contrat d'un an",
+   "dateLimite": "2027-01-12",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/288935?language=fr",
+   "description": "Les Nations Unies recrutent à Banjul, en Gambie, le chef du Bureau du Coordonnateur résident (P-4). Ce poste dirige l'équipe qui appuie le Coordonnateur résident et l'équipe pays de l'ONU dans la mise en œuvre du Cadre de coopération et des Objectifs de développement durable. Ouvert à toutes nationalités, anglais exigé et français souhaité.",
+   "missions": [
+    "Conseiller le Coordonnateur résident et l'équipe pays sur l'appui de l'ONU au Programme 2030 (analyse commune de pays, Cadre de coopération).",
+    "Superviser les travaux d'analyse économique, de politiques de développement et de financement des ODD du bureau.",
+    "Coordonner le positionnement stratégique, la communication, les partenariats et la mobilisation conjointe de ressources.",
+    "Coordonner la stratégie des opérations communes et le programme d'efficacité.",
+    "Diriger la gestion du bureau, la gestion des connaissances et le renforcement des capacités."
+   ],
+   "profil": [
+    "Master en administration des affaires ou publique, développement durable, sciences sociales, éducation ou domaine voisin (licence acceptée avec 2 ans d'expérience de plus).",
+    "Sept ans d'expérience en planification stratégique, politiques et programmes de développement.",
+    "Trois ans d'expérience de coordination multi-acteurs dans la coopération au développement.",
+    "Expérience d'encadrement d'équipes pluridisciplinaires ; anglais exigé, français souhaité."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 288935 avant le 12 janvier 2027. Le recrutement reste soumis à l'approbation budgétaire du poste.",
+   "conseil": "Mettez en avant un exemple chiffré de coordination entre plusieurs agences ou bailleurs que vous avez menée (nombre de partenaires, budget, résultat) : c'est le cœur du poste et l'exigence des 3 ans de coordination sera vérifiée.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "ocha-associate-humanitarian-affairs-officer-p2-addis-abeba",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Associate Humanitarian Affairs Officer (P-2), OCHA Addis-Abeba",
+   "organisme": "OCHA (Bureau de la coordination des affaires humanitaires)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "contrat": "CDD",
+   "niveau": "Master en sciences politiques, sciences sociales, relations internationales, économie ou domaine voisin et 2 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-2, financé pour un an",
+   "dateLimite": "2027-01-20",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290831?language=fr",
+   "description": "OCHA recrute à Addis-Abeba un Associate Humanitarian Affairs Officer (P-2), poste d'entrée dans la coordination humanitaire de l'ONU. Il prépare des analyses, des notes et des réunions avec les agences partenaires et participe aux missions d'évaluation. Ouvert à toutes nationalités, anglais exigé, candidature jusqu'au 20 janvier 2027.",
+   "missions": [
+    "Aider à concevoir et préparer des études sur les questions humanitaires, les catastrophes et l'aide d'urgence.",
+    "Rechercher, analyser et présenter des informations sur les thèmes confiés.",
+    "Rédiger des parties d'études, des notes de fond et des documents de politique.",
+    "Organiser des réunions et ateliers avec les agences et partenaires, et en rédiger les comptes rendus.",
+    "Participer aux missions d'évaluation et à la mobilisation des ressources."
+   ],
+   "profil": [
+    "Master (ou équivalent) en sciences politiques, sciences sociales, relations internationales, administration publique, économie ou domaine voisin ; licence acceptée avec 2 ans d'expérience de plus.",
+    "Deux ans d'expérience progressive dans l'humanitaire, la préparation aux urgences ou le développement, ou réussite au concours YPP/NCRE.",
+    "Au moins un an d'expérience de terrain au cours des deux dernières années.",
+    "Anglais exigé."
+   ],
+   "postuler": "Postulez sur careers.un.org à l'offre n° 290831, avec votre notice personnelle à jour, avant le 20 janvier 2027. Les candidats retenus passent un test écrit puis un entretien par compétences.",
+   "conseil": "L'année de terrain récente est obligatoire : décrivez précisément où et quand vous avez travaillé sur le terrain (camp, sous-bureau, zone d'urgence) et ce que vous y faisiez, sinon votre candidature sera filtrée automatiquement.",
+   "publie": "2026-12-23"
+  },
+  {
+   "id": "monusco-assistant-telecommunications-g6-kinshasa",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Assistant(e) aux télécommunications (G-6), visioconférence, Kinshasa",
+   "organisme": "MONUSCO",
+   "pays": "RD Congo (Kinshasa)",
+   "contrat": "CDD",
+   "niveau": "Diplôme d'études secondaires ou BTS en télécommunications ou électronique et 7 ans d'expérience",
+   "financement": "Poste temporaire d'agent des services généraux (G-6) jusqu'au 30 juin 2027",
+   "dateLimite": "2026-12-28",
+   "international": false,
+   "lien": "https://careers.un.org/jobSearchDescription/290956?language=fr",
+   "description": "La MONUSCO recrute à Kinshasa un(e) assistant(e) aux télécommunications (G-6) chargé(e) des systèmes de visioconférence de la mission. Le poste demande 7 ans d'expérience dans les réseaux de télécommunications et la maîtrise du français et de l'anglais. Recrutement local en RD Congo, candidature sur le portail des carrières de l'ONU jusqu'au 28 décembre 2026.",
+   "missions": [
+    "Installer, tester et entretenir les équipements de visioconférence à Kinshasa et à distance pour les autres sites.",
+    "Préparer chaque réunion virtuelle avec les équipes techniques et vérifier la connexion de bout en bout.",
+    "Surveiller la qualité des liaisons pendant les séances et résoudre les pannes ou les faire remonter.",
+    "Rédiger des rapports réguliers sur chaque visioconférence et les problèmes rencontrés.",
+    "Faire le lien avec les fournisseurs de services et les agences de l'ONU pour les questions de visioconférence."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires ou BTS (Higher National Diploma) en télécommunications ou en électronique.",
+    "Sept ans d'expérience dans les réseaux de télécommunications ou un domaine proche.",
+    "Expérience pratique des caméras, micros, écrans, murs vidéo, Teams et Zoom.",
+    "Français et anglais exigés ; une expérience en réalisation vidéo est un atout."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, joignez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290956 avant le 28 décembre 2026. Le poste est temporaire, jusqu'au 30 juin 2027.",
+   "conseil": "Dans votre profil, détaillez chaque système que vous avez réellement installé ou dépanné (marque des équipements, Teams Rooms, Zoom, murs vidéo) et le nombre de réunions gérées : l'ONU trie les candidatures sur ces expériences précises.",
+   "publie": "2026-12-23"
+  },
+  {
    "id": "saphyto-electrotechniciens-plombiers-electriciens-industriels",
    "type": "emploi",
    "titre": "Électrotechniciens et plombiers-électriciens industriels (H/F)",
@@ -814,7 +1153,20 @@
    "contrat": "Volontariat",
    "description": "Le projet Flash Orientation lance un appel à bénévoles à Lomé pour sa troisième édition, qui accompagnera les élèves de 10 établissements du Grand Lomé dans la découverte des métiers. Dix commissions recrutent : communication, orientation et psychologie, innovation, relations entreprises, logistique, finance, suivi-évaluation, etc. Candidature par e-mail (CV et lettre de motivation) avant le 30 janvier 2027. Annonce relayée par EmploiTogo.",
    "lien": "https://www.emploitogo.info/flash-orientation-lance-un-appel-a-benevoles-pour-sa-3%e1%b5%89-edition-au-togo/",
-   "international": false
+   "international": false,
+   "missions": [
+    "Responsable marketing et communication : plan de communication, réseaux sociaux, supports et relations avec les médias.",
+    "Psychologues et conseillers d'orientation : outils et fiches d'orientation, accompagnement des élèves.",
+    "Animateurs jeunesse : animer les ateliers dans les établissements et préparer la restitution théâtrale.",
+    "Responsable innovation et technologie : appui aux outils numériques du projet.",
+    "Accompagner des élèves de 10 établissements du Grand Lomé dans la découverte des métiers."
+   ],
+   "profil": [
+    "Étudiants, jeunes diplômés, professionnels ou experts motivés et organisés.",
+    "Compétences selon le rôle : marketing et communication, psychologie ou orientation, animation et éducation, technologie.",
+    "Engagement bénévole dans l'accompagnement des jeunes."
+   ],
+   "conseil": "Choisissez un seul rôle et expliquez avec un exemple concret ce que vous avez déjà fait auprès de jeunes (atelier animé, page gérée, séance d'orientation) : pour un bénévolat, la preuve d'engagement compte plus que le diplôme."
   },
   {
    "id": "alima-rdc-coordinateur-urgence-ituri",
@@ -7818,7 +8170,19 @@
    "publie": "2026-12-08",
    "description": "DCS Sarl, un hôtel de la région de Cotonou, recrute des cuisiniers multitâches pour renforcer son équipe de cuisine. Les candidatures se déposent uniquement en version papier, à l'adresse indiquée dans l'annonce, avec un CV, une lettre de motivation adressée au Head Manager, une photo récente et une copie de pièce d'identité, au plus tard le 31 décembre 2026 à 18h00. Annonce relayée par JobRelais.",
    "lien": "https://www.jobrelais.com/opportunities/jobs/6b17e8b67c673-un-hotel-au-benin-recrute-cuisiniers-eres-multitache",
-   "international": false
+   "international": false,
+   "missions": [
+    "Préparer les plats de l'hôtel en cuisine, selon les besoins du service.",
+    "Assurer plusieurs tâches en cuisine (poste multitâche) : préparation, cuisson, dressage et entretien du poste.",
+    "Travailler au sein de l'équipe de cuisine de l'hôtel sous l'autorité du Head Manager."
+   ],
+   "profil": [
+    "Expérience professionnelle en cuisine, à détailler dans le CV avec les compétences culinaires.",
+    "Résider de préférence à Glo, Adjagbo, Akaxato, Missessinto ou dans les environs.",
+    "Motivation et passion pour la cuisine."
+   ],
+   "postuler": "Déposez en version papier uniquement un CV détaillé, une lettre de motivation adressée au Head Manager de DCS Sarl, une photo récente et une copie de pièce d'identité à Adjagbo Dômègbo (rue en face de la station Ewell, à côté de la quincaillerie PVP, suivre les plaques de L'Épopée Grand Hôtel), au plus tard le jeudi 31 décembre 2026 à 18h. Contact : +229 01 51 59 08 59.",
+   "conseil": "Le dépôt se fait uniquement sur papier et sur place : appelez d'abord le numéro indiqué pour confirmer les horaires, et mettez dans votre CV les plats ou cuisines que vous maîtrisez (béninoise, continentale, petit-déjeuner d'hôtel)."
   },
   {
    "id": "plan-international-specialiste-des-subventions-h-f",
@@ -9125,22 +9489,6 @@
    "conseil": "L'archivage est une exigence éliminatoire souvent négligée : décrivez précisément un plan de classement ou un système de gestion documentaire que vous avez mis en place. Clôture le 24 décembre."
   },
   {
-   "id": "mdm-coordinateur-programmes-dssr-cote-divoire",
-   "type": "emploi",
-   "titre": "Coordinateur·rice programmes Droits et Santé Sexuels et Reproductifs (DSSR)",
-   "organisme": "Médecins du Monde",
-   "pays": "Côte d'Ivoire",
-   "niveau": "Bac+5 en santé publique, sciences sociales ou équivalent, avec expérience confirmée en coordination de programmes DSSR / VBG.",
-   "contrat": "CDD (mission)",
-   "financement": "Poste salarié ONG ; conditions selon la grille de Médecins du Monde.",
-   "dateLimite": "2027-02-02",
-   "publie": "2026-12-13",
-   "description": "Médecins du Monde France recrute un·e coordinateur·rice des programmes DSSR pour sa mission en Côte d'Ivoire. Le poste pilote une approche intégrée : promotion des droits et de la santé sexuels et reproductifs, prévention et prise en charge des violences basées sur le genre, santé communautaire et autonomisation des femmes et des adolescentes, en lien avec les structures de santé et la société civile. Candidature uniquement via le portail officiel de l'ONG.",
-   "lien": "https://apply.workable.com/j/F4B8D4AF38",
-   "secteur": "ong",
-   "international": true
-  },
-  {
    "id": "solidarites-responsable-departement-rh-yaounde",
    "type": "emploi",
    "titre": "Responsable de département RH (H/F) – mission Tchad-Cameroun-Centrafrique",
@@ -9448,7 +9796,15 @@
    "dateLimite": "2026-12-27",
    "publie": "2026-12-16",
    "description": "Le Cabinet LUCREATIF, spécialisé en recrutement RH, recherche pour une société étrangère menant un projet avicole au Togo un Senior Office Manager chargé de la gestion administrative, logistique et organisationnelle de l'entreprise. Pour postuler, envoyez votre candidature par e-mail à l'adresse indiquée dans l'annonce avant le 27 décembre 2026. Annonce relayée par JobRelais.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b20f2a5af661-le-cabinet-lucreatif-recrute"
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b20f2a5af661-le-cabinet-lucreatif-recrute",
+   "missions": [
+    "Suivre les démarches administratives et pratiques liées à l'installation au Togo d'une société étrangère du secteur avicole.",
+    "Mettre en place les processus, outils et moyens du fonctionnement administratif courant.",
+    "Gérer le courrier, le classement, l'archivage et les démarches auprès des administrations et des banques.",
+    "Effectuer les paiements autorisés, suivre les dépenses et transmettre les pièces justificatives à la comptabilité.",
+    "Tenir les dossiers du personnel, appuyer le recrutement et gérer les achats, fournisseurs, véhicules et équipements."
+   ],
+   "conseil": "Le poste est celui d'un « couteau suisse » au démarrage d'une entreprise : montrez dans votre CV une expérience d'installation ou de lancement (création de société, ouverture de bureau, formalités d'import) et votre aisance avec les banques et les administrations togolaises."
   },
   {
    "id": "danish-refugee-council-chef-d-equipe-protection-prevention-vbg",
@@ -10713,7 +11069,22 @@
    "description": "Le Conseil norvégien pour les réfugiés (NRC) recrute un gestionnaire de projet chargé de la protection contre la violence à Bouar, en République centrafricaine, avec un appui aux opérations de la façade Est du Cameroun. Le poste encadre les équipes terrain, pilote la planification et le suivi des projets et réserve sa candidature aux ressortissants centrafricains. Pour postuler, il faut passer par le portail officiel de recrutement de NRC avant la date limite du 5 janvier 2027.",
    "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22316",
    "secteur": "ong",
-   "international": false
+   "international": false,
+   "missions": [
+    "Mettre en œuvre la stratégie du programme Protection contre la violence de NRC en Centrafrique et sur la façade Est du Cameroun.",
+    "Planifier, suivre et rendre compte des activités du programme selon les standards de NRC et les exigences des bailleurs.",
+    "Encadrer les équipes de terrain : objectifs, suivi des performances, recrutement et formation.",
+    "Élaborer et gérer les budgets des projets et contribuer aux nouvelles propositions de projets.",
+    "Remettre chaque mois un rapport d'avancement au responsable de programme de zone."
+   ],
+   "profil": [
+    "Master en droit ou dans un autre domaine des sciences humaines.",
+    "Au moins 5 ans d'expérience dans la protection et expérience de la gestion d'équipe en contexte instable.",
+    "Connaissance de la RCA et des dynamiques le long de la frontière avec le Cameroun ; expérience en médiation communautaire et analyse sensible aux conflits.",
+    "Excellent français ; anglais apprécié. Poste réservé aux candidat(e)s de nationalité centrafricaine."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement de NRC (lien de l'offre) avant le 5 janvier 2027. Le poste est basé à Bouar.",
+   "conseil": "NRC demande une expérience des micro-projets communautaires et des plans communaux de développement en RCA : donnez dans votre CV un exemple précis (commune, nombre de bénéficiaires, résultat) plutôt qu'une liste générale de compétences."
   },
   {
    "id": "pnud-specialiste-national-e-en-changement-climatique",
@@ -10728,7 +11099,16 @@
    "description": "Le PNUD recrute un(e) spécialiste national(e) en changement climatique à Bamako pour coordonner un projet de prévention des risques de catastrophes et de résilience urbaine à Mopti et Djenné, financé par l'aide humanitaire européenne. Le poste englobe la coordination stratégique, la supervision des activités et le suivi des partenariats avec les institutions nationales et les agences de l'ONU. Pour postuler, utilisez le portail officiel de recrutement du PNUD via le lien indiqué.",
    "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38751",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Assurer la coordination stratégique, technique, administrative et financière du programme Nexus « De la prévention à l'action pour Mopti et Djenné ».",
+    "Planifier et suivre les activités selon les procédures du PNUD et les exigences de DG ECHO.",
+    "Coordonner les institutions nationales, les collectivités, les partenaires et les communautés.",
+    "Assurer le secrétariat des comités de pilotage et techniques du projet.",
+    "Renforcer la gouvernance multirisques et l'action anticipatoire (alerte précoce FANFAR et SOS Sécurité, résilience urbaine)."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du PNUD (lien de l'offre) avant le 5 janvier 2027, en vérifiant le niveau (tier) d'éligibilité indiqué dans l'intitulé.",
+   "conseil": "Le projet est financé par ECHO et porte sur les inondations à Mopti et Djenné : citez une expérience concrète d'alerte précoce ou de gestion des risques de catastrophe au Mali et votre connaissance de la Protection civile, c'est le cœur du poste."
   },
   {
    "id": "alima-charge-e-de-communication-operations",
@@ -10742,7 +11122,16 @@
    "publie": "2026-12-23",
    "description": "L'ONG ALIMA recrute un(e) chargé(e) de communication pour son siège de Dakar, rattaché au Responsable Communication Opérations. Le poste vise à piloter la communication 360° de plusieurs pays d'intervention, incluant plans de communication, relations presse, contenus digitaux et reporting bailleurs. Pour postuler, il faut passer par le portail officiel de recrutement d'ALIMA.",
    "lien": "https://alliance.alima.ngo/jobs/charge-e-de-communication-operations-siege-dakar-h-f-590",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Définir et mettre en œuvre la stratégie de communication 360° pour un portefeuille de pays (Cameroun, Mali, Mauritanie, Guinée).",
+    "Élaborer un plan de communication annuel par pays et gérer le budget correspondant.",
+    "Rédiger la partie communication des propositions aux bailleurs et assurer le reporting.",
+    "Produire des contenus pour le site web et les réseaux sociaux, gérer les relations presse et la communication scientifique.",
+    "Contribuer aux campagnes institutionnelles et de collecte de fonds."
+   ],
+   "postuler": "Envoyez en ligne, via le portail de recrutement d'ALIMA, un CV et une lettre de motivation en français au format PDF avant le 12 janvier 2027. L'offre peut être close avant cette date.",
+   "conseil": "ALIMA cible des publics en France, aux États-Unis et au Royaume-Uni : joignez un lien vers deux ou trois contenus que vous avez produits (article, vidéo, campagne) et précisez les résultats obtenus (audience, dons, reprises presse)."
   },
   {
    "id": "hcr-associe-e-de-programme",
@@ -10756,7 +11145,22 @@
    "publie": "2026-12-23",
    "description": "Le HCR, par l'intermédiaire d'UNOPS, recrute un(e) associé(e) de programme basé(e) à Dori pour appuyer la protection et les solutions durables en faveur des personnes déplacées de force et à risque d'apatridie dans les régions du Liptako et du Soum. Le poste implique le suivi des partenaires, la gestion des indicateurs et du budget des plans d'opérations, et la coordination avec les acteurs de terrain. La candidature se fait uniquement via le portail officiel de recrutement Workday du HCR.",
    "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/details/Programme-Associate_JR2670693-1",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Appuyer la stratégie de protection et de solutions du HCR pour les personnes déplacées de force et à risque d'apatridie dans le Liptako et le Soum.",
+    "Examiner et analyser chaque semestre les plans d'opérations et vérifier les indicateurs et le budget.",
+    "Définir des indicateurs de performance et améliorer la qualité des données du programme.",
+    "Renforcer les partenariats et la participation des communautés déplacées et hôtes.",
+    "Veiller au respect des règles financières et du code de conduite de l'ONU et du HCR."
+   ],
+   "profil": [
+    "Au moins 4 ans d'expérience en programmation, de préférence humanitaire, au HCR, dans une agence de l'ONU ou une ONG.",
+    "Maîtrise courante du français ; anglais souhaitable.",
+    "Bonne maîtrise d'Excel, Word et PowerPoint ; connaissance de COMPASS, Cloud ERP ou PROMS appréciée.",
+    "Bonne connaissance du contexte local et expérience en environnement difficile."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du HCR (lien de l'offre) avant le 4 janvier 2027. Contrat UNOPS LICA6, basé à Dori.",
+   "conseil": "Mentionnez les outils de programmation que vous avez utilisés (COMPASS, Cloud ERP, PROMS) et un exemple d'analyse de plan d'opérations ou de budget que vous avez réalisée : le HCR cherche quelqu'un d'opérationnel dès l'arrivée."
   },
   {
    "id": "plan-international-assistant-e-de-projet-moyens-de-subsistance-hcr",
@@ -10770,7 +11174,22 @@
    "publie": "2026-12-23",
    "description": "Plan International Egypte, en partenariat avec le HCR, recrute un(e) assistant(e) de projet pour son projet de moyens de subsistance destiné aux réfugiés vulnérables et aux communautés d'accueil à Assouan. Le poste, basé à Assouan à temps plein, couvre la coordination des formations, le suivi des bénéficiaires et la production de rapports pour les donateurs. Pour postuler, utilisez le portail officiel de Plan International avant le 5 janvier 2027.",
    "lien": "https://jobs.plan-international.org/job/Aswan-Project-Assistant-UNHCR-Livelihood/1468695033/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Aider le responsable de projet à préparer et mettre à jour les plans de mise en œuvre du projet de moyens de subsistance à Assouan.",
+    "Coordonner les activités avec les travailleurs sociaux, les bénévoles et les prestataires.",
+    "Appuyer la mobilisation, l'enregistrement et la sélection des bénéficiaires réfugiés et des communautés d'accueil.",
+    "Organiser les formations en entrepreneuriat et compétences, et suivre les interventions d'accès à l'emploi.",
+    "Tenir les dossiers du projet et contribuer aux rapports d'avancement."
+   ],
+   "profil": [
+    "Licence en sciences sociales, études du développement, gestion, économie ou domaine voisin.",
+    "1 à 3 ans d'expérience en mise en œuvre de projets, de préférence dans une ONG internationale.",
+    "Expérience des projets de moyens de subsistance, d'autonomisation économique ou d'action humanitaire.",
+    "Expérience auprès des réfugiés et demandeurs d'asile appréciée."
+   ],
+   "postuler": "Postulez en ligne sur le site carrières de Plan International (lien de l'offre) avant le 5 janvier 2027. Le poste est basé à 100 % à Assouan.",
+   "conseil": "Le poste est recruté localement à Assouan : précisez que vous pouvez y travailler et citez une formation ou un programme d'emploi que vous avez organisé, avec le nombre de participants et leur taux d'insertion."
   },
   {
    "id": "conseil-norvegien-pour-les-refugies-responsable-de-terrain-field-offic",
@@ -10785,7 +11204,22 @@
    "description": "Le Conseil norvégien pour les réfugiés recrute un responsable de terrain pour diriger les opérations de son bureau de Kaga Bandoro, en République centrafricaine. Le poste couvre la gestion du personnel, la coordination des programmes (ICLA, éducation, abris, WASH, protection) et la représentation auprès des autorités locales. La candidature se fait uniquement via le portail officiel de NRC, réservé aux ressortissants centrafricains.",
    "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22272",
    "secteur": "ong",
-   "international": false
+   "international": false,
+   "missions": [
+    "Diriger les opérations et la coordination du bureau de terrain de NRC à Kaga Bandoro (programmes et fonctions support).",
+    "Encadrer le personnel : objectifs, suivi des performances, recrutement et formation.",
+    "Représenter NRC auprès des communautés, des autorités locales et des acteurs humanitaires.",
+    "Gérer les lignes budgétaires du bureau, les achats et les actifs.",
+    "Piloter la gestion de la sécurité : négociations d'accès, analyses de risques et procédures de sécurité."
+   ],
+   "profil": [
+    "Master (Bac+4) en sciences sociales, gestion de projets ou domaine voisin.",
+    "Au moins 2 ans de leadership humanitaire et de gestion des opérations en contexte de conflit ou post-conflit en Afrique.",
+    "Expérience de programmes multisectoriels et de relations avec les autorités et chefs traditionnels.",
+    "Français courant, anglais de communication, maîtrise de Microsoft Office."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement de NRC (lien de l'offre) avant le 5 janvier 2027.",
+   "conseil": "Le poste combine programmes, support et sécurité : montrez une situation où vous avez négocié l'accès ou géré un incident de sécurité sur le terrain, c'est ce qui distingue un vrai responsable de terrain d'un chef de projet."
   },
   {
    "id": "pnud-associe-e-de-projet",
@@ -10800,7 +11234,16 @@
    "description": "Le PNUD recrute un(e) associé(e) de projet à Bamako pour appuyer la mise en œuvre d'un projet d'élaboration du premier plan national de financement de la biodiversité au Mali, dans le cadre du programme GEF8. Le poste s'inscrit dans une équipe nationale placée sous la coordination du chef de projet. Les candidatures se font exclusivement sur le portail de recrutement officiel de l'ONU, en suivant le processus par niveaux indiqué dans l'annonce.",
    "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38756",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Faciliter les processus d'achat et assurer le suivi financier et administratif des activités et des dépenses.",
+    "Appuyer la communication du projet : sensibilisation, communiqués, notes d'information et traductions.",
+    "Assurer la liaison avec le bureau pays du PNUD et l'unité mondiale d'appui technique (GPMTSU) pour les rapports financiers.",
+    "Organiser réunions, consultations, déplacements et formations en veillant à la participation des femmes et des hommes.",
+    "Documenter les bonnes pratiques et les leçons apprises du projet."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du PNUD (lien de l'offre) avant le 6 janvier 2027, en vérifiant le niveau (tier) d'éligibilité indiqué dans l'intitulé.",
+   "conseil": "Ce poste d'appui est surtout administratif et financier : mettez en avant votre maîtrise des procédures d'achat et du suivi budgétaire (logiciel utilisé, volume de dépenses suivi) plutôt que des compétences techniques en environnement."
   },
   {
    "id": "hcr-associe-e-au-suivi-des-programmes",
@@ -10814,7 +11257,22 @@
    "publie": "2026-12-23",
    "description": "Le HCR recrute un(e) associé(e) au suivi des programmes pour son bureau d'Iriba, au Tchad, poste non familial. Le titulaire appuiera la conception et la mise en œuvre du système de suivi des stratégies de protection et de solutions, la collecte et l'analyse des données, ainsi que l'accompagnement du personnel et des partenaires. Pour postuler, il faut passer par le portail de recrutement officiel du HCR avant le 5 janvier 2027.",
    "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/job/Iriba-Chad/Programme-Monitoring-Associate_JR2670820-1",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Aider à concevoir et appliquer le système de suivi du HCR pour les stratégies de protection et de solutions.",
+    "Appuyer la collecte, la saisie, l'agrégation, l'analyse et le partage des données en veillant à leur qualité.",
+    "Aider l'équipe multifonctionnelle à planifier les visites de suivi et à suivre les recommandations.",
+    "Former le personnel du HCR et des partenaires aux normes de suivi axé sur les résultats.",
+    "Contribuer à l'identification et à la gestion des risques."
+   ],
+   "profil": [
+    "Trois ans d'expérience avec un diplôme d'études secondaires, ou deux ans avec une licence ou plus.",
+    "Expérience confirmée du suivi des programmes et de la gestion axée sur les résultats.",
+    "Expérience en formation et renforcement des capacités.",
+    "Excel avancé (tableaux croisés dynamiques, gestion de données)."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du HCR (lien de l'offre) avant le 5 janvier 2027. Poste GS-6 à Iriba, lieu d'affectation sans famille, prise de fonction prévue en janvier 2027.",
+   "conseil": "Le HCR teste souvent Excel pour ce type de poste : entraînez-vous aux tableaux croisés dynamiques et citez dans votre CV un tableau de bord de suivi que vous avez construit."
   },
   {
    "id": "unhcr-associe-e-de-terrain-field-associate",
@@ -10828,7 +11286,22 @@
    "publie": "2026-12-23",
    "description": "Le HCR recrute un associé de terrain pour suivre la situation humanitaire à Adré, au Tchad, et appuyer l'accueil, l'enregistrement et l'assistance des personnes relevant de son mandat. Le poste comprend des visites de sites, le suivi des projets avec les partenaires et les autorités locales, ainsi que des tâches d'interprétation et de reporting. La candidature se fait en ligne sur le portail de recrutement officiel de l'UNHCR avant le 5 janvier 2027.",
    "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/job/Adre-Chad/Field-Associate_JR2670803-2",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Suivre la situation dans la zone d'Adré, collecter les informations utiles et en rendre compte.",
+    "Suivre la mise en œuvre du programme, les distributions d'assistance et les infrastructures.",
+    "Visiter régulièrement les sites pour évaluer les besoins, surtout des groupes vulnérables.",
+    "Entretenir le contact avec les autorités locales et les partenaires et représenter le HCR lors du suivi des projets.",
+    "Appuyer l'accueil, l'enregistrement et l'assistance des réfugiés et servir d'interprète au besoin."
+   ],
+   "profil": [
+    "Trois ans d'expérience avec un diplôme d'études secondaires, ou deux ans avec une licence ou plus.",
+    "Atouts : études en gestion, droit ou sciences politiques, formations du HCR, expérience de terrain au HCR.",
+    "Bonnes capacités de rédaction et de communication avec les autorités et les communautés.",
+    "Connaissance du cycle de gestion de programme."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du HCR (lien de l'offre) avant le 5 janvier 2027. Poste GS-6 à Adré, lieu d'affectation sans famille.",
+   "conseil": "Le poste demande parfois de servir d'interprète : indiquez clairement les langues locales que vous parlez (arabe tchadien, masalit…) et votre expérience dans les camps de réfugiés de l'Est du Tchad."
   },
   {
    "id": "canada-jobbank-50975999",

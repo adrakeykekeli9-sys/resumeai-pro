@@ -3319,7 +3319,19 @@
   "description": "DCS Sarl, a hotel in the Cotonou area, is recruiting multi-task cooks to strengthen its kitchen team. Applications must be submitted only as paper copies, at the address given in the advertisement, with a CV, a cover letter addressed to the Head Manager, a recent photo and a copy of an ID document, no later than 31 December 2026 at 18:00. Ad relayed by JobRelais.",
   "niveau": "Experience in cooking, detailed CV showing work experience and specific kitchen skills; number of positions stated inconsistently (1 or 3)",
   "financement": "Not specified in the advertisement",
-  "pays": "Benin (Cotonou)"
+  "pays": "Benin (Cotonou)",
+  "missions": [
+   "Prepare the hotel's dishes according to service needs.",
+   "Handle several kitchen tasks (multi-task post): preparation, cooking, plating and cleaning the workstation.",
+   "Work in the hotel kitchen team under the Head Manager."
+  ],
+  "profil": [
+   "Professional kitchen experience, detailed in the CV with cooking skills.",
+   "Preferably live in Glo, Adjagbo, Akaxato, Missessinto or nearby.",
+   "Motivation and passion for cooking."
+  ],
+  "postuler": "Drop, on paper only, a detailed CV, a cover letter addressed to the Head Manager of DCS Sarl, a recent photo and a copy of your ID at Adjagbo Dômègbo (street opposite the Ewell station, next to the PVP hardware store, follow the signs to L'Épopée Grand Hôtel), by Thursday 31 December 2026 at 18:00. Contact: +229 01 51 59 08 59.",
+  "conseil": "Applications are paper-only and on site: call the number first to confirm opening hours, and list in your CV the dishes or cuisines you master (Beninese, continental, hotel breakfast)."
  },
  "plan-international-specialiste-des-subventions-h-f": {
   "titre": "Grants Specialist (M/F)",
@@ -3973,13 +3985,6 @@
   "postuler": "Apply on careers.un.org (job opening 290186) before 24 December 2026, 11:59 pm New York time.",
   "conseil": "Records management is a mandatory requirement often overlooked: describe precisely a classification scheme or document management system you set up. Closes on 24 December."
  },
- "mdm-coordinateur-programmes-dssr-cote-divoire": {
-  "titre": "Sexual and Reproductive Health and Rights (SRHR) Programme Coordinator",
-  "description": "Médecins du Monde France is hiring an SRHR programme coordinator for its mission in Côte d'Ivoire. The role leads an integrated approach: promoting sexual and reproductive health and rights, preventing and responding to gender-based violence, community health and the empowerment of women and adolescent girls, working with health facilities and civil society. Apply only through the NGO's official portal.",
-  "niveau": "Master's degree in public health, social sciences or equivalent, with solid experience coordinating SRHR / GBV programmes.",
-  "financement": "Salaried NGO position; terms according to Médecins du Monde's salary scale.",
-  "pays": "Côte d'Ivoire"
- },
  "solidarites-responsable-departement-rh-yaounde": {
   "titre": "Head of HR Department (M/F) – Chad-Cameroon-Central African Republic mission",
   "description": "Solidarités International is hiring a head of HR for its multi-country Chad-Cameroon-CAR mission, based in Yaoundé. The mission has 11 bases and sub-bases. The role manages human resources for national and international staff across the mission. Send your CV and cover letter through the NGO's official form.",
@@ -4176,7 +4181,15 @@
   "description": "Cabinet LUCREATIF, a recruitment and HR management firm, is hiring on behalf of a foreign company running a large poultry project in Togo for a Senior Office Manager responsible for the company's administrative, logistical and organizational operations. To apply, send your application by e-mail to the address given in the job advert before 27 December 2026. Relayed by JobRelais.",
   "niveau": "Bachelor's degree (Bac+3) minimum in management, business administration, HR or a relevant field, at least 5 years of experience as an office manager or in administrative management, very good English required",
   "financement": "Not specified in the advert (full-time position)",
-  "pays": "Togo"
+  "pays": "Togo",
+  "missions": [
+   "Follow up administrative and practical steps for a foreign poultry company setting up in Togo.",
+   "Set up the processes, tools and resources for day-to-day administration.",
+   "Manage mail, filing, archiving and dealings with authorities and banks.",
+   "Make authorised payments, track expenses and pass supporting documents to accounting.",
+   "Keep staff files, support recruitment and manage purchases, suppliers, vehicles and equipment."
+  ],
+  "conseil": "This is an all-rounder role at a company start-up: show in your CV experience of a set-up or launch (company registration, office opening, import formalities) and your ease with Togolese banks and authorities."
  },
  "danish-refugee-council-chef-d-equipe-protection-prevention-vbg": {
   "titre": "Protection – GBV Prevention Team Leader",
@@ -4217,7 +4230,20 @@
   "titre": "Volunteers for the 3rd edition of Flash Orientation (10 profiles)",
   "description": "The Flash Orientation project is calling for volunteers in Lomé for its third edition, which will help pupils from 10 schools in Greater Lomé discover careers. Ten committees are recruiting: communication, guidance and psychology, innovation, business relations, logistics, finance, monitoring and evaluation, etc. Apply by e-mail (CV and cover letter) before 30 January 2027. Advertisement relayed by EmploiTogo.",
   "niveau": "Final-year students, recent graduates, professionals and experts (marketing, psychology, career guidance, digital, finance, M&E…)",
-  "financement": "Unpaid 12-month volunteer role starting March 2027, with a volunteering certificate"
+  "financement": "Unpaid 12-month volunteer role starting March 2027, with a volunteering certificate",
+  "missions": [
+   "Marketing and communication lead: communication plan, social media, materials and media relations.",
+   "Psychologists and guidance counsellors: guidance tools and forms, support to pupils.",
+   "Youth facilitators: run workshops in schools and prepare the final theatre show.",
+   "Innovation and technology lead: support the project's digital tools.",
+   "Help pupils from 10 schools in Greater Lomé discover careers."
+  ],
+  "profil": [
+   "Motivated, organised students, graduates, professionals or experts.",
+   "Skills depending on the role: marketing and communication, psychology or guidance, youth work and education, technology.",
+   "Volunteer commitment to supporting young people."
+  ],
+  "conseil": "Pick one role and explain with a concrete example what you have already done with young people (workshop run, page managed, guidance session): for volunteering, proof of commitment matters more than a degree."
  },
  "unicef-senegal-specialiste-partenariats-plaidoyer-communication-p3": {
   "titre": "Partnerships, Advocacy and Communication Specialist (P-3)",
@@ -5433,63 +5459,180 @@
   "description": "The Norwegian Refugee Council (NRC) is recruiting a project manager for violence protection in Bouar, Central African Republic, supporting operations along the Cameroon East border. The role leads field teams and oversees project planning and monitoring, and is open only to Central African nationals. To apply, use NRC's official recruitment portal before the deadline of 5 January 2027.",
   "niveau": "Master's degree in law or a related social science, minimum 5 years of protection experience, team management experience, excellent French",
   "financement": "",
-  "pays": "Central African Republic (Bouar)"
+  "pays": "Central African Republic (Bouar)",
+  "missions": [
+   "Implement NRC's Protection from Violence programme strategy in the Central African Republic and along Cameroon's eastern border.",
+   "Plan, monitor and report on programme activities in line with NRC standards and donor requirements.",
+   "Manage field teams: objectives, performance follow-up, recruitment and training.",
+   "Draft and manage project budgets and contribute to new project proposals.",
+   "Submit a monthly progress report to the Area Programme Manager."
+  ],
+  "profil": [
+   "Master's degree in law or another humanities field.",
+   "At least 5 years of protection experience and team management experience in unstable settings.",
+   "Knowledge of CAR and of dynamics along the Cameroon border; experience in community mediation and conflict-sensitive analysis.",
+   "Excellent French; English is an asset. Open to Central African nationals only."
+  ],
+  "postuler": "Apply online on NRC's recruitment portal (offer link) by 5 January 2027. The post is based in Bouar.",
+  "conseil": "NRC asks for experience with community micro-projects and municipal development plans in CAR: give a precise example in your CV (municipality, number of beneficiaries, result) rather than a general list of skills."
  },
  "pnud-specialiste-national-e-en-changement-climatique": {
   "titre": "National Specialist on Climate Change",
   "description": "UNDP is recruiting a National Specialist on Climate Change in Bamako to coordinate a disaster risk prevention and urban resilience project in Mopti and Djenné, funded by European humanitarian aid. The role covers strategic coordination, supervision of project activities and management of partnerships with national institutions and UN agencies. To apply, use UNDP's official recruitment portal through the link provided.",
   "niveau": "Profile of a national specialist in climate change for the Nexus project From Prevention to Action for Mopti and Djenné; full details are in the official job posting",
   "financement": "Not specified in the posting",
-  "pays": "Mali (Bamako)"
+  "pays": "Mali (Bamako)",
+  "missions": [
+   "Ensure strategic, technical, administrative and financial coordination of the Nexus programme \"From Prevention to Action for Mopti and Djenné\".",
+   "Plan and monitor activities in line with UNDP procedures and DG ECHO requirements.",
+   "Coordinate national institutions, local authorities, partners and communities.",
+   "Run the secretariat of the project's steering and technical committees.",
+   "Strengthen multi-hazard governance and anticipatory action (FANFAR and SOS Sécurité early warning, urban resilience)."
+  ],
+  "postuler": "Apply online on UNDP's recruitment portal (offer link) by 5 January 2027, checking the eligibility tier shown in the job title.",
+  "conseil": "The project is funded by ECHO and focuses on floods in Mopti and Djenné: cite concrete experience in early warning or disaster risk management in Mali and your knowledge of Civil Protection; that is the core of the job."
  },
  "alima-charge-e-de-communication-operations": {
   "titre": "Operations Communications Officer",
   "description": "ALIMA, an NGO, is recruiting a communications officer for its Dakar headquarters, reporting to the Operations Communications Manager. The role covers 360-degree communication for several country portfolios, including communication plans, press relations, digital content and donor reporting. To apply, use ALIMA's official recruitment portal.",
   "niveau": "Not specified in the advertisement",
   "financement": "Not specified in the advertisement",
-  "pays": "Senegal (Dakar)"
+  "pays": "Senegal (Dakar)",
+  "missions": [
+   "Define and implement a 360° communication strategy for a portfolio of countries (Cameroon, Mali, Mauritania, Guinea).",
+   "Draft an annual communication plan per country and manage its budget.",
+   "Write the communication section of donor proposals and handle reporting.",
+   "Produce website and social media content, manage press relations and scientific communication.",
+   "Contribute to institutional and fundraising campaigns."
+  ],
+  "postuler": "Send online, through ALIMA's recruitment portal, a CV and cover letter in French in PDF format by 12 January 2027. The offer may close earlier.",
+  "conseil": "ALIMA targets audiences in France, the US and the UK: include a link to two or three pieces you produced (article, video, campaign) and state the results (audience, donations, press pick-up)."
  },
  "hcr-associe-e-de-programme": {
   "titre": "Programme Associate",
   "description": "UNHCR, through UNOPS, is recruiting a Programme Associate based in Dori to support protection and durable solutions for forcibly displaced people and people at risk of statelessness in the Liptako and Soum regions. The role involves partner oversight, monitoring indicators and budgets within operational plans, and coordination with field stakeholders. Applications must be submitted only through UNHCR's official Workday recruitment portal.",
   "niveau": "At least 4 years of relevant programme experience, mainly in humanitarian contexts; fluent written and spoken French required, good English desirable, good knowledge of the local context.",
   "financement": "UNOPS LICA6 contract (salary not specified in the advertisement)",
-  "pays": "Burkina Faso (Dori)"
+  "pays": "Burkina Faso (Dori)",
+  "missions": [
+   "Support UNHCR's protection and solutions strategy for forcibly displaced and stateless-risk people in Liptako and Soum.",
+   "Review and analyse operations plans every six months and check indicators and budget.",
+   "Set performance indicators and improve programme data quality.",
+   "Strengthen partnerships and participation of displaced and host communities.",
+   "Ensure compliance with UN and UNHCR financial rules and code of conduct."
+  ],
+  "profil": [
+   "At least 4 years of programming experience, preferably humanitarian, with UNHCR, a UN agency or an NGO.",
+   "Fluent French; English desirable.",
+   "Good command of Excel, Word and PowerPoint; knowledge of COMPASS, Cloud ERP or PROMS appreciated.",
+   "Good knowledge of the local context and experience in difficult settings."
+  ],
+  "postuler": "Apply online on UNHCR's recruitment portal (offer link) by 4 January 2027. UNOPS LICA6 contract, based in Dori.",
+  "conseil": "Mention the programming tools you have used (COMPASS, Cloud ERP, PROMS) and an example of operations plan or budget analysis you carried out: UNHCR wants someone operational from day one."
  },
  "plan-international-assistant-e-de-projet-moyens-de-subsistance-hcr": {
   "titre": "Livelihoods Project Assistant (UNHCR)",
   "description": "Plan International Egypt, in partnership with UNHCR, is recruiting a project assistant for its livelihoods project serving vulnerable refugees and host communities in Aswan. The full-time, Aswan-based role covers training coordination, beneficiary follow-up and donor reporting. To apply, use Plan International's official portal before 5 January 2027.",
   "niveau": "Profile not specified in the received announcement; the role supports the Project Manager in planning, coordinating, monitoring and reporting on project activities.",
   "financement": "Not specified in the announcement",
-  "pays": "Egypt (Aswan)"
+  "pays": "Egypt (Aswan)",
+  "missions": [
+   "Help the project manager prepare and update implementation plans for the Aswan livelihoods project.",
+   "Coordinate activities with social workers, volunteers and service providers.",
+   "Support mobilisation, registration and selection of refugee and host community beneficiaries.",
+   "Organise entrepreneurship and skills training and follow up job access interventions.",
+   "Keep project records and contribute to progress reports."
+  ],
+  "profil": [
+   "Bachelor's degree in social sciences, development studies, business, economics or a related field.",
+   "1 to 3 years of project implementation experience, preferably in an international NGO.",
+   "Experience with livelihoods, economic empowerment or humanitarian projects.",
+   "Experience with refugees and asylum seekers appreciated."
+  ],
+  "postuler": "Apply online on Plan International's careers site (offer link) by 5 January 2027. The post is 100% based in Aswan.",
+  "conseil": "The post is recruited locally in Aswan: state that you can work there and cite a training or employment programme you organised, with the number of participants and their placement rate."
  },
  "conseil-norvegien-pour-les-refugies-responsable-de-terrain-field-offic": {
   "titre": "Field Office Manager",
   "description": "The Norwegian Refugee Council is recruiting a Field Office Manager to lead operations at its Kaga Bandoro office in the Central African Republic. The role covers staff management, programme coordination (ICLA, education, shelter, WASH, protection) and representation with local authorities. Applications must be submitted through NRC's official portal and are restricted to Central African nationals.",
   "niveau": "Master's degree (Bac+4) in social sciences, project management or a relevant field; at least 2 years of humanitarian leadership experience in conflict settings in Africa; fluent French and ability to communicate in English.",
   "financement": "7-month fixed-term contract, NRC salary scale 8 (amount not specified in the announcement)",
-  "pays": "Central African Republic (Kaga Bandoro)"
+  "pays": "Central African Republic (Kaga Bandoro)",
+  "missions": [
+   "Lead operations and coordination of NRC's Kaga Bandoro field office (programmes and support functions).",
+   "Manage staff: objectives, performance follow-up, recruitment and training.",
+   "Represent NRC with communities, local authorities and humanitarian actors.",
+   "Manage the office's budget lines, procurement and assets.",
+   "Lead security management: access negotiations, risk assessments and security procedures."
+  ],
+  "profil": [
+   "Master's degree in social sciences, project management or a related field.",
+   "At least 2 years of humanitarian leadership and operations management in conflict or post-conflict settings in Africa.",
+   "Experience with multi-sector programmes and relations with authorities and traditional leaders.",
+   "Fluent French, working English, good command of Microsoft Office."
+  ],
+  "postuler": "Apply online on NRC's recruitment portal (offer link) by 5 January 2027.",
+  "conseil": "The job combines programmes, support and security: show a situation where you negotiated access or handled a security incident in the field; that is what sets a real field manager apart from a project manager."
  },
  "pnud-associe-e-de-projet": {
   "titre": "Project Associate",
   "description": "UNDP is recruiting a Project Associate in Bamako to support the implementation of a project developing Mali's first national biodiversity finance plan under the GEF8 programme. The role sits within a national team working under the project coordinator. Applications must be submitted through the official UN recruitment portal, following the tiered application process described in the vacancy.",
   "niveau": "",
   "financement": "",
-  "pays": "Mali (Bamako)"
+  "pays": "Mali (Bamako)",
+  "missions": [
+   "Facilitate procurement and ensure financial and administrative monitoring of activities and expenses.",
+   "Support project communication: awareness raising, press releases, briefing notes and translations.",
+   "Liaise with the UNDP country office and the global technical support unit (GPMTSU) for financial reporting.",
+   "Organise meetings, consultations, travel and training, ensuring participation of women and men.",
+   "Document good practices and lessons learned from the project."
+  ],
+  "postuler": "Apply online on UNDP's recruitment portal (offer link) by 6 January 2027, checking the eligibility tier shown in the job title.",
+  "conseil": "This support post is mostly administrative and financial: highlight your command of procurement procedures and budget monitoring (software used, volume of expenses tracked) rather than technical environmental skills."
  },
  "hcr-associe-e-au-suivi-des-programmes": {
   "titre": "Programme Monitoring Associate",
   "description": "UNHCR is recruiting a Programme Monitoring Associate for its Iriba office in Chad, a non-family duty station. The role supports the design and implementation of the monitoring system for protection and solutions strategies, data collection and analysis, and guidance for UNHCR and partner staff. Applicants must apply through UNHCR's official recruitment portal before 5 January 2027.",
   "niveau": "Three years of relevant experience with a secondary school diploma, or two years with a bachelor's degree or higher; proven programme monitoring experience, knowledge of results-based management, advanced Excel.",
   "financement": "General Service position, grade GS6, expected start date 1 January 2027 (salary not stated in the listing).",
-  "pays": "Chad (Iriba)"
+  "pays": "Chad (Iriba)",
+  "missions": [
+   "Help design and apply UNHCR's monitoring system for protection and solutions strategies.",
+   "Support data collection, entry, aggregation, analysis and sharing, ensuring data quality.",
+   "Help the multi-functional team plan monitoring visits and follow up recommendations.",
+   "Train UNHCR and partner staff on results-based monitoring standards.",
+   "Contribute to risk identification and management."
+  ],
+  "profil": [
+   "Three years of experience with a secondary school diploma, or two years with a bachelor's or higher.",
+   "Proven programme monitoring and results-based management experience.",
+   "Experience in training and capacity building.",
+   "Advanced Excel (pivot tables, data management)."
+  ],
+  "postuler": "Apply online on UNHCR's recruitment portal (offer link) by 5 January 2027. GS-6 post in Iriba, non-family duty station, expected start January 2027.",
+  "conseil": "UNHCR often tests Excel for this kind of post: practise pivot tables and cite in your CV a monitoring dashboard you built."
  },
  "unhcr-associe-e-de-terrain-field-associate": {
   "titre": "Field Associate",
   "description": "UNHCR is recruiting a Field Associate to monitor the humanitarian situation in Adré, Chad, and support reception, registration and assistance for persons of concern. The role includes site visits, project follow-up with partners and local authorities, and interpretation and reporting tasks. Applications must be submitted online through UNHCR's official recruitment portal before 5 January 2027.",
   "niveau": "Three years of relevant experience with a secondary school diploma, or two years with a bachelor's degree or higher; assets in business administration, law or political science, writing and communication with partners, authorities and communities.",
   "financement": "General Service position, grade GS6; expected start date 1 January 2027",
-  "pays": "Chad (Adré)"
+  "pays": "Chad (Adré)",
+  "missions": [
+   "Monitor the situation in the Adré area, collect useful information and report on it.",
+   "Monitor programme implementation, assistance distributions and infrastructure.",
+   "Visit sites regularly to assess needs, especially of vulnerable groups.",
+   "Keep contact with local authorities and partners and represent UNHCR during project monitoring.",
+   "Support reception, registration and assistance of refugees and interpret when needed."
+  ],
+  "profil": [
+   "Three years of experience with a secondary school diploma, or two years with a bachelor's or higher.",
+   "Assets: studies in business, law or political science, UNHCR training, UNHCR field experience.",
+   "Good drafting and communication skills with authorities and communities.",
+   "Knowledge of the programme management cycle."
+  ],
+  "postuler": "Apply online on UNHCR's recruitment portal (offer link) by 5 January 2027. GS-6 post in Adré, non-family duty station.",
+  "conseil": "The post sometimes requires interpreting: state clearly the local languages you speak (Chadian Arabic, Masalit…) and your experience in refugee camps in eastern Chad."
  },
  "canada-jobbank-50975999": {
   "titre": "Farm supervisor, Heffley Creek",
@@ -5502,5 +5645,238 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "20,00 CA$ per hour"
+ },
+ "monusco-assistant-telecommunications-g6-kinshasa": {
+  "titre": "Telecommunications Assistant (G-6), video conferencing, Kinshasa",
+  "description": "MONUSCO is hiring a Telecommunications Assistant (G-6) in Kinshasa to run the mission's video conferencing systems. The post requires 7 years of experience in telecommunications networks and English and French. Local recruitment in DR Congo; apply on the UN careers portal by 28 December 2026.",
+  "niveau": "High school diploma or Higher National Diploma in telecommunications or electronics and 7 years' experience",
+  "financement": "Temporary General Service post (G-6) until 30 June 2027",
+  "missions": [
+   "Install, test and maintain video conferencing equipment in Kinshasa and remotely for other locations.",
+   "Prepare each virtual meeting with technical teams and carry out end-to-end testing.",
+   "Monitor connectivity during sessions and fix or escalate issues.",
+   "Write regular reports on each video conference and the problems met.",
+   "Liaise with service providers and UN agencies on video conferencing matters."
+  ],
+  "profil": [
+   "High school diploma or Higher National Diploma in telecommunications or electronic engineering.",
+   "Seven years of experience in telecommunications networks or a related field.",
+   "Hands-on experience with cameras, microphones, displays, video walls, Teams and Zoom.",
+   "English and French required; film-making experience is an asset."
+  ],
+  "postuler": "Create your profile on careers.un.org, attach your Personal History Profile and apply to job opening 290956 by 28 December 2026. The post is temporary, until 30 June 2027.",
+  "conseil": "In your profile, list each system you have actually installed or repaired (equipment brands, Teams Rooms, Zoom, video walls) and how many meetings you handled: the UN screens applications on these specific experiences."
+ },
+ "ocha-associate-humanitarian-affairs-officer-p2-addis-abeba": {
+  "titre": "Associate Humanitarian Affairs Officer (P-2), OCHA Addis Ababa",
+  "description": "OCHA is hiring an Associate Humanitarian Affairs Officer (P-2) in Addis Ababa, an entry-level post in UN humanitarian coordination. The officer prepares analysis, notes and meetings with partner agencies and takes part in assessment missions. Open to all nationalities, English required; apply by 20 January 2027.",
+  "niveau": "Master's degree in political science, social science, international studies, economics or a related field and 2 years' experience",
+  "financement": "International Professional post (P-2), funded for one year",
+  "missions": [
+   "Help design and prepare studies on humanitarian, disaster and emergency relief issues.",
+   "Research, analyse and present information on assigned topics.",
+   "Draft sections of studies, background papers and policy documents.",
+   "Organise meetings and workshops with agencies and partners and act as rapporteur.",
+   "Take part in assessment missions and resource mobilisation."
+  ],
+  "profil": [
+   "Master's degree (or equivalent) in political science, social science, international studies, public administration, economics or a related field; a bachelor's with 2 extra years of experience is accepted.",
+   "Two years of progressively responsible experience in humanitarian affairs, emergency preparedness or development, or a pass in the YPP/NCRE exam.",
+   "At least one year of field experience in the past two years.",
+   "English required."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 290831 with an up-to-date Personal History Profile by 20 January 2027. Shortlisted candidates take a written test and a competency-based interview.",
+  "conseil": "The recent year in the field is mandatory: state exactly where and when you worked in the field (camp, sub-office, emergency area) and what you did, or your application will be screened out automatically."
+ },
+ "onu-chef-bureau-coordonnateur-resident-p4-banjul": {
+  "titre": "Head of Resident Coordinator Office (P-4), Banjul",
+  "description": "The United Nations is hiring the Head of the Resident Coordinator Office (P-4) in Banjul, The Gambia. The post leads the team that supports the Resident Coordinator and the UN Country Team in delivering the Cooperation Framework and the Sustainable Development Goals. Open to all nationalities; English required, French desirable.",
+  "niveau": "Master's degree in administration, sustainable development, social sciences or a related field and 7 years' experience",
+  "financement": "International Professional post (P-4), one-year contract",
+  "missions": [
+   "Advise the Resident Coordinator and UN Country Team on UN support to the 2030 Agenda (Common Country Analysis, Cooperation Framework).",
+   "Oversee the office's economic analysis, development policy and SDG financing work.",
+   "Coordinate strategic positioning, communications, partnerships and joint resource mobilisation.",
+   "Coordinate the Business Operations Strategy and the efficiency agenda.",
+   "Lead office management, knowledge management and capacity development."
+  ],
+  "profil": [
+   "Master's degree in business or public administration, sustainable development, social sciences, education or a related field (bachelor's accepted with 2 extra years).",
+   "Seven years of experience in strategic planning, development policy and programmes.",
+   "Three years of experience leading multi-stakeholder coordination in development cooperation.",
+   "Experience supervising multidisciplinary teams; English required, French desirable."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 288935 by 12 January 2027. The recruitment remains subject to budget approval of the post.",
+  "conseil": "Highlight a concrete example of coordination you led across several agencies or donors (number of partners, budget, result): this is the core of the job and the 3-year coordination requirement will be checked."
+ },
+ "onu-sustainable-development-officer-partenariats-p3-banjul": {
+  "titre": "Sustainable Development Officer, Partnerships (P-3), Banjul",
+  "description": "The UN Resident Coordinator Office in The Gambia is hiring a Sustainable Development Officer (Partnerships), P-3, in Banjul. The officer analyses development partnerships and financing, prepares joint project proposals and manages relations with government, donors and the private sector. Open to all nationalities, English required.",
+  "niveau": "Master's degree in sustainable development, economics, public policy, finance or a related field and 5 years' experience",
+  "financement": "International Professional post (P-3), one-year contract",
+  "missions": [
+   "Build databases and analysis on sustainable development, partnerships and financing trends.",
+   "Draft inputs for technical studies and stakeholder mapping.",
+   "Identify and analyse project proposals, joint programmes and resource mobilisation opportunities.",
+   "Maintain relations with government, donors, financial institutions, civil society and the private sector.",
+   "Prepare speeches, notes and reports for senior staff and inter-agency mechanisms."
+  ],
+  "profil": [
+   "Master's degree in sustainable development, economics, public policy or administration, finance, natural resources management, law or social sciences (bachelor's accepted with experience).",
+   "Five years of experience in project or programme management or development policy work.",
+   "Experience in partnerships, resource mobilisation and donor relations is desirable.",
+   "English required."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 289905 by 9 January 2027. The recruitment remains subject to budget approval of the post.",
+  "conseil": "Cite funding proposals you wrote or negotiated, with their amount and donor: for a partnerships post, this is the strongest proof that you can mobilise resources."
+ },
+ "monusco-chef-unite-enquetes-p4-beni": {
+  "titre": "Chief of Unit, Investigations (P-4), Beni",
+  "description": "MONUSCO is hiring a Chief of the Investigations Unit (P-4) for its security section in Beni, DR Congo. The chief leads investigations into incidents involving UN staff and assets and into fraud, and supervises a team of investigators. Open to all nationalities, English or French required; the opening also builds a roster.",
+  "niveau": "Master's degree in law, criminal investigation, police studies or a related field",
+  "financement": "International Professional post (P-4), roster recruitment",
+  "missions": [
+   "Plan, conduct and manage investigations into security incidents, loss or damage of UN assets and fraud in the mission area.",
+   "Lead and supervise one or more teams of investigators.",
+   "Set the scope, timetable and tools of each investigation and coordinate with OIOS.",
+   "Conduct interviews, take statements and keep the chain of evidence, including electronic evidence.",
+   "Make findings and recommendations and advise on investigation policy."
+  ],
+  "profil": [
+   "Master's degree in law, international law, criminal investigation, police studies or a related field (bachelor's accepted with investigation certifications and extra experience).",
+   "Formal qualifications or certifications in investigations (police, military, intelligence services).",
+   "Solid experience conducting and supervising investigations.",
+   "English or French required."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 290349 by 12 January 2027. The assessment takes about six months and successful candidates are placed on a roster for similar posts.",
+  "conseil": "Attach proof of your investigator certifications (police school, military academy) and describe a complex investigation you led, from evidence collection to recommendations: this is what the assessment will check."
+ },
+ "undrr-stage-communication-plaidoyer-le-caire": {
+  "titre": "Advocacy and Communication Internship, UNDRR Cairo",
+  "description": "The UNDRR Regional Office for Arab States offers a 6-month advocacy and communication internship in Cairo, from 1 February to 31 July 2027. The intern supports communications for regional conferences, media relations and success stories on disaster risk reduction. Unpaid UN internship open to students and recent graduates of all nationalities.",
+  "niveau": "Final-year bachelor's, master's or PhD student, or recent graduate",
+  "financement": "6-month internship (1 February – 31 July 2027), hybrid, unpaid",
+  "missions": [
+   "Support communications planning and coordination for regional conferences, workshops and meetings.",
+   "Prepare event pages and packages and ensure visibility before, during and after events.",
+   "Write success stories and document good practices from Member States and partners.",
+   "Update mailing lists, track surveys and compile results with stakeholder groups.",
+   "Coordinate media relations for Cairo-based activities (invitations, interviews, press materials)."
+  ],
+  "profil": [
+   "Final-year bachelor's student, enrolled in a master's or PhD, or holder of one of these degrees.",
+   "Field of study related to communication or advocacy.",
+   "Fluent written and spoken English; Arabic is an asset.",
+   "Good command of office software."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 289463 by 1 January 2027, with proof of enrolment or degree. The internship is unpaid: travel, visa and housing are the intern's responsibility.",
+  "conseil": "Add two or three writing samples (article, post, press release) on a development or environment topic: for a communication internship, a concrete sample is worth more than a long letter."
+ },
+ "ocha-humanitarian-affairs-officer-p3-port-au-prince": {
+  "titre": "Humanitarian Affairs Officer (P-3), OCHA Port-au-Prince",
+  "description": "OCHA is hiring a Humanitarian Affairs Officer (P-3) in Port-au-Prince to monitor the humanitarian situation in Haiti and support response coordination. The post requires 5 years of humanitarian experience, knowledge of the Humanitarian Programme Cycle and English and French. Open to all nationalities; apply by 5 January 2027.",
+  "niveau": "Master's degree in political science, social science, international studies, economics or a related field and 5 years' experience",
+  "financement": "International Professional post (P-3), funded for one year",
+  "missions": [
+   "Monitor, analyse and report on humanitarian developments and emergencies in the assigned area.",
+   "Support strategic and operational coordination of the response at national and sub-national level.",
+   "Prepare studies and organise inter-agency technical meetings.",
+   "Take part in assessment missions and draft situation reports on unmet needs.",
+   "Contribute to appeals and planning with other humanitarian agencies."
+  ],
+  "profil": [
+   "Master's degree in political science, social science, public administration, international studies, economics or a related field (bachelor's accepted with 2 extra years).",
+   "Five years of progressively responsible experience in humanitarian affairs, emergency management or development.",
+   "Experience with inter-cluster coordination and the Humanitarian Programme Cycle (HNO, HRP) or humanitarian access.",
+   "English and French required."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 290706 by 5 January 2027. The post is funded for one year, renewable depending on mandate and funds.",
+  "conseil": "The HNO/HRP cycle is a requirement: state in your profile which needs overviews or response plans you contributed to, the year and your exact role (data collection, drafting, cluster coordination)."
+ },
+ "ocha-associate-officer-acces-civilo-militaire-p2-port-au-prince": {
+  "titre": "Associate Humanitarian Affairs Officer, Access and Civil-Military Coordination (P-2), Port-au-Prince",
+  "description": "OCHA is hiring an Associate Humanitarian Affairs Officer (P-2) in Port-au-Prince specialised in humanitarian access and civil-military coordination. The officer analyses access constraints, supports coordination forums and contributes to reports and appeals. Open to all nationalities, English and French required; apply by 5 January 2027.",
+  "niveau": "Master's degree in political science, social science, international studies or a related field and 2 years' experience",
+  "financement": "International Professional post (P-2), funded for one year",
+  "missions": [
+   "Help prepare studies and analysis on humanitarian access and civil-military coordination.",
+   "Research and present information from diverse sources on assigned topics.",
+   "Coordinate with internal and external stakeholders and support forums run by the office.",
+   "Draft background papers, sections of studies and policy documents.",
+   "Contribute to appeals and tracking of donor contributions."
+  ],
+  "profil": [
+   "Master's degree in political science, social science, international studies, public administration, economics or a related field (bachelor's accepted with 2 extra years).",
+   "Two years of experience in humanitarian affairs, emergency preparedness or development, or a pass in the YPP/NCRE exam.",
+   "Experience in humanitarian access and civil-military coordination required.",
+   "English and French required."
+  ],
+  "postuler": "Apply on careers.un.org to job opening 290747 by 5 January 2027. The post is funded for one year.",
+  "conseil": "Show that you can negotiate access: cite a situation where you got a convoy through or an area opened, who you talked to (authorities, armed forces, local groups) and the outcome."
+ },
+ "nrc-30-stages-jeunes-femmes-mali-2027": {
+  "titre": "30 internships for young women graduates, NRC Mali",
+  "description": "The Norwegian Refugee Council (NRC) is recruiting 30 young women graduates in Mali for a first work experience in its Bamako, Mopti, Timbuktu, Gao and Ménaka offices. Internships cover finance, logistics, human resources, IT, communication and programmes. Applications by 8 January 2027. Listing relayed by FONGIM.",
+  "niveau": "BTS, bachelor's, master's or PhD obtained less than 2 years ago",
+  "financement": "\"Musow ka ɲɛ taa\" first-job programme for 30 young women, in two waves until December 2027",
+  "pays": "Mali (Bamako, Mopti, Timbuktu, Gao, Ménaka)",
+  "missions": [
+   "Learn the methods and tools of the host department (finance, logistics, HR, ICT, advocacy, communication…) while giving practical support to the team.",
+   "Follow up tasks assigned by the supervisor and join follow-up meetings.",
+   "Respect working hours, internal rules, safety instructions and internship objectives.",
+   "Build leadership, public speaking and project management skills.",
+   "Record what you learn and prepare your career plan for the end-of-internship assessment."
+  ],
+  "profil": [
+   "Woman aged 20 to 35.",
+   "BTS, bachelor's, master's or PhD obtained less than 2 years ago.",
+   "Fields: sociology, law, agronomy, hydraulics, construction, education, social development, logistics, finance, IT, HR, communication, marketing…",
+   "Live in the internship location; priority to young women with disabilities and from crisis-affected areas."
+  ],
+  "postuler": "Drop a CV and a cover letter addressed to the NRC Country Director at one of the offices (Bamako, Mopti, Timbuktu, Gao or Ménaka) or email them to ml.recruitment@nrc.no by 8 January 2027 at 17:30. One location per candidate. Desired start: 18 January 2027.",
+  "conseil": "State clearly in the subject and letter the location and department you want (for example \"Finance internship – Mopti\"): an application covering several areas is rejected, and a precise choice shows you have a career plan."
+ },
+ "weworld-responsable-logistique-approvisionnement-bamako": {
+  "titre": "Logistics and Procurement Manager, WeWorld Bamako",
+  "description": "Italian NGO WeWorld is hiring a Logistics and Procurement Manager in Bamako to lead this department of its Mali mission. The post requires a master's degree and at least 3 years in humanitarian logistics, including 2 years in an international NGO. 6-month renewable fixed-term contract; apply by 8 January 2027. Listing relayed by FONGIM.",
+  "niveau": "Master's degree in logistics, procurement, engineering or business administration and 3 years' humanitarian experience",
+  "financement": "6-month renewable fixed-term contract, salary per WeWorld scale, start February 2027",
+  "missions": [
+   "Manage the mission's logistics and procurement department and supervise base logisticians.",
+   "Draft and update the procurement plan and follow up field purchases.",
+   "Keep management tools up to date (purchase request, asset and contract registers) and report weekly.",
+   "Prepare procurement data for donor reports.",
+   "Organise premises maintenance, key management and staff accommodation."
+  ],
+  "profil": [
+   "Master's degree or equivalent in logistics, procurement, engineering or business administration.",
+   "At least 3 years in humanitarian logistics, including 2 years in a similar post in an international NGO.",
+   "Experience of NGO logistics procedures, procurement plans and logistics budgets.",
+   "French essential, good English; leadership and negotiation skills."
+  ],
+  "postuler": "Send a CV and cover letter to ml.hr@weworld.it with reference CountryLOG/WW0227 by 8 January 2027, AND fill in the online form given in the listing: the application only counts if both steps are done.",
+  "conseil": "Do not forget the online form in addition to the email: it is eliminatory. In your letter, quantify your experience: purchase volume managed, number of bases or logisticians supervised, donors whose rules you know (ECHO, USAID, AICS…)."
+ },
+ "fondation-paul-gerin-lajoie-consultance-evaluation-fieres-mali": {
+  "titre": "Consultancy: final evaluation of the FIERES project (Mali)",
+  "description": "The Paul Gérin-Lajoie Foundation is calling for offers for the final evaluation of the FIERES project, which supports girls' education in 70 schools in the San, Mopti and Timbuktu regions of Mali. The assignment includes about 700 interviews and an analysis against OECD criteria. Open to consultants and firms; offers by 15 January 2027. Listing relayed by FONGIM.",
+  "niveau": "Expertise in social sciences, project evaluation or gender studies",
+  "financement": "Call for offers for a consultant or firm; financial offer to be proposed",
+  "pays": "Mali (Mopti, Timbuktu, San)",
+  "missions": [
+   "Assess project performance against the 6 OECD criteria: relevance, coherence, effectiveness, efficiency, impact and sustainability.",
+   "Identify results achieved, positive and negative effects and lessons learned.",
+   "Carry out the final data collection for two indexes (women's empowerment and girls' school well-being), about 700 interviews in the 3 regions.",
+   "Produce inception, draft and final reports, a 3-4 page summary, a presentation and a visual summary.",
+   "Deliver cleaned databases."
+  ],
+  "profil": [
+   "Expertise in social sciences, project evaluation or gender studies.",
+   "Significant external evaluation experience in the last 5 years.",
+   "Command of results-based management, gender equality and inclusion.",
+   "Knowledge of the Malian education system and the regions (asset); French and local languages, or interpreter support."
+  ],
+  "postuler": "Send a technical offer (methodology and timeline), a detailed financial offer, CVs (4 pages max per person) and at least two proofs of similar evaluation assignments to dsorne@fondationpgl.ca with the subject \"Recrutement - Évaluation finale FIERES\", by 15 January 2027. Full terms of reference can be downloaded from the listing page.",
+  "conseil": "Only offers scoring 65 technical points are opened: work on the sampling method for the 700 interviews and explain how you will work safely in Timbuktu and Mopti, with female enumerators to interview girls."
  }
 }
