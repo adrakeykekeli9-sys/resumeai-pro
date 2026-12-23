@@ -1,6 +1,32 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "offres": [
+  {
+   "id": "saphyto-electrotechniciens-plombiers-electriciens-industriels",
+   "type": "emploi",
+   "titre": "Électrotechniciens et plombiers-électriciens industriels (H/F)",
+   "organisme": "SAPHYTO",
+   "pays": "Togo",
+   "niveau": "BT avec 5 ans d'expérience ou BTS avec 2 ans d'expérience en installations industrielles",
+   "financement": "4 postes : 2 électrotechniciens industriels et 2 plombiers-électriciens industriels",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-23",
+   "international": false,
+   "lien": "https://www.emploitogo.info/une-societe-de-la-place-recrute-plusieurs-postes/",
+   "description": "Avis de recrutement au Togo : SAPHYTO recrute 2 électrotechniciens industriels et 2 plombiers-électriciens industriels pour ses installations industrielles. Les postes sont ouverts aux titulaires d'un BT ou d'un BTS avec de l'expérience en milieu industriel. Candidature par e-mail jusqu'au 31 décembre 2026. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Assurer les travaux d'électrotechnique sur des installations industrielles (postes d'électrotechnicien).",
+    "Réaliser les travaux de plomberie et d'électricité sur des installations industrielles (postes de plombier-électricien).",
+    "Intervenir sur les équipements de production de l'entreprise dans le respect des règles de sécurité."
+   ],
+   "profil": [
+    "Électrotechnicien : BT en électrotechnique avec au moins 5 ans d'expérience en installations industrielles, ou BTS avec au moins 2 ans.",
+    "Plombier-électricien : BT du domaine avec au moins 5 ans d'expérience industrielle, ou BTS avec au moins 2 ans.",
+    "Expérience professionnelle prouvée par des attestations ou certificats de travail."
+   ],
+   "postuler": "Envoyez un CV à jour, une copie du diplôme et les attestations d'expérience à secretariat_general@saphyto-togo.com avec l'objet « Candidature – Électrotechnicien industriel » ou « Candidature – Plombier-électricien industriel », au plus tard le 31 décembre 2026. Seuls les candidats retenus seront contactés.",
+   "conseil": "L'expérience doit être « avérée » : joignez une attestation pour chaque emploi cité et précisez dans le CV le type d'installations sur lesquelles vous avez travaillé (usine, ligne de production, tableaux électriques, réseaux d'eau industriels). Un dossier sans attestations risque d'être écarté."
+  },
   {
    "id": "intersos-coordinateur-protection-bamako",
    "type": "emploi",

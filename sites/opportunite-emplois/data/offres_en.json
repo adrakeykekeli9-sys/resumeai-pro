@@ -5433,5 +5433,23 @@
   ],
   "postuler": "Apply online only, using the \"Postuler\" link in the notice on the FONGIM website, by Friday 1 January 2027 at 17:00. Attach a CV with at least 3 references, a cover letter and a copy of your ID card or passport. No application fee.",
   "conseil": "The notice stresses procedures and technical quality: name the SOPs you have written (case management, protection monitoring) and how many people you have supervised. Prepare your 3 references in advance; they are required in the CV."
+ },
+ "saphyto-electrotechniciens-plombiers-electriciens-industriels": {
+  "titre": "Industrial electrical technicians and plumber-electricians (M/F)",
+  "description": "Togo job notice: SAPHYTO is hiring 2 industrial electrical technicians and 2 industrial plumber-electricians for its industrial facilities. The posts are open to holders of a BT or BTS with industrial experience. Apply by email by 31 December 2026. Listing relayed by EmploiTogo.",
+  "niveau": "BT with 5 years' experience or BTS with 2 years' experience in industrial installations",
+  "financement": "4 posts: 2 industrial electrical technicians and 2 industrial plumber-electricians",
+  "missions": [
+   "Carry out electrical engineering work on industrial installations (electrical technician posts).",
+   "Carry out plumbing and electrical work on industrial installations (plumber-electrician posts).",
+   "Work on the company's production equipment in line with safety rules."
+  ],
+  "profil": [
+   "Electrical technician: BT in electrical engineering with at least 5 years' experience in industrial installations, or BTS with at least 2 years.",
+   "Plumber-electrician: BT in the field with at least 5 years' industrial experience, or BTS with at least 2 years.",
+   "Work experience proven by employment certificates."
+  ],
+  "postuler": "Send an up-to-date CV, a copy of your diploma and experience certificates to secretariat_general@saphyto-togo.com with the subject \"Candidature – Électrotechnicien industriel\" or \"Candidature – Plombier-électricien industriel\", by 31 December 2026. Only shortlisted candidates will be contacted.",
+  "conseil": "Experience must be proven: attach a certificate for each job you list and state in your CV the type of installations you worked on (factory, production line, switchboards, industrial water networks). A file without certificates may be rejected."
  }
 }
