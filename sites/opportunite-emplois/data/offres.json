@@ -2,6 +2,317 @@
  "maj": "2026-12-24",
  "offres": [
   {
+   "id": "pnue-cites-finance-budget-officer-p3-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Finance and Budget Officer (P-3), programme MIKE de la CITES, Nairobi",
+   "organisme": "PNUE – Secrétariat de la CITES (Convention sur le commerce international des espèces menacées)",
+   "pays": "Kenya (Nairobi)",
+   "contrat": "CDD",
+   "niveau": "Master en administration, comptabilité ou finance et 5 ans d'expérience dans une organisation internationale",
+   "financement": "Poste de projet d'administrateur international de grade P-3, 9 mois",
+   "dateLimite": "2027-01-02",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/288931?language=fr",
+   "description": "Le Secrétariat de la CITES, administré par le PNUE, recrute à Nairobi un Finance and Budget Officer (P-3) pour le programme MIKE de suivi de l'abattage illégal des éléphants et le projet CITES sur les essences forestières. Il prépare les budgets, suit les dépenses et les exigences des bailleurs. Poste de 9 mois, anglais requis, candidature jusqu'au 2 janvier 2027.",
+   "missions": [
+    "Préparer et réviser le plan des programmes MIKE et du projet sur les essences forestières avec les bailleurs et partenaires.",
+    "Appuyer les organes d'experts et de gouvernance dans l'examen de la planification financière.",
+    "Traduire les mandats et les exigences des bailleurs dans les plans et budgets.",
+    "Préparer, analyser et finaliser les estimations de coûts et les budgets.",
+    "Suivre l'exécution financière et les rapports aux bailleurs."
+   ],
+   "profil": [
+    "Master en administration des affaires ou publique, comptabilité, finance ou domaine voisin.",
+    "Au moins 5 ans d'expérience en finance, comptabilité ou administration dans une organisation internationale.",
+    "Connaissance des règles financières de l'ONU et des exigences des bailleurs.",
+    "Anglais exigé ; l'espagnol ou le français est souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 288931 avant le 2 janvier 2027. Le poste est un poste de projet pour une durée initiale de 9 mois.",
+   "conseil": "Le poste combine budget et relations avec les bailleurs : citez un rapport financier que vous avez remis à un bailleur exigeant et une révision budgétaire que vous avez fait accepter.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "pnue-programme-management-officer-p4-gouvernance-environnementale-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Programme Management Officer (P-4), gouvernance environnementale en Afrique, PNUE, Nairobi",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "Kenya (Nairobi)",
+   "contrat": "CDD",
+   "niveau": "Master en droit, droit de l'environnement ou domaine voisin et 7 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-4, pour 364 jours renouvelables",
+   "dateLimite": "2027-01-06",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290287?language=fr",
+   "description": "Le PNUE recrute à Nairobi un Programme Management Officer (P-4) pour son sous-programme de gouvernance environnementale en Afrique. Il analyse les lois environnementales, monte des projets et lève des fonds, et appuie les points focaux du PNUE auprès des équipes de pays. Sept ans d'expérience exigés, anglais requis et français souhaité, candidature jusqu'au 6 janvier 2027.",
+   "missions": [
+    "Conseiller le développement des activités régionales et nationales du PNUE en gouvernance environnementale.",
+    "Analyser les lois environnementales régionales et nationales pour orienter les projets.",
+    "Rédiger des propositions de projets et mobiliser des financements.",
+    "Appuyer les points focaux pays du PNUE auprès des équipes de pays de l'ONU sur le climat.",
+    "Collecter et analyser des données pour les analyses pays et les plans-cadres de coopération."
+   ],
+   "profil": [
+    "Master en droit, droit de l'environnement ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 7 ans d'expérience en droit de l'environnement ou en développement.",
+    "Expérience exigée en gestion de projets de gouvernance environnementale et dans la mise en œuvre et la négociation des accords multilatéraux sur l'environnement.",
+    "Une expérience avec l'Union africaine ou les communautés économiques régionales est demandée ; anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290287 avant le 6 janvier 2027. La nomination est de 364 jours et peut être prolongée.",
+   "conseil": "Mettez en avant une négociation ou la mise en œuvre d'un accord environnemental (CCNUCC, Bamako, Abidjan…) et un projet que vous avez fait financer, avec le bailleur et le montant.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "pnue-legal-and-risk-officer-p3-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Legal and Risk Officer (P-3), PNUE, Nairobi",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "Kenya (Nairobi)",
+   "contrat": "CDD",
+   "niveau": "Master en droit et 5 ans d'expérience juridique, conformité ou gestion des risques",
+   "financement": "Poste de projet d'administrateur international de grade P-3, nomination initiale d'un an",
+   "dateLimite": "2027-01-15",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/285451?language=fr",
+   "description": "Le PNUE recrute à Nairobi un Legal and Risk Officer (P-3) chargé de la conduite et de la discipline et de la gestion des risques. Il reçoit les signalements de comportements fautifs, organise les formations et conseille la direction exécutive. Cinq ans d'expérience juridique ou en conformité exigés, anglais requis, candidature jusqu'au 15 janvier 2027.",
+   "missions": [
+    "Coordonner la sensibilisation et les formations sur les obligations de conduite (discrimination, harcèlement, abus d'autorité).",
+    "Servir de premier point de contact pour les signalements de comportements fautifs et orienter les plaignants.",
+    "Tenir les dossiers confidentiels et contribuer au rapport annuel sur la conduite et la discipline.",
+    "Conseiller la Directrice ou le Directeur exécutif sur les questions disciplinaires.",
+    "Contribuer à la gestion des risques de l'organisation et aux mécanismes de recours."
+   ],
+   "profil": [
+    "Master en droit ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 5 ans d'expérience juridique, de conseil, de conformité ou de gestion de programmes.",
+    "Expérience exigée dans au moins un domaine : conduite et discipline, gestion des risques, mécanismes de recours.",
+    "Anglais exigé ; une autre langue officielle de l'ONU, dont le français, est souhaitée."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 285451 avant le 15 janvier 2027. Le poste est un poste de projet limité au PNUE, pour une durée initiale d'un an.",
+   "conseil": "Expliquez comment vous avez traité un signalement sensible en respectant la confidentialité et les droits de chacun, et quelle mesure de prévention vous avez mise en place ensuite.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "unic-alger-national-information-officer-noc",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "National Information Officer (NO-C), Centre d'information des Nations Unies, Alger",
+   "organisme": "Nations Unies – Département de la communication globale (UNIC Alger)",
+   "pays": "Algérie (Alger)",
+   "contrat": "CDD",
+   "niveau": "Master en communication, journalisme ou information et 5 ans d'expérience",
+   "financement": "Poste d'administrateur recruté sur le plan national (NO-C), réservé aux ressortissants algériens",
+   "dateLimite": "2027-01-08",
+   "international": false,
+   "lien": "https://careers.un.org/jobSearchDescription/289832?language=fr",
+   "description": "Le Centre d'information des Nations Unies à Alger recrute un National Information Officer (NO-C). Il conçoit les campagnes de communication de l'ONU en Algérie, anime le groupe communication de l'équipe pays et conseille le Coordonnateur résident. Poste réservé aux ressortissants algériens, anglais, français et arabe exigés, candidature jusqu'au 8 janvier 2027.",
+   "missions": [
+    "Concevoir et mener des campagnes de communication stratégique adaptées au public algérien.",
+    "Animer ou assurer le secrétariat du groupe communication de l'équipe de pays des Nations Unies.",
+    "Conseiller le Coordonnateur résident et l'équipe de pays sur la stratégie de communication commune.",
+    "Valoriser les résultats collectifs de l'ONU et le plaidoyer pour l'Agenda 2030.",
+    "Entretenir les relations avec les médias, les ONG, les autorités et la société civile en Algérie."
+   ],
+   "profil": [
+    "Master en communication, journalisme, information publique ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 5 ans d'expérience en communication stratégique, communication de crise et campagnes multimédias.",
+    "Réseau de contacts en Algérie (médias, ONG, autorités, société civile).",
+    "Nationalité algérienne ; anglais, français et arabe exigés."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289832 avant le 8 janvier 2027. Seuls les candidats de nationalité algérienne peuvent postuler.",
+   "conseil": "Présentez une campagne que vous avez menée en Algérie avec ses résultats mesurables (couverture médiatique, audience en ligne) et montrez que vous écrivez aussi bien en arabe qu'en français et en anglais.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "onu-habitat-stage-appui-programmes-le-caire",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage en appui aux programmes, ONU-Habitat, Le Caire",
+   "organisme": "ONU-Habitat (Programme des Nations Unies pour les établissements humains) – Bureau régional pour les États arabes",
+   "pays": "Égypte (Le Caire)",
+   "contrat": "Stage",
+   "niveau": "Master en cours, dernière année de licence ou diplôme obtenu",
+   "financement": "Stage de 6 mois non rémunéré, en présentiel",
+   "dateLimite": "2027-01-06",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290949?language=fr",
+   "description": "ONU-Habitat propose un stage de 6 mois au Caire, au sein de son Bureau régional pour les États arabes. Le stagiaire appuie les relations avec les États membres, prépare des notes et comptes rendus de réunions et contribue aux notes conceptuelles. Anglais et arabe exigés, stage non rémunéré, candidature jusqu'au 6 janvier 2027.",
+   "missions": [
+    "Appuyer les relations d'ONU-Habitat avec les États membres, les organismes régionaux et les partenaires.",
+    "Préparer et suivre les réunions de haut niveau : éléments de langage, notes, présentations et comptes rendus.",
+    "Documenter les conclusions des réunions et suivre les actions décidées.",
+    "Faire des recherches documentaires et contribuer aux notes analytiques et techniques.",
+    "Aider à rédiger des idées de projets et des notes conceptuelles, et à organiser ateliers et conférences."
+   ],
+   "profil": [
+    "Être inscrit en master, en dernière année de licence, ou diplômé (licence, master ou doctorat).",
+    "Maîtrise des logiciels bureautiques (Microsoft Office).",
+    "Intérêt démontré pour le travail des Nations Unies.",
+    "Anglais et arabe courants, à l'oral et à l'écrit."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290949 avant le 6 janvier 2027. Le stage dure 6 mois, au Caire, et n'est pas rémunéré : les frais de voyage et de séjour sont à la charge du stagiaire.",
+   "conseil": "Ce stage exige l'arabe : précisez votre niveau à l'écrit et à l'oral, et mentionnez un travail universitaire sur la ville, le logement ou les objectifs de développement durable.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "hcdh-human-rights-officer-p3-genre-pretoria",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Human Rights Officer (P-3), droits des femmes et genre, Pretoria",
+   "organisme": "HCDH (Haut-Commissariat des Nations Unies aux droits de l'homme) – Bureau régional pour l'Afrique australe",
+   "pays": "Afrique du Sud (Pretoria)",
+   "contrat": "CDD",
+   "niveau": "Master en droits de l'homme, droit, sciences politiques ou domaine voisin et 5 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-3",
+   "dateLimite": "2027-01-28",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/289134?language=fr",
+   "description": "Le HCDH recrute à Pretoria un Human Rights Officer (P-3) spécialisé dans les droits des femmes et l'égalité de genre. Il enquête sur les violations, recueille des témoignages en protégeant les victimes et rédige les parties genre des rapports. Cinq ans d'expérience en droits de l'homme exigés, anglais requis et français souhaité, candidature jusqu'au 28 janvier 2027.",
+   "missions": [
+    "Rechercher, collecter et analyser les preuves de violations des droits des femmes et de discriminations fondées sur le genre.",
+    "Mener des enquêtes sur le terrain et à distance, avec des entretiens de victimes et de témoins en garantissant leur sécurité.",
+    "Documenter et analyser les violences basées sur le genre et leurs effets.",
+    "Évaluer l'application des instruments internationaux sur les droits des femmes.",
+    "Rédiger les parties genre des rapports, études et discours destinés aux organes de l'ONU."
+   ],
+   "profil": [
+    "Master en droits de l'homme, droit, sciences politiques, relations internationales, sciences sociales ou domaine voisin.",
+    "Au moins 5 ans d'expérience en droits de l'homme ou dans un domaine proche.",
+    "Connaissance du droit international des droits de l'homme et de l'approche fondée sur les droits.",
+    "Anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289134 avant le 28 janvier 2027. Une épreuve écrite puis un entretien par compétences peuvent être organisés.",
+   "conseil": "Citez une enquête ou un rapport précis sur des violences basées sur le genre, en expliquant comment vous avez protégé l'identité des victimes et vérifié vos sources.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "cea-special-assistant-administration-p3-addis-abeba",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Special Assistant, Administration (P-3), auprès du Secrétaire exécutif adjoint, CEA, Addis-Abeba",
+   "organisme": "CEA (Commission économique des Nations Unies pour l'Afrique)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "contrat": "CDD",
+   "niveau": "Master en administration, finance, comptabilité ou droit et 5 ans d'expérience",
+   "financement": "Poste d'administrateur international de grade P-3",
+   "dateLimite": "2027-01-01",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/289201?language=fr",
+   "description": "La Commission économique pour l'Afrique recrute à Addis-Abeba un Special Assistant (P-3) auprès du Secrétaire exécutif adjoint chargé de l'appui aux programmes. Il prépare notes, discours et correspondances, et suit les décisions de la direction avec les divisions et bureaux sous-régionaux. Cinq ans d'expérience exigés, dont un poste en cabinet, candidature jusqu'au 1er janvier 2027.",
+   "missions": [
+    "Coordonner le travail quotidien du Secrétaire exécutif adjoint et assurer la liaison avec les divisions de l'appui aux programmes.",
+    "Préparer notes de synthèse, aide-mémoires, notes analytiques, présentations et discours.",
+    "Répondre au courrier de fond et suivre les décisions de la direction avec les divisions, les bureaux sous-régionaux et l'IDEP.",
+    "Signaler les risques et proposer des solutions pour tenir les priorités fixées.",
+    "Appuyer les réunions de haut niveau et les missions du Secrétaire exécutif adjoint."
+   ],
+   "profil": [
+    "Master en administration des affaires ou publique, finance, comptabilité, droit ou domaine voisin.",
+    "Au moins 5 ans d'expérience en administration, finance, comptabilité ou ressources humaines.",
+    "Expérience exigée dans un cabinet, au service d'un haut responsable.",
+    "Anglais courant exigé ; le français est souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289201 avant le 1er janvier 2027. La date limite tombe un jour férié : envoyez votre candidature avant.",
+   "conseil": "Montrez votre expérience de cabinet par un exemple précis : une note ou un discours préparé pour un responsable, en combien de temps, et la décision qui en est sortie.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "cea-associate-logistics-officer-nob-addis-abeba",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Associate Logistics Officer (NO-B), Commission économique pour l'Afrique, Addis-Abeba",
+   "organisme": "CEA (Commission économique des Nations Unies pour l'Afrique)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "contrat": "CDD",
+   "niveau": "Master en logistique, chaîne d'approvisionnement ou transport et 2 ans d'expérience",
+   "financement": "Poste d'administrateur recruté sur le plan national (NO-B), réservé aux ressortissants éthiopiens",
+   "dateLimite": "2027-01-15",
+   "international": false,
+   "lien": "https://careers.un.org/jobSearchDescription/289587?language=fr",
+   "description": "La Commission économique pour l'Afrique recrute à Addis-Abeba un Associate Logistics Officer (NO-B). Il coordonne les services d'expédition, de transport et de voyage de la Commission et rédige les rapports logistiques. Le poste est réservé aux ressortissants éthiopiens, anglais exigé et français souhaité, candidature jusqu'au 15 janvier 2027.",
+   "missions": [
+    "Appuyer les opérations d'expédition par air, route, mer ou rail, le transport de surface et les voyages.",
+    "Identifier les moyens, mettre en œuvre et rendre compte des opérations logistiques spéciales.",
+    "Rédiger les rapports, plans et notes logistiques demandés par le chef de section.",
+    "Coordonner l'appui logistique avec les autres unités (communication, conférences, finances, achats) et les entités partenaires.",
+    "Veiller à la tenue des comptes, des contrôles internes et des archives."
+   ],
+   "profil": [
+    "Master en logistique, chaîne d'approvisionnement, transport maritime, terrestre ou aérien, ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 2 ans d'expérience en logistique ou en transport.",
+    "L'expérience de la coordination de services logistiques intégrés et de l'analyse de données est un atout.",
+    "Nationalité éthiopienne ; anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289587 avant le 15 janvier 2027. Le poste est réservé aux ressortissants éthiopiens recrutés en Éthiopie ou à proximité du bureau.",
+   "conseil": "Donnez des chiffres concrets : volume d'expéditions ou de voyages gérés par mois, délais réduits, et un incident de transport que vous avez réglé en coordonnant plusieurs services.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "onu-rsce-conseiller-du-personnel-p3-entebbe",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Staff Counsellor (P-3), conseiller·ère psychologique du personnel, Entebbe",
+   "organisme": "Nations Unies – Centre de services régional d'Entebbe (Département de l'appui opérationnel)",
+   "pays": "Ouganda (Entebbe)",
+   "contrat": "CDD",
+   "niveau": "Master en psychologie clinique, psychiatrie ou travail social clinique, autorisation d'exercer et 5 ans d'expérience",
+   "financement": "Poste temporaire d'administrateur international de grade P-3, jusqu'au 30 juin 2027",
+   "dateLimite": "2027-01-04",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290665?language=fr",
+   "description": "Le Centre de services régional d'Entebbe recrute un Staff Counsellor (P-3) pour soutenir la santé mentale du personnel de l'ONU. Il reçoit les agents en difficulté, conseille les managers et intervient après les incidents critiques, en lien avec les services médicaux. Poste temporaire jusqu'au 30 juin 2027, anglais exigé, candidature jusqu'au 4 janvier 2027.",
+   "missions": [
+    "Réaliser des évaluations individuelles du personnel en difficulté ou présentant des symptômes liés à la santé mentale.",
+    "Conseiller la direction des ressources humaines et les responsables sur les cas ayant un effet sur le travail.",
+    "Aider les managers à améliorer le climat de travail de leurs équipes.",
+    "Assurer un soutien individuel ou en groupe après les incidents critiques.",
+    "Garantir, avec les services médicaux, la continuité des soins : orientation, suivi et confidentialité."
+   ],
+   "profil": [
+    "Master en psychologie clinique, psychiatrie, travail social clinique ou domaine voisin.",
+    "Autorisation valide d'exercer au niveau national.",
+    "Au moins 5 ans d'expérience en conseil clinique du personnel, santé mentale ou communication interculturelle.",
+    "Une expérience internationale des programmes d'aide aux employés est un atout ; anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290665 avant le 4 janvier 2027. Le poste est temporaire, jusqu'au 30 juin 2027.",
+   "conseil": "Joignez la preuve de votre autorisation d'exercer et décrivez une intervention après un incident grave (accident, attaque) : le nombre de personnes suivies, le format et le relais vers les soins médicaux.",
+   "publie": "2026-12-24"
+  },
+  {
+   "id": "onu-rsce-finance-budget-officer-p3-entebbe",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Finance and Budget Officer (P-3), Centre de services régional, Entebbe",
+   "organisme": "Nations Unies – Centre de services régional d'Entebbe (Département de l'appui opérationnel)",
+   "pays": "Ouganda (Entebbe)",
+   "contrat": "CDD",
+   "niveau": "Master en gestion, finance ou domaine voisin et 5 ans d'expérience en budget et finance",
+   "financement": "Poste d'administrateur international de grade P-3, nomination initiale d'un an",
+   "dateLimite": "2027-01-05",
+   "international": true,
+   "lien": "https://careers.un.org/jobSearchDescription/290955?language=fr",
+   "description": "Le Centre de services régional d'Entebbe, qui appuie les missions de l'ONU en Afrique, recrute un Finance and Budget Officer (P-3). Il prépare les projets de budget du Centre, suit leur exécution et rédige les rapports de performance. Cinq ans d'expérience en budget et finance et l'usage d'Umoja ou d'un ERP SAP sont exigés ; anglais requis, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Préparer les estimations de coûts et les projets de budget du Centre, y compris les éléments de budgétisation axée sur les résultats.",
+    "Aider les responsables du Centre à chiffrer leurs besoins en ressources.",
+    "Gérer et suivre les fonds extrabudgétaires : accords, plans de dépenses et respect des règles.",
+    "Administrer les allocations de crédits du Centre et les redéploiements de fonds.",
+    "Suivre l'utilisation du budget, alerter la direction et préparer les rapports de performance budgétaire."
+   ],
+   "profil": [
+    "Master en administration des affaires, finance ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 5 ans d'expérience en budget et finance.",
+    "Expérience de la préparation d'un budget complet et d'un rapport de performance pour une grande entité.",
+    "Expérience d'un ERP de type SAP (comme Umoja) pour la formulation budgétaire, et des réponses aux organes délibérants.",
+    "Anglais exigé."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290955 avant le 5 janvier 2027. La nomination initiale est d'un an, renouvelable selon les fonds disponibles.",
+   "conseil": "Le jury attend la preuve d'un budget complet que vous avez porté jusqu'à son adoption : précisez le montant géré, l'outil (Umoja, SAP) et une question d'un comité budgétaire à laquelle vous avez répondu.",
+   "publie": "2026-12-24"
+  },
+  {
    "id": "fondation-paul-gerin-lajoie-consultance-evaluation-fieres-mali",
    "type": "emploi",
    "secteur": "ong",
@@ -1573,7 +1884,22 @@
    "dateLimite": "2026-12-31",
    "publie": "2026-11-07",
    "description": "Stage de 1 à 6 mois au secteur Priorité Afrique et relations extérieures de l'UNESCO : rédaction de notes, préparation de réunions, organisation d'événements. Il faut avoir au moins 20 ans, être en dernière année de licence, en master ou diplômé depuis moins de 12 mois, et parler couramment anglais ou français. L'UNESCO ne rémunère pas ses stagiaires : voyage, visa et assurance sont à la charge du stagiaire.",
-   "lien": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Priority-Africa-and-External-Relations/1348535957/"
+   "lien": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Priority-Africa-and-External-Relations/1348535957/",
+   "missions": [
+    "Rédiger des projets de notes, mémos et lettres du secteur Priorité Afrique et Relations extérieures destinés aux États membres et aux partenaires.",
+    "Rechercher et analyser des informations pour préparer les réunions bilatérales.",
+    "Aider à coordonner les contributions du secteur aux réunions statutaires (Conférence générale, Conseil exécutif) et à la rédaction des rapports.",
+    "Répondre aux demandes des délégations, des secteurs de programme et des bureaux hors Siège.",
+    "Aider à organiser des réunions et des événements, et mettre à jour le site intranet du secteur."
+   ],
+   "profil": [
+    "Avoir au moins 20 ans.",
+    "Être inscrit en 3e année ou dernière année de licence, en master ou doctorat, ou diplômé depuis 12 mois au plus.",
+    "Excellente maîtrise de l'anglais ou du français, écrit et oral ; l'autre langue est un atout.",
+    "Bonne maîtrise des outils bureautiques, esprit d'équipe et bonnes capacités de communication."
+   ],
+   "postuler": "Candidature en ligne sur le portail carrières de l'UNESCO, avant le 31 décembre 2026 (minuit). Attention : vous postulez pour entrer dans un vivier de stagiaires, et non pour un stage précis. Stage de 1 à 6 mois, au Siège, dans un bureau hors Siège ou un institut, non rémunéré.",
+   "conseil": "Comme il s'agit d'un vivier, votre profil sera relu par plusieurs services : précisez dans votre motivation vos sujets (coopération avec l'Afrique, relations avec les États membres) et les périodes où vous êtes disponible, et prévoyez comment financer votre séjour, car le stage n'est pas payé."
   },
   {
    "id": "gates-cambridge",
@@ -5051,21 +5377,6 @@
    "international": false
   },
   {
-   "id": "mdm-rdc-coordinateur-administratif-isiro",
-   "type": "emploi",
-   "titre": "Coordinateur(trice) administratif(ve) – urgence Ebola",
-   "organisme": "Médecins du Monde",
-   "pays": "RD Congo (Isiro)",
-   "niveau": "Expérience en administration, RH et finances humanitaires",
-   "financement": "Poste expatrié rémunéré",
-   "dateLimite": "2026-12-31",
-   "publie": "2026-11-26",
-   "description": "Médecins du Monde recrute un(e) coordinateur(trice) administratif(ve) pour sa mission d'urgence Ebola à Isiro. Candidature sur le site officiel de Médecins du Monde.",
-   "lien": "https://www.medecinsdumonde.org/en/job/coordinateur-administratif-f-h-2/",
-   "secteur": "ong",
-   "international": true
-  },
-  {
    "id": "fao-benin-representant-p5",
    "type": "emploi",
    "titre": "Représentant(e) de la FAO au Bénin (P-5)",
@@ -7855,7 +8166,16 @@
    "description": "Le Bureau des Nations Unies pour les services d'appui aux projets (UNOPS) recrute un directeur ou une directrice pour son Bureau multipays pour l'Afrique centrale, basé à Yaoundé. Le poste consiste à diriger les opérations couvrant une quinzaine de pays de la sous-région, à représenter l'UNOPS auprès des gouvernements et partenaires, et à piloter la stratégie de services de gestion de projets. Les candidatures se font exclusivement via le portail officiel de recrutement de l'UNOPS avant la date limite du 7 janvier 2027.",
    "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5431",
    "secteur": "onu",
-   "international": true
+   "international": true,
+   "missions": [
+    "Diriger l'ensemble des activités et opérations du Bureau multipays de l'UNOPS pour l'Afrique centrale, sous la supervision du directeur régional.",
+    "Élaborer la stratégie du bureau, fixer les objectifs annuels et superviser la mise en œuvre du portefeuille de projets.",
+    "Développer les partenariats avec les gouvernements et partenaires de la région, et identifier de nouvelles opportunités.",
+    "Garantir la qualité des services, le contrôle financier et la gestion des risques, y compris santé et sécurité.",
+    "Représenter l'UNOPS au sein de l'équipe de pays des Nations Unies et des instances inter-agences."
+   ],
+   "postuler": "Candidature exclusivement en ligne sur le portail officiel de recrutement de l'UNOPS, avant le 7 janvier 2027. Poste basé à Yaoundé.",
+   "conseil": "À ce niveau (D-1), le jury cherche des résultats chiffrés de direction : citez la taille du portefeuille et des équipes que vous avez dirigés, et un partenariat gouvernemental que vous avez obtenu ou développé."
   },
   {
    "id": "oxfam-assistant-e-logisticien-ne",
@@ -8966,7 +9286,22 @@
    "publie": "2026-12-11",
    "description": "IMPACT Initiatives, ONG humanitaire basée à Genève, recrute un responsable de recherche pour son initiative PANDA en RDC, basé à Goma avec des déplacements ponctuels. Le poste consiste à piloter un projet suivi par une tierce partie et à encadrer les équipes d'évaluation, de données et de collecte. Les candidatures se font sur le portail officiel d'IMPACT avant le 31 décembre 2026.",
    "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/responsable-de-recherche-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-externes/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Analyser le contexte humanitaire de la RDC et définir la stratégie de son unité de recherche, en lien avec la stratégie pays.",
+    "Planifier les évaluations, faire respecter les termes de référence et suivre l'avancement de chaque cycle de recherche.",
+    "Superviser la collecte, le nettoyage et l'analyse des données, et relire les produits avant validation.",
+    "Gérer les projets et subventions de l'unité : livrables, rapports, budgets et indicateurs contractuels.",
+    "Encadrer l'équipe, diffuser les résultats auprès des partenaires et contribuer aux nouvelles propositions de projets."
+   ],
+   "profil": [
+    "Master dans une discipline pertinente (relations internationales, sciences politiques, recherche sociale, économie, études du développement…).",
+    "Expérience de gestion dans une ONG internationale sur le terrain, avec des équipes internationales et nationales.",
+    "Bonne connaissance du système d'aide humanitaire et du monde de la recherche.",
+    "Excellentes capacités de communication et de rédaction de rapports."
+   ],
+   "postuler": "Candidature en ligne sur le site d'IMPACT Initiatives (initiative PANDA), avant le 31 décembre 2026. Poste basé à Goma, contrat d'un an sous réserve de financement, début prévu en février 2027.",
+   "conseil": "Le poste mêle recherche et gestion de subventions : citez un cycle d'évaluation que vous avez mené de bout en bout, de la rédaction des termes de référence au rapport final, en précisant comment vous avez tenu le budget et les délais."
   },
   {
    "id": "unesco-specialiste-de-programme-sciences-p-4",
@@ -9009,7 +9344,23 @@
    "publie": "2026-12-11",
    "description": "IMPACT Initiatives, ONG humanitaire basée à Genève, recrute un.e Adjoint.e Représentant.e Pays pour appuyer son équipe en RDC, basée à Goma avec des déplacements ponctuels. Le poste porte sur la coordination interne, la stratégie pays, la supervision des unités de recherche et la gestion des opérations dans un contexte de crise humanitaire. Les candidatures se font sur le portail officiel d'IMPACT avant le 31 janvier 2027.",
    "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/adjoint-e-representant-e-pays-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-externes/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Contribuer à la stratégie de la mission IMPACT en RDC comme membre de l'équipe de direction, aux côtés du ou de la représentant·e pays.",
+    "Superviser les responsables des unités de recherche (redevabilité et résilience, santé publique, intersectoriel) et la qualité de leurs méthodes et produits.",
+    "Entretenir les relations avec les bailleurs actuels et futurs, et représenter IMPACT dans les plateformes de plaidoyer et de coordination.",
+    "Organiser le suivi interne de la mission, l'accueil et l'induction du personnel et les plans de renforcement des capacités.",
+    "Mettre en œuvre le suivi-évaluation interne et relire les nouvelles propositions de projets et leurs budgets."
+   ],
+   "profil": [
+    "Formation de haut niveau en gestion de projets humanitaires, développement, relations internationales, recherche ou domaine proche.",
+    "Au moins 5 ans d'expérience dans l'humanitaire ou le développement, en recherche, suivi-évaluation ou gestion d'équipes.",
+    "Expérience des évaluations en contexte de crise et du terrain dans des pays touchés par des crises.",
+    "Français parfait ; l'anglais et le swahili sont des atouts.",
+    "La maîtrise de R, STATA, NVivo ou InDesign est un fort atout."
+   ],
+   "postuler": "Candidature en ligne sur la page de l'offre du site d'IMPACT Initiatives, avant le 31 janvier 2027. Poste basé à Goma avec déplacements, contrat d'un an sous réserve de financement, début prévu en février 2027.",
+   "conseil": "C'est un poste de numéro deux : dans votre lettre, montrez un exemple où vous avez coordonné plusieurs équipes techniques à la fois et amélioré la qualité de leurs livrables, plutôt qu'une simple liste d'études réalisées."
   },
   {
    "id": "canada-jobbank-50897670",
@@ -9808,7 +10159,22 @@
    "publie": "2026-12-16",
    "description": "INTERSOS recrute un responsable de programme pour son projet de suivi de la protection et de réponse aux violences basées sur le genre dans les préfectures de Ouham-Fafa (Kabo, Batangafo, Sido, Bouca) et de Haute-Kotto (Yalinga) en Centrafrique. Le poste couvre la planification, le suivi budgétaire, la qualité des rapports aux bailleurs et la coordination avec les équipes terrain, avec des déplacements à Bangui et dans les zones d'intervention. La candidature doit être déposée avant le 30 décembre 2026 sur le portail officiel de recrutement d'INTERSOS.",
    "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6aba58689e9386f37291667c/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Planifier et piloter le programme d'INTERSOS à Kabo avec le coordinateur de terrain, dans le respect des normes techniques et des bailleurs.",
+    "Superviser la mise en œuvre, le suivi et l'évaluation des projets, avec l'équipe MEAL et les coordinateurs techniques Protection et Santé.",
+    "Gérer le budget du programme, la planification financière et le suivi des partenariats.",
+    "Produire les rapports internes et contractuels et assurer la mémoire du programme.",
+    "Représenter INTERSOS dans les groupes de travail et organiser les équipes et leurs formations."
+   ],
+   "profil": [
+    "Diplôme universitaire en sciences sociales, sciences politiques, relations internationales, aide humanitaire ou domaine proche.",
+    "Au moins 3 ans d'expérience en gestion de projets humanitaires, dont la finance et la logistique, et au moins 1 an en programmes de protection.",
+    "Expérience des urgences complexes et des pays peu sûrs.",
+    "Français indispensable ; l'anglais est un atout."
+   ],
+   "postuler": "Candidature en ligne sur la page de l'offre du site d'INTERSOS (code 46-10304), avant le 30 décembre 2026. Poste à Kabo (Centrafrique), CDD de 11 mois renouvelable, sans famille, prise de fonction le 1er janvier 2027.",
+   "conseil": "La date limite est très proche et le poste commence le 1er janvier : postulez tout de suite et indiquez clairement votre disponibilité immédiate et votre expérience récente en protection dans une zone d'insécurité."
   },
   {
    "id": "hi-operations-officer-bruxelles-lyon",
@@ -9911,7 +10277,22 @@
    "publie": "2026-12-17",
    "description": "INTERSOS, ONG humanitaire, recrute un(e) Coordinateur/rice des Finances basé(e) à Yaoundé pour piloter la gestion financière, la trésorerie et le contrôle interne de sa mission au Cameroun, dans un contexte de crises multiples. Le poste prend fin par une prise de fonction prévue le 1er avril 2027 pour un contrat d'un an. La candidature s'effectue via le portail officiel de recrutement d'INTERSOS.",
    "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b12acb68cf1aa3d877007ba/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Définir la stratégie financière de la mission au Cameroun et suivre les risques financiers, comme membre de l'équipe de direction.",
+    "Fournir des indicateurs et des analyses de coûts réguliers, et appuyer la préparation des budgets des nouveaux projets.",
+    "Garantir une comptabilité fiable, une trésorerie maîtrisée et le respect des procédures d'INTERSOS et des bailleurs.",
+    "Superviser les clôtures mensuelles et annuelles et la documentation des projets clôturés.",
+    "Encadrer et former l'équipe finances, et collaborer avec les RH et la logistique."
+   ],
+   "profil": [
+    "Diplôme d'études supérieures (Bac+4/5) en économie ou finances.",
+    "4 ans d'expérience en gestion de budget et en gestion d'équipe ; une expérience en ONG dans les pays en développement est souhaitée.",
+    "Bonne maîtrise de Word, Excel et des bases de données financières.",
+    "Français et anglais obligatoires."
+   ],
+   "postuler": "Candidature en ligne sur la page de l'offre du site d'INTERSOS (référence SR-48-10370), avant le 6 janvier 2027. Poste à Yaoundé, contrat d'un an, prise de fonction prévue le 1er avril 2027.",
+   "conseil": "La mission couvre trois crises (Extrême-Nord, Nord-Ouest et Sud-Ouest, Est) : montrez que vous savez gérer la trésorerie de plusieurs bases dans des zones à risque, par exemple en décrivant comment vous avez sécurisé les transferts de fonds."
   },
   {
    "id": "world-vision-international-agent-de-sante-riposte-ebola-et-services-es",
@@ -10039,7 +10420,22 @@
    "publie": "2026-12-18",
    "description": "IMPACT Initiatives, organisation humanitaire suisse spécialisée dans la collecte et l'analyse de données, recrute un·e chargé.e de finance pour suivre les budgets de ses missions en RDC et en RCA pendant 6 mois. Le poste, basé à Bangui ou à Dakar selon le profil, comprend le rapprochement comptable avec Acted, la révision mensuelle des budgets et la préparation des rapports financiers. Pour postuler, il faut passer par le portail officiel de recrutement d'IMPACT Initiatives avant le 31 décembre 2026.",
    "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/charge-e-de-finance-pour-lafrque-centrale-base-e-a-bangui-ou-dakar-candidats-externes/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Rapprocher les extractions comptables d'Acted (SAGA) et les fichiers de suivi budgétaire (BFU) des budgets et des activités réalisées.",
+    "Coordonner la revue mensuelle des budgets avec les responsables de recherche et actualiser les prévisions jusqu'à la fin des projets.",
+    "Construire les budgets des nouvelles propositions et préparer les révisions budgétaires.",
+    "Préparer et vérifier les rapports financiers intermédiaires et finaux avant soumission aux bailleurs.",
+    "Suivre l'allocation du personnel et des coûts partagés, et former les responsables de budget."
+   ],
+   "profil": [
+    "Licence ou master en finance, comptabilité, gestion, économie ou domaine proche.",
+    "Au moins 2 ans d'expérience en gestion financière de projets humanitaires ou de développement.",
+    "Bonne connaissance des règles des bailleurs institutionnels et maîtrise avancée d'Excel ; Power BI est un atout.",
+    "Une expérience chez Acted est un atout particulier ; français exigé."
+   ],
+   "postuler": "Candidature directement sur le site d'IMPACT Initiatives, avant le 31 décembre 2026. Poste à Bangui ou à Dakar selon le profil, partagé à 50 % entre la RDC et la RCA, pour 6 mois dès que possible.",
+   "conseil": "Le recruteur insiste sur Excel et le rapprochement des données : décrivez concrètement un tableau de suivi budgétaire que vous avez construit et une erreur d'imputation que vous avez détectée et fait corriger."
   },
   {
    "id": "onu-femmes-expert-e-national-e-en-communication",
@@ -10530,7 +10926,22 @@
    "publie": "2026-12-19",
    "description": "Medair recrute un gestionnaire de projet chargé de piloter l'intégration du soutien psychosocial et de la santé mentale dans la réponse à l'épidémie d'Ebola en Ituri. Le poste, basé à Bunia avec des déplacements sur le terrain, couvre la formation des équipes, la gestion de cas et l'engagement communautaire. Pour postuler, il faut passer par la page de l'offre sur le site de recrutement officiel de Medair avant le 29 janvier 2027.",
    "lien": "https://www.medair.org/jobs/emergency-mhpss-project-manager---ebola-response",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Diriger la planification, la mise en œuvre et la qualité des activités de santé mentale et soutien psychosocial (MHPSS) dans la réponse Ebola.",
+    "Former et encadrer le personnel et les partenaires locaux aux premiers secours psychologiques, auprès des patients et de leurs familles.",
+    "Mettre en place des systèmes de soutien entre pairs, y compris au centre de traitement Ebola.",
+    "Créer des outils et supports de formation MHPSS et suivre la qualité et l'impact des activités.",
+    "Intégrer le soutien psychosocial aux activités d'engagement communautaire."
+   ],
+   "profil": [
+    "Diplôme en psychologie, santé mentale, travail social ou domaine proche ; un master est fortement privilégié.",
+    "3 ans d'expérience en gestion de programmes MHPSS à l'international, dont au moins 1 an en urgence.",
+    "Connaissance des principes humanitaires et des normes Sphere et IASC.",
+    "Bon français, oral et écrit, et capacité à travailler sous forte pression."
+   ],
+   "postuler": "Candidature en ligne depuis la page de l'offre sur le site de recrutement de Medair, avant le 29 janvier 2027. Poste à Bunia (Ituri) avec déplacements, contrat initial d'un an, début prévu le 1er mars 2027.",
+   "conseil": "Medair attend une vraie expérience d'urgence sanitaire : décrivez une intervention où vous avez formé des non-spécialistes aux premiers secours psychologiques, et ce que vous avez fait pour prendre soin du personnel exposé au stress."
   },
   {
    "id": "danish-refugee-council-assistant-e-securite-et-acces-humanitaire",
@@ -10775,7 +11186,16 @@
    "dateLimite": "2027-01-15",
    "publie": "2026-12-21",
    "description": "Expertise France, dans le cadre du programme WASOP financé par l'Union européenne, recherche un expert individuel en finance durable pour renforcer l'appui de la Facilité Bleue auprès de la BIDC et de la CEDEAO. La mission, basée à Lomé avec d'éventuels déplacements en Afrique de l'Ouest, porte sur la stratégie climat/océan de la BIDC et la préparation de projets régionaux d'économie bleue. Les candidatures se déposent exclusivement sur le portail officiel de recrutement d'Expertise France.",
-   "lien": "https://expertise-france.gestmax.fr/16955/1/x/fr_FR"
+   "lien": "https://expertise-france.gestmax.fr/16955/1/x/fr_FR",
+   "missions": [
+    "Accompagner la BIDC dans la formulation de sa stratégie intégrée climat/océan, de la consultation au plan d'action.",
+    "Participer au Comité climat de la BIDC et préparer des contributions écrites d'aide à la décision.",
+    "Identifier les besoins de formation de la BIDC et rédiger les termes de référence des marchés correspondants.",
+    "Aider la CEDEAO et la BIDC à identifier et formuler des projets régionaux d'économie bleue et leurs financeurs (FVC, FEM…).",
+    "Participer au forum d'investissement de la CEDEAO prévu à Lomé les 7 et 8 avril 2027."
+   ],
+   "postuler": "Candidature sur la page de l'offre du portail de recrutement d'Expertise France, avant le 15 janvier 2027 à 12 h (UTC). Mission d'expert individuel de 90 jours maximum sur 6 mois, basée à Lomé, début souhaité en janvier 2027.",
+   "conseil": "La mission produit surtout des documents (diagnostic, stratégie, feuille de route) : joignez ou citez une stratégie climat ou un portefeuille de projets que vous avez rédigé pour une banque de développement ou une institution régionale."
   },
   {
    "id": "pnud-analyste-des-achats-et-de-la-gestion-des-stocks",
@@ -10817,7 +11237,16 @@
    "dateLimite": "2027-01-29",
    "publie": "2026-12-21",
    "description": "Expertise France recrute un expert en marchés publics pour participer à l'évaluation du système national de passation des marchés publics du Sénégal selon le module MAPS APD, aux côtés de l'ARCOP. La mission, réalisée à distance et sur place à Dakar, comprend la revue de la législation, les ateliers avec les parties prenantes et la contribution aux rapports. Les candidatures se font exclusivement via le portail de recrutement officiel d'Expertise France, accessible par le lien fourni.",
-   "lien": "https://expertise-france.gestmax.fr/16956/1/x/fr_FR"
+   "lien": "https://expertise-france.gestmax.fr/16956/1/x/fr_FR",
+   "missions": [
+    "Évaluer, au sein d'une équipe de 4 experts, le système de marchés publics du Sénégal selon le module MAPS « achats publics durables ».",
+    "Faire la revue de la législation nationale sur les marchés publics et participer aux consultations des parties prenantes.",
+    "Contribuer à la note conceptuelle, au rapport provisoire et au rapport final de l'évaluation, avec la matrice des indicateurs.",
+    "Contribuer au plan d'action stratégique remis à l'ARCOP.",
+    "Suivre les directives du chef de mission certifié MAPS."
+   ],
+   "postuler": "Candidature sur la page de l'offre du portail de recrutement d'Expertise France, avant le 29 janvier 2027 à 18 h. Prestation d'expertise individuelle (accord-cadre), réalisée à distance et à Dakar dans les locaux de l'ARCOP.",
+   "conseil": "Les livrables suivent strictement les modèles MAPS : mentionnez toute évaluation MAPS ou revue de code des marchés publics à laquelle vous avez participé, en précisant les indicateurs que vous avez notés."
   },
   {
    "id": "expertise-france-evaluateur-4-expert-e-en-environnement-evaluation-map",

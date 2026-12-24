@@ -49,7 +49,22 @@
   "titre": "Priority Africa and External Relations internship (UNESCO)",
   "description": "1- to 6-month internship in UNESCO's Priority Africa and External Relations sector: drafting notes, preparing meetings, organising events. You must be at least 20, in the final year of a bachelor's, in a master's or graduated less than 12 months ago, and fluent in English or French. UNESCO does not pay interns: travel, visa and insurance are at the intern's expense.",
   "niveau": "Student / recent graduate",
-  "financement": "Unpaid internship"
+  "financement": "Unpaid internship",
+  "missions": [
+   "Draft notes, memos and letters for the Priority Africa and External Relations sector, for Member States and partners.",
+   "Research and analyse information to prepare bilateral meetings.",
+   "Help coordinate the sector's input to statutory meetings (General Conference, Executive Board) and draft reports.",
+   "Answer queries from delegations, programme sectors and field offices.",
+   "Help organise meetings and events and update the sector's intranet site."
+  ],
+  "profil": [
+   "Be at least 20 years old.",
+   "Be enrolled in the 3rd or final year of a bachelor's degree, in a master's or PhD, or have graduated within the last 12 months.",
+   "Excellent written and spoken English or French; the other language is an asset.",
+   "Good command of office software, team spirit and good communication skills."
+  ],
+  "postuler": "Apply online on UNESCO's careers portal before 31 December 2026 (midnight). Note: you are applying to join a pool of intern candidates, not a specific internship. Internship of 1 to 6 months at Headquarters, a field office or an institute, unpaid.",
+  "conseil": "Because this is a pool, several units may read your profile: state your topics (cooperation with Africa, relations with Member States) and when you are available, and plan how to fund your stay, as the internship is unpaid."
  },
  "gates-cambridge": {
   "titre": "Gates Cambridge Scholarship 2027-2028",
@@ -1707,13 +1722,6 @@
   "financement": "6-month national contract",
   "pays": "DR Congo (Bunia)"
  },
- "mdm-rdc-coordinateur-administratif-isiro": {
-  "titre": "Administrative Coordinator – Ebola emergency",
-  "description": "Médecins du Monde is hiring an administrative coordinator for its Ebola emergency mission in Isiro. Apply on Médecins du Monde's official site.",
-  "niveau": "Experience in humanitarian administration, HR and finance",
-  "financement": "Paid expatriate position",
-  "pays": "DR Congo (Isiro)"
- },
  "fao-benin-representant-p5": {
   "titre": "FAO Representative in Benin (P-5)",
   "description": "FAO is recruiting its Representative in Benin, an international P-5 post. Apply on FAO's official portal (2602378).",
@@ -3109,7 +3117,16 @@
   "description": "The United Nations Office for Project Services (UNOPS) is recruiting a Director for its Multi-Country Office for Central Africa, based in Yaoundé. The role involves leading operations across about fifteen countries in the subregion, representing UNOPS with governments and partners, and steering its project services strategy. Applications must be submitted through UNOPS's official recruitment portal before the 7 January 2027 deadline.",
   "niveau": "D-1 level (ICS 13), executive international staff; significant experience working with international financial institutions and senior African government officials",
   "financement": "One-year international staff contract, renewable subject to satisfactory performance and funding availability; salary not specified",
-  "pays": "Cameroon (Yaoundé)"
+  "pays": "Cameroon (Yaoundé)",
+  "missions": [
+   "Lead all activities and operations of UNOPS's Multi-Country Office for Central Africa, under the Regional Director.",
+   "Set the office strategy and annual targets and oversee delivery of the project portfolio.",
+   "Develop partnerships with governments and partners in the region and identify new opportunities.",
+   "Ensure service quality, financial control and risk management, including health and safety.",
+   "Represent UNOPS in the UN Country Team and inter-agency bodies."
+  ],
+  "postuler": "Apply exclusively online on UNOPS's official recruitment portal before 7 January 2027. Based in Yaoundé.",
+  "conseil": "At this level (D-1), the panel looks for quantified leadership results: state the size of the portfolio and teams you led, and a government partnership you secured or grew."
  },
  "oxfam-assistant-e-logisticien-ne": {
   "titre": "Logistics Assistant",
@@ -3707,7 +3724,22 @@
   "description": "IMPACT Initiatives, a Geneva-based humanitarian NGO, is recruiting a Research Manager for its PANDA initiative in the DRC, based in Goma with occasional travel. The role involves managing a project monitored by a third-party monitor and leading the assessment, data and field collection teams. Applications must be submitted through IMPACT's official portal before 31 December 2026.",
   "niveau": "Research Manager: managing research and assessment projects, supervising a data/GIS team and a field data collection team",
   "financement": "1-year contract, subject to funding; expected start February 2027",
-  "pays": "DR Congo (Goma)"
+  "pays": "DR Congo (Goma)",
+  "missions": [
+   "Analyse the DRC humanitarian context and set the strategy of the research unit in line with the country strategy.",
+   "Plan assessments, enforce terms of reference and track the progress of each research cycle.",
+   "Oversee data collection, cleaning and analysis, and review outputs before validation.",
+   "Manage the unit's projects and grants: deliverables, reports, budgets and contractual indicators.",
+   "Lead the team, share findings with partners and contribute to new project proposals."
+  ],
+  "profil": [
+   "Master's degree in a relevant field (international relations, political science, social research, economics, development studies…).",
+   "Management experience in an international NGO in the field, with international and national teams.",
+   "Good knowledge of the aid system and the research community.",
+   "Excellent communication and report-writing skills."
+  ],
+  "postuler": "Apply online on the IMPACT Initiatives website (PANDA initiative) before 31 December 2026. Based in Goma, one-year contract subject to funding, expected start in February 2027.",
+  "conseil": "The role mixes research and grant management: describe an assessment cycle you ran end to end, from terms of reference to final report, and explain how you kept budget and deadlines."
  },
  "unesco-specialiste-de-programme-sciences-p-4": {
   "titre": "Programme Specialist (Sciences), P-4",
@@ -3728,7 +3760,23 @@
   "description": "IMPACT Initiatives, a humanitarian NGO based in Geneva, is recruiting a Deputy Country Representative to support its team in the DR Congo, based in Goma with occasional travel. The role covers internal coordination, country strategy, supervision of research units and operations management in a complex humanitarian crisis. Applications must be submitted through IMPACT's official portal before 31 January 2027.",
   "niveau": "Profile in coordination and operations management, able to support the country strategy and supervise research teams (education level and years of experience not specified in the excerpt)",
   "financement": "1-year contract, subject to funding, starting February 2027; salary not specified",
-  "pays": "DR Congo (Goma)"
+  "pays": "DR Congo (Goma)",
+  "missions": [
+   "Contribute to the strategy of IMPACT's DRC mission as a member of the senior management team, alongside the country representative.",
+   "Line-manage the research managers of the units (accountability and resilience, public health, inter-sector) and oversee the quality of their methods and products.",
+   "Engage with current and prospective donors and represent IMPACT in advocacy and coordination platforms.",
+   "Organise internal follow-up of the mission, staff induction and capacity-building plans.",
+   "Implement internal monitoring and evaluation and review new project proposals and budgets."
+  ],
+  "profil": [
+   "Strong academic background in humanitarian project management, development, international relations, research or a related field.",
+   "At least 5 years of experience in the humanitarian or development sector, in research, M&E or team management.",
+   "Experience of assessments in crisis settings and field experience in crisis-affected countries.",
+   "Perfect French; English and Swahili are assets.",
+   "Command of R, STATA, NVivo or InDesign is a strong asset."
+  ],
+  "postuler": "Apply online on the vacancy page of the IMPACT Initiatives website before 31 January 2027. Based in Goma with travel, one-year contract subject to funding, expected start in February 2027.",
+  "conseil": "This is a deputy role: in your letter, give an example where you coordinated several technical teams at once and improved the quality of their outputs, rather than a plain list of studies."
  },
  "canada-jobbank-50897670": {
   "titre": "Restaurant manager, Waterloo",
@@ -4186,7 +4234,22 @@
   "description": "INTERSOS is recruiting a Programme Manager for its protection project and response to gender-based violence in the Ouham-Fafa (Kabo, Batangafo, Sido, Bouca) and Haute-Kotto (Yalinga) prefectures of the Central African Republic. The role covers programme planning, budget monitoring, donor reporting quality and coordination with field teams, with travel to Bangui and intervention areas. Applications must be submitted before 30 December 2026 through INTERSOS's official recruitment portal.",
   "niveau": "Not specified in the relayed announcement (humanitarian programme management role)",
   "financement": "11-month fixed-term contract, renewable, starting 1 January 2027 (salary not specified)",
-  "pays": "Central African Republic (Kabo)"
+  "pays": "Central African Republic (Kabo)",
+  "missions": [
+   "Plan and run INTERSOS's programme in Kabo with the field coordinator, in line with technical and donor standards.",
+   "Oversee project implementation, monitoring and evaluation with the MEAL team and the Protection and Health technical coordinators.",
+   "Manage the programme budget, financial planning and partnership follow-up.",
+   "Produce internal and contractual reports and keep the programme's records.",
+   "Represent INTERSOS in working groups and organise teams and their training."
+  ],
+  "profil": [
+   "University degree in social sciences, political science, international relations, humanitarian aid or a related field.",
+   "At least 3 years of experience managing humanitarian projects, including finance and logistics, and at least 1 year in protection programmes.",
+   "Experience of complex emergencies and insecure countries.",
+   "French essential; English is an asset."
+  ],
+  "postuler": "Apply online on the vacancy page of the INTERSOS website (code 46-10304) before 30 December 2026. Based in Kabo (Central African Republic), 11-month renewable fixed-term contract, non-family post, start 1 January 2027.",
+  "conseil": "The deadline is very close and the post starts on 1 January: apply now and state clearly your immediate availability and your recent protection experience in an insecure area."
  },
  "flash-orientation-benevoles-edition-3-lome": {
   "titre": "Volunteers for the 3rd edition of Flash Orientation (10 profiles)",
@@ -4361,7 +4424,22 @@
   "description": "INTERSOS, a humanitarian NGO, is recruiting a Finance Coordinator based in Yaoundé to lead financial management, treasury and internal control for its mission in Cameroon, amid overlapping crises. The position starts on 1 April 2027 on a one-year contract. Applications must be submitted through INTERSOS's official recruitment portal.",
   "niveau": "Profile not detailed in the announcement; financial coordination role for a mission, including supervision of a finance team",
   "financement": "One-year contract; salary not specified",
-  "pays": "Cameroon (Yaoundé)"
+  "pays": "Cameroon (Yaoundé)",
+  "missions": [
+   "Set the mission's financial strategy in Cameroon and monitor financial risks as a member of the management team.",
+   "Provide regular indicators and cost analyses, and support budget preparation for new projects.",
+   "Ensure reliable accounting, controlled cash management and compliance with INTERSOS and donor procedures.",
+   "Supervise monthly and annual closings and the documentation of closed projects.",
+   "Lead and train the finance team, and work with HR and logistics."
+  ],
+  "profil": [
+   "Higher education degree (4-5 years) in economics or finance.",
+   "4 years of experience in budget and team management; NGO experience in developing countries is desirable.",
+   "Good command of Word, Excel and finance databases.",
+   "French and English required."
+  ],
+  "postuler": "Apply online on the vacancy page of the INTERSOS website (reference SR-48-10370) before 6 January 2027. Based in Yaoundé, one-year contract, expected start 1 April 2027.",
+  "conseil": "The mission covers three crises (Far North, North-West and South-West, East): show you can manage cash across several bases in high-risk areas, for example by explaining how you secured fund transfers."
  },
  "world-vision-international-agent-de-sante-riposte-ebola-et-services-es": {
   "titre": "Health Officer – Ebola Response and Essential Health Services",
@@ -4436,7 +4514,22 @@
   "description": "IMPACT Initiatives, a Swiss humanitarian organisation specialised in data collection and analysis, is recruiting a Finance Officer to manage budgets for its DRC and CAR missions for 6 months. Based in Bangui or Dakar depending on the profile, the role covers reconciling accounts with Acted, monthly budget reviews and preparing financial reports. To apply, use IMPACT Initiatives' official recruitment portal before 31 December 2026.",
   "niveau": "Bachelor's or master's degree in finance, accounting, management or economics, with at least two years of financial management experience on humanitarian or development projects, advanced Excel skills and knowledge of donor rules",
   "financement": "6-month contract starting as soon as possible (salary not specified)",
-  "pays": "Central African Republic (Bangui) or Senegal (Dakar)"
+  "pays": "Central African Republic (Bangui) or Senegal (Dakar)",
+  "missions": [
+   "Reconcile Acted accounting extracts (SAGA) and budget follow-up files (BFU) with approved budgets and activities.",
+   "Coordinate the monthly budget review with research managers and update forecasts to project end.",
+   "Build budgets for new proposals and prepare budget revisions.",
+   "Prepare and check interim and final financial reports before submission to donors.",
+   "Track staff and shared-cost allocation and train budget holders."
+  ],
+  "profil": [
+   "Bachelor's or master's degree in finance, accounting, management, economics or a related field.",
+   "At least 2 years of experience in financial management of humanitarian or development projects.",
+   "Good knowledge of institutional donor rules and advanced Excel; Power BI is an asset.",
+   "Previous experience with Acted is a particular asset; French required."
+  ],
+  "postuler": "Apply directly on the IMPACT Initiatives website before 31 December 2026. Based in Bangui or Dakar depending on the profile, split 50/50 between DRC and CAR, for 6 months as soon as possible.",
+  "conseil": "The recruiter stresses Excel and data reconciliation: describe a budget tracking tool you built and a coding error you spotted and had corrected."
  },
  "onu-femmes-expert-e-national-e-en-communication": {
   "titre": "National Expert in Communication",
@@ -4765,7 +4858,22 @@
   "description": "Medair is recruiting an project manager to lead the integration of mental health and psychosocial support into the Ebola outbreak response in Ituri. Based in Bunia with field travel, the role covers staff and partner training, case management and community engagement. To apply, use the official Medair recruitment site before 29 January 2027.",
   "niveau": "Degree in psychology, mental health or a related field (master's strongly preferred); 3 years of international MHPSS programme experience, including at least 1 year in humanitarian emergencies; fluent French",
   "financement": "One-year initial contract, expected start 1 March 2027 (salary not specified)",
-  "pays": "DR Congo (Bunia)"
+  "pays": "DR Congo (Bunia)",
+  "missions": [
+   "Lead the planning, implementation and quality of mental health and psychosocial support (MHPSS) activities in the Ebola response.",
+   "Train and mentor staff and local partners in psychological first aid for patients and their families.",
+   "Set up peer support systems, including in the Ebola treatment centre.",
+   "Create MHPSS tools and training materials and monitor activity quality and impact.",
+   "Integrate psychosocial support into community engagement activities."
+  ],
+  "profil": [
+   "Degree in psychology, mental health, social work or a related field; a master's is strongly preferred.",
+   "3 years of international MHPSS programme management experience, including at least 1 year in emergencies.",
+   "Knowledge of humanitarian principles and Sphere and IASC standards.",
+   "Good spoken and written French, and ability to work under high pressure."
+  ],
+  "postuler": "Apply online from the vacancy page on Medair's recruitment site before 29 January 2027. Based in Bunia (Ituri) with travel, initial one-year contract, expected start 1 March 2027.",
+  "conseil": "Medair expects real health-emergency experience: describe a response where you trained non-specialists in psychological first aid, and what you did to care for staff exposed to stress."
  },
  "danish-refugee-council-assistant-e-securite-et-acces-humanitaire": {
   "titre": "Security and Humanitarian Access Assistant",
@@ -4934,7 +5042,16 @@
   "description": "Expertise France, under the EU-funded WASOP programme, is recruiting an individual sustainable finance expert to strengthen the Blue Facility's support to the BOAD and ECOWAS bank (BIDC). The assignment is based in Lomé with possible missions across West Africa, focusing on the BIDC climate/ocean strategy and the preparation of regional blue economy projects. Applications must be submitted through Expertise France's official recruitment portal.",
   "niveau": "Expertise in climate and sustainable finance mechanisms, knowledge of regional development finance institutions and ECOWAS public programming mechanisms, and capacity for hands-on operational support",
   "financement": "Service contract, individual expert, up to 90 man-days over 6 months (starting January 2027)",
-  "pays": "Togo (Lomé)"
+  "pays": "Togo (Lomé)",
+  "missions": [
+   "Support EBID in drafting its integrated climate/ocean strategy, from consultations to the action plan.",
+   "Take part in EBID's Climate Committee and prepare written decision-support inputs.",
+   "Identify EBID's training needs and draft the related procurement terms of reference.",
+   "Help ECOWAS and EBID identify and formulate regional blue economy projects and their funders (GCF, GEF…).",
+   "Take part in the ECOWAS investment forum planned in Lomé on 7-8 April 2027."
+  ],
+  "postuler": "Apply on the vacancy page of Expertise France's recruitment portal before 15 January 2027 at 12:00 (UTC). Individual expert assignment of up to 90 days over 6 months, based in Lomé, desired start January 2027.",
+  "conseil": "The assignment mainly produces documents (diagnosis, strategy, roadmap): attach or cite a climate strategy or project portfolio you wrote for a development bank or regional institution."
  },
  "pnud-analyste-des-achats-et-de-la-gestion-des-stocks": {
   "titre": "Procurement and Stock Management Analyst",
@@ -4955,7 +5072,16 @@
   "description": "Expertise France is recruiting a public procurement expert to take part in the MAPS APD assessment of Senegal's national public procurement system, working with ARCOP. The assignment, carried out remotely and on site in Dakar, includes reviewing legislation, running stakeholder workshops and contributing to the reports. Applications must be submitted through Expertise France's official recruitment portal, via the link provided.",
   "niveau": "Public procurement expert for the MAPS APD assessment of Senegal's national public procurement system; individual consultancy.",
   "financement": "Service contract, individual expertise (framework agreement with subsequent contracts); remuneration not specified.",
-  "pays": "Senegal (Dakar)"
+  "pays": "Senegal (Dakar)",
+  "missions": [
+   "Assess, within a team of 4 experts, Senegal's public procurement system using the MAPS 'sustainable public procurement' module.",
+   "Review national procurement legislation and take part in stakeholder consultations.",
+   "Contribute to the concept note, draft and final assessment reports and the indicator matrix.",
+   "Contribute to the strategic action plan delivered to ARCOP.",
+   "Follow the guidance of the MAPS-certified team leader."
+  ],
+  "postuler": "Apply on the vacancy page of Expertise France's recruitment portal before 29 January 2027 at 18:00. Individual expert service (framework agreement), carried out remotely and in Dakar at ARCOP's offices.",
+  "conseil": "Deliverables strictly follow MAPS templates: mention any MAPS assessment or procurement code review you took part in, and the indicators you scored."
  },
  "expertise-france-evaluateur-4-expert-e-en-environnement-evaluation-map": {
   "titre": "Evaluator 4 – Environment Expert, MAPS Sustainable Public Procurement Module Assessment (M/F)",
@@ -5907,5 +6033,226 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "40,00 CA$ per hour"
+ },
+ "onu-rsce-finance-budget-officer-p3-entebbe": {
+  "titre": "Finance and Budget Officer (P-3), Regional Service Centre, Entebbe",
+  "organisme": "United Nations – Regional Service Centre Entebbe (Department of Operational Support)",
+  "description": "The Regional Service Centre in Entebbe, which supports UN missions in Africa, is hiring a Finance and Budget Officer (P-3). The officer prepares the Centre's budget proposals, monitors spending and drafts performance reports. Five years of budget and finance experience and use of Umoja or a SAP ERP are required; English required, apply by 5 January 2027.",
+  "niveau": "Master's degree in business, finance or a related field and 5 years of budget and finance experience",
+  "financement": "International Professional post (P-3), initial one-year appointment",
+  "missions": [
+   "Prepare the Centre's cost estimates and budget proposals, including results-based budgeting inputs.",
+   "Help Centre managers work out their resource requirements.",
+   "Administer and monitor extra-budgetary funds: agreements, cost plans and compliance.",
+   "Manage the Centre's allotments and redeployment of funds.",
+   "Monitor budget use, alert management and prepare budget performance reports."
+  ],
+  "profil": [
+   "Master's degree in business administration, finance or a related field (a bachelor's with two more years of experience may be accepted).",
+   "At least 5 years of experience in budget and finance.",
+   "Experience drafting a full budget and performance report for a large entity.",
+   "Experience with a SAP-based ERP (such as Umoja) for budget formulation, and with answering legislative bodies.",
+   "English required."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290955 by 5 January 2027. The initial appointment is for one year, renewable subject to funding.",
+  "conseil": "The panel wants proof of a full budget you carried to approval: state the amount managed, the tool (Umoja, SAP) and a budget committee question you answered."
+ },
+ "onu-rsce-conseiller-du-personnel-p3-entebbe": {
+  "titre": "Staff Counsellor (P-3), Entebbe",
+  "organisme": "United Nations – Regional Service Centre Entebbe (Department of Operational Support)",
+  "description": "The Regional Service Centre in Entebbe is hiring a Staff Counsellor (P-3) to support the mental health of UN personnel. The counsellor sees staff in difficulty, advises managers and responds after critical incidents, together with medical services. Temporary post until 30 June 2027, English required, apply by 4 January 2027.",
+  "niveau": "Master's degree in clinical psychology, psychiatry or clinical social work, licence to practise and 5 years of experience",
+  "financement": "Temporary international Professional post (P-3) until 30 June 2027",
+  "missions": [
+   "Carry out individual assessments of staff in difficulty or showing mental-health symptoms.",
+   "Advise human resources and managers on cases that affect work.",
+   "Help managers improve the working atmosphere in their teams.",
+   "Provide individual or group support after critical incidents.",
+   "Ensure, with medical services, continuity of care: referral, follow-up and confidentiality."
+  ],
+  "profil": [
+   "Master's degree in clinical psychology, psychiatry, clinical social work or a related field.",
+   "Valid licence to practise at national level.",
+   "At least 5 years of experience in staff clinical counselling, mental health or cross-cultural communication.",
+   "International experience with employee assistance programmes is an asset; English required, French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290665 by 4 January 2027. The post is temporary, until 30 June 2027.",
+  "conseil": "Attach proof of your licence to practise and describe a response after a serious incident (accident, attack): number of people supported, format and referral to medical care."
+ },
+ "cea-associate-logistics-officer-nob-addis-abeba": {
+  "titre": "Associate Logistics Officer (NO-B), Economic Commission for Africa, Addis Ababa",
+  "organisme": "ECA (United Nations Economic Commission for Africa)",
+  "description": "The Economic Commission for Africa is hiring an Associate Logistics Officer (NO-B) in Addis Ababa. The officer coordinates the Commission's shipping, transport and travel services and drafts logistics reports. Open to Ethiopian nationals only, English required and French desirable, apply by 15 January 2027.",
+  "niveau": "Master's degree in logistics, supply chain or transport and 2 years of experience",
+  "financement": "National Professional Officer post (NO-B), open to Ethiopian nationals only",
+  "missions": [
+   "Support shipping operations by air, land, sea or rail, surface transport and travel.",
+   "Identify resources, implement and report on special logistics operations.",
+   "Draft the logistics reports, plans and notes requested by the Section Chief.",
+   "Coordinate logistics support with other units (communications, conferences, finance, procurement) and partner entities.",
+   "Ensure accounts, internal controls and records are kept."
+  ],
+  "profil": [
+   "Master's degree in logistics, supply chain, shipping, land or air transport or a related field (a bachelor's with two more years of experience may be accepted).",
+   "At least 2 years of experience in logistics or transport.",
+   "Experience coordinating integrated logistics services and data analysis is an asset.",
+   "Ethiopian nationality; English required, French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289587 by 15 January 2027. The post is open to Ethiopian nationals recruited in Ethiopia or within commuting distance of the office.",
+  "conseil": "Give concrete figures: volume of shipments or trips handled per month, delays reduced, and a transport incident you solved by coordinating several units."
+ },
+ "cea-special-assistant-administration-p3-addis-abeba": {
+  "titre": "Special Assistant, Administration (P-3), to the Deputy Executive Secretary, ECA, Addis Ababa",
+  "organisme": "ECA (United Nations Economic Commission for Africa)",
+  "description": "The Economic Commission for Africa is hiring a Special Assistant (P-3) in Addis Ababa for the Deputy Executive Secretary for Programme Support. The assistant prepares briefs, speeches and correspondence, and follows up management decisions with divisions and subregional offices. Five years of experience required, including front-office work, apply by 1 January 2027.",
+  "niveau": "Master's degree in administration, finance, accounting or law and 5 years of experience",
+  "financement": "International Professional post (P-3)",
+  "missions": [
+   "Coordinate the Deputy Executive Secretary's day-to-day work and liaise with programme support divisions.",
+   "Prepare executive briefs, aide-memoires, analytical notes, presentations and speeches.",
+   "Answer substantive correspondence and follow up management decisions with divisions, subregional offices and IDEP.",
+   "Flag risks and propose solutions to keep priorities on track.",
+   "Support high-level meetings and missions of the Deputy Executive Secretary."
+  ],
+  "profil": [
+   "Master's degree in business or public administration, finance, accounting, law or a related field.",
+   "At least 5 years of experience in administration, finance, accounting or human resources.",
+   "Front-office experience supporting a senior official is required.",
+   "Fluent English required; French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289201 by 1 January 2027. The deadline falls on a public holiday: apply before.",
+  "conseil": "Show your front-office experience with a precise example: a brief or speech prepared for an official, how fast, and the decision that followed."
+ },
+ "hcdh-human-rights-officer-p3-genre-pretoria": {
+  "titre": "Human Rights Officer (P-3), women's rights and gender, Pretoria",
+  "organisme": "OHCHR (Office of the United Nations High Commissioner for Human Rights) – Regional Office for Southern Africa",
+  "description": "OHCHR is hiring a Human Rights Officer (P-3) in Pretoria specialised in women's rights and gender equality. The officer investigates violations, gathers testimony while protecting victims and drafts the gender sections of reports. Five years of human rights experience required, English required and French desirable, apply by 28 January 2027.",
+  "niveau": "Master's degree in human rights, law, political science or a related field and 5 years of experience",
+  "financement": "International Professional post (P-3)",
+  "missions": [
+   "Research, collect and analyse evidence of women's rights violations and gender-based discrimination.",
+   "Conduct field and remote investigations, interviewing victims and witnesses while ensuring their safety.",
+   "Document and analyse gender-based violence and its impacts.",
+   "Review implementation of international instruments on women's rights.",
+   "Draft gender sections of reports, studies and speeches for UN bodies."
+  ],
+  "profil": [
+   "Master's degree in human rights, law, political science, international relations, social sciences or a related field.",
+   "At least 5 years of experience in human rights or a related area.",
+   "Knowledge of international human rights law and the rights-based approach.",
+   "English required, French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289134 by 28 January 2027. A written test and a competency-based interview may be held.",
+  "conseil": "Cite a specific investigation or report on gender-based violence, explaining how you protected victims' identities and verified your sources."
+ },
+ "onu-habitat-stage-appui-programmes-le-caire": {
+  "titre": "Programme support internship, UN-Habitat, Cairo",
+  "organisme": "UN-Habitat (United Nations Human Settlements Programme) – Regional Office for Arab States",
+  "description": "UN-Habitat offers a 6-month internship in Cairo at its Regional Office for Arab States. The intern supports relations with Member States, prepares meeting notes and summaries and contributes to concept notes. English and Arabic required, unpaid internship, apply by 6 January 2027.",
+  "niveau": "Enrolled in a master's, final year of a bachelor's, or graduated",
+  "financement": "6-month unpaid in-person internship",
+  "missions": [
+   "Support UN-Habitat's engagement with Member States, regional bodies and partners.",
+   "Prepare and follow up high-level meetings: talking points, briefing notes, presentations and summaries.",
+   "Document meeting outcomes and track action points.",
+   "Conduct literature reviews and contribute to analytical and technical briefs.",
+   "Help draft project ideas and concept notes, and organise workshops and conferences."
+  ],
+  "profil": [
+   "Be enrolled in a master's, in the final year of a bachelor's, or have graduated (bachelor's, master's or PhD).",
+   "Computer literacy in Microsoft Office.",
+   "Demonstrated interest in the work of the United Nations.",
+   "Fluent spoken and written English and Arabic."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290949 by 6 January 2027. The internship lasts 6 months in Cairo and is unpaid: travel and living costs are borne by the intern.",
+  "conseil": "This internship requires Arabic: state your written and spoken level, and mention academic work on cities, housing or the Sustainable Development Goals."
+ },
+ "unic-alger-national-information-officer-noc": {
+  "titre": "National Information Officer (NO-C), United Nations Information Centre, Algiers",
+  "organisme": "United Nations – Department of Global Communications (UNIC Algiers)",
+  "description": "The United Nations Information Centre in Algiers is hiring a National Information Officer (NO-C). The officer designs UN communication campaigns in Algeria, leads the country team's communications group and advises the Resident Coordinator. Open to Algerian nationals only, English, French and Arabic required, apply by 8 January 2027.",
+  "niveau": "Master's degree in communications, journalism or public information and 5 years of experience",
+  "financement": "National Professional Officer post (NO-C), open to Algerian nationals only",
+  "missions": [
+   "Design and run strategic communication campaigns for Algerian audiences.",
+   "Lead or act as secretariat for the UN country team's communications group.",
+   "Advise the Resident Coordinator and country team on the joint communication strategy.",
+   "Showcase collective UN results and advocacy for the 2030 Agenda.",
+   "Maintain relations with media, NGOs, authorities and civil society in Algeria."
+  ],
+  "profil": [
+   "Master's degree in communications, journalism, public information or a related field (a bachelor's with two more years of experience may be accepted).",
+   "At least 5 years of experience in strategic and crisis communications and multimedia campaigns.",
+   "Network of contacts in Algeria (media, NGOs, authorities, civil society).",
+   "Algerian nationality; English, French and Arabic required."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289832 by 8 January 2027. Only Algerian nationals may apply.",
+  "conseil": "Present a campaign you ran in Algeria with measurable results (media coverage, online reach) and show you write equally well in Arabic, French and English."
+ },
+ "pnue-legal-and-risk-officer-p3-nairobi": {
+  "titre": "Legal and Risk Officer (P-3), UNEP, Nairobi",
+  "organisme": "UNEP (United Nations Environment Programme)",
+  "description": "UNEP is hiring a Legal and Risk Officer (P-3) in Nairobi to handle conduct and discipline and risk management. The officer receives misconduct concerns, organises training and advises executive management. Five years of legal or compliance experience required, English required, apply by 15 January 2027.",
+  "niveau": "Master's degree in law and 5 years of legal, compliance or risk experience",
+  "financement": "International Professional project post (P-3), initial one-year appointment",
+  "missions": [
+   "Coordinate awareness and training on conduct obligations (discrimination, harassment, abuse of authority).",
+   "Act as first point of contact for misconduct concerns and guide complainants.",
+   "Keep confidential records and contribute to the annual report on conduct and discipline.",
+   "Advise the Executive Director on disciplinary matters.",
+   "Contribute to organisational risk management and grievance mechanisms."
+  ],
+  "profil": [
+   "Master's degree in law or a related field (a bachelor's with two more years of experience may be accepted).",
+   "At least 5 years of legal, advisory, compliance or programme management experience.",
+   "Required experience in at least one area: conduct and discipline, risk management, grievance mechanisms.",
+   "English required; another UN official language, including French, is desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 285451 by 15 January 2027. This is a project post limited to UNEP, initially for one year.",
+  "conseil": "Explain how you handled a sensitive complaint while respecting confidentiality and everyone's rights, and what prevention measure you put in place afterwards."
+ },
+ "pnue-programme-management-officer-p4-gouvernance-environnementale-nairobi": {
+  "titre": "Programme Management Officer (P-4), environmental governance in Africa, UNEP, Nairobi",
+  "organisme": "UNEP (United Nations Environment Programme)",
+  "description": "UNEP is hiring a Programme Management Officer (P-4) in Nairobi for its environmental governance sub-programme in Africa. The officer analyses environmental laws, develops projects and raises funds, and supports UNEP focal points with UN country teams. Seven years of experience required, English required and French desirable, apply by 6 January 2027.",
+  "niveau": "Master's degree in law, environmental law or a related field and 7 years of experience",
+  "financement": "International Professional post (P-4), for 364 days, renewable",
+  "missions": [
+   "Advise on UNEP's regional and national environmental governance activities.",
+   "Analyse regional and national environmental laws to guide projects.",
+   "Draft project proposals and raise funds.",
+   "Support UNEP country focal points with UN country teams on climate.",
+   "Collect and analyse data for country analyses and cooperation frameworks."
+  ],
+  "profil": [
+   "Master's degree in law, environmental law or a related field (a bachelor's with two more years of experience may be accepted).",
+   "At least 7 years of experience in environmental law or development.",
+   "Required experience in environmental governance projects and in implementing and negotiating multilateral environmental agreements.",
+   "Experience with the African Union or regional economic communities is requested; English required, French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290287 by 6 January 2027. The appointment is for 364 days and may be extended.",
+  "conseil": "Highlight a negotiation or implementation of an environmental agreement (UNFCCC, Bamako, Abidjan…) and a project you got funded, with the donor and amount."
+ },
+ "pnue-cites-finance-budget-officer-p3-nairobi": {
+  "titre": "Finance and Budget Officer (P-3), CITES MIKE Programme, Nairobi",
+  "organisme": "UNEP – CITES Secretariat (Convention on International Trade in Endangered Species)",
+  "description": "The CITES Secretariat, administered by UNEP, is hiring a Finance and Budget Officer (P-3) in Nairobi for the MIKE programme monitoring illegal killing of elephants and the CITES Tree Species Project. The officer prepares budgets and tracks spending and donor requirements. Nine-month post, English required, apply by 2 January 2027.",
+  "niveau": "Master's degree in administration, accounting or finance and 5 years of experience in an international organisation",
+  "financement": "International Professional project post (P-3), 9 months",
+  "missions": [
+   "Prepare and revise the plans of the MIKE programme and the Tree Species Project with donors and partners.",
+   "Support expert and governance bodies in reviewing financial planning.",
+   "Translate mandates and donor requirements into plans and budgets.",
+   "Prepare, analyse and finalise cost estimates and budgets.",
+   "Monitor financial implementation and donor reporting."
+  ],
+  "profil": [
+   "Master's degree in business or public administration, accounting, finance or a related field.",
+   "At least 5 years of experience in finance, accounting or administration in an international organisation.",
+   "Knowledge of UN financial rules and donor requirements.",
+   "English required; Spanish or French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 288931 by 2 January 2027. This is a project post for an initial period of 9 months.",
+  "conseil": "The post combines budgets and donor relations: cite a financial report you delivered to a demanding donor and a budget revision you got approved."
  }
 }
