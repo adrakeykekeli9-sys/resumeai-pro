@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "offres": [
   {
    "id": "fondation-paul-gerin-lajoie-consultance-evaluation-fieres-mali",
@@ -1886,19 +1886,6 @@
    "lien": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Nouakchott-Mauritania-The-Islamic-Re/Operational-Information-Management---Performance-Reporting-Officer_JR128401"
   },
   {
-   "id": "onu-conducteur-yaounde",
-   "type": "emploi",
-   "titre": "Conducteur-messager, Yaoundé",
-   "organisme": "Haut-Commissariat aux droits de l'homme (HCDH, Nations Unies)",
-   "pays": "Cameroun (Yaoundé)",
-   "niveau": "Permis de conduire, expérience de chauffeur",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-23",
-   "publie": "2026-11-13",
-   "description": "Poste de conducteur-messager au bureau du HCDH à Yaoundé, publié sur le portail de recrutement des Nations Unies. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://careers.un.org/jobSearchDescription/287956?language=fr"
-  },
-  {
    "id": "care-benin-togo-caravan-5-postes",
    "type": "emploi",
    "secteur": "ong",
@@ -2351,20 +2338,6 @@
    "lien": "https://alliance.alima.ngo/jobs/referent-e-action-environnementale-senegal-h-f-553"
   },
   {
-   "id": "alima-logistique-cte-nord-kivu",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable logistique CTE, Nord-Kivu",
-   "organisme": "ALIMA",
-   "pays": "RD Congo (Nord-Kivu)",
-   "niveau": "Professionnel expérimenté (logistique)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-23",
-   "publie": "2026-11-16",
-   "description": "Gestion de la logistique d'un centre de traitement Ebola (CTE) d'ALIMA au Nord-Kivu. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "http://alliance.alima.ngo/jobs/responsable-logistique-cte-nord-kivu-rdc-554"
-  },
-  {
    "id": "dca-directeur-pays-mali",
    "type": "emploi",
    "secteur": "ong",
@@ -2721,19 +2694,6 @@
    "lien": "https://www.emploitogo.info/long-alafia-recrute-30-11-2026/"
   },
   {
-   "id": "anpe-togo-logisticien",
-   "type": "emploi",
-   "titre": "Logisticien(ne)",
-   "organisme": "ANPE Togo",
-   "pays": "Togo",
-   "niveau": "BAC+3 en logistique ou transport",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-23",
-   "publie": "2026-11-18",
-   "description": "Gestion des achats, des stocks, du matériel et du parc de véhicules de l'Agence nationale pour l'emploi. Annonce relayée par JobRelais ; candidature par e-mail à l'adresse de recrutement de l'ANPE indiquée dans l'annonce.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6afc5d131f23c-anpe-togo-un-01-logisticien-hf"
-  },
-  {
    "id": "unicef-urgence-cotonou",
    "type": "emploi",
    "titre": "Officier(ère) d'intervention d'urgence (NO-2, temporaire 10 mois)",
@@ -2937,34 +2897,6 @@
    "publie": "2026-11-19",
    "description": "Stage national au sein de l'équipe finance du Conseil danois pour les réfugiés à Yaoundé. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177227&DepartmentId=19109&SkipAdvertisement=true"
-  },
-  {
-   "id": "nrc-stage-rh-iriba",
-   "type": "stage",
-   "secteur": "ong",
-   "titre": "Stagiaire en ressources humaines et administration",
-   "organisme": "Conseil norvégien pour les réfugiés (NRC)",
-   "pays": "Tchad (Iriba)",
-   "niveau": "Étudiant ou jeune diplômé (RH, administration), recrutement local",
-   "financement": "Stage (vérifier l'indemnité sur la fiche)",
-   "dateLimite": "2026-11-23",
-   "publie": "2026-11-19",
-   "description": "Stage au sous-bureau du NRC à Iriba, dans l'est du Tchad, en appui aux équipes RH et administration. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22152"
-  },
-  {
-   "id": "sightsavers-me-ntd-ouaga",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chargé(e) de programme suivi-évaluation, maladies tropicales négligées",
-   "organisme": "Sightsavers",
-   "pays": "Burkina Faso (Ouagadougou)",
-   "niveau": "Professionnel (suivi-évaluation)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-23",
-   "publie": "2026-11-19",
-   "description": "Suivi et évaluation des programmes de lutte contre les maladies tropicales négligées de Sightsavers au Burkina Faso. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://careers.sightsavers.org/jobs/1683?lang=en-us"
   },
   {
    "id": "ipas-rh-kinshasa",
@@ -3220,20 +3152,6 @@
    "description": "Poste international temporaire au bureau de l'UNICEF à Cotonou pour développer les partenariats et la mobilisation de ressources. Candidature sur le site officiel de l'UNICEF (poste 00139061).",
    "lien": "https://jobs.unicef.org/jobs/partnerships-officer-p-2-ta-364-days-00139061-cotonou-benin-wcar-benin",
    "international": true
-  },
-  {
-   "id": "imc-cameroun-consultant-inventaire-actifs",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Consultant : inventaire électronique des actifs",
-   "organisme": "International Medical Corps (IMC)",
-   "pays": "Cameroun (Yaoundé)",
-   "niveau": "Expérience en gestion des actifs et inventaires numériques",
-   "financement": "Consultance rémunérée",
-   "dateLimite": "2026-11-23",
-   "publie": "2026-11-20",
-   "description": "IMC Cameroun cherche un consultant pour réaliser l'inventaire électronique de ses équipements et actifs. Candidature sur le portail officiel d'International Medical Corps.",
-   "lien": "https://internationalmedicalcorps.hua.hrsmart.com/hr/ats/Posting/view/5911"
   },
   {
    "id": "ficr-rdc-assistant-finance-beni-butembo",
@@ -11478,6 +11396,21 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50958038",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "canada-jobbank-50960278",
+   "type": "emploi",
+   "titre": "Directeur adjoint/directrice adjointe d'hôtel, Sudbury",
+   "organisme": "Travelodge Sudbury and Perkins Restaurant and Bakery",
+   "pays": "Canada (Sudbury, ON)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "40,00 $ CA de l'heure",
+   "dateLimite": "2027-01-08",
+   "publie": "2026-12-24",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50960278",
    "contrat": "Temps plein"
   }
  ]

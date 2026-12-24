@@ -198,12 +198,6 @@
   "niveau": "Professional (Mauritanian nationals)",
   "financement": "Paid position"
  },
- "onu-conducteur-yaounde": {
-  "titre": "Driver-Messenger, Yaoundé",
-  "description": "Driver-messenger position at the OHCHR office in Yaoundé, published on the UN recruitment portal. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Driving licence, driving experience",
-  "financement": "Paid position"
- },
  "care-benin-togo-caravan-5-postes": {
   "titre": "CARE Benin/Togo is hiring for 5 positions (CARAVAN project)",
   "description": "Five positions for the CARAVAN project: deputy director of finance and operations, logistics and administration coordinator, grants and finance manager, grants and sub-awards manager, accounting analyst. Women are strongly encouraged to apply. Ad relayed by EmploiTogo; apply by email to the CARE address given in the ad.",
@@ -407,13 +401,6 @@
   "niveau": "Experienced professional (5 to 9 years)",
   "financement": "Paid position"
  },
- "alima-logistique-cte-nord-kivu": {
-  "titre": "Ebola Treatment Centre (ETC) Logistics Manager, North Kivu",
-  "description": "Managing logistics for an ALIMA Ebola treatment centre in North Kivu. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Experienced professional (logistics)",
-  "financement": "Paid position",
-  "pays": "DR Congo (North Kivu)"
- },
  "dca-directeur-pays-mali": {
   "titre": "Country Director, Mali",
   "description": "Leading DanChurchAid's programme in Mali. Read the official posting for the exact profile and how to apply. Posting in English.",
@@ -571,12 +558,6 @@
   "niveau": "Consultant in gender and organizational strengthening",
   "financement": "Paid consultancy"
  },
- "anpe-togo-logisticien": {
-  "titre": "Logistician",
-  "description": "Managing purchasing, stock, equipment and the vehicle fleet of Togo's National Employment Agency (ANPE). Ad relayed by JobRelais; apply by email to the ANPE recruitment address given in the ad.",
-  "niveau": "Bachelor's in logistics or transport",
-  "financement": "Paid position"
- },
  "unicef-urgence-cotonou": {
   "titre": "Emergency Officer (NO-2, 10-month temporary)",
   "description": "10-month temporary appointment at the UNICEF office in Cotonou to support emergency preparedness and response. Open to Beninese nationals only. Read the official posting for the exact profile and how to apply.",
@@ -666,18 +647,6 @@
   "description": "National internship in the Danish Refugee Council finance team in Yaoundé. Read the official posting for the exact profile and how to apply.",
   "niveau": "Student or recent graduate in finance",
   "financement": "Internship (check the allowance on the posting)"
- },
- "nrc-stage-rh-iriba": {
-  "titre": "Human Resources and Administration Intern",
-  "description": "Internship at NRC's Iriba sub-office in eastern Chad, supporting the HR and administration teams. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Student or recent graduate (HR, administration), local recruitment",
-  "financement": "Internship (check the allowance on the posting)"
- },
- "sightsavers-me-ntd-ouaga": {
-  "titre": "M&E Programme Officer, Neglected Tropical Diseases",
-  "description": "Monitoring and evaluation of Sightsavers' neglected tropical disease programmes in Burkina Faso. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Professional (M&E)",
-  "financement": "Paid position"
  },
  "ipas-rh-kinshasa": {
   "titre": "Human Resources and Administration Advisor",
@@ -794,13 +763,6 @@
   "niveau": "Master's degree and at least 2 years of partnerships experience",
   "financement": "Paid international post",
   "pays": "Benin (Cotonou)"
- },
- "imc-cameroun-consultant-inventaire-actifs": {
-  "titre": "Consultant: electronic asset inventory",
-  "description": "IMC Cameroon is looking for a consultant to carry out an electronic inventory of its equipment and assets. Apply on the official International Medical Corps portal.",
-  "niveau": "Experience in asset management and digital inventories",
-  "financement": "Paid consultancy",
-  "pays": "Cameroon (Yaoundé)"
  },
  "ficr-rdc-assistant-finance-beni-butembo": {
   "titre": "Finance and Administration Assistant (Beni/Butembo)",
@@ -5936,6 +5898,12 @@
  },
  "canada-jobbank-50958038": {
   "titre": "Front desk manager, Merritt",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "40,00 CA$ per hour"
+ },
+ "canada-jobbank-50960278": {
+  "titre": "Assistant manager, hotel, Sudbury",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "40,00 CA$ per hour"
