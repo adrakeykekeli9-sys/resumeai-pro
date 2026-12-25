@@ -1,6 +1,123 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "offres": [
+  {
+   "id": "prefere-plus-assistant-rh-cotonou",
+   "type": "emploi",
+   "titre": "Assistant(e) RH (H/F), cabinet PREFERE PLUS, Cotonou",
+   "organisme": "PREFERE PLUS",
+   "pays": "Bénin (Cotonou)",
+   "niveau": "Bac+3 en gestion des ressources humaines ou comptabilité et 1 an d'expérience en cabinet RH",
+   "financement": "1 poste",
+   "dateLimite": "2026-12-31",
+   "international": false,
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b2d429f1d9ce-recrutement-assistante-rh-hf",
+   "description": "Recrutement à Cotonou : le cabinet de conseil RH PREFERE PLUS recrute un ou une assistant(e) RH pour accompagner ses entreprises clientes dans la gestion du personnel, la paie et le recrutement. Le poste demande un Bac+3 et un an d'expérience en cabinet RH. Candidature en ligne ou par e-mail jusqu'au 31 décembre 2026 à midi. Annonce relayée par JobRelais.",
+   "missions": [
+    "Gérer l'administration du personnel des entreprises clientes et tenir les dossiers RH à jour.",
+    "Suivre les contrats, congés, absences et mouvements du personnel.",
+    "Participer à la préparation de la paie et au suivi des obligations sociales.",
+    "Contribuer aux recrutements, à l'intégration et aux outils et tableaux de bord RH.",
+    "Suivre les clients, traiter leurs difficultés RH et rédiger les rapports d'activité."
+   ],
+   "profil": [
+    "Bac+3 au minimum en gestion des ressources humaines, comptabilité ou équivalent.",
+    "Un an d'expérience à un poste similaire dans un cabinet RH.",
+    "Bonne capacité rédactionnelle et parfaite maîtrise de Word et Excel.",
+    "L'anglais est un atout ; les candidatures féminines sont encouragées."
+   ],
+   "postuler": "Postulez sur le site emploi du cabinet (recrutement-prefereplus.com) ou par e-mail à prefere24@gmail.com avec une lettre de motivation adressée au Directeur général, un CV, la copie des diplômes, de la carte d'identité et des preuves d'expérience, avant le jeudi 31 décembre 2026 à 12 h. Le cabinet ne demande aucun frais.",
+   "conseil": "La date limite tombe à midi la veille du jour de l'An : envoyez votre dossier au plus tard le 30 décembre et joignez des attestations de travail qui prouvent clairement votre année en cabinet RH, c'est la condition la plus filtrante.",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "has-voyage-expert-dossiers-visa-lome",
+   "type": "emploi",
+   "contrat": "CDI",
+   "titre": "Expert(e) en montage de dossiers de visa, CDI, Lomé",
+   "organisme": "HAS VOYAGE",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+2 en droit, relations internationales, administration ou gestion et 2 ans d'expérience",
+   "financement": "CDI à temps plein, rémunération selon profil",
+   "dateLimite": "2027-01-10",
+   "international": false,
+   "lien": "https://www.emploitogo.info/has-voyage-recrute-10-01-2027/",
+   "description": "HAS VOYAGE recrute à Lomé, en CDI, un ou une spécialiste du montage de dossiers de visa (études, travail, tourisme, affaires), à l'aise avec Campus France, Schengen et les démarches consulaires. Le poste demande un Bac+2 et deux ans d'expérience pratique. Candidature par e-mail jusqu'au 10 janvier 2027. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Analyser le profil des clients et les orienter vers la démarche adaptée à leur projet.",
+    "Constituer et vérifier les dossiers de visa, rédiger les lettres explicatives et les soumettre sur les plateformes.",
+    "Suivre les demandes, préparer les clients aux entretiens consulaires et traiter les compléments et refus.",
+    "Conseiller les clients avec transparence et protéger leurs données.",
+    "Assurer la veille réglementaire et produire des rapports réguliers."
+   ],
+   "profil": [
+    "Bac+2 au minimum en droit, relations internationales, administration, gestion ou domaine proche.",
+    "Au moins 2 ans d'expérience pratique et vérifiable dans le montage de dossiers de visa.",
+    "Bonne maîtrise des procédures Campus France et Schengen, et des démarches consulaires d'Asie, d'Europe et des Amériques.",
+    "Excellent français écrit et oral ; l'anglais professionnel est souhaité."
+   ],
+   "postuler": "Envoyez un CV détaillé, une lettre de motivation indiquant les destinations et procédures que vous maîtrisez, les copies des diplômes et attestations et des références vérifiables à rh@dkomgroup.com avant le 10 janvier 2027.",
+   "conseil": "L'annonce rappelle que la décision de visa appartient aux consulats : montrez dans votre lettre que vous conseillez honnêtement vos clients, par exemple en citant un dossier où vous avez déconseillé une demande trop fragile plutôt que de promettre un résultat.",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "sos-villages-enfants-togo-coordonnateur-administration-logistique-lome",
+   "type": "emploi",
+   "secteur": "ong",
+   "titre": "Coordonnateur·trice national·e Administration et logistique, Lomé",
+   "organisme": "SOS Villages d'Enfants Togo",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+5 en droit, passation de marchés, gestion ou ingénierie et 5 ans d'expérience",
+   "dateLimite": "2027-01-06",
+   "international": false,
+   "lien": "https://www.emploitogo.info/sos-villages-denfants-international-recrute-04-01-2027/",
+   "description": "Recrutement ONG à Lomé : SOS Villages d'Enfants Togo cherche un coordonnateur ou une coordonnatrice national·e Administration et logistique, chargé·e de la logistique, du parc automobile et de la passation des marchés. Le poste demande un Bac+5 et trois ans d'expérience en passation de marchés dans une ONG internationale. Candidature par e-mail jusqu'au 6 janvier 2027. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Concevoir les outils logistiques internes et former les équipes à leur usage.",
+    "Suivre l'entretien, les réparations, les assurances et les documents des véhicules, et organiser les déplacements.",
+    "Établir et mettre en œuvre le plan annuel de passation des marchés, et consolider ceux des projets.",
+    "Préparer les dossiers d'appel d'offres, suivre la sélection des fournisseurs et consultants et gérer les contrats-cadres.",
+    "Encadrer l'équipe, fixer ses plans de travail et rendre compte de l'avancement des achats."
+   ],
+   "profil": [
+    "Bac+5 au minimum en droit, passation de marchés, gestion, ingénierie ou administration publique.",
+    "Au moins 5 ans d'expérience à un poste similaire, dont 3 ans en passation de marchés dans une ONG internationale.",
+    "Bonne connaissance du Code des marchés publics du Togo.",
+    "Bonne maîtrise du français et de l'anglais et des logiciels bureautiques."
+   ],
+   "postuler": "Envoyez un CV à jour et une lettre de motivation adressée à la Directrice nationale de SOS Villages d'Enfants Togo à employment.togo@sos-togo.org, avec l'objet exact « CORDO LOG 2027 », au plus tard le 6 janvier 2027. Un dossier incomplet ou avec un autre objet ne sera pas examiné. L'ONG ne demande aucun frais.",
+   "conseil": "L'objet du courriel est éliminatoire : copiez « CORDO LOG 2027 » tel quel. Dans votre lettre, chiffrez un plan de passation que vous avez piloté (nombre de marchés, montant) et un gain obtenu sur l'entretien d'un parc de véhicules.",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "geniexperts-conseils-auditeurs-fiscaux-lome",
+   "type": "emploi",
+   "titre": "Auditeurs fiscaux (H/F), 2 postes, Lomé",
+   "organisme": "GENIEXPERTS & CONSEILS SARL",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+5 en fiscalité, comptabilité ou audit et 3 ans d'expérience en cabinet",
+   "financement": "2 postes",
+   "dateLimite": "2027-01-05",
+   "international": false,
+   "lien": "https://www.emploitogo.info/le-cabinet-geniexperts-conseils-sarl-recrute-02-postes/",
+   "description": "Avis de recrutement à Lomé : le cabinet GENIEXPERTS & CONSEILS SARL, spécialisé en fiscalité, audit et conseil, recrute deux auditeurs fiscaux. Les postes demandent un Bac+5 et trois ans d'expérience en cabinet d'expertise comptable et fiscale au Togo. Candidature par e-mail jusqu'au 5 janvier 2027. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Réaliser des missions d'audit fiscal et comptable chez les entreprises clientes.",
+    "Repérer et évaluer leurs risques fiscaux et contrôler la conformité de leurs déclarations.",
+    "Assister les clients lors des contrôles et contentieux fiscaux, et analyser les notifications de redressement.",
+    "Réaliser des études et consultations fiscales et proposer des solutions conformes à la loi.",
+    "Assurer la veille fiscale et rédiger les rapports de mission."
+   ],
+   "profil": [
+    "Bac+5 au minimum en fiscalité, comptabilité, audit ou domaine équivalent.",
+    "35 ans au plus au 31 décembre 2026.",
+    "Au moins 3 ans d'expérience dans un cabinet d'expertise comptable et fiscale.",
+    "Très bonne connaissance de la fiscalité togolaise et du SYSCOHADA révisé ; l'anglais est un atout."
+   ],
+   "postuler": "Envoyez dans un seul fichier PDF une lettre de motivation adressée à Monsieur l'Associé-gérant, un CV détaillé, les copies des diplômes et des attestations de travail, à contact@geniconseils.com, avec l'objet « Candidature au poste d'auditeur fiscal – Nom et Prénoms », au plus tard le mardi 5 janvier 2027. Sélection en trois étapes : dossier, entretien, tests pratiques.",
+   "conseil": "Le cabinet prévoit des tests pratiques : révisez le calcul de l'IS et de la TVA selon le Code général des impôts du Togo, et citez dans votre lettre un redressement que vous avez aidé à contester, avec le résultat obtenu.",
+   "publie": "2026-12-25"
+  },
   {
    "id": "pnue-cites-finance-budget-officer-p3-nairobi",
    "type": "emploi",
