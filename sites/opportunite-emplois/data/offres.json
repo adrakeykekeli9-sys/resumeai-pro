@@ -2,6 +2,308 @@
  "maj": "2026-12-25",
  "offres": [
   {
+   "id": "cea-consultant-demographie-statistiques-sociales-addis-abeba",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Consultance",
+   "titre": "Consultant senior en démographie et statistiques sociales, CEA, Addis-Abeba",
+   "organisme": "CEA (Commission économique des Nations Unies pour l'Afrique)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "niveau": "Master en démographie, études de population ou statistiques sociales et 10 ans d'expérience",
+   "financement": "Consultance de 3 mois à Addis-Abeba",
+   "dateLimite": "2026-12-30",
+   "international": true,
+   "description": "Le Centre africain pour la statistique de la CEA recrute à Addis-Abeba un consultant senior en démographie et statistiques sociales pour trois mois. Il produit des analyses sur la population, la fécondité, la migration ou l'urbanisation et forme les systèmes statistiques africains. Ouvert à toutes nationalités, anglais exigé, candidature jusqu'au 30 décembre 2026.",
+   "missions": [
+    "Rédiger des rapports analytiques et notes thématiques sur la population, l'âge, l'urbanisation, la fécondité, la mortalité ou la migration.",
+    "Produire visualisations, tableaux de bord et tableaux statistiques à diffuser.",
+    "Préparer les supports et rapports des activités de renforcement des capacités.",
+    "Formuler des recommandations techniques sur la collecte et l'analyse des données.",
+    "Présenter les résultats aux partenaires et remettre des rapports mensuels."
+   ],
+   "profil": [
+    "Master ou plus en démographie, études de population ou statistiques sociales.",
+    "Au moins 10 ans d'expérience dans l'analyse des données de recensements, d'enquêtes et de registres.",
+    "Solides compétences analytiques, rédactionnelles et de travail en équipe.",
+    "Anglais exigé ; une autre langue de l'ONU est un atout."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289993 avant le 30 décembre 2026.",
+   "conseil": "Postulez vite, la date est courte. Mettez en avant un recensement ou une grande enquête (EDS, MICS) dont vous avez analysé les données, et un tableau de bord que vous avez publié.",
+   "lien": "https://careers.un.org/jobSearchDescription/289993?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "onu-habitat-ingenieur-eau-kakuma-kenya",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Consultance",
+   "titre": "Consultant : ingénieur conception et gestion de contrats d'eau, ONU-Habitat, Kakuma",
+   "organisme": "ONU-Habitat (Programme des Nations Unies pour les établissements humains)",
+   "pays": "Kenya (Kakuma)",
+   "niveau": "Master en génie civil, hydraulique ou environnement, 2 ans d'expérience et inscription comme ingénieur",
+   "financement": "Consultance de 12 mois à Kakuma",
+   "dateLimite": "2027-01-09",
+   "international": true,
+   "description": "ONU-Habitat recrute un ingénieur consultant pour douze mois à Kakuma, dans le comté de Turkana au Kenya, pour le projet d'amélioration des infrastructures d'eau (TWIIP). Il conçoit les ouvrages d'eau potable, prépare les dossiers techniques et supervise les chantiers au profit des réfugiés et des communautés hôtes. Inscription comme ingénieur professionnel exigée, anglais requis ; candidature jusqu'au 9 janvier 2027.",
+   "missions": [
+    "Concevoir les infrastructures d'adduction d'eau : forages, pompage, conduites de transport et de distribution, réservoirs.",
+    "Préparer la documentation technique et les dossiers de marchés.",
+    "Gérer et superviser les contrats de travaux : contrôle qualité, avancement et rapports.",
+    "Appuyer la réhabilitation d'ouvrages existants dans un contexte aride et de camp de réfugiés."
+   ],
+   "profil": [
+    "Master en génie civil, hydraulique ou génie de l'environnement (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 2 ans d'expérience en hydraulique, conception de réseaux d'eau et gestion de contrats de travaux.",
+    "Inscription exigée comme ingénieur professionnel (PE) auprès de l'organisme compétent.",
+    "Anglais exigé ; kiswahili et expérience en zone aride ou en camp de réfugiés souhaités."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291031 avant le 9 janvier 2027.",
+   "conseil": "Joignez votre certificat d'inscription d'ingénieur, condition éliminatoire, et décrivez un forage ou un réseau que vous avez dimensionné puis suivi en chantier, avec le débit et le nombre d'habitants desservis.",
+   "lien": "https://careers.un.org/jobSearchDescription/291031?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "pnue-video-editor-consultant-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Consultance",
+   "titre": "Consultant : monteur vidéo (Video Editor), PNUE, Nairobi",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Master en communication, production vidéo ou médias et 7 ans d'expérience",
+   "financement": "Consultance de 4 mois à Nairobi",
+   "dateLimite": "2027-01-18",
+   "international": true,
+   "description": "La Division de la communication du PNUE recrute à Nairobi un monteur vidéo consultant pour quatre mois. Il monte documentaires, spots et vidéos institutionnelles, avec habillage et motion design, pour les campagnes mondiales du PNUE. Ouvert à toutes nationalités, anglais exigé, candidature jusqu'au 18 janvier 2027.",
+   "missions": [
+    "Diriger le montage des contenus vidéo du PNUE : dérushage, transcriptions, montage et motion design.",
+    "Travailler avec les producteurs sur des documentaires, spots d'intérêt général et vidéos institutionnelles.",
+    "Adapter les vidéos aux formats courts des réseaux sociaux.",
+    "Livrer des contenus conformes aux normes du PNUE et aux objectifs des campagnes."
+   ],
+   "profil": [
+    "Master en gestion des médias, production vidéo ou communication (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 7 ans d'expérience en production multimédia, cinéma ou vidéo pour des plateformes de qualité.",
+    "Maîtrise avancée d'Adobe Premiere Pro, Photoshop et de la suite Creative Cloud.",
+    "Anglais exigé ; tournage DSLR, vidéo 360° et expérience onusienne appréciés."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290760 avant le 18 janvier 2027.",
+   "conseil": "Ajoutez à votre candidature un lien vers une bande démo courte (2 minutes) mêlant un extrait de documentaire et une vidéo verticale pour les réseaux : le jury jugera d'abord votre rythme de montage.",
+   "lien": "https://careers.un.org/jobSearchDescription/290760?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "onu-habitat-wastewater-technical-coordinator-tunisie",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Consultance",
+   "titre": "Consultant : coordinateur technique assainissement (eaux usées), ONU-Habitat Tunisie",
+   "organisme": "ONU-Habitat (Programme des Nations Unies pour les établissements humains)",
+   "pays": "Tunisie (Tunis)",
+   "niveau": "Master en gestion de l'eau, génie civil ou environnement et 2 ans d'expérience",
+   "financement": "Consultance de 9 mois à temps partiel, depuis le domicile",
+   "dateLimite": "2027-01-04",
+   "international": true,
+   "description": "ONU-Habitat recrute un consultant pour coordonner techniquement un projet d'assainissement en Tunisie, à temps partiel et à distance pendant neuf mois. Il revoit les dossiers d'appel d'offres des unités de traitement des eaux usées et des réseaux d'égouts. Ouvert à toutes nationalités, la connaissance des institutions tunisiennes est un atout ; candidature jusqu'au 4 janvier 2027.",
+   "missions": [
+    "Revoir et finaliser le dossier d'appel d'offres pour la fourniture des unités de traitement des eaux usées.",
+    "Commenter les plans de fabrication, notes de calcul et manuels d'installation de ces unités.",
+    "Finaliser le dossier d'appel d'offres des travaux d'installation.",
+    "Revoir le dossier des travaux de réseau d'égouts et de branchements, ainsi que le métré (BoQ).",
+    "Rédiger une synthèse de l'appui technique fourni."
+   ],
+   "profil": [
+    "Master en gestion de l'eau, environnement, génie civil, génie mécanique ou assainissement (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 2 ans d'expérience en eau, assainissement ou génie de l'environnement.",
+    "Expérience exigée de la revue de spécifications techniques, métrés, plans et études détaillées d'assainissement.",
+    "Connaissance des institutions tunisiennes et des marchés japonais et tunisien appréciée."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290869 avant le 4 janvier 2027.",
+   "conseil": "Citez un dossier d'appel d'offres d'assainissement que vous avez révisé et une erreur de métré ou de dimensionnement que vous y avez corrigée : c'est exactement le travail demandé.",
+   "lien": "https://careers.un.org/jobSearchDescription/290869?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "undrr-stage-plateforme-regionale-rrc-le-caire",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage : appui à la Plateforme régionale 2027 de réduction des risques de catastrophe, UNDRR, Le Caire",
+   "organisme": "UNDRR (Bureau des Nations Unies pour la réduction des risques de catastrophe)",
+   "pays": "Égypte (Le Caire)",
+   "niveau": "Dernière année de licence, master en cours ou terminé",
+   "financement": "Stage non rémunéré, à temps plein, du 1er février au 31 juillet 2027",
+   "dateLimite": "2027-01-01",
+   "international": true,
+   "description": "Le bureau régional pour les États arabes de l'UNDRR propose au Caire un stage de six mois pour préparer la Plateforme régionale 2027 de réduction des risques de catastrophe. Le ou la stagiaire coordonne les participants, suit le calendrier et prépare les documents de l'événement. Stage non rémunéré, en présentiel, anglais exigé et arabe souhaité ; candidature jusqu'au 1er janvier 2027.",
+   "missions": [
+    "Appuyer la planification et la coordination de la Plateforme régionale 2027.",
+    "Coordonner les participants, intervenants et partenaires.",
+    "Créer et mettre à jour les calendriers de suivi et les tableaux d'actions.",
+    "Préparer ordres du jour, notes d'information, logistique et documentation de l'événement.",
+    "Suivre les résultats et les engagements issus de la Plateforme."
+   ],
+   "profil": [
+    "Être inscrit en dernière année de licence ou en master, ou être diplômé d'un de ces cycles.",
+    "Bonne maîtrise de Word, PowerPoint et Teams ; savoir concevoir des sondages est un atout.",
+    "Aucune expérience exigée ; études en gestion, information ou sciences sociales souhaitées.",
+    "Anglais courant exigé, arabe souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289478 avant le 1er janvier 2027. Les frais de voyage, de visa et de séjour sont à la charge du stagiaire ou de son institution.",
+   "conseil": "Le stage n'est pas payé et se fait au Caire : vérifiez avant de postuler que vous pouvez financer six mois sur place, et joignez un exemple d'événement ou de conférence que vous avez aidé à organiser.",
+   "lien": "https://careers.un.org/jobSearchDescription/289478?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "cea-chief-of-section-economic-affairs-p5-addis-abeba",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Chief of Section, Economic Affairs (P-5), technologies et numérique, CEA, Addis-Abeba",
+   "organisme": "CEA (Commission économique des Nations Unies pour l'Afrique)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "contrat": "CDD",
+   "niveau": "Master en ingénierie, informatique, économie ou TIC et 10 ans d'expérience",
+   "dateLimite": "2026-12-31",
+   "international": true,
+   "description": "La Commission économique pour l'Afrique recrute à Addis-Abeba un chef de section (P-5) pour les technologies émergentes, l'innovation et la transformation numérique. Il dirige les analyses et programmes de la CEA sur les TIC, la science et l'intelligence artificielle en Afrique. Poste ouvert à toutes nationalités, anglais ou français exigé, candidature jusqu'au 31 décembre 2026.",
+   "missions": [
+    "Diriger la conception et la gestion des programmes de la CEA sur la technologie, l'innovation et la gouvernance numérique.",
+    "Piloter les analyses et proposer des stratégies TIC et science-technologie-innovation aux pays africains.",
+    "Repérer les évolutions des technologies de pointe et concevoir des programmes pour y répondre.",
+    "Encadrer une équipe d'économistes et d'experts et commander des études externes.",
+    "Organiser réunions d'experts et séminaires, et finaliser les rapports de la section."
+   ],
+   "profil": [
+    "Master en ingénierie, sciences, informatique, économie, TIC, innovation ou transformation numérique ; un doctorat est un atout.",
+    "Au moins 10 ans d'expérience en recherche, politiques publiques et direction de programmes dans les TIC, l'innovation ou l'économie.",
+    "Expérience exigée de l'application des technologies émergentes dans les pays en développement.",
+    "Anglais ou français courant ; la connaissance de l'autre langue est souhaitée."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289117 avant le 31 décembre 2026.",
+   "conseil": "Le poste accompagne la Stratégie africaine de l'IA et le Pacte numérique mondial : montrez une politique numérique que vous avez aidé à faire adopter par un gouvernement et l'équipe que vous dirigiez pour y parvenir.",
+   "lien": "https://careers.un.org/jobSearchDescription/289117?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "pnue-pollution-and-health-economist-p4-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Pollution and Health Economist (P-4), PNUE, Nairobi",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "Kenya (Nairobi)",
+   "contrat": "CDD",
+   "niveau": "Master en économie (environnement, santé ou développement) et 7 ans d'expérience",
+   "dateLimite": "2027-01-02",
+   "international": true,
+   "description": "Le PNUE recrute à Nairobi un Pollution and Health Economist (P-4) au sein de sa Division Industrie et économie. Il chiffre le coût des produits chimiques, des déchets et de la pollution sur la santé et conseille les politiques publiques. Poste à durée déterminée limitée, ouvert à toutes nationalités, anglais exigé, candidature jusqu'au 2 janvier 2027.",
+   "missions": [
+    "Fournir analyses économiques et conseils stratégiques sur les produits chimiques, les déchets, la pollution et la santé.",
+    "Recenser et évaluer les données mondiales et nationales sur le fardeau économique et sanitaire de l'exposition aux produits chimiques.",
+    "Appliquer des méthodes reconnues : coût de la maladie, modélisation macroéconomique, valorisation en DALY, pertes de productivité.",
+    "Analyser les coûts et bénéfices des mesures de gestion des produits chimiques (réglementation, substitution, interdiction).",
+    "Organiser la revue par des pairs et intégrer l'analyse économique aux travaux sectoriels du PNUE."
+   ],
+   "profil": [
+    "Master en économie, économie de l'environnement et de la santé ou économie du développement (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 7 ans d'expérience en économie de l'environnement ou de la santé.",
+    "Expérience exigée de l'analyse statistique et de la mise en œuvre d'accords multilatéraux sur l'environnement.",
+    "Anglais exigé ; français, espagnol, arabe, russe ou chinois souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 284061 avant le 2 janvier 2027. Il s'agit d'un poste à durée déterminée limitée (Fixed Term Limited).",
+   "conseil": "Citez une étude où vous avez chiffré en argent un impact sanitaire (méthode, ordre de grandeur, usage par un gouvernement) : c'est le cœur du poste et la preuve que le jury cherchera.",
+   "lien": "https://careers.un.org/jobSearchDescription/284061?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "unsos-political-affairs-officer-noc-mogadiscio",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Political Affairs Officer (NO-C), UNSOS, Mogadiscio",
+   "organisme": "UNSOS (Bureau d'appui des Nations Unies en Somalie)",
+   "pays": "Somalie (Mogadiscio)",
+   "contrat": "CDD",
+   "niveau": "Master en science politique, gestion ou développement et 5 ans d'expérience",
+   "dateLimite": "2027-01-05",
+   "international": false,
+   "description": "Le Bureau d'appui des Nations Unies en Somalie (UNSOS) recrute à Mogadiscio un Political Affairs Officer (NO-C) rattaché au bureau du Sous-Secrétaire général. Il prépare les notes politiques, suit les dossiers de la région et entretient les relations avec les autorités. Poste d'administrateur national réservé aux ressortissants somaliens, anglais exigé, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Participer aux activités opérationnelles du bureau : prévention des conflits, gouvernance, appui à la société civile.",
+    "Préparer notes d'information et éléments de langage pour le Senior Political Affairs Officer et la direction.",
+    "Entretenir les relations de travail avec les responsables gouvernementaux et les conseiller sur les sujets communs.",
+    "Contribuer aux plans opérationnels, termes de référence et calendriers des nouvelles missions.",
+    "Appuyer la préparation du programme de travail et du budget de l'unité."
+   ],
+   "profil": [
+    "Master en science politique, gestion, développement ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 5 ans d'expérience en science politique, relations internationales, droit, sécurité ou résolution des conflits.",
+    "Une formation en planification, suivi-évaluation ou facilitation est un atout.",
+    "Nationalité somalienne ; anglais exigé."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289998 avant le 5 janvier 2027. Les postes d'administrateur national sont réservés aux ressortissants du pays d'affectation.",
+   "conseil": "Montrez votre connaissance fine des institutions fédérales somaliennes : citez une note de synthèse que vous avez rédigée pour une direction et la décision qu'elle a éclairée.",
+   "lien": "https://careers.un.org/jobSearchDescription/289998?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "minuss-civil-affairs-officer-p3-wau",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Civil Affairs Officer (P-3), MINUSS, Wau",
+   "organisme": "MINUSS (Mission des Nations Unies au Soudan du Sud)",
+   "pays": "Soudan du Sud (Wau)",
+   "contrat": "CDD",
+   "niveau": "Master en sciences sociales, science politique, droit ou économie et 5 ans d'expérience",
+   "dateLimite": "2026-12-30",
+   "international": true,
+   "description": "La Mission des Nations Unies au Soudan du Sud (MINUSS) recrute un Civil Affairs Officer (P-3) pour son bureau de Wau, lieu d'affectation difficile et sans famille. Il analyse les conflits locaux, soutient le dialogue entre communautés et gère des projets de réconciliation. Poste temporaire ouvert à toutes nationalités, anglais exigé, candidature jusqu'au 30 décembre 2026.",
+   "missions": [
+    "Analyser les enjeux politiques, sociaux et économiques qui alimentent les conflits locaux et faire remonter les préoccupations des populations.",
+    "Proposer les actions de la Mission en matière de cohésion sociale, de réconciliation et de prévention des conflits.",
+    "Mettre en œuvre des projets financés de gestion des conflits et de coexistence pacifique.",
+    "Organiser des dialogues structurés entre groupes en conflit et soutenir la société civile locale.",
+    "Encadrer l'équipe et renforcer sa capacité d'analyse et de rapport, notamment sur les femmes et les jeunes."
+   ],
+   "profil": [
+    "Master en sciences sociales, science politique, relations internationales, administration publique, anthropologie, droit ou économie (une licence avec expérience peut être acceptée).",
+    "Au moins 5 ans d'expérience dans les affaires civiles, dont 18 mois en gestion de conflits ou médiation et 18 mois en gestion de projets.",
+    "Une expérience en contexte post-conflit en Afrique subsaharienne est un atout.",
+    "Anglais exigé."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291078 avant le 30 décembre 2026. Il s'agit d'un poste temporaire (Temporary Job Opening).",
+   "conseil": "La date est très proche : postulez avant le 30 décembre. Décrivez un dialogue intercommunautaire que vous avez facilité (parties, nombre de séances, accord obtenu) et le budget d'un projet de cohésion que vous avez suivi.",
+   "lien": "https://careers.un.org/jobSearchDescription/291078?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
+   "id": "unrec-programme-management-assistant-g5-lome",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Programme Management Assistant (G-5), UNREC, Lomé",
+   "organisme": "Nations Unies – Bureau des affaires de désarmement (UNREC)",
+   "pays": "Togo (Lomé)",
+   "contrat": "CDD",
+   "niveau": "Bac et 5 ans d'expérience (3 ans avec une licence ou un master)",
+   "dateLimite": "2027-01-07",
+   "international": false,
+   "description": "Avis de recrutement ONU à Lomé : le Centre régional des Nations Unies pour la paix et le désarmement en Afrique (UNREC) recrute un Programme Management Assistant (G-5). Le poste appuie la planification, le budget et l'administration des projets du Centre. Il s'agit d'un recrutement local ; l'anglais et le français sont exigés, candidature jusqu'au 7 janvier 2027.",
+   "missions": [
+    "Aider à planifier et préparer les projets du Centre et suivre l'approbation des propositions.",
+    "Vérifier les documents de projet et les budgets, contrôler la disponibilité des fonds et saisir les révisions budgétaires.",
+    "Coordonner l'administration des projets : recrutements, voyages, formations, paiements et achats, dans Umoja et Inspira.",
+    "Rédiger les rapports d'exécution, les notes et les rapports financiers périodiques.",
+    "Organiser réunions et ateliers, tenir les dossiers et appuyer la communication (site web, réseaux sociaux)."
+   ],
+   "profil": [
+    "Diplôme de fin d'études secondaires ou équivalent.",
+    "Au moins 5 ans d'expérience en administration de programmes ou de projets (3 ans avec un diplôme universitaire).",
+    "Expérience exigée au sein du système des Nations Unies ou d'une organisation internationale comparable.",
+    "Anglais et français exigés ; la pratique d'Umoja ou d'un ERP et l'analyse de données sont des atouts."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290631 avant le 7 janvier 2027. Les postes de la catégorie des services généraux sont pourvus par recrutement local.",
+   "conseil": "L'expérience onusienne est obligatoire : citez précisément l'agence, la durée et les outils utilisés (Umoja, Inspira), et montrez avec un exemple que vous savez rédiger un rapport financier en français comme en anglais.",
+   "lien": "https://careers.un.org/jobSearchDescription/290631?language=fr",
+   "publie": "2026-12-25"
+  },
+  {
    "id": "prefere-plus-assistant-rh-cotonou",
    "type": "emploi",
    "titre": "Assistant(e) RH (H/F), cabinet PREFERE PLUS, Cotonou",
@@ -10499,7 +10801,22 @@
    "publie": "2026-12-18",
    "description": "Enabel, l'agence belge de développement, recrute un(e) stagiaire pour appuyer son équipe foresterie et agroforesterie à Mbujimayi, en RD Congo. Le stage porte sur le suivi des pépinières et plantations, la valorisation des produits forestiers non ligneux et la documentation des bonnes pratiques de terrain. Les candidatures se font en ligne sur le portail officiel d'Enabel avant le 31 décembre 2026, avec CV, lettre de motivation, attestation de notes et un QCM éliminatoire. Annonce relayée par HumanitaireHub.",
    "lien": "https://jobs.enabel.be/job/Mbujimayi-Stagiaire-agroforesterie_foresterie-Piredd-Korlom/1467412833/",
-   "international": false
+   "international": false,
+   "missions": [
+    "Appuyer la mise en place et le suivi de pépinières communautaires, de plantations forestières et agroforestières et de la régénération naturelle.",
+    "Contribuer à la valorisation des produits forestiers non ligneux, au bois-énergie durable et à la diffusion des foyers améliorés.",
+    "Accompagner techniquement les communautés et suivre les activités de terrain.",
+    "Collecter et traiter les données de capitalisation sur les changements de pratiques et leurs effets.",
+    "Documenter les bonnes pratiques, les facteurs de succès et d'échec du projet Piredd Korlom."
+   ],
+   "profil": [
+    "Nationalité congolaise et moins de 30 ans au 12 février 2027.",
+    "Bac+3 en agronomie, foresterie, agroforesterie, environnement, gestion des ressources naturelles ou sociologie.",
+    "Excellent français et maîtrise d'Office 365 ; KoboToolbox/ODK, GPS et permis moto sont des atouts.",
+    "Bonne capacité de rédaction et d'écoute des communautés."
+   ],
+   "postuler": "Postulez sur le portail Enabel au plus tard le 31 décembre 2026, en PDF : CV, lettre de motivation, relevé officiel des notes du diplôme le plus élevé et certificat d'aptitude au travail, puis répondez au QCM éliminatoire. Stage de 6 mois à Mbujimayi dès le 12 février 2027, avec une indemnité forfaitaire et la prise en charge des soins.",
+   "conseil": "Le QCM est éliminatoire : révisez les techniques de pépinière, la régénération naturelle assistée et les bases de KoboToolbox, et préparez votre relevé de notes officiel dès maintenant."
   },
   {
    "id": "monusco-charge-information-publique-radio-okapi-no-c-kinshasa",
@@ -10903,7 +11220,22 @@
    "international": true,
    "lien": "https://careers.icrc.org/job/Geneva-%28GVA%29-Fula-Fulani-Peul-Interpreter-27500/1442392933/",
    "description": "Le CICR recrute des interprètes peul-français pour ses missions sur le terrain : entretiens confidentiels avec des détenus, messages Croix-Rouge, recherche de familles et dialogue avec les autorités. Il faut maîtriser le peul et le français (C1) et accepter des missions sans famille pendant les deux premières affectations. Le CICR n'affecte pas un agent dans son propre pays. Candidature sur le portail officiel du CICR.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Interpréter oralement du peul vers le français et inversement lors d'entretiens confidentiels avec des personnes détenues.",
+    "Interpréter lors du dialogue du CICR avec les autorités et des séances de diffusion du droit humanitaire.",
+    "Appuyer le rétablissement des liens familiaux : messages Croix-Rouge, recherche de proches, visites aux familles de détenus.",
+    "Traduire par écrit en français des textes en peul (articles de presse, correspondance).",
+    "Contribuer à l'analyse des conditions de détention et de sécurité, et appuyer d'autres activités de protection."
+   ],
+   "profil": [
+    "Excellente maîtrise du français et du peul (niveau C1).",
+    "Au moins 2 ans d'expérience professionnelle ; une expérience d'interprète ou de traducteur est un plus.",
+    "Une autre langue de travail du CICR (anglais, arabe…) et le haoussa sont de vrais atouts.",
+    "Permis de conduire (boîte manuelle), bonne santé et disponibilité pour deux premières missions sans famille de 12 mois chacune."
+   ],
+   "postuler": "Postulez en ligne sur careers.icrc.org après avoir lu les prérequis du CICR. Le recrutement est continu, pour des missions de 12 mois prolongeables (Afrique de l'Ouest). Selon le principe de neutralité, le CICR n'affecte pas un employé dans son propre pays.",
+   "conseil": "Le CICR teste l'interprétation en situation sensible : entraînez-vous à interpréter fidèlement, à la première personne, un récit de détention en peul et en français, sans résumer ni ajouter d'émotion."
   },
   {
    "id": "cicr-interprete-kinyarwanda-francais",
@@ -10919,7 +11251,22 @@
    "international": true,
    "lien": "https://careers.icrc.org/job/Geneva-%28GVA%29-Kinyarwanda-Interpreter-33451/1442373233/",
    "description": "Le CICR recrute des interprètes kinyarwanda-français pour ses opérations, notamment liées à la RD Congo : visites de détenus, rétablissement des liens familiaux et dialogue avec les autorités. Le poste demande le français et le kinyarwanda au niveau C1 et deux ans d'expérience. Le CICR n'affecte pas un agent dans son propre pays. Candidature sur le portail officiel du CICR.",
-   "publie": "2026-12-18"
+   "publie": "2026-12-18",
+   "missions": [
+    "Interpréter oralement du kinyarwanda vers le français et inversement lors d'entretiens confidentiels avec des personnes détenues.",
+    "Interpréter lors du dialogue du CICR avec les autorités et des séances de diffusion du droit humanitaire.",
+    "Appuyer le rétablissement des liens familiaux : messages Croix-Rouge, recherche de proches, visites aux familles de détenus.",
+    "Traduire par écrit en français des textes en kinyarwanda (articles de presse, correspondance).",
+    "Contribuer à l'analyse des conditions de détention et de sécurité, et appuyer d'autres activités de protection."
+   ],
+   "profil": [
+    "Excellente maîtrise du français et du kinyarwanda (niveau C1).",
+    "Au moins 2 ans d'expérience professionnelle ; une expérience d'interprète ou de traducteur est un plus.",
+    "L'anglais et une autre langue de travail du CICR sont de vrais atouts.",
+    "Permis de conduire (boîte manuelle), bonne santé et disponibilité pour deux premières missions sans famille de 12 mois chacune."
+   ],
+   "postuler": "Postulez en ligne sur careers.icrc.org après avoir lu les prérequis du CICR. Le recrutement est continu, pour des missions de 12 mois prolongeables (RD Congo, plusieurs sites). Selon le principe de neutralité, le CICR n'affecte pas un employé dans son propre pays.",
+   "conseil": "Le CICR teste l'interprétation en situation sensible : entraînez-vous à interpréter fidèlement, à la première personne, un récit de détention en kinyarwanda et en français, sans résumer ni ajouter d'émotion."
   },
   {
    "id": "alima-coordinateur-de-projet-ebola",
@@ -10933,7 +11280,22 @@
    "publie": "2026-12-19",
    "description": "ALIMA recrute un coordinateur de projet pour piloter la riposte à l'épidémie d'Ebola à Bunia, en Ituri, en assurant la coordination opérationnelle, les partenariats et le suivi des financements. Le poste est un CDD de droit français de 3 mois, prolongeable, avec candidatures traitées par ordre d'arrivée. Pour postuler, utilisez le portail de recrutement officiel d'ALIMA.",
    "lien": "https://alliance.alima.ngo/odoo/recruitment/589/action-547",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Représenter ALIMA auprès du ministère de la Santé, de l'OMS, des agences de l'ONU et des bailleurs, et participer aux mécanismes de coordination de la riposte.",
+    "Suivre l'évolution épidémiologique et sécuritaire et adapter la stratégie d'intervention.",
+    "Coordonner les équipes d'urgence, les centres de traitement Ebola, l'isolement et les équipes d'intervention rapide.",
+    "Piloter budgets, propositions aux bailleurs, rapports et approvisionnements.",
+    "Encadrer l'équipe de coordination, veiller à sa sécurité et à son bien-être, et produire les SitReps."
+   ],
+   "profil": [
+    "Expérience indispensable des interventions d'urgence, du management d'équipe, de la gestion de projet et de la sécurité.",
+    "Connaissance d'un domaine technique humanitaire et des tâches administratives et financières.",
+    "Connaissance des procédures des bailleurs (UE, ONU, ECHO, Start Fund) et solides capacités rédactionnelles.",
+    "Français courant indispensable."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme de recrutement d'ALIMA avant le 7 janvier 2027 ; les candidatures sont traitées au fil de l'eau. CDD de droit français de 3 mois prolongeable à Bunia, prise de poste dès que possible ; un casier judiciaire ou certificat de bonne vie et mœurs sera demandé.",
+   "conseil": "Les candidatures sont lues dès réception : envoyez la vôtre vite et décrivez une riposte épidémique (Ebola, Mpox, choléra) que vous avez coordonnée, avec le nombre d'équipes et une décision difficile prise sur le terrain."
   },
   {
    "id": "medair-gestionnaire-de-projet-mhpss-d-urgence-reponse-a-ebola",
@@ -11245,7 +11607,22 @@
    "publie": "2026-12-21",
    "description": "L'UNICEF Tunisie, en partenariat avec le Ministère des Affaires sociales, recrute un consultant en animation éducative et culturelle par centre de protection sociale à Tunis, Sidi Bouzid, Sfax et Sousse. Le poste vise à concevoir et animer des activités pour les enfants et adolescents accueillis dans ces structures. La candidature se fait en ligne sur le portail TMS de l'UNICEF avant le 3 janvier 2027, avec CV, lettre de motivation, proposition financière et note méthodologique.",
    "lien": "https://jobs.unicef.org/jobs/consultant-e-en-animation-educative-et-culturelle-aupres-des-enfants-centres-de-protection-sociale-des-enfants-cpse-de-tunis-et-de-sidi-bouzid-et-centres-d-encadrement-et-d-orientation-social",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Concevoir et animer des activités éducatives, artistiques, culturelles et sportives pour les enfants accueillis dans un centre de protection sociale (Tunis, Sidi Bouzid, Sfax ou Sousse).",
+    "Proposer un programme régulier adapté à l'âge, centré sur l'expression, la gestion des émotions et la résilience.",
+    "Travailler en complément des équipes pluridisciplinaires du centre, 18 heures par semaine.",
+    "Repérer les signes de détresse chez l'enfant et l'orienter vers les professionnels compétents.",
+    "Rendre compte des activités par des rapports réguliers."
+   ],
+   "profil": [
+    "Licence au minimum en éducation spécialisée, psychologie, sciences sociales, animation socioculturelle ou discipline voisine.",
+    "Au moins 2 ans d'expérience auprès de groupes d'enfants vulnérables (centres de protection, associations, maisons de jeunes).",
+    "Arabe et français obligatoires ; notions d'anglais souhaitées.",
+    "Connaissance du soutien psychosocial et des compétences de vie appréciée ; habiter près du centre visé est un atout."
+   ],
+   "postuler": "Postulez en ligne sur jobs.unicef.org avant le 3 janvier 2027 en lisant les termes de référence joints. Consultance d'un an, éventuellement renouvelable, dans le cadre du partenariat entre le ministère des Affaires sociales et l'UNICEF.",
+   "conseil": "Précisez dans votre candidature le centre visé et votre lieu de résidence, puis décrivez un atelier que vous avez animé avec des adolescents en difficulté : l'activité, la durée et ce que les jeunes en ont retiré."
   },
   {
    "id": "expertise-france-evaluateur-3-expert-e-en-marches-publics-evaluation-m",
@@ -11323,7 +11700,22 @@
    "publie": "2026-12-22",
    "description": "Catholic Relief Services recrute un responsable des produits pharmaceutiques et médicaux pour son projet du Fonds mondial contre le paludisme au Niger. Le poste supervise l'approvisionnement, le stockage, la distribution et la gestion des stocks de produits de santé, en lien avec les autorités sanitaires nationales. La candidature se fait en ligne sur le portail de recrutement officiel de CRS avant le 11 janvier 2027. Annonce relayée par HumanitaireHub.",
    "lien": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003221",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Diriger la chaîne d'approvisionnement pharmaceutique et médicale du projet Fonds mondial contre le paludisme au Niger.",
+    "Superviser le plan de gestion des achats et stocks (PSM) : prévisions, quantification et approvisionnements.",
+    "Encadrer transport international, réception, entreposage et distribution dans le respect des normes de qualité.",
+    "Fiabiliser la gestion des stocks, les systèmes d'information logistique et les données de consommation.",
+    "Coordonner avec le ministère de la Santé publique et les partenaires, et former le personnel et les homologues."
+   ],
+   "profil": [
+    "Licence en pharmacie, gestion de la chaîne d'approvisionnement ou domaine pertinent.",
+    "Au moins 5 ans d'expérience dans la gestion de produits pharmaceutiques ou médicaux, notamment antipaludiques.",
+    "Solide expérience de la chaîne du froid, de la logistique internationale et de la distribution de masse.",
+    "Français et anglais exigés ; la connaissance des procédures du Fonds mondial est un atout."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement de CRS avant le 11 janvier 2027. Poste à temps plein avec encadrement d'équipe et jusqu'à 20 % de déplacements.",
+   "conseil": "Le Fonds mondial suit de près les ruptures de stock : présentez un exemple où vous avez évité ou réglé une rupture d'antipaludiques (quantification revue, redéploiement entre districts) et le délai obtenu."
   },
   {
    "id": "conseil-norvegien-pour-les-refugies-responsable-rh-et-administration-c",
@@ -11338,7 +11730,22 @@
    "description": "Le Conseil norvégien pour les réfugiés recrute un responsable RH et administration pour son bureau national fusionné du Cameroun et de la RCA, basé à Yaoundé. Le poste consiste à piloter la stratégie RH, le recrutement, la gestion des performances et l'harmonisation des processus entre les deux pays. La candidature se fait en ligne sur le portail de recrutement officiel du NRC avant le 8 janvier 2027, les envois par e-mail n'étant pas acceptés.",
    "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22271",
    "secteur": "ong",
-   "international": false
+   "international": false,
+   "missions": [
+    "Diriger les ressources humaines et l'administration du bureau national fusionné du NRC Cameroun–RCA.",
+    "Harmoniser les systèmes et processus RH des deux pays et bâtir une culture d'équipe commune.",
+    "Superviser planification des effectifs, recrutement, intégration et développement du personnel.",
+    "Veiller au respect du droit du travail local, des politiques internes et des normes PSEA.",
+    "Produire analyses et rapports RH et sécuriser l'archivage des dossiers du personnel."
+   ],
+   "profil": [
+    "Diplôme de troisième cycle en RH, gestion, administration publique ou développement organisationnel.",
+    "Au moins 5 ans comme responsable RH senior en contexte humanitaire ou de relèvement.",
+    "Expérience de la conduite du changement (fusions, restructurations) et connaissance des codes du travail camerounais et centrafricain.",
+    "Français et anglais courants à l'écrit."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme de recrutement du NRC avant le 8 janvier 2027 ; aucune candidature par e-mail. CDD de 12 mois à Yaoundé, grade 9 de la grille nationale ; réservé aux candidats autorisés à travailler au Cameroun.",
+   "conseil": "La fusion Cameroun–RCA est le défi central : racontez une harmonisation RH que vous avez menée (grilles salariales, règlements intérieurs) et comment vous avez concilié deux droits du travail."
   },
   {
    "id": "plan-international-facilitateur-technique-senior-tsfp",
@@ -11353,7 +11760,22 @@
    "description": "Plan International recrute un facilitateur technique senior pour coordonner au quotidien le Programme ciblé d'alimentation complémentaire dans les woredas de Borena et des zones voisines en Oromia. Le poste demande un appui aux points de distribution alimentaire, le suivi de la qualité et la production de rapports selon les normes IMAM et du PAM. Les candidatures se font en ligne sur le portail carrières de Plan International avant le 26 décembre 2026.",
    "lien": "https://jobs.plan-international.org/job/Borena-and-Adjacent-Woreda-Senior-TSFP-Technical-Facilitator/146824493",
    "secteur": "ong",
-   "international": false
+   "international": false,
+   "missions": [
+    "Coordonner au quotidien le Programme ciblé d'alimentation complémentaire (TSFP) au niveau des woredas.",
+    "Appuyer les points de distribution : dépistage, admission, suivi, sortie, orientation et distribution selon le protocole national IMAM.",
+    "Planifier avec les équipes nutrition des districts et contrôler régulièrement la qualité des services.",
+    "Vérifier les données, suivre la distribution des produits et produire les rapports à temps.",
+    "Mobiliser les communautés en lien avec les bureaux de santé et les agents de vulgarisation sanitaire."
+   ],
+   "profil": [
+    "Licence ou diplôme en sciences infirmières, santé publique ou domaine de la santé.",
+    "2 à 3 ans d'expérience en nutrition, de préférence TSFP, CMAM ou équipes mobiles de santé et nutrition.",
+    "Connaissance pratique du protocole national IMAM et du suivi des distributions.",
+    "Bon anglais ; la langue locale (afan oromo) est obligatoire."
+   ],
+   "postuler": "Postulez en ligne sur le site carrières de Plan International avant le 26 décembre 2026. Contrat à durée déterminée à temps plein dans la zone de Borena (Oromia).",
+   "conseil": "La date limite est demain : postulez aujourd'hui. Indiquez le nombre de points de distribution que vous avez suivis et votre taux de guérison ou d'abandon, deux chiffres qui parlent à un recruteur en nutrition."
   },
   {
    "id": "unicef-consultant-senior-en-appui-au-pilotage-strategique-et-a-la-coor",
@@ -11396,7 +11818,22 @@
    "publie": "2026-12-22",
    "description": "COOPI, ONG présente en Centrafrique depuis 1974, recrute un chef de projet basé à Bozoum pour piloter la mise en œuvre, la gestion administrative et financière, la sécurité et l'équipe d'un projet humanitaire et de développement. Le poste implique aussi les relations avec les bailleurs, le consortium et les autorités locales. Les candidatures se font en ligne sur le portail officiel de COOPI avant le 11 janvier 2027.",
    "lien": "https://coopi.org/en/job-position.html?id=901040",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Représenter le projet auprès du consortium, des bailleurs, des clusters, des autorités locales et des bénéficiaires.",
+    "Planifier et contrôler les activités, tenir la documentation et les systèmes de suivi des indicateurs.",
+    "Prévoir les dépenses, préparer le plan d'achat et suivre la trésorerie et les comptes du projet.",
+    "Faire respecter les règles de sécurité et analyser la situation sécuritaire avec le chef de mission.",
+    "Recruter, encadrer et évaluer l'équipe, et préparer de nouvelles propositions de projets."
+   ],
+   "profil": [
+    "Diplôme en science politique, développement, aide humanitaire ou domaine voisin.",
+    "Au moins 3 ans d'expérience de terrain en développement ou en humanitaire.",
+    "Excellent français écrit et oral, connaissance de l'anglais et bonnes capacités rédactionnelles.",
+    "Expérience en Afrique centrale et en éducation d'urgence financée par ECHO souhaitée."
+   ],
+   "postuler": "Postulez en ligne sur la page « Travailler avec nous » de COOPI avant le 11 janvier 2027. Mission de 12 mois à Bozoum à partir de mi-janvier 2027 ; billets, assurance, visa et R&R de 5 jours tous les trois mois sont pris en charge. COOPI peut clore le recrutement avant la date.",
+   "conseil": "COOPI peut fermer l'offre plus tôt : postulez sans attendre et citez un projet ECHO que vous avez géré en zone d'insécurité, avec son budget et la façon dont vous avez adapté les activités aux incidents."
   },
   {
    "id": "world-vision-international-stagiaire-en-affaires-humanitaires",
@@ -11411,7 +11848,22 @@
    "description": "World Vision International recrute un ou une stagiaire pour son département des Affaires humanitaires pour l'Afrique de l'Ouest, basé à Dakar. Le poste consiste à assurer le suivi des données d'alerte précoce, à mettre à jour les informations sur les acteurs humanitaires et à appuyer la logistique des ateliers. La candidature se fait en ligne sur le portail de recrutement officiel de World Vision avant le 4 janvier 2027, et l'offre est réservée aux candidats locaux.",
    "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/details/Stagiaire-Humanitaire_JR54779",
    "secteur": "ong",
-   "international": false
+   "international": false,
+   "missions": [
+    "Suivre et collecter les données d'alerte précoce et l'évolution des crises humanitaires dans les pays de la région (ReliefWeb, FEWS NET, FAO, InfoRisk…).",
+    "Recenser et tenir à jour les informations sur les acteurs humanitaires, les bailleurs de la région et les possibilités de collaboration.",
+    "Mettre à jour les plateformes internes de travail (Teams, Box).",
+    "Appuyer la logistique des ateliers et réunions : suivi des participants, prise de notes, rapports et rapports financiers.",
+    "Rédiger en fin de stage un rapport sur les apprentissages et des recommandations."
+   ],
+   "profil": [
+    "Diplôme universitaire en management, science politique, développement communautaire, gestion ou domaine technique (santé, WASH, agronomie…).",
+    "Bonne compréhension du cycle de projet et bonne maîtrise de l'informatique et de la gestion de données.",
+    "Excellent français ; un bon niveau d'anglais est apprécié.",
+    "Une première expérience humanitaire ou une formation en action humanitaire est un atout."
+   ],
+   "postuler": "Candidatez en ligne sur le portail de recrutement de World Vision (référence JR54779) avant le 4 janvier 2027. Le stage, à temps plein à Dakar, est réservé aux candidats locaux.",
+   "conseil": "Le stage repose sur la veille d'alerte précoce : montrez que vous savez lire un bulletin FEWS NET ou un rapport ReliefWeb en résumant, dans votre lettre, la situation d'un pays sahélien en trois phrases."
   },
   {
    "id": "canada-jobbank-50938012",
@@ -11875,7 +12327,22 @@
    "publie": "2026-12-25",
    "description": "ONU Femmes recrute un ou une consultant(e) régional(e) pour appuyer la conception de politiques et de formations sur l'économie des soins et le financement de l'égalité des sexes en Afrique de l'Ouest et centrale. Le poste, à temps partiel et à domicile pour 80 jours, implique aussi un appui au groupe de travail des économistes féministes de la région. Les candidatures se font en ligne sur le portail de recrutement officiel d'ONU Femmes avant le 4 janvier 2027.",
    "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38809",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Conseiller bureaux pays, gouvernements et institutions régionales sur l'économie des soins, le financement de l'égalité et le lien genre–macroéconomie.",
+    "Concevoir un module de suivi des systèmes de financement des soins et animer une formation virtuelle avec des parlementaires de la région.",
+    "Réaliser une étude nationale pour appuyer une politique nationale des soins et animer une formation régionale de formateurs.",
+    "Coordonner le groupe de travail des économistes féministes d'Afrique de l'Ouest et centrale et valoriser ses résultats.",
+    "Entretenir le dialogue technique avec la CEDEAO, la CEEAC, la ZLECAf, la BAD et l'Union africaine."
+   ],
+   "profil": [
+    "Master en économie, économie du développement, économie féministe ou politiques publiques ; un doctorat en genre et économie est un atout.",
+    "Au moins 7 ans d'expérience internationale en développement, avec des réformes concrètes en genre et économie, notamment l'économie des soins.",
+    "Maîtrise d'outils macroéconomiques et de la recherche qualitative et quantitative sur les politiques publiques.",
+    "Bonne connaissance de l'Afrique de l'Ouest et centrale et solides capacités de formation et de rédaction."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement d'ONU Femmes avant le 4 janvier 2027. Consultance de 80 jours à temps partiel depuis le domicile (rattachement à Dakar), avec des déplacements possibles dans la région pris en charge à part.",
+   "conseil": "Les livrables sont chiffrés en jours : montrez que vous avez déjà produit un outil de suivi budgétaire sensible au genre ou une étude sur le travail de soins non rémunéré, et citez le pays et l'usage qui en a été fait."
   },
   {
    "id": "international-rescue-committee-officer-wash-infrastructures",
@@ -11889,7 +12356,22 @@
    "publie": "2026-12-25",
    "description": "L'International Rescue Committee recrute un Officer WASH Infrastructures basé à Léré, au Mali, pour une mission de quatre mois. Le poste assure le suivi technique de la réhabilitation de systèmes d'hydraulique villageoise et de blocs sanitaires dans des centres de santé communautaires. Les candidatures se font exclusivement via le portail officiel de recrutement de l'IRC.",
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Youwarou-Mali/Officer-WASH-Infrastructures_JR00006599-1",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Suivre techniquement la réhabilitation de sept systèmes d'hydraulique villageoise améliorés (SHVA) sur cinq sites de Léré.",
+    "Suivre les travaux WASH dans cinq centres de santé communautaires : latrines, incinérateurs et installations associées.",
+    "Contrôler sur chantier la qualité des travaux des entreprises, rédiger les rapports et vérifier la levée des réserves.",
+    "Participer aux réceptions provisoires et définitives et associer les comités de gestion des points d'eau.",
+    "Contrôler la qualité de l'eau avant mise en service et produire les rapports hebdomadaires et mensuels."
+   ],
+   "profil": [
+    "Diplôme d'ingénieur en génie rural, hydraulique, génie civil ou domaine équivalent.",
+    "Au moins 5 ans d'expérience dans le suivi de travaux d'eau et d'assainissement, dont 4 ans en ONG, de préférence en humanitaire.",
+    "Expérience des forages équipés (pompes manuelles ou solaires), des SHVA et du suivi des entreprises prestataires.",
+    "Savoir lire plans, devis quantitatifs (BOQ) et spécifications ; la connaissance de la zone de Léré est un atout."
+   ],
+   "postuler": "Postulez en ligne sur le portail carrières de l'IRC avant le 5 janvier 2027. Mission de quatre mois, de janvier à fin avril 2027, basée à Léré.",
+   "conseil": "Mettez en avant une réception d'ouvrage que vous avez refusée ou assortie de réserves (débit insuffisant, défaut de génie civil) et la façon dont vous avez obtenu la correction de l'entreprise."
   },
   {
    "id": "organisation-internationale-pour-les-migrations-charge-e-de-projet-nat",
@@ -11904,7 +12386,22 @@
    "description": "L'OIM recrute un(e) chargé(e) de projet national(e) à Dakar pour coordonner le portefeuille immigration et gestion des frontières, en particulier les interventions régionales et transfrontalières. Le poste implique le suivi opérationnel, administratif et financier des projets, la liaison avec les autorités, bailleurs et partenaires, ainsi que des missions de terrain. Les candidatures se font en ligne sur le portail officiel de l'OIM avant le 7 janvier 2027.",
    "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24785",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Coordonner les volets opérationnels, administratifs et financiers des projets d'immigration et de gestion des frontières au Sénégal, y compris les composantes régionales.",
+    "Suivre l'avancement, repérer les écarts et proposer des mesures correctives.",
+    "Contribuer aux plans de travail, budgets, outils de suivi-évaluation et rapports.",
+    "Assurer la liaison avec le gouvernement, les autorités frontalières, les bailleurs et les Nations Unies.",
+    "Organiser des formations sur la gestion humanitaire des frontières et participer aux plans de contingence et exercices de simulation."
+   ],
+   "profil": [
+    "Master ou licence en science politique, relations internationales, développement, migrations, droits humains ou droit, avec 2 ans d'expérience.",
+    "Expérience auprès des autorités, des Nations Unies et des ONG, et avec des migrants, réfugiés ou victimes de traite.",
+    "Bonne connaissance de la gouvernance des migrations et de la gestion intégrée des frontières en Afrique de l'Ouest.",
+    "Français courant exigé ; anglais très souhaité, langues nationales appréciées."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement de l'OIM avant le 7 janvier 2027. Poste d'administrateur national basé à Dakar.",
+   "conseil": "Citez un exercice de simulation ou une formation d'agents frontaliers que vous avez organisé, avec le poste frontière, le nombre de participants et ce qui a changé ensuite."
   },
   {
    "id": "organisation-internationale-pour-les-migrations-charge-e-de-projet-nat-2",
@@ -11919,7 +12416,22 @@
    "description": "L'Organisation internationale pour les migrations recrute un(e) chargé(e) de projet national(e) pour gérer, sous la supervision du chef de mission au Sénégal, un projet financé par l'Union européenne sur la protection et l'assistance des migrants aux points d'entrée à Dakar. Le poste couvre la coordination opérationnelle, l'encadrement d'équipe et les rapports au bailleur. La candidature se fait en ligne sur le portail officiel de l'OIM avant le 7 janvier 2027.",
    "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24786",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Gérer le projet financé par l'Union européenne « Protection et assistance des migrants aux points d'entrée du Sénégal ».",
+    "Diriger le démarrage : diagnostics, cartographie des services, choix des sites et plans opérationnels.",
+    "Harmoniser l'accueil, l'identification des besoins de protection et le référencement, et former environ 150 acteurs de première ligne.",
+    "Coordonner l'assistance à environ 5 000 migrants vulnérables : santé, soutien psychosocial, hébergement, transport.",
+    "Encadrer l'équipe et suivre budget, achats, risques, cadre de résultats et rapports au bailleur."
+   ],
+   "profil": [
+    "Master en relations internationales, science politique, migrations, affaires humanitaires ou développement avec 2 ans d'expérience, ou licence avec 4 ans.",
+    "Expérience de gestion de projet et de rapports aux bailleurs, de préférence en migrations ou protection.",
+    "Expérience du référencement, de la formation des acteurs et de la liaison avec les institutions sénégalaises.",
+    "Français courant exigé, anglais très souhaité ; la gestion de projets financés par l'UE est un atout."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement de l'OIM avant le 7 janvier 2027. Poste d'administrateur national basé à Dakar.",
+   "conseil": "Le projet démarre : décrivez un lancement de projet que vous avez piloté (diagnostic, choix des sites, premiers recrutements) et le délai entre la signature et les premières assistances."
   },
   {
    "id": "canada-jobbank-50986970",
