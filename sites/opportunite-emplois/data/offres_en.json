@@ -152,12 +152,6 @@
   "niveau": "Health professional",
   "financement": "Paid position"
  },
- "irc-dir-adj-programmes-ouaga": {
-  "titre": "Deputy Director of Programs, Ouagadougou",
-  "description": "Deputy director role in charge of IRC's programmes in Burkina Faso. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Senior professional",
-  "financement": "Paid position"
- },
  "drc-protection-pays-goma-bunia": {
   "titre": "Country Protection Manager, Goma / Bunia",
   "description": "Leading the protection sector of the Danish Refugee Council in DR Congo. Read the official posting for the exact profile and how to apply.",
@@ -360,12 +354,6 @@
   "niveau": "Driving licence, driving experience",
   "financement": "Paid position"
  },
- "tdh-conseiller-securite-dakar": {
-  "titre": "Regional Safety and Security Advisor",
-  "description": "Based at the Dakar regional office, with regular visits to the region's countries, to oversee the security of Terre des hommes teams. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Senior (humanitarian security)",
-  "financement": "Paid position"
- },
  "expertise-france-raf-rwanda": {
   "titre": "Administrative and Financial Manager, PIU",
   "description": "Administrative and financial management of an Expertise France project unit in Kigali. Read the official posting for the exact profile and how to apply.",
@@ -431,12 +419,6 @@
  "mdmb-evaluation-dgd-benin": {
   "titre": "Consultancy: evaluation of the five-year DGD programme, Benin",
   "description": "Consultancy to evaluate a five-year programme of Médecins du Monde Belgium funded by Belgian cooperation (DGD). Posted by the organization on ReliefWeb; apply as instructed in the posting.",
-  "niveau": "Evaluation consultant",
-  "financement": "Paid consultancy"
- },
- "mdmb-evaluation-dgd-niger": {
-  "titre": "Consultancy: evaluation of the five-year DGD programme (SRHR), Niger",
-  "description": "Evaluation of a sexual and reproductive health programme of Médecins du Monde Belgium in Niger. Posted by the organization on ReliefWeb; apply as instructed in the posting.",
   "niveau": "Evaluation consultant",
   "financement": "Paid consultancy"
  },
@@ -583,12 +565,6 @@
   "titre": "Procurement Services Manager (P-4)",
   "description": "Leading procurement and supply for the UNICEF office in DR Congo. Read the official posting for the exact profile and how to apply.",
   "niveau": "Senior (procurement, P-4)",
-  "financement": "Paid position"
- },
- "unicef-protection-enfance-kinshasa": {
-  "titre": "Child Protection Officer (NO-2)",
-  "description": "National child protection post at the UNICEF office in Kinshasa. Read the official posting for the exact profile and how to apply.",
-  "niveau": "National professional (NO-2)",
   "financement": "Paid position"
  },
  "msf-oca-sante-mentale-ebola": {
@@ -842,20 +818,6 @@
   "financement": "Paid position",
   "pays": "DR Congo (Goma, based in Kirumba)"
  },
- "wv-mali-stagiaire-admin-logistique": {
-  "titre": "Administration and Logistics Intern",
-  "description": "World Vision Mali offers an administration and logistics internship in Sévaré. Apply on the official World Vision portal (JR54053).",
-  "niveau": "Recent graduate in administration, management or logistics",
-  "financement": "Internship",
-  "pays": "Mali (Sévaré)"
- },
- "nrc-niger-acces-humanitaire-securite": {
-  "titre": "Humanitarian Access and Security Officer",
-  "description": "NRC is hiring a humanitarian access and security officer in Maradi. Apply on the official NRC portal (job 21848).",
-  "niveau": "Experience in security and humanitarian access",
-  "financement": "Paid position",
-  "pays": "Niger (Maradi)"
- },
  "helvetas-burkina-mobilisation-ressources": {
   "titre": "Programme Adviser – Resource Mobilisation",
   "description": "Helvetas Burkina Faso is hiring a resource mobilisation adviser based in Ouagadougou. Apply on the official Helvetas site.",
@@ -881,13 +843,6 @@
   "titre": "Assistant to the Chief Accountant",
   "description": "LCT is hiring an assistant to the chief accountant for its Finance department. Ad relayed by JobRelais; the application (letter, CV, diplomas, certificates) must be dropped in a sealed envelope at LCT reception before 26 November at 12:00.",
   "niveau": "Background in accounting, finance or tax",
-  "financement": "Paid position",
-  "pays": "Togo (Lomé)"
- },
- "conseils-reunis-raf": {
-  "titre": "Administrative and Finance Manager",
-  "description": "The firm Conseils Réunis is hiring an administrative and finance manager reporting to the Managing Director. Apply on the firm's official recruitment page.",
-  "niveau": "Experience in administrative, financial and accounting management",
   "financement": "Paid position",
   "pays": "Togo (Lomé)"
  },
@@ -6338,5 +6293,45 @@
   ],
   "postuler": "Apply on the firm's job site (recrutement-prefereplus.com) or by email to prefere24@gmail.com with a cover letter to the Managing Director, a CV and copies of diplomas, ID card and proof of experience, by Thursday 31 December 2026 at 12:00. The firm charges no fees.",
   "conseil": "The deadline is noon on New Year's Eve: send your file by 30 December and attach work certificates that clearly prove your year in an HR firm, the most selective condition."
+ },
+ "onu-femmes-consultant-e-en-economie-feministe-regionale": {
+  "titre": "Regional Feminist Economics Consultant",
+  "description": "UN Women is recruiting a regional consultant to support the design of policies and training on care economy and gender financing in West and Central Africa. The part-time, home-based assignment covers 80 days and also includes support to the regional feminist economists working group. Applications must be submitted online through UN Women's official recruitment portal before 4 January 2027.",
+  "niveau": "Master's degree or equivalent in economics, development economics or feminist economics; at least 7 years of international development experience, experience in West and Central Africa, fluent French and English",
+  "financement": "Part-time home-based consultancy, 80 days in total, travel costs covered separately; amount not specified",
+  "pays": "Senegal (Dakar)"
+ },
+ "international-rescue-committee-officer-wash-infrastructures": {
+  "titre": "WASH Infrastructure Officer",
+  "description": "The International Rescue Committee is recruiting a WASH Infrastructure Officer based in Léré, Mali, for a four-month assignment. The role provides technical oversight of the rehabilitation of improved village water systems and latrine blocks in community health centres. Applications must be submitted through the IRC's official Workday recruitment portal.",
+  "niveau": "Engineering degree (rural engineering, hydraulics, civil engineering or equivalent) and at least 5 years of experience, including 4 years with NGOs, in water and sanitation works supervision",
+  "financement": "4-month contract, January to end of April 2027; salary not specified in the advertisement",
+  "pays": "Mali (Léré)"
+ },
+ "organisation-internationale-pour-les-migrations-charge-e-de-projet-nat": {
+  "titre": "National Project Officer – Immigration and Border Management",
+  "description": "IOM is recruiting a National Project Officer in Dakar to coordinate its immigration and border management portfolio, with a focus on regional and cross-border interventions. The role covers operational, administrative and financial monitoring of projects, liaison with authorities, donors and partners, and field missions. Applications must be submitted online through IOM's official recruitment portal before 7 January 2027.",
+  "niveau": "Master's or bachelor's degree in political or social sciences, international relations, development, migration, human rights or law, with 2 years of experience; fluent French required, English highly desirable",
+  "financement": "National project position (contract type not specified in the advertisement)",
+  "pays": "Senegal (Dakar)"
+ },
+ "organisation-internationale-pour-les-migrations-charge-e-de-projet-nat-2": {
+  "titre": "National Project Officer – Protection and Assistance to Migrants",
+  "description": "The International Organization for Migration is recruiting a National Project Officer to manage, under the supervision of the Chief of Mission in Senegal, an EU-funded project on protecting and assisting migrants at Senegal's entry points, based in Dakar. The role covers operational coordination, team supervision and donor reporting. Applications must be submitted online through IOM's official recruitment portal before 7 January 2027.",
+  "niveau": "Master's degree in international relations, political science, migration, humanitarian affairs, development or a related field with 2 years of experience, or a bachelor's degree with 4 years; experience in project management and donor reporting; fluent French required, English highly desirable.",
+  "financement": "Not specified in the announcement (national project post funded by the European Union)",
+  "pays": "Senegal (Dakar)"
+ },
+ "canada-jobbank-50986970": {
+  "titre": "Concrete finisher, Burlington",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "36,92 CA$ per hour"
+ },
+ "canada-jobbank-50945357": {
+  "titre": "Restaurant manager, Abbotsford",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "35,00 CA$ à 39,00 CA$ per hour"
  }
 }

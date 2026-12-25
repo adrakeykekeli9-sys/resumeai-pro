@@ -2191,20 +2191,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Mongo-Chad/Superviseur-Sante-de-Reproduction_JR00005996"
   },
   {
-   "id": "irc-dir-adj-programmes-ouaga",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Directeur(trice) adjoint(e) des programmes, Ouagadougou",
-   "organisme": "International Rescue Committee (IRC)",
-   "pays": "Burkina Faso (Ouagadougou)",
-   "niveau": "Cadre expérimenté",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-13",
-   "description": "Poste de direction adjointe chargée des programmes de l'IRC au Burkina Faso. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Ouagadougou-Burkina-Faso/Deputy-Director-for-Program_JR00005997"
-  },
-  {
    "id": "drc-protection-pays-goma-bunia",
    "type": "emploi",
    "secteur": "ong",
@@ -2656,20 +2642,6 @@
    "lien": "https://corus.applicantpro.com/jobs/4273603"
   },
   {
-   "id": "tdh-conseiller-securite-dakar",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Conseiller(ère) régional(e) sécurité et sûreté",
-   "organisme": "Fondation Terre des hommes (Tdh)",
-   "pays": "Sénégal (Dakar)",
-   "niveau": "Cadre expérimenté (sécurité humanitaire)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-15",
-   "description": "Poste au bureau régional de Dakar, avec des visites régulières dans les pays de la région, pour encadrer la sécurité des équipes de Terre des hommes. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://jobs.tdh.org/jobs/internal/d1e7e90e-acc6-4a3b-adac-b53693f31649"
-  },
-  {
    "id": "expertise-france-raf-rwanda",
    "type": "emploi",
    "titre": "Responsable administratif et financier, USP",
@@ -2821,20 +2793,6 @@
    "publie": "2026-11-16",
    "description": "Consultance pour évaluer un programme quinquennal de Médecins du Monde Belgique financé par la coopération belge (DGD). Annonce publiée par l'organisation sur ReliefWeb ; la candidature se fait selon les instructions de la fiche.",
    "lien": "https://reliefweb.int/job/4237242/consultance-evaluation-programme-dgd-quiquennal-benin"
-  },
-  {
-   "id": "mdmb-evaluation-dgd-niger",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Consultance : évaluation du programme DGD quinquennal (SDSR), Niger",
-   "organisme": "Médecins du Monde Belgique",
-   "pays": "Niger",
-   "niveau": "Consultant(e) en évaluation",
-   "financement": "Consultance rémunérée",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-16",
-   "description": "Évaluation d'un programme de santé sexuelle et reproductive de Médecins du Monde Belgique au Niger. Annonce publiée par l'organisation sur ReliefWeb ; la candidature se fait selon les instructions de la fiche.",
-   "lien": "https://reliefweb.int/job/4237763/consultance-evaluation-programme-dgd-quiquennal-sdsr"
   },
   {
    "id": "mdm-espagne-coordinateur-burkina",
@@ -3161,19 +3119,6 @@
    "publie": "2026-11-19",
    "description": "Direction des achats et de l'approvisionnement du bureau de l'UNICEF en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://jobs.unicef.org/jobs/procurement-services-manager-p-4-ft-70199-kinshasa-dem-rep-of-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the"
-  },
-  {
-   "id": "unicef-protection-enfance-kinshasa",
-   "type": "emploi",
-   "titre": "Agent(e) de protection de l'enfance (NO-2)",
-   "organisme": "UNICEF",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Professionnel national (NO-2)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-19",
-   "description": "Poste national de protection de l'enfance au bureau de l'UNICEF à Kinshasa. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://jobs.unicef.org/jobs/child-protection-officer-no-2-ft-133224-kinshasa-dem-rep-of-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the"
   },
   {
    "id": "msf-oca-sante-mentale-ebola",
@@ -3724,34 +3669,6 @@
    "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Goma-Congo-The-Democratic-Republic-Of-The/Protection-Coordinator_JR54128"
   },
   {
-   "id": "wv-mali-stagiaire-admin-logistique",
-   "type": "stage",
-   "secteur": "ong",
-   "titre": "Stagiaire en administration et logistique",
-   "organisme": "World Vision",
-   "pays": "Mali (Sévaré)",
-   "niveau": "Jeune diplômé(e) en administration, gestion ou logistique",
-   "financement": "Stage",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-20",
-   "description": "World Vision Mali propose un stage en administration et logistique à Sévaré. Candidature sur le portail officiel de World Vision (JR54053).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Sevare-Mali/Stagiaire-Administion---logistic_JR54053"
-  },
-  {
-   "id": "nrc-niger-acces-humanitaire-securite",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chargé(e) de l'accès humanitaire et de la sécurité",
-   "organisme": "Conseil norvégien pour les réfugiés (NRC)",
-   "pays": "Niger (Maradi)",
-   "niveau": "Expérience en sécurité et accès humanitaire",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-20",
-   "description": "Le NRC recrute à Maradi un(e) chargé(e) de l'accès humanitaire et de la sécurité. Candidature sur le portail officiel du NRC (offre 21848).",
-   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/21848"
-  },
-  {
    "id": "helvetas-burkina-mobilisation-ressources",
    "type": "emploi",
    "secteur": "ong",
@@ -3806,19 +3723,6 @@
    "publie": "2026-11-20",
    "description": "LCT recrute un(e) assistant(e) au chef comptable pour sa Direction financière. Annonce relayée par JobRelais ; le dossier (lettre, CV, diplômes, attestations) se dépose sous pli fermé à la réception de LCT avant le 26 novembre à 12 h.",
    "lien": "https://www.jobrelais.com/opportunities/jobs/6afefb422fd78-lome-container-terminal-sa-lct-recrute"
-  },
-  {
-   "id": "conseils-reunis-raf",
-   "type": "emploi",
-   "titre": "Responsable administratif et financier",
-   "organisme": "Conseils Réunis",
-   "pays": "Togo (Lomé)",
-   "niveau": "Expérience en gestion administrative, financière et comptable",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-24",
-   "publie": "2026-11-20",
-   "description": "Le cabinet Conseils Réunis recrute un responsable administratif et financier rattaché au Directeur général. Candidature sur la page de recrutement officielle du cabinet.",
-   "lien": "https://jobs.conseils-reunis-togo.com/19"
   },
   {
    "id": "dkom-assistante-direction",
@@ -11957,6 +11861,94 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50960278",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "onu-femmes-consultant-e-en-economie-feministe-regionale",
+   "type": "emploi",
+   "titre": "Consultant(e) en économie féministe régionale",
+   "organisme": "ONU Femmes",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Master ou équivalent en économie, économie du développement ou économie féministe ; au moins 7 ans d'expérience internationale en développement, expérience en Afrique de l'Ouest et centrale, maîtrise du français et de l'anglais",
+   "financement": "Consultance à temps partiel à domicile, 80 jours au total, frais de déplacement pris en charge séparément ; montant non précisé",
+   "dateLimite": "2027-01-04",
+   "publie": "2026-12-25",
+   "description": "ONU Femmes recrute un ou une consultant(e) régional(e) pour appuyer la conception de politiques et de formations sur l'économie des soins et le financement de l'égalité des sexes en Afrique de l'Ouest et centrale. Le poste, à temps partiel et à domicile pour 80 jours, implique aussi un appui au groupe de travail des économistes féministes de la région. Les candidatures se font en ligne sur le portail de recrutement officiel d'ONU Femmes avant le 4 janvier 2027.",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38809",
+   "secteur": "onu"
+  },
+  {
+   "id": "international-rescue-committee-officer-wash-infrastructures",
+   "type": "emploi",
+   "titre": "Officer WASH Infrastructures",
+   "organisme": "International Rescue Committee (IRC)",
+   "pays": "Mali (Léré)",
+   "niveau": "Diplôme d'ingénieur (génie rural, hydraulique, génie civil ou équivalent) et au moins 5 ans d'expérience dont 4 ans en ONG dans le suivi de travaux d'eau et d'assainissement",
+   "financement": "Contrat de 4 mois, de janvier à fin avril 2027 ; rémunération non précisée dans l'annonce",
+   "dateLimite": "2027-01-05",
+   "publie": "2026-12-25",
+   "description": "L'International Rescue Committee recrute un Officer WASH Infrastructures basé à Léré, au Mali, pour une mission de quatre mois. Le poste assure le suivi technique de la réhabilitation de systèmes d'hydraulique villageoise et de blocs sanitaires dans des centres de santé communautaires. Les candidatures se font exclusivement via le portail officiel de recrutement de l'IRC.",
+   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Youwarou-Mali/Officer-WASH-Infrastructures_JR00006599-1",
+   "secteur": "ong"
+  },
+  {
+   "id": "organisation-internationale-pour-les-migrations-charge-e-de-projet-nat",
+   "type": "emploi",
+   "titre": "Chargé(e) de projet national(e) – Immigration et gestion des frontières",
+   "organisme": "Organisation internationale pour les migrations (OIM)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Master ou licence en sciences politiques, sciences sociales, relations internationales, développement, migrations, droits humains ou droit, avec 2 ans d'expérience; français courant exigé, anglais très souhaité",
+   "financement": "Poste de projet national (contrat non précisé dans l'annonce)",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-25",
+   "description": "L'OIM recrute un(e) chargé(e) de projet national(e) à Dakar pour coordonner le portefeuille immigration et gestion des frontières, en particulier les interventions régionales et transfrontalières. Le poste implique le suivi opérationnel, administratif et financier des projets, la liaison avec les autorités, bailleurs et partenaires, ainsi que des missions de terrain. Les candidatures se font en ligne sur le portail officiel de l'OIM avant le 7 janvier 2027.",
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24785",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "organisation-internationale-pour-les-migrations-charge-e-de-projet-nat-2",
+   "type": "emploi",
+   "titre": "Chargé(e) de projet national(e) – Protection et assistance aux migrants",
+   "organisme": "Organisation internationale pour les migrations (OIM)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Master en relations internationales, sciences politiques, migrations, affaires humanitaires ou domaine proche avec 2 ans d'expérience, ou licence avec 4 ans d'expérience ; expérience en gestion de projet et rapports aux bailleurs ; français courant exigé, anglais très souhaité.",
+   "financement": "Non précisé dans l'annonce (poste de projet national financé par l'Union européenne)",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-25",
+   "description": "L'Organisation internationale pour les migrations recrute un(e) chargé(e) de projet national(e) pour gérer, sous la supervision du chef de mission au Sénégal, un projet financé par l'Union européenne sur la protection et l'assistance des migrants aux points d'entrée à Dakar. Le poste couvre la coordination opérationnelle, l'encadrement d'équipe et les rapports au bailleur. La candidature se fait en ligne sur le portail officiel de l'OIM avant le 7 janvier 2027.",
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24786",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "canada-jobbank-50986970",
+   "type": "emploi",
+   "titre": "Cimentiers-applicateurs/cimentières-applicatrices, Burlington",
+   "organisme": "JSD Construction Experts.",
+   "pays": "Canada (Burlington, ON)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "36,92 $ CA de l'heure",
+   "dateLimite": "2027-01-14",
+   "publie": "2026-12-25",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50986970",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "canada-jobbank-50945357",
+   "type": "emploi",
+   "titre": "Directeur/directrice de restaurant, Abbotsford",
+   "organisme": "SUSHI NARA-GLADWIN",
+   "pays": "Canada (Abbotsford, BC)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "35,00 $ CA à 39,00 $ CA de l'heure",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-25",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50945357",
    "contrat": "Temps plein"
   }
  ]
