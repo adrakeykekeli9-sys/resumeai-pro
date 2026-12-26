@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "offres": [
   {
    "id": "cea-consultant-demographie-statistiques-sociales-addis-abeba",
@@ -2493,20 +2493,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Mongo-Chad/Superviseur-Sante-de-Reproduction_JR00005996"
   },
   {
-   "id": "drc-protection-pays-goma-bunia",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable de la protection pays, Goma / Bunia",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "RD Congo (Goma ou Bunia)",
-   "niveau": "Cadre expérimenté (protection)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-13",
-   "description": "Pilotage du secteur protection du Conseil danois pour les réfugiés en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://drc.ngo/jobs/job/?id=177167"
-  },
-  {
    "id": "drc-dir-adj-finances-bunia",
    "type": "emploi",
    "secteur": "ong",
@@ -2631,34 +2617,6 @@
    "lien": "https://www.emploitogo.info/care-international-benin-togo-recrute-26-11-2026-05-postes/"
   },
   {
-   "id": "chaine-espoir-vivier-chauffeurs-lome",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Vivier de chauffeurs, La Chaîne de l'Espoir Togo",
-   "organisme": "La Chaîne de l'Espoir (bureau Togo)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Permis B, CEPD minimum, 2 ans d'expérience, 25-45 ans, nationalité togolaise",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-13",
-   "description": "Constitution d'un vivier de chauffeurs pour des besoins ponctuels ou permanents. Annonce relayée par EmploiTogo et JobRelais ; candidature par e-mail à l'adresse RH de La Chaîne de l'Espoir Togo indiquée dans l'annonce.",
-   "lien": "https://www.emploitogo.info/long-internationale-la-chaine-de-lespoir-recrute-25-11-2026/"
-  },
-  {
-   "id": "drc-subventions-partenariats-tchad",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chargé(e) de la gestion des subventions et des partenariats",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "Tchad",
-   "niveau": "Professionnel (gestion de subventions)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-14",
-   "description": "Suivi des subventions des bailleurs et des partenariats du Conseil danois pour les réfugiés au Tchad. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://drc.ngo/jobs/job/?id=177144"
-  },
-  {
    "id": "drc-chef-projet-protection-rdc",
    "type": "emploi",
    "secteur": "ong",
@@ -2755,20 +2713,6 @@
    "lien": "https://premiere-urgence.csod.com/ux/ats/careersite/4/home/requisition/1866?c=premiere-urgence"
   },
   {
-   "id": "crs-responsable-administratif-kinshasa",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable administratif(ve), Kinshasa",
-   "organisme": "Catholic Relief Services (CRS)",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Professionnel (administration)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-14",
-   "description": "Gestion administrative du bureau de CRS à Kinshasa. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003013"
-  },
-  {
    "id": "oim-communication-multimedia-tchad",
    "type": "emploi",
    "titre": "Chargé(e) de communication senior (multimédia)",
@@ -2808,20 +2752,6 @@
    "lien": "https://careers.unesco.org/job/Dakar-Assistante--administratif-ve-principal-e/1377416857/"
   },
   {
-   "id": "msf-assistant-mouvements-dakar",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Assistant(e) administratif(ve) mouvements, Dakar",
-   "organisme": "Médecins Sans Frontières (MSF)",
-   "pays": "Sénégal (Dakar)",
-   "niveau": "Professionnel (administration, voyages)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-14",
-   "description": "Gestion administrative des déplacements du personnel MSF depuis Dakar. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://legacy-recrutement.msf.fr/form/cd0a969a-dd1c-11f1-8964-c8dcf536304e"
-  },
-  {
    "id": "acf-directeur-pays-mali",
    "type": "emploi",
    "secteur": "ong",
@@ -2848,19 +2778,6 @@
    "publie": "2026-11-14",
    "description": "Contrat de 12 mois basé à Antananarivo avec une courte mission au Mozambique. Les candidatures sont examinées au fil de l'eau : postulez tôt. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://apply.workable.com/j/CB30A94E9D/apply"
-  },
-  {
-   "id": "icone-groupe-7-postes-lome",
-   "type": "emploi",
-   "titre": "ICÔNE GROUPE SARL recrute 7 postes",
-   "organisme": "ICÔNE GROUPE SARL",
-   "pays": "Togo (Lomé)",
-   "niveau": "BAC à BAC+2, nationalité togolaise",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-14",
-   "description": "Postes de community manager, assistante comptable, caissière, gérantes de boutique et livreurs. Dossier papier à déposer au siège de l'entreprise à Agbalépédo. Annonce relayée par EmploiTogo.",
-   "lien": "https://www.emploitogo.info/la-societe-icone-groupe-sarl-recrute-25-11-2026-07-postes/"
   },
   {
    "id": "ficr-preparation-catastrophes-kinshasa",
@@ -3356,19 +3273,6 @@
    "lien": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Senegal-Any/HIV-Data-Officer_Requisition-2026201672"
   },
   {
-   "id": "unv-oms-communication-dakar",
-   "type": "emploi",
-   "titre": "Chargé(e) de communication, OMS (volontaire national)",
-   "organisme": "OMS / Volontaires des Nations Unies (VNU)",
-   "pays": "Sénégal (Dakar)",
-   "niveau": "Volontaire national (communication)",
-   "financement": "Volontariat indemnisé",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-18",
-   "description": "Mission de volontariat national au bureau de l'OMS à Dakar, à temps plein, sur la communication.",
-   "lien": "https://app.unv.org/opportunities/1784888021273936"
-  },
-  {
    "id": "wateraid-people-hub-lead",
    "type": "emploi",
    "secteur": "ong",
@@ -3395,19 +3299,6 @@
    "publie": "2026-11-18",
    "description": "L'ONG togolaise ALAFIA cherche un(e) consultant(e) pour élaborer une grille d'évaluation et de progression sur le genre transformateur et l'inclusion, destinée à ses organisations partenaires. Annonce relayée par EmploiTogo ; le dossier se dépose par e-mail à l'adresse indiquée dans l'annonce.",
    "lien": "https://www.emploitogo.info/long-alafia-recrute-30-11-2026/"
-  },
-  {
-   "id": "unicef-urgence-cotonou",
-   "type": "emploi",
-   "titre": "Officier(ère) d'intervention d'urgence (NO-2, temporaire 10 mois)",
-   "organisme": "UNICEF",
-   "pays": "Bénin (Cotonou)",
-   "niveau": "Professionnel national (NO-2)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-19",
-   "description": "Nomination temporaire de 10 mois au bureau de l'UNICEF à Cotonou pour appuyer la préparation et la réponse aux urgences. Poste réservé aux ressortissants béninois. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://jobs.unicef.org/jobs/emergency-officer-no-2-ta-10-months-00138960-cotonou-benin-wcar-benin"
   },
   {
    "id": "unicef-approvisionnement-kinshasa",
@@ -3756,35 +3647,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Birao-Central-African-Republic/Assistante-Psychosociale_JR00006118"
   },
   {
-   "id": "unfpa-rdc-conseiller-provincial-rgph2",
-   "type": "emploi",
-   "secteur": "onu",
-   "titre": "Conseiller technique provincial – 2e recensement (RGPH2) de la RDC",
-   "organisme": "UNFPA",
-   "pays": "RD Congo (Lubumbashi ou Beni)",
-   "niveau": "Expérience en statistique et en opérations de recensement",
-   "financement": "Consultance rémunérée",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-20",
-   "description": "L'UNFPA cherche un conseiller technique au niveau provincial pour appuyer le deuxième Recensement général de la population et de l'habitat en RDC. Candidature sur le portail officiel de l'UNFPA (offre 38129).",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38129"
-  },
-  {
-   "id": "unfpa-rdc-consultant-capi-it-rgph2",
-   "type": "emploi",
-   "secteur": "onu",
-   "titre": "Consultant international CAPI, coordonnateur IT – recensement RGPH2 (RDC)",
-   "organisme": "UNFPA",
-   "pays": "RD Congo (Lubumbashi ou Beni)",
-   "niveau": "Informatique, collecte CAPI sur tablettes, gestion de données",
-   "financement": "Consultance rémunérée",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-20",
-   "description": "Consultance internationale pour coordonner l'informatique et la collecte assistée par tablette (CAPI) du deuxième recensement de la RDC. Candidature sur le portail officiel de l'UNFPA (offre 38130).",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38130",
-   "international": true
-  },
-  {
    "id": "pam-rdc-charge-programme-beni-kalemie",
    "type": "emploi",
    "secteur": "onu",
@@ -3955,20 +3817,6 @@
    "publie": "2026-11-20",
    "description": "World Vision Tchad recrute un spécialiste en éducation et protection de l'enfance au siège de N'Djamena. Candidature sur le portail officiel de World Vision (JR54125).",
    "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Ndjamena---Head-office-Chad/Education---Child-Protection-Specialist_JR54125"
-  },
-  {
-   "id": "wv-rdc-coordonnateur-protection-goma",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Coordonnateur de la protection",
-   "organisme": "World Vision",
-   "pays": "RD Congo (Goma, poste à Kirumba)",
-   "niveau": "Expérience en protection humanitaire",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-20",
-   "description": "World Vision RDC recrute un coordonnateur de la protection basé à Kirumba (Nord-Kivu). Candidature sur le portail officiel de World Vision (JR54128).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Goma-Congo-The-Democratic-Republic-Of-The/Protection-Coordinator_JR54128"
   },
   {
    "id": "helvetas-burkina-mobilisation-ressources",
@@ -4375,20 +4223,6 @@
    "description": "L'IRC recrute à Beni un(e) officier(e) chargé(e) de l'administration et de l'appui aux opérations. Candidature sur le portail officiel de l'IRC (JR00006121).",
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Beni-Democratic-Republic-of-the-Congo/Administration---Support-Officer_JR00006121",
    "secteur": "ong"
-  },
-  {
-   "id": "unops-rdc-assistant-gestion-projet",
-   "type": "emploi",
-   "titre": "Assistant(e) de soutien à la gestion de projet",
-   "organisme": "UNOPS",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Formation en gestion de projet ou administration",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-25",
-   "publie": "2026-11-22",
-   "description": "L'UNOPS recrute à Kinshasa un(e) assistant(e) pour appuyer la gestion de ses projets. Candidature sur le portail officiel de l'UNOPS (5290).",
-   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Associate/5290",
-   "secteur": "onu"
   },
   {
    "id": "wv-tchad-charge-programme-principal",
@@ -12462,6 +12296,177 @@
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50945357",
    "contrat": "Temps plein"
+  },
+  {
+   "id": "unicef-maroc-charge-e-de-programme-justice-pour-enfants-volontaire-des",
+   "type": "emploi",
+   "titre": "Chargé(e) de programme – Justice pour enfants (Volontaire des Nations Unies)",
+   "organisme": "UNICEF Maroc (Programme Volontaires des Nations Unies)",
+   "pays": "Maroc (Rabat)",
+   "niveau": "Non précisé dans l'annonce",
+   "financement": "Volontariat des Nations Unies (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-01",
+   "publie": "2026-12-26",
+   "description": "L'UNICEF au Maroc recrute un Volontaire des Nations Unies pour appuyer la composante « Justice pour enfants » du projet Himaya wa Tamkine, qui vise à renforcer la protection judiciaire et sociale des enfants. Le poste couvre la coordination, le renforcement des capacités des acteurs judiciaires et les partenariats, dans plusieurs régions du pays. Pour postuler, il faut passer par le portail officiel des Volontaires des Nations Unies avant le 1er janvier 2027.",
+   "lien": "https://app.unv.org/opportunities/1784888021274995",
+   "secteur": "onu"
+  },
+  {
+   "id": "banque-mondiale-economiste-pays",
+   "type": "emploi",
+   "titre": "Économiste pays",
+   "organisme": "Banque mondiale",
+   "pays": "Côte d'Ivoire (Abidjan)",
+   "niveau": "Master en économie et au moins 5 ans d'expérience en analyse macroéconomique et appui budgétaire (doctorat apprécié); maîtrise du français et de l'anglais exigée",
+   "financement": "Poste à durée indéterminée, recrutement local, grade GF",
+   "dateLimite": "2027-01-08",
+   "publie": "2026-12-26",
+   "description": "La Banque mondiale recrute un économiste pays basé à Abidjan pour appuyer le suivi macroéconomique, le dialogue de politique économique et les finances publiques de la Côte d'Ivoire. Le poste est ouvert par recrutement local et la candidature se fait en ligne sur le site de recrutement du Groupe de la Banque mondiale, avant le 8 janvier 2027 (référence req39882). Annonce relayée par HumanitaireHub.",
+   "lien": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39882?c=worldbankgroup",
+   "international": false
+  },
+  {
+   "id": "ifc-conseiller-ere-principal-e-du-directeur-de-division-responsable-pr",
+   "type": "emploi",
+   "titre": "Conseiller(ère) principal(e) du directeur de division / Responsable principal(e) des opérations régionales",
+   "organisme": "IFC (Société financière internationale)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Master ou équivalent en gestion, finance, économie ou domaine proche, et au moins 8 ans d'expérience pertinente en conseil en management, investissement ou conseil ; excellent anglais exigé",
+   "financement": "Poste à durée indéterminée, grade GG, recrutement international",
+   "dateLimite": "2027-01-15",
+   "publie": "2026-12-26",
+   "description": "La Société financière internationale (IFC), membre du Groupe de la Banque mondiale, recrute un(e) conseiller(ère) principal(e) auprès du directeur de division de la sous-région Afrique de l'Ouest 1, pour coordonner le bureau, les décisions stratégiques et le suivi du portefeuille. Le poste est basé à Dakar, au Sénégal. Pour postuler, il faut déposer une candidature en ligne sur le portail de recrutement du Groupe de la Banque mondiale (référence req39975) avant le 15 janvier 2027. Annonce relayée par HumanitaireHub.",
+   "lien": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39975?c=worldbankgroup",
+   "international": true
+  },
+  {
+   "id": "programme-des-volontaires-des-nations-unies-mentor-de-communaute-volon",
+   "type": "emploi",
+   "titre": "Mentor de communauté (volontaire communautaire)",
+   "organisme": "Programme des Volontaires des Nations Unies (VNU) / OIM",
+   "pays": "Côte d'Ivoire (Abidjan)",
+   "niveau": "Migrant de retour ayant une expérience d'engagement communautaire ou social (même informelle), résidant à Abidjan, lecture et écriture dans la langue nationale, français courant ; aucun diplôme exigé",
+   "financement": "Volontariat de 7 mois, 10 à 15 heures par semaine ; crédit téléphonique, indemnité de transport et de repas les jours d'activité",
+   "dateLimite": "2026-12-29",
+   "publie": "2026-12-26",
+   "description": "Le Programme des Volontaires des Nations Unies recrute, pour le compte de l'OIM, un volontaire communautaire à Abidjan pour soutenir les migrants de retour dans le cadre d'un programme de protection et de réintégration financé par l'UE. Le poste consiste à offrir un soutien psychosocial de base, à animer des groupes de soutien par les pairs et à orienter les personnes vers les services adaptés. Les candidatures se font exclusivement sur la plateforme officielle des Volontaires des Nations Unies avant le 29 décembre 2026.",
+   "lien": "https://app.unv.org/opportunities/1784888021274753",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "expertise-france-consultant-international-pour-l-etat-des-lieux-du-con",
+   "type": "emploi",
+   "titre": "Consultant international pour l'état des lieux du contrat entre l'État et les ESCOM",
+   "organisme": "Expertise France",
+   "pays": "Côte d'Ivoire (Abidjan)",
+   "niveau": "Consultant international (cabinet ou expert) ; profil détaillé non précisé dans l'extrait de l'annonce",
+   "financement": "Mission de 50 jours ; rémunération non précisée dans l'annonce",
+   "dateLimite": "2027-01-20",
+   "publie": "2026-12-26",
+   "description": "Expertise France, en appui à la Direction de la Santé Communautaire et des Services de Premier Secours, recrute un consultant ou cabinet international pour une mission de 50 jours en Côte d'Ivoire. Il s'agit de dresser un bilan de la politique nationale de contractualisation de l'État et d'accompagner la révision du cadre statutaire des ESCOM, avec un projet de délégation de service public. Les candidatures se font sur le portail officiel d'Expertise France avant le 20 janvier 2027. Annonce relayée par HumanitaireHub.",
+   "lien": "https://expertise-france.gestmax.fr/16975/1/consultant-cabinet-international-pour-la-realisation-de-l-etat-des-lieux-du-contrat-entre-etat-escom/fr_FR",
+   "international": true
+  },
+  {
+   "id": "fao-facilitateur-trice-communautaire-volontaire-des-nations-unies",
+   "type": "emploi",
+   "titre": "Facilitateur(trice) communautaire (volontaire des Nations Unies)",
+   "organisme": "FAO (Organisation des Nations Unies pour l'alimentation et l'agriculture)",
+   "pays": "Tunisie (Gafsa, Médenine, Kébili)",
+   "niveau": "Études secondaires, au moins 1 an d'expérience, arabe et français courants exigés, anglais souhaité",
+   "financement": "Affectation de volontariat des Nations Unies (allocation non précisée dans l'annonce)",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-26",
+   "description": "La FAO en Tunisie recrute un(e) volontaire des Nations Unies pour appuyer la communication et la mobilisation des communautés rurales dans les gouvernorats de Gafsa, Médenine et Kébili. Le poste, soutenu par l'Ambassade de Suisse dans le cadre d'une initiative sur l'inclusion des jeunes, consiste à faciliter le dialogue avec les agriculteurs, collecter les besoins locaux et appuyer les activités de terrain. La candidature se fait via le portail officiel du Programme des Volontaires des Nations Unies avant le 3 janvier 2027.",
+   "lien": "https://app.unv.org/opportunities/1784888021271601",
+   "secteur": "onu"
+  },
+  {
+   "id": "volontaires-des-nations-unies-interprete-traducteur-trice-associe-e-di",
+   "type": "emploi",
+   "titre": "Interprète / Traducteur(trice) associé(e) : dinka et/ou nuer – anglais",
+   "organisme": "Volontaires des Nations Unies (VNU), pour le HCR",
+   "pays": "Rwanda (Gashora)",
+   "niveau": "Licence et 3 ans d'expérience pertinente ; dinka et/ou nuer ; anglais écrit et parlé exigé ; arabe atout",
+   "financement": "Volontariat ONU de 12 mois, renouvelable (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2026-12-30",
+   "publie": "2026-12-26",
+   "description": "Le HCR, via le Mécanisme de transit d'urgence de Gashora au Rwanda, recrute un interprète et traducteur associé pour appuyer les équipes de protection et de réinstallation auprès de réfugiés évacués de Libye. Le poste, basé à Gashora près de Kigali, débute en janvier 2027 pour 12 mois renouvelables. La candidature se fait en ligne sur la plateforme des Volontaires des Nations Unies avant le 30 décembre 2026, avec un compte UNV et un dossier en anglais.",
+   "lien": "https://app.unv.org/opportunities/1784888021274287",
+   "secteur": "onu"
+  },
+  {
+   "id": "unicef-mali-expert-inclusion-des-personnes-vivant-avec-handicap",
+   "type": "emploi",
+   "titre": "Expert inclusion des personnes vivant avec handicap",
+   "organisme": "UNICEF Mali (via Volontaires des Nations Unies)",
+   "pays": "Mali (Bamako)",
+   "niveau": "Master en développement international, sciences politiques ou sociales, études sur le handicap ou domaine proche, et au moins 7 ans d'expérience en programmes ou recherches sur l'inclusion du handicap; excellent français écrit et oral",
+   "financement": "Volontariat national des Nations Unies de 12 mois, à partir de janvier 2027",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-26",
+   "description": "L'UNICEF au Mali recrute un Volontaire national des Nations Unies pour appuyer le renforcement de l'inclusion du handicap dans ses programmes et l'élaboration de sa stratégie. Le poste, basé à Bamako, couvre la programmation inclusive, le plaidoyer et le travail avec les organisations de personnes handicapées. La candidature se fait en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027.",
+   "lien": "https://app.unv.org/opportunities/1784888021274722",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "volontaires-des-nations-unies-assistant-e-a-l-information-publique",
+   "type": "emploi",
+   "titre": "Assistant(e) à l'information publique",
+   "organisme": "Volontaires des Nations Unies (VNU) / HCR",
+   "pays": "Mali (Bamako)",
+   "niveau": "Licence et au moins 2 ans d'expérience en communication, multimédia ou reportage image; maîtrise de la photo, du montage vidéo et des outils numériques; français exigé, anglais atout",
+   "financement": "Volontariat national des Nations Unies de 12 mois, à partir de janvier 2027 (postes à Bamako et Bandiagara)",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-26",
+   "description": "Le HCR et le programme VNU recrutent un volontaire national pour renforcer la communication et la visibilité des réfugiés, déplacés internes et communautés hôtes au Mali, ainsi que celles des partenaires et bailleurs. Le poste, d'une durée de 12 mois à partir de janvier 2027, est basé à Bamako ou Bandiagara. Les candidatures se font en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027.",
+   "lien": "https://app.unv.org/opportunities/1784888021274523",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "volontaires-des-nations-unies-charge-e-du-fonds-africain-pour-les-urge",
+   "type": "emploi",
+   "titre": "Chargé(e) du Fonds africain pour les urgences de santé publique (APHEF)",
+   "organisme": "Volontaires des Nations Unies (VNU)",
+   "pays": "Congo (Brazzaville)",
+   "niveau": "Master et au moins 7 ans d'expérience en gestion de fonds ou de subventions, finances ou budget ; expérience du suivi financier dans des organisations internationales ou des Nations Unies ; français et anglais exigés",
+   "financement": "Volontariat international des Nations Unies de 12 mois à partir de janvier 2027",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-26",
+   "description": "Les Volontaires des Nations Unies recrutent un(e) chargé(e) pour gérer le cycle complet du Fonds africain pour les urgences de santé publique (APHEF), qui finance la riposte rapide aux urgences sanitaires dans la Région africaine de l'OMS. Le poste de 12 mois est basé à Brazzaville. Les candidatures se font en ligne sur la plateforme UNV avec un compte requis, avant le 3 janvier 2027, en préparant le dossier en anglais.",
+   "lien": "https://app.unv.org/opportunities/1784888021274710",
+   "secteur": "onu"
+  },
+  {
+   "id": "oms-afrique-responsable-technique-medecine-traditionnelle",
+   "type": "emploi",
+   "titre": "Responsable technique, médecine traditionnelle",
+   "organisme": "OMS Afrique (Volontaires des Nations Unies)",
+   "pays": "Congo (Brazzaville)",
+   "niveau": "Master et au moins 7 ans d'expérience en santé publique, systèmes pharmaceutiques, réglementation ou médecine traditionnelle; maîtrise du français et de l'anglais exigée, portugais apprécié",
+   "financement": "Volontariat international des Nations Unies de 12 mois (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-26",
+   "description": "Le Bureau régional de l'OMS pour l'Afrique recrute un volontaire pour appuyer les États membres sur la réglementation et l'intégration de la médecine traditionnelle dans leurs systèmes de santé, depuis Brazzaville à partir de janvier 2027. La candidature se fait en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027, avec un dossier rédigé en anglais.",
+   "lien": "https://app.unv.org/opportunities/1784888021273277",
+   "secteur": "onu"
+  },
+  {
+   "id": "volontaires-des-nations-unies-charge-e-de-veille-medias-et-communicati",
+   "type": "emploi",
+   "titre": "Chargé(e) de veille médias et communication",
+   "organisme": "Volontaires des Nations Unies (VNU)",
+   "pays": "Congo (Brazzaville)",
+   "niveau": "Licence et 3 à 5 ans d'expérience en communication ou relations publiques; anglais exigé, français apprécié; expérience des urgences ou des Nations Unies un atout",
+   "financement": "Volontariat international des Nations Unies de 12 mois (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-26",
+   "description": "Le groupe Préparation et riposte aux urgences de l'OMS Afrique, qui suit plus de 100 urgences sanitaires par an, recrute un volontaire en communication stratégique et relations médias auprès du directeur des urgences. Le poste, basé à Brazzaville, couvre la communication de crise, la veille médias et la gestion des réseaux sociaux. Les candidatures se font en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027.",
+   "lien": "https://app.unv.org/opportunities/1784888021270836",
+   "secteur": "onu"
   }
  ]
 }
