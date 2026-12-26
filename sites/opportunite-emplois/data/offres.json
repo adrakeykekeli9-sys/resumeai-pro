@@ -2,6 +2,155 @@
  "maj": "2026-12-26",
  "offres": [
   {
+   "id": "onu-habitat-consultant-national-sante-urbaine-le-caire",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Consultant national en santé urbaine, ONU-Habitat, Le Caire",
+   "organisme": "ONU-Habitat (Programme des Nations Unies pour les établissements humains)",
+   "pays": "Égypte (Le Caire)",
+   "contrat": "Consultance",
+   "niveau": "Master en urbanisme, santé urbaine ou santé publique et 5 ans d'expérience",
+   "dateLimite": "2027-01-07",
+   "international": false,
+   "description": "ONU-Habitat recrute au Caire un consultant national en santé urbaine pour neuf mois. Il définit des indicateurs et normes de villes saines et durables pour l'Égypte, à partir d'une revue documentaire puis d'enquêtes de terrain ciblées. Consultance nationale, anglais et arabe exigés, candidature jusqu'au 7 janvier 2027.",
+   "missions": [
+    "Recenser les indicateurs et normes internationales de référence pour la santé urbaine et l'environnement.",
+    "Comparer la situation de l'Égypte à ces références à partir des données et études officielles de chaque secteur.",
+    "Mener des recherches de terrain ciblées pour combler les lacunes des données disponibles.",
+    "Proposer des normes, indicateurs ou lignes directrices pour des villes saines, durables et résilientes."
+   ],
+   "profil": [
+    "Master en urbanisme, santé urbaine, développement urbain, santé publique ou planification environnementale (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 5 ans d'expérience en urbanisme, développement urbain durable, villes saines ou politiques urbaines.",
+    "Expérience exigée dans l'élaboration de normes, indicateurs ou cadres stratégiques pour les villes.",
+    "Anglais et arabe exigés."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291018 avant le 7 janvier 2027. Consultance nationale de neuf mois au Caire.",
+   "conseil": "Citez un jeu d'indicateurs urbains que vous avez construit ou adapté (sources de données, nombre d'indicateurs, autorité qui l'a adopté) : c'est exactement le livrable attendu.",
+   "lien": "https://careers.un.org/jobSearchDescription/291018?language=fr",
+   "publie": "2026-12-26"
+  },
+  {
+   "id": "pnue-senior-evaluation-officer-p5-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Senior Evaluation Officer (P-5), PNUE, Nairobi",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "Kenya (Nairobi)",
+   "contrat": "CDD",
+   "niveau": "Master en environnement, ressources naturelles ou planification du développement et 10 ans d'expérience",
+   "dateLimite": "2027-01-16",
+   "international": true,
+   "description": "Le PNUE recrute à Nairobi un Senior Evaluation Officer (P-5) pour son Bureau de l'évaluation. Il conçoit les méthodes d'évaluation d'impact, pilote les grandes évaluations stratégiques et diffuse leurs leçons dans l'organisation. Poste ouvert à toutes nationalités, anglais exigé et français souhaité, candidature jusqu'au 16 janvier 2027.",
+   "missions": [
+    "Suivre les enjeux émergents du PNUE et contribuer à la planification des évaluations et au suivi des indicateurs du Bureau.",
+    "Concevoir des méthodes d'évaluation d'impact et constituer un portefeuille d'évaluations mesurant le rapport coût-efficacité.",
+    "Piloter l'évaluation de la Stratégie à moyen terme et des sous-programmes thématiques, et tenir à jour le manuel d'évaluation.",
+    "Organiser la diffusion des conclusions et recommandations : produits de connaissance, événements, site web.",
+    "Sélectionner les consultants évaluateurs, préparer budgets et calendriers et encadrer les équipes."
+   ],
+   "profil": [
+    "Master en ressources naturelles, sciences de l'environnement, planification du développement ou domaine voisin (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 10 ans d'expérience en gestion d'évaluations et de programmes dans des contextes socio-économiques complexes, dont 5 ans à diriger des équipes.",
+    "Expérience exigée de l'évaluation de projets de renforcement des capacités ; la connaissance des normes du GNUE (UNEG) est un atout.",
+    "Anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 286951 avant le 16 janvier 2027.",
+   "conseil": "Donnez un exemple chiffré d'évaluation d'impact que vous avez dirigée (budget, méthode, recommandations adoptées) : le poste porte d'abord sur la rigueur des méthodes et l'usage réel des résultats.",
+   "lien": "https://careers.un.org/jobSearchDescription/286951?language=fr",
+   "publie": "2026-12-26"
+  },
+  {
+   "id": "pnue-consultant-mobilisation-ressources-ecosystemes",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Consultant en mobilisation de ressources, Division des écosystèmes, PNUE",
+   "organisme": "PNUE (Programme des Nations Unies pour l'environnement)",
+   "pays": "Kenya (Nairobi, travail à domicile)",
+   "contrat": "Consultance",
+   "niveau": "Master en politiques publiques, gestion, finance ou relations publiques et 10 ans d'expérience",
+   "dateLimite": "2027-01-16",
+   "international": true,
+   "description": "Le PNUE recrute un consultant en mobilisation de ressources pour sa Division des écosystèmes, en télétravail pour trois mois, rattaché à Nairobi. Il évalue les financements actuels, cartographie les bailleurs et rédige la stratégie et le plan d'action de collecte de fonds de la Division. Consultance ouverte à toutes nationalités, anglais exigé, candidature jusqu'au 16 janvier 2027.",
+   "missions": [
+    "Analyser le portefeuille de financement de la Division, ses bailleurs, ses pratiques et ses résultats de collecte.",
+    "Cartographier les financements bilatéraux, multilatéraux, philanthropiques, privés et innovants pertinents.",
+    "Consulter les chefs de service et responsables de programmes pour cerner besoins et priorités.",
+    "Rédiger l'approche stratégique de mobilisation de ressources et un plan d'action avec indicateurs.",
+    "Présenter les conclusions à la direction et intégrer les retours dans les livrables finaux."
+   ],
+   "profil": [
+    "Master en politiques publiques, administration des affaires, finance, philanthropie ou relations publiques (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 10 ans d'expérience en mobilisation de ressources, relations avec les bailleurs ou partenariats.",
+    "Avoir dirigé des propositions de financement de plus de 10 millions de dollars et obtenu des fonds de gouvernements, banques de développement, fondations ou entreprises.",
+    "Expérience exigée avec des organisations internationales ; anglais exigé ; la finance de la biodiversité est un atout."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290196 avant le 16 janvier 2027. Mission de trois mois en télétravail.",
+   "conseil": "Le seuil de 10 millions de dollars est éliminatoire : listez dans votre profil deux ou trois propositions que vous avez dirigées, avec le bailleur, le montant obtenu et l'année.",
+   "lien": "https://careers.un.org/jobSearchDescription/290196?language=fr",
+   "publie": "2026-12-26"
+  },
+  {
+   "id": "hcdh-consultant-genre-droits-humains-droit-coutumier-corne-afrique",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Consultant genre et droits humains : droit coutumier dans la Corne de l'Afrique, HCDH",
+   "organisme": "HCDH (Haut-Commissariat des Nations Unies aux droits de l'homme)",
+   "pays": "Kenya (Nairobi, travail à domicile)",
+   "contrat": "Consultance",
+   "niveau": "Master en droit, droits humains, science politique ou sciences sociales et 5 ans d'expérience",
+   "dateLimite": "2027-01-04",
+   "international": true,
+   "description": "Le Haut-Commissariat aux droits de l'homme (HCDH) recrute un consultant genre et droits humains, en télétravail pour deux mois, rattaché à Nairobi. Il réalise une revue documentaire sur le Madqa, droit coutumier oral des Afar, et sa compatibilité avec les normes internationales des droits humains. Consultance ouverte à toutes nationalités, en anglais ou en français, candidature jusqu'au 4 janvier 2027.",
+   "missions": [
+    "Faire une revue complète des lois nationales, de la jurisprudence, des cadres coutumiers et de la littérature sur le sujet.",
+    "Cartographier le système coutumier : fonctionnement, acteurs, liens avec la justice formelle.",
+    "Comparer normes et pratiques coutumières aux obligations internationales et régionales en matière de droits humains.",
+    "Repérer les points où le droit coutumier protège les droits et ceux où il pose problème, notamment pour les femmes.",
+    "Formuler des recommandations pratiques pour des cadres de gouvernance coutumière conformes aux droits humains."
+   ],
+   "profil": [
+    "Master en droit, droits humains, science politique, sciences sociales, anthropologie ou domaine voisin.",
+    "Au moins 5 ans d'expérience en recherche ou analyse sur les droits humains, la justice coutumière ou le pluralisme juridique.",
+    "Bonne connaissance du contexte juridique et social de la Corne de l'Afrique.",
+    "Anglais ou français exigé ; somali, afar ou arabe souhaité ; une expérience à l'ONU est un atout."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290764 avant le 4 janvier 2027. Mission de deux mois en télétravail.",
+   "conseil": "Mettez en avant une recherche publiée sur le pluralisme juridique ou la justice traditionnelle (Xeer, Madqa ou un système comparable en Afrique) et montrez que vous savez lire une coutume sous l'angle de l'égalité femmes-hommes.",
+   "lien": "https://careers.un.org/jobSearchDescription/290764?language=fr",
+   "publie": "2026-12-26"
+  },
+  {
+   "id": "onu-gabon-consultant-audiovisuel-infographie-libreville",
+   "type": "emploi",
+   "secteur": "onu",
+   "titre": "Consultant national en audiovisuel et infographie, ONU Gabon, Libreville",
+   "organisme": "Système des coordonnateurs résidents des Nations Unies (Bureau du Coordonnateur résident, Gabon)",
+   "pays": "Gabon (Libreville)",
+   "contrat": "Consultance",
+   "niveau": "Baccalauréat et 3 ans d'expérience en communication audiovisuelle",
+   "dateLimite": "2027-01-05",
+   "international": false,
+   "description": "Le Bureau du Coordonnateur résident des Nations Unies au Gabon recrute à Libreville un consultant national en productions audiovisuelles et infographie, pour trois mois. Il conçoit la maquette, les infographies et les vidéos du Rapport annuel des résultats 2026 de l'ONU au Gabon. Consultance nationale en français, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Proposer la charte graphique et la maquette du Rapport annuel des résultats 2026, puis en réaliser la mise en page complète.",
+    "Concevoir les infographies, pictogrammes et visualisations des résultats par priorité stratégique.",
+    "Réaliser une capsule vidéo de présentation du rapport, une vidéo de la Coordonnatrice résidente, des cartes digitales et des codes QR.",
+    "Créer les supports de lancement : brochure, affiches, kakémonos, bannières web et visuels pour les réseaux sociaux.",
+    "Couvrir en photo et vidéo les activités de l'équipe de pays et remettre tous les fichiers sources archivés."
+   ],
+   "profil": [
+    "Baccalauréat ou équivalent.",
+    "Au moins 3 ans d'expérience en communication audiovisuelle et écrite, en photographie ou domaine voisin.",
+    "Parfaite maîtrise des logiciels d'édition et de montage (suite Adobe ou équivalent) et des appareils photo numériques.",
+    "Français exigé, anglais souhaité ; une expérience avec une agence des Nations Unies est un atout."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290605 avant le 5 janvier 2027. Joignez un lien vers votre portfolio (mises en page, infographies, vidéos).",
+   "conseil": "Le jury jugera sur pièces : préparez un portfolio en ligne avec un rapport annuel mis en page, deux infographies et une courte vidéo institutionnelle, et indiquez pour chacun le logiciel utilisé et le délai de production.",
+   "lien": "https://careers.un.org/jobSearchDescription/290605?language=fr",
+   "publie": "2026-12-26"
+  },
+  {
    "id": "cea-consultant-demographie-statistiques-sociales-addis-abeba",
    "type": "emploi",
    "secteur": "onu",
@@ -1725,7 +1874,22 @@
    "international": true,
    "lien": "https://jobs.unicef.org/jobs/chief-child-survival-well-being-development-p-5-ft-139182-n-djamena-chad-wcar-chad-lac",
    "description": "UNICEF Tchad recrute à N'Djamena un chef du pilier survie, bien-être et développement de l'enfant (P-5). Il dirige une équipe multisectorielle en santé, nutrition, eau-hygiène-assainissement et protection de l'enfant. Candidature en ligne sur le portail de l'UNICEF avant le 29 décembre 2026.",
-   "publie": "2026-12-16"
+   "publie": "2026-12-16",
+   "missions": [
+    "Assurer le leadership stratégique et la direction technique du pilier survie, bien-être et développement de l'enfant.",
+    "Concevoir et planifier les programmes intégrés en santé, nutrition, eau-hygiène-assainissement, protection de l'enfance et changement de comportement.",
+    "Gérer l'équipe multisectorielle, suivre la mise en œuvre et rendre compte des résultats.",
+    "Mener le plaidoyer et bâtir des partenariats avec le gouvernement et les partenaires.",
+    "Piloter l'innovation, la gestion des connaissances et le renforcement des capacités."
+   ],
+   "profil": [
+    "Diplôme universitaire supérieur en sciences sociales, relations internationales, politiques publiques ou sociales, sociologie, développement communautaire ou domaine technique pertinent.",
+    "Au moins 10 ans d'expérience combinant management et leadership technique en coopération internationale, dont une partie dans des pays en développement.",
+    "Compétences en gestion de programmes, suivi-évaluation et partenariats ; expérience en contexte fragile ou humanitaire appréciée.",
+    "Français et anglais courants exigés."
+   ],
+   "postuler": "Postulez en ligne sur jobs.unicef.org (offre n° 139182) avant le 29 décembre 2026.",
+   "conseil": "La date est très proche : postulez sans attendre. Montrez une expérience de programmes multisectoriels (santé, nutrition, WASH) menés ensemble dans une même zone, c'est la logique de convergence demandée."
   },
   {
    "id": "unicef-tchad-chef-education-inclusive-p5",
@@ -1741,7 +1905,22 @@
    "international": true,
    "lien": "https://jobs.unicef.org/jobs/chief-of-inclusive-quality-education-p-5-ft-139181-n-djamena-chad-wcar-chad-lac",
    "description": "L'UNICEF recrute à N'Djamena un chef de l'éducation inclusive et de qualité (P-5) pour diriger le pilier éducation d'UNICEF Tchad. L'objectif : que les filles, les enfants handicapés, réfugiés et des zones isolées aillent à l'école et y restent. Candidature en ligne sur le portail de l'UNICEF avant le 29 décembre 2026.",
-   "publie": "2026-12-16"
+   "publie": "2026-12-16",
+   "missions": [
+    "Diriger le pilier éducation inclusive et de qualité d'UNICEF Tchad et son équipe multisectorielle.",
+    "Concevoir et planifier les programmes pour que filles, enfants handicapés, réfugiés, déplacés et nomades accèdent à l'école et la terminent.",
+    "Gérer la mise en œuvre et le suivi des résultats, y compris l'appui aux bureaux de terrain.",
+    "Mener le plaidoyer, la coordination sectorielle et la mobilisation de ressources.",
+    "Piloter l'innovation, la gestion des connaissances et le renforcement des capacités en éducation."
+   ],
+   "profil": [
+    "Diplôme universitaire supérieur en éducation, planification de l'éducation, curricula, sciences sociales, développement international, politiques publiques ou économie.",
+    "Au moins 10 ans d'expérience internationale en programmes, politiques ou systèmes éducatifs, dont des contextes de crise, de déplacement ou de chocs climatiques.",
+    "Expertise en éducation inclusive, apprentissages fondamentaux et éducation en situation d'urgence.",
+    "Français et anglais courants exigés."
+   ],
+   "postuler": "Postulez en ligne sur jobs.unicef.org (offre n° 139181) avant le 29 décembre 2026.",
+   "conseil": "La date est très proche : postulez sans attendre. Citez des résultats d'apprentissage mesurés (lecture, calcul) dans un programme que vous avez dirigé en zone de crise."
   },
   {
    "id": "unicef-nigeria-specialiste-nutrition-no3-abuja",
@@ -1757,7 +1936,22 @@
    "international": false,
    "lien": "https://jobs.unicef.org/jobs/nutrition-specialist-no-3-ta-364-days-00139781-abuja-nigeria-west-and-central-africa-region-wcar-nigeria",
    "description": "UNICEF Nigeria recrute à Abuja un spécialiste nutrition (NO-3) pour améliorer l'alimentation des enfants, des adolescents et des femmes, en particulier pendant les 1 000 premiers jours. Poste d'administrateur national : l'UNICEF ne facilite ni visa ni permis de travail. Candidature en ligne avant le 28 décembre 2026.",
-   "publie": "2026-12-16"
+   "publie": "2026-12-16",
+   "missions": [
+    "Appuyer la conception et la planification des programmes d'alimentation et de pratiques nutritionnelles, avec un accent sur les 1 000 premiers jours.",
+    "Suivre la mise en œuvre et le passage à l'échelle des interventions : nutrition maternelle, alimentation du nourrisson et du jeune enfant, alimentation de complément.",
+    "Apporter un appui technique sur l'enrichissement des aliments, les premiers aliments nutritifs et la qualité et sécurité sanitaire des aliments.",
+    "Renforcer les systèmes alimentaires pour rendre les régimes nutritifs plus disponibles et abordables.",
+    "Assurer la coordination, le plaidoyer, les partenariats et la gestion des connaissances."
+   ],
+   "profil": [
+    "Diplôme universitaire supérieur en nutrition, nutrition de santé publique, santé publique, sciences du comportement, systèmes alimentaires ou science des aliments.",
+    "Au moins 5 ans d'expérience en programmes de nutrition (nutrition maternelle et infantile, alimentation de complément, diversité alimentaire, changement de comportement).",
+    "Expérience du travail avec le gouvernement sur les politiques et de la gestion de programmes financés par des bailleurs.",
+    "Anglais exigé ; poste national (NO-3) de 364 jours."
+   ],
+   "postuler": "Postulez en ligne sur jobs.unicef.org avant le 28 décembre 2026. Poste national réservé aux candidats éligibles au Nigeria.",
+   "conseil": "Dernier délai : postulez aujourd'hui. Montrez des données de programme utilisées pour corriger une intervention (par exemple une hausse de l'allaitement exclusif ou de la diversité alimentaire mesurée)."
   },
   {
    "id": "msf-dakar-responsable-regional-communication-digitale",
@@ -2155,22 +2349,6 @@
    "description": "Avis de recrutement à Lomé : le cabinet JobRelais recrute un(e) comptable junior pour une entreprise du secteur avicole basée à Agoè Démakpoé. Le poste couvre la comptabilité courante, la caisse et le suivi des créances ; il faut au moins le Bac et un an d'expérience, avec une bonne maîtrise d'Excel. Le CV s'envoie uniquement par WhatsApp en précisant le poste « COMPTABLE ». Annonce relayée par JobRelais.",
    "publie": "2026-12-03",
    "international": false
-  },
-  {
-   "id": "mdm-charge-projet-medical-kabo-rca",
-   "type": "emploi",
-   "titre": "Chargé(e) de projet médical à Kabo, Médecins du Monde",
-   "organisme": "Médecins du Monde",
-   "pays": "Centrafrique (Kabo, Ouham)",
-   "niveau": "Profil médical avec expérience de gestion de projet humanitaire",
-   "financement": "3 392 € brut par mois, prime d'expatriation de 10 %, logement et transport pris en charge",
-   "dateLimite": null,
-   "publie": "2026-12-02",
-   "international": true,
-   "secteur": "ong",
-   "contrat": "CDD",
-   "description": "Médecins du Monde recrute un(e) chargé(e) de projet médical pour sa base de Kabo, dans l'Ouham en République centrafricaine, ouverte en 2026 avec le soutien de la DG ECHO. Le poste couvre la coordination des activités médicales de 6 formations sanitaires, l'encadrement des équipes nationales et la réponse aux urgences sanitaires. CDD d'expatrié à pourvoir dès que possible jusqu'au 31 mai 2027 ; candidature sur le site officiel de Médecins du Monde.",
-   "lien": "https://www.medecinsdumonde.org/job/charge-de-projet-medical-kabo-f-h/"
   },
   {
    "id": "arua-bourses-recherche-debut-carriere-2027",
@@ -6516,7 +6694,22 @@
    "publie": "2026-11-28",
    "description": "Médecins du Monde recrute un(e) chargé(e) de projet médical pour sa nouvelle base de Kabo en République centrafricaine, qui soutient six formations sanitaires dont un hôpital secondaire. Le poste consiste à piloter les activités médicales, encadrer les équipes nationales et renforcer le système de santé local, avec une vie sur base en conditions difficiles. Les candidatures se font sur le portail officiel de l'association avant le 26 février 2027.",
    "lien": "https://apply.workable.com/medecins-du-monde/j/0C91A0C03E",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Planifier, coordonner et superviser toutes les activités médicales du projet de Kabo et suivre ses objectifs.",
+    "Accompagner la réhabilitation des six formations sanitaires soutenues, dont l'hôpital secondaire, et garantir les protocoles et la prévention des infections.",
+    "Encadrer les équipes médicales nationales et mettre en œuvre des plans de renforcement des capacités.",
+    "Assurer la disponibilité des médicaments et équipements, analyser les données médicales et préparer la réponse aux épidémies.",
+    "Représenter le projet auprès des autorités sanitaires et des partenaires."
+   ],
+   "profil": [
+    "Docteur en médecine, sage-femme ou infirmier(ère) ; une formation en santé publique, médecine tropicale ou gestion de projets de santé est un atout.",
+    "Expérience confirmée de gestion ou coordination de projets médicaux en contexte humanitaire, fragile ou isolé.",
+    "Expérience d'encadrement d'équipes médicales pluridisciplinaires et de relance de structures sanitaires.",
+    "Français courant, anglais apprécié ; une expérience en Afrique centrale est un plus."
+   ],
+   "postuler": "Postulez en ligne sur la page Workable de Médecins du Monde avant le 26 février 2027. CDD jusqu'au 31 mai 2027, départ seul, salaire brut mensuel de 3 392 €, prime d'expatriation de 10 %, transport, visas et vaccins pris en charge.",
+   "conseil": "Le projet couvre six formations sanitaires financées par ECHO : citez une structure de santé que vous avez relancée ou réorganisée, avec un indicateur avant/après (consultations, ruptures de stock, référencements)."
   },
   {
    "id": "alima-coordinateur-trice-projet-recherche-ebola-nord-kivu",
@@ -9850,7 +10043,21 @@
    "description": "One Acre Fund, qui accompagne les petits exploitants agricoles, recrute un superviseur de secteur pour diriger son programme arboricole et de restauration des paysages forestiers dans deux secteurs du Rwanda. Le poste consiste à encadrer une équipe de 10 à 12 superviseurs et agents de terrain, à former les agriculteurs et à coordonner la logistique. Réservé aux citoyens ou résidents permanents rwandais, il se postule en ligne sur le portail officiel de l'organisation avant le 19 février 2027.",
    "lien": "https://job-boards.greenhouse.io/oneacrefundrwanda/jobs/8405525",
    "secteur": "ong",
-   "international": false
+   "international": false,
+   "missions": [
+    "Diriger au quotidien le programme de restauration des paysages forestiers dans deux secteurs : production, distribution et survie des plants.",
+    "Encadrer une équipe de 10 à 12 superviseurs de site et agents de terrain, avec les pépiniéristes sous contrat.",
+    "Coordonner et animer les formations des agriculteurs en agroforesterie et plantation d'arbres indigènes.",
+    "Entretenir les relations avec les autorités locales et les leaders communautaires, gérer la logistique et suivre les données de terrain."
+   ],
+   "profil": [
+    "Licence ou diplôme supérieur en agriculture, agronomie, agroforesterie, développement rural ou domaine voisin.",
+    "1 à 3 ans d'expérience de terrain en agriculture, agroalimentaire, foresterie ou programmes environnementaux.",
+    "Expérience avérée de l'encadrement d'une équipe de 10 à 12 personnes.",
+    "Bases en analyse de données et bonnes capacités de communication ; poste réservé aux citoyens ou résidents permanents du Rwanda."
+   ],
+   "postuler": "Postulez en ligne sur la page carrières One Acre Fund Rwanda avant le 19 février 2027. Les candidatures sont examinées au fil de l'eau : postulez tôt. Contrat de 2 ans.",
+   "conseil": "Les candidatures étant traitées au fur et à mesure, n'attendez pas la date limite. Chiffrez vos résultats : nombre de plants produits ou distribués, taux de survie, taille de l'équipe encadrée."
   },
   {
    "id": "monusco-chauffeur-e",
@@ -10392,7 +10599,22 @@
    "publie": "2026-12-17",
    "description": "INTERSOS, ONG humanitaire, recrute un responsable chargé des subventions et du reporting pour appuyer la conception de propositions de projets, la qualité des rapports et le suivi des subventions. Le poste, de type sans famille, est basé à N'Djamena avec des déplacements dans les zones de mise en œuvre. Pour postuler, utilisez l'annonce officielle sur le portail de recrutement d'INTERSOS avant le 6 janvier 2027.",
    "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b17c70f8cf1aa3d87019ab6/",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Aider à tenir à jour la cartographie et la stratégie des bailleurs, et analyser les appels à propositions (décision Go/No Go).",
+    "Coordonner la rédaction des nouvelles propositions de projets et vérifier la cohérence des chiffres budgétaires.",
+    "Compiler, relire et soumettre à temps des rapports conformes aux exigences d'INTERSOS et des bailleurs.",
+    "Animer les réunions de lancement, de revue et de clôture de projets et former les équipes aux règles des bailleurs.",
+    "Suivre les indicateurs, contrôler la conformité des projets et des partenaires et archiver la documentation."
+   ],
+   "profil": [
+    "Licence en affaires internationales, développement, économie politique internationale ou domaine voisin.",
+    "Au moins 3 ans d'expérience dans les départements programmes du secteur humanitaire.",
+    "Expérience de la gestion de subventions de bailleurs institutionnels (BHA, ECHO, HCR, AICS…).",
+    "Solides compétences en rédaction, gestion du cycle de projet et analyse de données ; français courant."
+   ],
+   "postuler": "Postulez en ligne sur la page carrières d'INTERSOS (offre SR-31-10373) avant le 6 janvier 2027. Prise de poste le 1er février 2027, contrat de 6 mois renouvelable, poste sans famille.",
+   "conseil": "Citez dans votre CV les bailleurs dont vous avez géré les subventions (ECHO, BHA, HCR…) et le nombre de propositions que vous avez fait aboutir : c'est le cœur du poste."
   },
   {
    "id": "pnud-ingenieur-e-en-genie-civil-2-postes",
@@ -11491,7 +11713,21 @@
    "dateLimite": "2027-01-29",
    "publie": "2026-12-21",
    "description": "Expertise France, dans le cadre du projet European Procurement Partnership, recrute un expert en environnement pour appuyer l'évaluation du système national de passation des marchés publics du Sénégal selon le module MAPS APD. La mission, en prestations perlées à distance et à Dakar auprès de l'ARCOP, porte sur les considérations environnementales, sociales et économiques des achats publics. Les candidatures se font exclusivement via le portail officiel de recrutement d'Expertise France.",
-   "lien": "https://expertise-france.gestmax.fr/16958/1/x/fr_FR"
+   "lien": "https://expertise-france.gestmax.fr/16958/1/x/fr_FR",
+   "missions": [
+    "Contribuer à l'évaluation du système sénégalais de marchés publics selon le module MAPS Achats publics durables (octobre 2025).",
+    "Évaluer l'intégration des dimensions environnementales de la durabilité dans les politiques et pratiques d'achat public.",
+    "Apporter sa contribution à la note conceptuelle, au rapport provisoire (matrice d'indicateurs, plan d'action) et au rapport final.",
+    "Travailler en équipe avec trois autres évaluateurs, sous la coordination du chef de mission certifié MAPS, à distance et à Dakar (ARCOP)."
+   ],
+   "profil": [
+    "Master (Bac+5) en économie, administration publique, ingénierie, droit, marchés publics, sciences de l'environnement, développement durable ou domaine voisin.",
+    "Au moins 5 ans d'expérience dans les marchés publics et 2 ans d'échanges avec hauts fonctionnaires, société civile et secteur privé.",
+    "Bonne connaissance de la MAPS et des bonnes pratiques internationales de marchés publics ; connaissance de l'Afrique de l'Ouest appréciée.",
+    "Français courant, solides capacités de rédaction de documents de politique."
+   ],
+   "postuler": "Candidature en ligne sur le portail de recrutement d'Expertise France avant le 29 janvier 2027 à 18 h. Les candidats retenus recevront les termes de référence détaillés pour remettre une offre technique et financière (accord-cadre de prestation individuelle).",
+   "conseil": "Montrez une expérience précise d'achats publics « verts » (critères environnementaux dans un dossier d'appel d'offres, écolabels, coût du cycle de vie) : c'est ce qui distingue l'évaluateur 4 des trois autres."
   },
   {
    "id": "programme-alimentaire-mondial-charge-e-de-budget-et-de-programmation",
@@ -12074,7 +12310,22 @@
    "publie": "2026-12-23",
    "description": "Save the Children Rwanda recrute un chargé de district pour appuyer le projet « Zero Out of School Children », qui vise à ramener les enfants non scolarisés à l'école et à les y maintenir avec le ministère de l'Éducation. Le poste, basé à Kigali et placé sous le coordinateur de district, consiste à animer les activités sur le terrain avec les écoles et les communautés, et à assurer le suivi-évaluation. Les candidatures se font en ligne sur le portail officiel de Save the Children avant le 4 janvier 2027.",
    "lien": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18533",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Représenter le projet « Zero Out of School Children » dans les réunions de district, de secteur et dans les écoles.",
+    "Associer les autorités locales, les écoles, les responsables communautaires et les volontaires à la mise en œuvre.",
+    "Participer aux actions de communication pour le changement de comportement et de plaidoyer.",
+    "Planifier et rapporter les activités, préparer les demandes budgétaires mensuelles et distribuer le matériel aux écoles.",
+    "Appuyer le suivi-évaluation (inscriptions, données, témoignages) et appliquer les règles de sauvegarde de l'enfance."
+   ],
+   "profil": [
+    "Licence en éducation, psychologie ou discipline proche.",
+    "Au moins 2 ans d'expérience avec les autorités de district.",
+    "Expérience avec les communautés, les écoles et les enfants, et en animation de formations.",
+    "Très bonne communication en anglais et en kinyarwanda ; maîtrise de Word, Excel et PowerPoint."
+   ],
+   "postuler": "Postulez en ligne sur le portail carrières de Save the Children avant le 4 janvier 2027.",
+   "conseil": "Donnez un exemple concret d'enfants ramenés à l'école ou de taux d'inscription suivi dans un district : le poste est jugé sur les résultats de scolarisation."
   },
   {
    "id": "medecins-du-monde-belgique-country-program-manager-mali",
@@ -12102,7 +12353,22 @@
    "publie": "2026-12-23",
    "description": "ACTED, ONG humanitaire et de développement très présente en Centrafrique, recrute un Volontaire Sécurité Pays basé à Bangui. Le poste consiste à appuyer le responsable sécurité pays dans l'analyse du contexte, la mise à jour des documents de sécurité et le reporting vers le siège. Pour postuler, il faut passer par le portail officiel de recrutement d'ACTED.",
    "lien": "https://joinus.acted.org/jobs/8906677-republique-centrafricaine-volontaire-securite-pays-bangui",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Collecter l'information (rapports, réseaux sociaux, presse, réunions) et analyser l'évolution du contexte sécuritaire.",
+    "Mettre à jour l'évaluation des risques, les procédures (SOP) et les autres documents de sécurité.",
+    "Contrôler les kits d'hibernation et le plan de sécurité incendie des locaux d'Acted.",
+    "Aider à rédiger le plan national de sécurité, le plan d'hibernation, de relocalisation et d'évacuation et les notices de sécurité par zone.",
+    "Envoyer chaque mois le rapport de sécurité au responsable sécurité pays puis au siège."
+   ],
+   "profil": [
+    "Formation Bac+4/5 en relations ou politique internationales, Sciences Po, école de commerce ou similaire.",
+    "Rigueur, autonomie et bonnes capacités de communication et de reporting.",
+    "Excellent niveau d'anglais écrit et parlé.",
+    "Intérêt pour l'aide d'urgence, le développement et les questions de sécurité ; disponible 6 mois à temps plein."
+   ],
+   "postuler": "Postulez en ligne sur le site de recrutement d'Acted avant le 23 janvier 2027. Volontariat de 6 mois : indemnité de 300 USD par mois, logement, nourriture, transport, visa et assurances pris en charge. Acted ne demande aucun frais de recrutement.",
+   "conseil": "Joignez un court exemple d'analyse de contexte (une page sur la sécurité d'une région que vous connaissez) : c'est l'exercice quotidien du poste."
   },
   {
    "id": "canada-jobbank-50968955",

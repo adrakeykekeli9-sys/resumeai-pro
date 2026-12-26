@@ -17,7 +17,21 @@
   "description": "Expertise France, under the European Procurement Partnership project, is recruiting an environment expert to support the assessment of Senegal's national public procurement system against the MAPS APD module. The mission, carried out in staggered assignments remotely and in Dakar with ARCOP, focuses on the environmental, social and economic dimensions of public procurement. Applications must be submitted exclusively through Expertise France's official recruitment portal.",
   "niveau": "Environment expert with expertise in sustainable public procurement and MAPS assessment; detailed profile in the terms of reference",
   "financement": "Service contract, individual expertise under a framework agreement with subsequent contracts; remuneration not specified in the announcement",
-  "pays": "Senegal (Dakar)"
+  "pays": "Senegal (Dakar)",
+  "missions": [
+   "Contribute to the assessment of Senegal's public procurement system under the MAPS Sustainable Public Procurement module (October 2025).",
+   "Assess how environmental sustainability is built into public procurement policies and practices.",
+   "Contribute to the concept note, the draft report (indicator matrix, action plan) and the final report.",
+   "Work with three other assessors under the MAPS-certified team leader, remotely and in Dakar (ARCOP)."
+  ],
+  "profil": [
+   "Master's degree in economics, public administration, engineering, law, procurement, environmental sciences, sustainable development or a related field.",
+   "At least 5 years in public procurement and 2 years working with senior officials, civil society and the private sector.",
+   "Good knowledge of MAPS and international procurement good practice; knowledge of West Africa is an asset.",
+   "Fluent French and strong policy-writing skills."
+  ],
+  "postuler": "Apply online on the Expertise France recruitment portal by 29 January 2027, 6 pm. Shortlisted candidates receive detailed terms of reference to submit a technical and financial offer (framework contract for individual expertise).",
+  "conseil": "Show specific green procurement experience (environmental criteria in tender documents, ecolabels, life-cycle costing): that is what sets assessor 4 apart from the other three."
  },
  "expertise-france-raf-rwanda": {
   "titre": "Administrative and Financial Manager, PIU",
@@ -425,12 +439,6 @@
   "financement": "Full-time (salary not specified in the announcement)",
   "pays": "Central African Republic (Bangui)"
  },
- "mdm-charge-projet-medical-kabo-rca": {
-  "titre": "Medical project manager in Kabo, Médecins du Monde",
-  "description": "Médecins du Monde is hiring a medical project manager for its Kabo base in Ouham, Central African Republic, opened in 2026 with DG ECHO funding. The role covers coordinating medical activities in 6 health facilities, supervising national teams and responding to health emergencies. Expatriate fixed-term contract starting as soon as possible until 31 May 2027; apply on Médecins du Monde's official website.",
-  "niveau": "Medical profile with humanitarian project management experience",
-  "financement": "€3,392 gross per month, 10% expatriation bonus, housing and travel covered"
- },
  "ocha-mali-volontaires-des-nations-unies-agent-d-information-publique": {
   "titre": "Public Information Officer",
   "description": "OCHA Mali, the humanitarian affairs coordination office, is recruiting a Public Information Officer based in Bamako for a 12-month UN Volunteer assignment starting 4 January 2027. The role covers humanitarian situation reporting, production of communication materials, media relations and the office's web and social media presence. Applications must be submitted through the official United Nations Volunteers portal.",
@@ -540,7 +548,22 @@
   "description": "ACTED, a major humanitarian and development NGO present in the Central African Republic, is recruiting a Country Security Volunteer based in Bangui. The role involves supporting the country security manager with context analysis, updating security documents and reporting to headquarters. Applicants must apply through ACTED's official recruitment portal.",
   "niveau": "University degree in international relations or political science, Sciences Po, business school or similar, with a humanitarian and development profile and an active awareness of climate and environmental issues",
   "financement": "Not specified in the advertisement",
-  "pays": "Central African Republic (Bangui)"
+  "pays": "Central African Republic (Bangui)",
+  "missions": [
+   "Gather information (reports, social media, press, meetings) and analyse changes in the security context.",
+   "Update the risk assessment, SOPs and other security documents.",
+   "Check hibernation kits and the fire safety plan in Acted premises.",
+   "Help draft the national security plan, the hibernation/relocation/evacuation plan and area security notices.",
+   "Send the monthly security report to the country security manager and headquarters."
+  ],
+  "profil": [
+   "Master's-level degree (4–5 years) in international relations or politics, political science, business school or similar.",
+   "Rigorous, autonomous, with strong communication and reporting skills.",
+   "Excellent written and spoken English.",
+   "Interest in emergency aid, development and security issues; available full time for 6 months."
+  ],
+  "postuler": "Apply online on the Acted recruitment site by 23 January 2027. 6-month volunteer post: USD 300 monthly allowance, housing, food, travel, visa and insurance covered. Acted charges no recruitment fees.",
+  "conseil": "Attach a short context analysis (one page on the security of a region you know): it is the daily exercise of the job."
  },
  "unops-rca-chef-projet-bangui": {
   "titre": "Project Manager",
@@ -1333,7 +1356,22 @@
   "titre": "Chief, Child Survival, Well-being and Development (P-5)",
   "description": "UNICEF Chad is recruiting a Chief of the child survival, well-being and development pillar (P-5) in N'Djamena. The role leads a multisectoral team covering health, nutrition, WASH and child protection. Apply online on the UNICEF careers portal before 29 December 2026.",
   "niveau": "Advanced university degree in social sciences or public policy and at least 10 years of management and technical leadership; fluent French and English",
-  "financement": "Full-time fixed-term contract, UN international salary scale (P-5)"
+  "financement": "Full-time fixed-term contract, UN international salary scale (P-5)",
+  "missions": [
+   "Provide strategic leadership and technical direction for the Child Survival, Wellbeing and Development pillar.",
+   "Design and plan integrated programmes in health, nutrition, WASH, child protection and social and behaviour change.",
+   "Manage the multisectoral team, monitor implementation and report on results.",
+   "Lead advocacy and build partnerships with government and partners.",
+   "Drive innovation, knowledge management and capacity building."
+  ],
+  "profil": [
+   "Advanced university degree in social sciences, international relations, public or social policy, sociology, community development or a relevant technical field.",
+   "At least 10 years combining management and technical leadership in international development, partly in developing countries.",
+   "Programme management, monitoring and evaluation and partnership skills; fragile or humanitarian experience is an asset.",
+   "Fluency in French and English required."
+  ],
+  "postuler": "Apply online at jobs.unicef.org (job no. 139182) by 29 December 2026.",
+  "conseil": "The deadline is very close: apply now. Show experience of multisector programmes (health, nutrition, WASH) delivered together in one area, which is the convergence approach required."
  },
  "ecobank-togo-drh": {
   "titre": "Head of Human Resources",
@@ -1560,7 +1598,22 @@
   "description": "Médecins du Monde is recruiting a Medical Project Officer for its new base in Kabo, Central African Republic, supporting six health facilities including a secondary hospital. The role involves steering medical activities, supervising national teams and strengthening the local health system, with living conditions on a basic field base. Applications are submitted through the association's official portal before 26 February 2027.",
   "niveau": "Doctor of Medicine, midwife or nurse, with proven experience managing or coordinating medical projects in humanitarian settings",
   "financement": "Fixed-term contract until 31 May 2027, expatriate position; 3,392 EUR gross per month, 10% expatriation allowance, 13th month after 6 months of service",
-  "pays": "Central African Republic (Kabo)"
+  "pays": "Central African Republic (Kabo)",
+  "missions": [
+   "Plan, coordinate and supervise all medical activities of the Kabo project and track its objectives.",
+   "Support the rehabilitation of the six supported health facilities, including the secondary hospital, and enforce protocols and infection prevention.",
+   "Supervise national medical teams and roll out capacity-building plans.",
+   "Ensure availability of drugs and equipment, analyse medical data and prepare epidemic response.",
+   "Represent the project with health authorities and partners."
+  ],
+  "profil": [
+   "Medical doctor, midwife or nurse; training in public health, tropical medicine or health project management is an asset.",
+   "Proven experience managing or coordinating medical projects in humanitarian, fragile or remote settings.",
+   "Experience supervising multidisciplinary medical teams and reviving health facilities.",
+   "Fluent French, English an asset; experience in Central Africa is a plus."
+  ],
+  "postuler": "Apply online on the Médecins du Monde Workable page by 26 February 2027. Fixed-term contract until 31 May 2027, unaccompanied post, gross monthly salary EUR 3,392, 10% expatriation allowance, travel, visas and vaccines covered.",
+  "conseil": "The project covers six ECHO-funded health facilities: cite a facility you revived or reorganised, with a before/after indicator (consultations, stock-outs, referrals)."
  },
  "center-for-civilians-in-conflict-charge-e-de-suivi-evaluation-redevabi": {
   "titre": "Monitoring, Evaluation, Accountability and Learning (MEAL) Officer",
@@ -4775,7 +4828,22 @@
   "titre": "Chief of Inclusive Quality Education (P-5)",
   "description": "UNICEF is recruiting a Chief of Inclusive Quality Education (P-5) in N'Djamena to lead UNICEF Chad's education pillar. The goal: getting girls, children with disabilities, refugees and children in remote areas into school and keeping them there. Apply online on the UNICEF careers portal before 29 December 2026.",
   "niveau": "Advanced university degree in education or a related field and at least 10 years of international experience; fluent French and English",
-  "financement": "Fixed-term contract, UN international salary scale (P-5)"
+  "financement": "Fixed-term contract, UN international salary scale (P-5)",
+  "missions": [
+   "Lead UNICEF Chad's Inclusive Quality Education pillar and its multisectoral team.",
+   "Design and plan programmes so that girls, children with disabilities, refugees, displaced and nomadic children access and complete school.",
+   "Manage implementation and results monitoring, including field office support.",
+   "Lead advocacy, sector coordination and resource mobilisation.",
+   "Drive innovation, knowledge management and capacity building in education."
+  ],
+  "profil": [
+   "Advanced university degree in education, education planning, curriculum, social sciences, international development, public policy or economics.",
+   "At least 10 years of international experience in education programming, policy or systems, including crisis, displacement or climate-affected settings.",
+   "Expertise in inclusive education, foundational learning and education in emergencies.",
+   "Fluency in French and English required."
+  ],
+  "postuler": "Apply online at jobs.unicef.org (job no. 139181) by 29 December 2026.",
+  "conseil": "The deadline is very close: apply now. Cite measured learning outcomes (reading, numeracy) from a programme you led in a crisis area."
  },
  "wv-suivi-bien-etre-enfant-rdc": {
   "titre": "Child Well-being Tracking Officer, Kinshasa / Ngandu",
@@ -4788,7 +4856,22 @@
   "description": "INTERSOS, a humanitarian NGO, is recruiting a grants and reporting manager to support project proposal development, report quality and grant management. The post, without family accompaniment, is based in N'Djamena with travel to project implementation areas. To apply, use the official listing on the INTERSOS recruitment portal before 6 January 2027.",
   "niveau": "Profile not detailed in the excerpt: experience in grant management, project design and reporting for humanitarian donors (see the listing for details)",
   "financement": "6-month renewable contract, expected start date 01/02/2027 (salary not stated)",
-  "pays": "Chad (N'Djamena)"
+  "pays": "Chad (N'Djamena)",
+  "missions": [
+   "Help keep the donor mapping and strategy up to date and analyse calls for proposals (Go/No Go).",
+   "Coordinate the drafting of new project proposals and check consistency of budget figures.",
+   "Compile, review and submit timely reports that meet INTERSOS and donor requirements.",
+   "Run project kick-off, review and close-out meetings and brief teams on donor rules.",
+   "Monitor indicators, carry out compliance checks on projects and partners and archive documentation."
+  ],
+  "profil": [
+   "Bachelor's degree in international affairs, development, international political economy or a related field.",
+   "At least 3 years of experience in humanitarian programme departments.",
+   "Experience managing institutional donor grants (BHA, ECHO, UNHCR, AICS…).",
+   "Strong writing, project cycle management and data analysis skills; fluent French."
+  ],
+  "postuler": "Apply online on the INTERSOS careers page (vacancy SR-31-10373) by 6 January 2027. Start date 1 February 2027, 6-month renewable contract, non-family duty station.",
+  "conseil": "List in your CV the donors whose grants you managed (ECHO, BHA, UNHCR…) and how many proposals you got funded: that is the core of the job."
  },
  "center-for-civilians-in-conflict-charge-e-de-l-administration-et-des-f": {
   "titre": "Finance and Administration Officer, Wu'n Sina Sinru project",
@@ -4999,7 +5082,22 @@
   "description": "Save the Children Rwanda is recruiting a District Officer to support the \"Zero Out of School Children\" project, which works with the Ministry of Education to help out-of-school children enrol and stay in school. Based in Kigali and reporting to the district coordinator, the role involves implementing activities on the ground with schools and communities, and supporting monitoring and evaluation. Applications are submitted online through Save the Children's official portal before 4 January 2027.",
   "niveau": "Bachelor's degree in education, psychology or a related field, at least 2 years of experience with district authorities, strong English and Kinyarwanda skills",
   "financement": "",
-  "pays": "Rwanda (Kigali)"
+  "pays": "Rwanda (Kigali)",
+  "missions": [
+   "Represent the Zero Out of School Children project in district and sector meetings and in schools.",
+   "Involve local authorities, schools, community leaders and volunteers in implementation.",
+   "Take part in social and behaviour change communication and advocacy.",
+   "Plan and report on activities, prepare monthly budget requests and distribute materials to schools.",
+   "Support MEAL (enrolment tracking, data, success stories) and apply child safeguarding policies."
+  ],
+  "profil": [
+   "Bachelor's degree in education, psychology or a related field.",
+   "At least 2 years of experience working with district authorities.",
+   "Experience with communities, schools and children, and in facilitating training.",
+   "Excellent communication in English and Kinyarwanda; Word, Excel and PowerPoint skills."
+  ],
+  "postuler": "Apply online on the Save the Children careers portal by 4 January 2027.",
+  "conseil": "Give a concrete example of children brought back to school or enrolment you tracked in a district: the job is judged on enrolment results."
  },
  "canada-jobbank-50702182": {
   "titre": "Restaurant Cook, Drummondville (Quebec)",
@@ -5696,7 +5794,21 @@
   "description": "One Acre Fund, which supports smallholder farmers, is hiring a sector supervisor to lead its tree-planting and forest landscape restoration programme in two sectors of Rwanda. The role involves managing a team of 10 to 12 site supervisors and field agents, training farmers and coordinating logistics. Open only to Rwandan citizens or permanent residents, it is applied for online through the organization's official portal before 19 February 2027.",
   "niveau": "Bachelor's or higher degree in agriculture, agronomy, agroforestry, rural development or a related field, with 1 to 3 years of relevant field experience and proven team management experience",
   "financement": "2-year fixed-term contract, health insurance and paid leave",
-  "pays": "Rwanda (Bugesera, Karongi, Nyamasheke, Rwamagana)"
+  "pays": "Rwanda (Bugesera, Karongi, Nyamasheke, Rwamagana)",
+  "missions": [
+   "Lead day-to-day forest landscape restoration in two sectors: seedling production, distribution and survival.",
+   "Manage a team of 10 to 12 site supervisors and field officers, working with contracted nursery growers.",
+   "Coordinate and deliver farmer training in agroforestry and native tree planting.",
+   "Build relations with local authorities and community leaders, manage logistics and track field data."
+  ],
+  "profil": [
+   "Bachelor's or higher degree in agriculture, agronomy, agroforestry, rural development or a related field.",
+   "1 to 3 years of field experience in agriculture, agribusiness, forestry or environmental programmes.",
+   "Proven experience managing a team of 10 to 12 people.",
+   "Basic data skills and strong communication; open to Rwandan citizens or permanent residents only."
+  ],
+  "postuler": "Apply online on the One Acre Fund Rwanda careers page by 19 February 2027. Applications are reviewed on a rolling basis: apply early. 2-year contract.",
+  "conseil": "Applications are reviewed as they arrive, so do not wait for the deadline. Quantify your results: seedlings produced or distributed, survival rate, size of team managed."
  },
  "fondation-jacobs-en-partenariat-avec-le-cifar-bourse-de-recherche-pour": {
   "titre": "Research fellowship for early-career researchers on child and youth learning",
@@ -6152,7 +6264,22 @@
   "titre": "Nutrition Specialist (NO-3)",
   "description": "UNICEF Nigeria is recruiting a Nutrition Specialist (NO-3) in Abuja to improve the diets of children, adolescents and women, especially during the first 1,000 days. This is a national officer post: UNICEF does not facilitate visas or work permits. Apply online before 28 December 2026.",
   "niveau": "Advanced university degree in nutrition or public health and at least 5 years in nutrition programmes; English required",
-  "financement": "364-day temporary appointment, UN national salary scale (NO-3); no visa or work permit facilitated"
+  "financement": "364-day temporary appointment, UN national salary scale (NO-3); no visa or work permit facilitated",
+  "missions": [
+   "Support design and planning of diets and nutrition practices programmes, with a focus on the First 1,000 Days.",
+   "Monitor implementation and scale-up: maternal nutrition, infant and young child feeding, complementary feeding.",
+   "Provide technical support on food fortification, nutritious first foods and food quality and safety.",
+   "Strengthen food systems so nutritious diets are more available and affordable.",
+   "Lead coordination, advocacy, partnerships and knowledge management."
+  ],
+  "profil": [
+   "Advanced university degree in nutrition, public health nutrition, public health, behavioural sciences, food systems or food science.",
+   "At least 5 years in nutrition programming (maternal and child nutrition, complementary feeding, dietary diversity, behaviour change).",
+   "Experience working with government on policy and managing donor-funded programmes.",
+   "English required; 364-day national post (NO-3)."
+  ],
+  "postuler": "Apply online at jobs.unicef.org by 28 December 2026. National post open to candidates eligible in Nigeria.",
+  "conseil": "Last call: apply today. Show programme data you used to adjust an intervention (for example a measured rise in exclusive breastfeeding or dietary diversity)."
  },
  "expertise-france-charge-e-de-securite-reseau-grand-sahel-afrique-du-no": {
   "titre": "Network Security Officer, Greater Sahel and North Africa (VIA)",
@@ -6763,5 +6890,112 @@
   "niveau": "Bachelor's degree and 3 to 5 years of experience in communications or public relations; English required, French an asset; emergency or UN experience an advantage",
   "financement": "12-month UN International Volunteer assignment (remuneration not specified in the announcement)",
   "pays": "Congo (Brazzaville)"
+ },
+ "onu-gabon-consultant-audiovisuel-infographie-libreville": {
+  "titre": "National Consultant, audiovisual production and infographics, UN Gabon, Libreville",
+  "organisme": "United Nations Resident Coordinator System (Resident Coordinator Office, Gabon)",
+  "description": "The UN Resident Coordinator Office in Gabon is hiring a national consultant for audiovisual production and infographics in Libreville, for three months. The consultant designs the layout, infographics and videos of the UN Gabon 2026 Annual Results Report. National consultancy in French, apply by 5 January 2027.",
+  "niveau": "Secondary school diploma and 3 years of audiovisual communication experience",
+  "missions": [
+   "Propose the visual identity and mock-up of the 2026 Annual Results Report, then produce its full layout.",
+   "Design infographics, pictograms and data visualisations of results by strategic priority.",
+   "Produce a video presenting the report, a video of the Resident Coordinator, digital cards and QR codes.",
+   "Create launch materials: brochure, posters, roll-up banners, web banners and social media visuals.",
+   "Cover country team activities in photo and video and hand over all archived source files."
+  ],
+  "profil": [
+   "Secondary school diploma or equivalent.",
+   "At least 3 years of experience in audiovisual and written communication, photography or a related field.",
+   "Excellent command of design and editing software (Adobe suite or similar) and digital cameras.",
+   "French required, English desirable; experience with a UN agency is an asset."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290605 by 5 January 2027. Include a link to your portfolio (layouts, infographics, videos).",
+  "conseil": "The panel will judge your work: prepare an online portfolio with a laid-out annual report, two infographics and a short institutional video, stating the software used and production time for each."
+ },
+ "hcdh-consultant-genre-droits-humains-droit-coutumier-corne-afrique": {
+  "titre": "Gender and Human Rights Consultant: customary law in the Horn of Africa, OHCHR",
+  "organisme": "OHCHR (Office of the United Nations High Commissioner for Human Rights)",
+  "pays": "Kenya (Nairobi, home-based)",
+  "description": "The Office of the High Commissioner for Human Rights (OHCHR) is hiring a home-based Gender and Human Rights Consultant for two months, attached to Nairobi. The consultant carries out a desk review of the Madqa, the Afar oral customary law, and its consistency with international human rights standards. Open to all nationalities, in English or French, apply by 4 January 2027.",
+  "niveau": "Master's degree in law, human rights, political science or social sciences and 5 years of experience",
+  "missions": [
+   "Carry out a full review of national laws, case law, customary frameworks and literature on the topic.",
+   "Map the customary system: how it works, its actors and its links with the formal justice system.",
+   "Compare customary norms and practices with international and regional human rights obligations.",
+   "Identify where customary law protects rights and where it raises concerns, notably for women.",
+   "Make practical recommendations for human rights-compliant customary governance frameworks."
+  ],
+  "profil": [
+   "Master's degree in law, human rights, political science, social sciences, anthropology or a related field.",
+   "At least 5 years of research or analysis on human rights, customary justice or legal pluralism.",
+   "Good knowledge of the legal and social context of the Horn of Africa.",
+   "English or French required; Somali, Afar or Arabic desirable; UN experience is an asset."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290764 by 4 January 2027. Two-month home-based assignment.",
+  "conseil": "Highlight published research on legal pluralism or traditional justice (Xeer, Madqa or a similar African system) and show you can read a custom through a gender-equality lens."
+ },
+ "pnue-consultant-mobilisation-ressources-ecosystemes": {
+  "titre": "Resource Mobilisation Consultant, Ecosystems Division, UNEP",
+  "organisme": "UNEP (United Nations Environment Programme)",
+  "pays": "Kenya (Nairobi, home-based)",
+  "description": "UNEP is hiring a home-based Resource Mobilisation Consultant for its Ecosystems Division for three months, attached to Nairobi. The consultant assesses current funding, maps donors and drafts the Division's resource mobilisation strategy and action plan. Open to all nationalities, English required, apply by 16 January 2027.",
+  "niveau": "Master's degree in public policy, management, finance or public relations and 10 years of experience",
+  "missions": [
+   "Review the Division's funding portfolio, donors, practices and fundraising results.",
+   "Map relevant bilateral, multilateral, philanthropic, private and innovative financing.",
+   "Consult branch chiefs and programme leads to identify needs and priorities.",
+   "Draft the resource mobilisation strategic approach and an action plan with indicators.",
+   "Present findings to leadership and integrate feedback into final deliverables."
+  ],
+  "profil": [
+   "Master's degree in public policy, business administration, finance, philanthropic studies or public relations (a bachelor's with two more years of experience may be accepted).",
+   "At least 10 years in resource mobilisation, donor relations or partnerships.",
+   "Track record of leading funding proposals above USD 10 million and securing funds from governments, development banks, foundations or companies.",
+   "Experience with international organisations required; English required; biodiversity finance is an asset."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290196 by 16 January 2027. Three-month home-based assignment.",
+  "conseil": "The USD 10 million threshold is eliminatory: list two or three proposals you led in your profile, with donor, amount secured and year."
+ },
+ "pnue-senior-evaluation-officer-p5-nairobi": {
+  "titre": "Senior Evaluation Officer (P-5), UNEP, Nairobi",
+  "organisme": "UNEP (United Nations Environment Programme)",
+  "description": "UNEP is hiring a Senior Evaluation Officer (P-5) in Nairobi for its Evaluation Office. The officer designs impact evaluation methods, leads major strategic evaluations and spreads their lessons across the organisation. Open to all nationalities, English required and French desirable, apply by 16 January 2027.",
+  "niveau": "Master's degree in environment, natural resources or development planning and 10 years of experience",
+  "missions": [
+   "Monitor emerging UNEP issues and contribute to evaluation planning and the Office's performance indicators.",
+   "Design impact evaluation methods and build a portfolio of evaluations measuring value for money.",
+   "Lead the evaluation of the Medium-Term Strategy and thematic sub-programmes, and keep the evaluation manual up to date.",
+   "Organise uptake of findings and recommendations: knowledge products, events, website.",
+   "Select evaluation consultants, prepare budgets and timelines and supervise teams."
+  ],
+  "profil": [
+   "Master's degree in natural resources, environmental sciences, development planning or a related field (a bachelor's with two more years of experience may be accepted).",
+   "At least 10 years in evaluation and programme management in complex socio-economic settings, including 5 years leading teams.",
+   "Experience evaluating capacity development projects required; knowledge of UNEG norms and standards is an asset.",
+   "English required, French desirable."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 286951 by 16 January 2027.",
+  "conseil": "Give a quantified example of an impact evaluation you led (budget, method, recommendations adopted): the job is first about rigorous methods and real use of results."
+ },
+ "onu-habitat-consultant-national-sante-urbaine-le-caire": {
+  "titre": "National Consultant on urban health, UN-Habitat, Cairo",
+  "organisme": "UN-Habitat (United Nations Human Settlements Programme)",
+  "pays": "Egypt (Cairo)",
+  "description": "UN-Habitat is hiring a national urban health consultant in Cairo for nine months. The consultant defines indicators and standards for healthy, sustainable cities in Egypt, starting with a desk review followed by targeted field research. National consultancy, English and Arabic required, apply by 7 January 2027.",
+  "niveau": "Master's degree in urban planning, urban health or public health and 5 years of experience",
+  "missions": [
+   "Identify international benchmark indicators and standards for urban health and environment.",
+   "Compare Egypt's situation with these benchmarks using official data and sector studies.",
+   "Carry out targeted field research to fill gaps in available data.",
+   "Propose standards, indicators or guidelines for healthy, sustainable and resilient cities."
+  ],
+  "profil": [
+   "Master's degree in urban planning, urban health, urban development, public health or environmental planning (a bachelor's with two more years of experience may be accepted).",
+   "At least 5 years in urban planning, sustainable urban development, healthy cities or urban policy.",
+   "Experience developing urban standards, indicators or strategic frameworks required.",
+   "English and Arabic required."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291018 by 7 January 2027. Nine-month national consultancy in Cairo.",
+  "conseil": "Cite a set of urban indicators you built or adapted (data sources, number of indicators, authority that adopted it): it is exactly the expected deliverable."
  }
 }
