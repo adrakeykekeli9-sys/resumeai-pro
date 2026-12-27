@@ -23,6 +23,9 @@ const OUT = "dist";
 
 const data = JSON.parse(fs.readFileSync("data/offres.json", "utf8"));
 const PROG = fs.existsSync("data/programmes.json") ? JSON.parse(fs.readFileSync("data/programmes.json", "utf8")).destinations : [];
+// Rubrique « Emplois avec visa » : offres collectées par scripts/visa_jobs.py (Himalayas, Jobicy, Adzuna…).
+const VISA = fs.existsSync("data/visa.json") ? JSON.parse(fs.readFileSync("data/visa.json", "utf8")) : { maj: null, offres: [] };
+const VISA_OPEN = (VISA.offres || []).filter((o) => !o.expire || o.expire >= new Date().toISOString().slice(0, 10));
 let LANG = "fr";
 const t = (fr, en) => (LANG === "en" ? en : fr);
 const EN = fs.existsSync("data/offres_en.json") ? JSON.parse(fs.readFileSync("data/offres_en.json", "utf8")) : {};
@@ -129,6 +132,10 @@ ul.recruteurs{list-style:none;padding:0;columns:2 260px;gap:18px}ul.recruteurs l
 .pays h2.second{margin-top:14px}.pays .abroad{background:#fff;color:#13211D;border:2px solid #13211D}
 nav.top a.cv-link{background:#F2B734;color:#1b1200;padding:2px 10px;border-radius:999px;opacity:1}
 .prog{background:var(--surface);border:1px solid var(--line);border-left:5px solid #F2B734;border-radius:14px;padding:16px 18px;margin:14px 0}.prog h3{font-family:var(--display);margin:0 0 4px;font-size:1.15rem}.prog p.pub{margin:0 0 8px;color:var(--muted)}
+.visa-alert{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--urgent-soft);border:2px solid var(--urgent);border-radius:14px;padding:16px 18px;margin:0 0 18px}.visa-alert .ico{font-size:2rem;line-height:1}.visa-alert h2{margin:0 0 6px;color:var(--urgent);font-family:var(--display);font-size:1.15rem}.visa-alert ul{margin:6px 0 0;padding-left:18px}
+.vcard .src{font-size:.82rem;color:var(--muted)}.vcard .src a{color:var(--muted)}.vcard .fcfa{display:inline-block;background:var(--gold-soft);color:var(--gold);font-weight:700;border-radius:8px;padding:2px 8px;margin-left:4px}
+.adz{display:inline-flex;align-items:center;justify-content:center;min-width:116px;min-height:23px;padding:2px 8px;border-radius:4px;background:#e8f3ff;color:#0a4b8f;font:800 .9rem var(--body);text-decoration:none}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}.guide-grid a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--fg)}.guide-grid a:hover{border-color:var(--brand)}.guide-grid b{font-family:var(--display);display:block;margin:4px 0}.guide-grid span{color:var(--muted);font-size:.92rem}
 .dest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}.dest-grid a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--fg)}.dest-grid a:hover{border-color:var(--brand)}.dest-grid .flag{font-size:2rem;display:block}.dest-grid b{font-family:var(--display);font-size:1.1rem}
 .cv-hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}.cv-box{border-radius:14px;padding:18px 20px}.cv-box.cand{background:var(--emploi-soft)}.cv-box.rh{background:var(--bourse-soft)}.cv-box h2{margin-top:0}
 .promo{display:grid;grid-template-columns:1.15fr 1fr;gap:0;border-radius:18px;overflow:hidden;margin:22px 0;background:radial-gradient(120% 140% at 0% 0%,#1d5a46 0%,#0B2A24 60%);color:#fff;box-shadow:0 10px 30px rgba(11,42,36,.25)}
@@ -226,10 +233,10 @@ ${(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []).map((j) => `<script 
 </head>
 <body>
 <header class="site"><div class="wrap"><a class="logo" href="/">${LOGO} ${NAME}</a>
-<nav class="top" aria-label="${t("Menu principal", "Main menu")}"><a href="/bourses/">${t("Bourses", "Scholarships")}</a><a href="/emplois/">${t("Emplois", "Jobs")}</a><a href="/stages/">${t("Stages", "Internships")}</a><a href="/formations/">${t("Formations", "Training")}</a><a href="/concours/">${t("Concours", "Competitions")}</a><a href="/ong/">${t("ONG", "NGOs")}</a><a href="/consultances/">${t("Consultances", "Consultancies")}</a><a href="/international/">International</a><a href="/etranger/">${t("Travailler à l'étranger", "Work abroad")}</a><a href="/outil-cv/" class="cv-link">${t("Outil CV", "CV tool")}</a><a href="/guides/">${t("Conseils", "Advice")}</a>${LANG === "fr" ? '<a href="/whatsapp/" class="wa-link">Message du jour</a>' : ""}${sw}</nav></div></header>
+<nav class="top" aria-label="${t("Menu principal", "Main menu")}"><a href="/bourses/">${t("Bourses", "Scholarships")}</a><a href="/emplois/">${t("Emplois", "Jobs")}</a><a href="/stages/">${t("Stages", "Internships")}</a><a href="/formations/">${t("Formations", "Training")}</a><a href="/concours/">${t("Concours", "Competitions")}</a><a href="/ong/">${t("ONG", "NGOs")}</a><a href="/consultances/">${t("Consultances", "Consultancies")}</a><a href="/international/">International</a><a href="/emplois-avec-visa/">${t("Emplois avec visa", "Visa jobs")}</a><a href="/etranger/">${t("Travailler à l'étranger", "Work abroad")}</a><a href="/outil-cv/" class="cv-link">${t("Outil CV", "CV tool")}</a><a href="/guides/">${t("Conseils", "Advice")}</a>${LANG === "fr" ? '<a href="/whatsapp/" class="wa-link">Message du jour</a>' : ""}${sw}</nav></div></header>
 ${body}
 <footer class="site"><div class="wrap">
-<nav aria-label="${t("Pages du site", "Site pages")}"><a href="/a-propos/">${t("À propos", "About")}</a><a href="/a-propos/#verification">${t("Comment nous vérifions les offres", "How we check offers")}</a><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Éviter les arnaques", "Avoid scams")}</a><a href="/recruteurs/">${t("Qui recrute ?", "Who is hiring?")}</a><a href="/contact/">Contact</a><a href="/confidentialite/">${t("Confidentialité et cookies", "Privacy and cookies")}</a><a href="/mentions-legales/">${t("Mentions légales", "Legal notice")}</a><a href="/guides/">${t("Conseils", "Advice")}</a><a href="${LINKEDIN}" rel="noopener" target="_blank">${t("Groupe LinkedIn", "LinkedIn group")}</a>${FACEBOOK ? `<a href="${FACEBOOK}" rel="me noopener" target="_blank">Facebook</a>` : ""}</nav>
+<nav aria-label="${t("Pages du site", "Site pages")}"><a href="/a-propos/">${t("À propos", "About")}</a><a href="/a-propos/#verification">${t("Comment nous vérifions les offres", "How we check offers")}</a><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Éviter les arnaques", "Avoid scams")}</a><a href="/recruteurs/">${t("Qui recrute ?", "Who is hiring?")}</a><a href="/emplois-avec-visa/">${t("Emplois avec visa parrainé", "Visa-sponsored jobs")}</a><a href="/contact/">Contact</a><a href="/confidentialite/">${t("Confidentialité et cookies", "Privacy and cookies")}</a><a href="/mentions-legales/">${t("Mentions légales", "Legal notice")}</a><a href="/guides/">${t("Conseils", "Advice")}</a><a href="${LINKEDIN}" rel="noopener" target="_blank">${t("Groupe LinkedIn", "LinkedIn group")}</a>${FACEBOOK ? `<a href="${FACEBOOK}" rel="me noopener" target="_blank">Facebook</a>` : ""}</nav>
 ${COUNTRY_PAGES.length ? `<nav aria-label="${t("Offres par pays", "Jobs by country")}">${t("Offres par pays", "Jobs by country")} : ${COUNTRY_PAGES.map((c) => `<a href="/pays/${c.slug}/">${esc(cname(c.name))}</a>`).join("")}</nav>` : ""}
 <div><b>${t("Une opportunité peut changer une vie.", "One opportunity can change a life.")}</b></div>
 <div><b>${NAME}</b> ${t("recense chaque jour des offres d'emploi, de stage et des bourses d'études ouvertes aux jeunes et aux professionnels d'Afrique francophone. Service gratuit : postuler ne doit jamais coûter d'argent.", "(\"Job Opportunities\") lists, every day, jobs, internships and scholarships open to young people and professionals in Africa and abroad. Free service: applying should never cost money.")}</div>
@@ -329,6 +336,7 @@ function countryBar(current) {
   const link = (href, cls, label, n) => `<li><a class="${cls}" href="${href}"${href === current ? ' aria-current="page"' : ""}>${label} <b>${n}</b></a></li>`;
   return `<nav class="pays" aria-label="${t("Offres par pays", "Jobs by country")}"><div class="wrap"><h2>🌍 ${t("Choisissez votre pays", "Choose your country")}</h2><ul>
 ${link("/international/", "intl", "🌐 International", nIntl)}
+<li><a class="intl" href="/emplois-avec-visa/"${current === "/emplois-avec-visa/" ? ' aria-current="page"' : ""}>🛂 ${t("Avec visa parrainé", "Visa sponsored")}</a></li>
 ${COUNTRY_PAGES.map((c, i) => link(`/pays/${c.slug}/`, `c${i % 10}`, esc(cname(c.name)), c.count)).join("\n")}
 </ul>
 ${PROG.length ? `<h2 class="second">✈️ ${t("Travailler à l'étranger : programmes officiels de recrutement", "Work abroad: official recruitment programmes")}</h2><ul>${PROG.map((p) => `<li><a class="abroad" href="/etranger/${p.slug}/"${`/etranger/${p.slug}/` === current ? ' aria-current="page"' : ""}>${p.drapeau} ${esc(PT(p, "nom"))}</a></li>`).join("")}</ul>` : ""}
@@ -618,6 +626,66 @@ ${p.portails ? `<h2 style="font-family:var(--display);margin:22px 0 10px">🔎 $
     }
   }
 
+  // ─── Emplois avec visa parrainé ───
+  // Offres relayées depuis des API publiques : jamais de page propre ni de données JobPosting (conditions Himalayas),
+  // lien visible vers la source, bouton « Postuler » = lien de candidature fourni par la source.
+  {
+    const VREG = [["uk", "🇬🇧", "Royaume-Uni", "United Kingdom"], ["usa", "🇺🇸", "États-Unis", "United States"], ["canada", "🇨🇦", "Canada", "Canada"], ["europe", "🇪🇺", "Europe", "Europe"], ["oceanie", "🇦🇺", "Australie et Nouvelle-Zélande", "Australia and New Zealand"], ["golfe", "🌙", "Pays du Golfe", "Gulf countries"], ["monde", "🌐", "Télétravail, monde entier", "Remote, worldwide"], ["autres", "🌍", "Autres pays", "Other countries"]];
+    const SRC = { reed: ["Reed", "https://www.reed.co.uk/"], himalayas: ["Himalayas", "https://himalayas.app/"], jobicy: ["Jobicy", "https://jobicy.com/"], adzuna: ["Adzuna", "https://www.adzuna.co.uk/"], arbeitnow: ["Arbeitnow", "https://www.arbeitnow.com/"] };
+    const ADZ_DOM = { gb: "co.uk", us: "com", ca: "ca", au: "com.au", nz: "co.nz", de: "de", nl: "nl", at: "at", be: "be", fr: "fr", ch: "ch", pl: "pl", sg: "sg" };
+    const nf = (x) => new Intl.NumberFormat(LANG === "en" ? "en-US" : "fr-FR", { maximumFractionDigits: 0 }).format(x).replace(/\u202f/g, "\u00a0");
+    const PER = { annual: t("par an", "per year"), year: t("par an", "per year"), yearly: t("par an", "per year"), monthly: t("par mois", "per month"), month: t("par mois", "per month"), hourly: t("de l'heure", "per hour"), hour: t("de l'heure", "per hour"), weekly: t("par semaine", "per week"), daily: t("par jour", "per day") };
+    const salTxt = (s) => { if (!s) return ""; const r = s.min === s.max ? nf(s.min) : `${nf(s.min)} – ${nf(s.max)}`; const f = s.fcfa_mois_min === s.fcfa_mois_max ? nf(s.fcfa_mois_min) : `${nf(s.fcfa_mois_min)} – ${nf(s.fcfa_mois_max)}`; return `${r} ${esc(s.devise)} ${PER[s.periode] || ""}<span class="fcfa">≈ ${f} FCFA ${t("par mois", "per month")}</span>`; };
+    const regLabel = (k) => { const r = VREG.find((x) => x[0] === k) || VREG[7]; return `${r[1]} ${t(r[2], r[3])}`; };
+    const srcLink = (o) => {
+      if (o.source === "adzuna") return `<a class="adz" href="https://www.adzuna.${ADZ_DOM[o.source_pays] || "co.uk"}/" target="_blank" rel="noopener" title="Jobs by Adzuna">Jobs by Adzuna</a>`;
+      const [nom] = SRC[o.source] || [o.source];
+      return `${t("Annonce relayée par", "Listing via")} <a href="${esc(o.page_source)}" target="_blank" rel="noopener">${esc(nom)}</a>`;
+    };
+    const vcard = (o) => `<article class="card vcard" data-type="${esc(o.region)}" data-text="${esc([o.titre, o.entreprise, o.lieu, o.pays, regLabel(o.region)].join(" ").toLowerCase())}">
+<div class="chips"><span class="chip emploi">${regLabel(o.region)}</span>${o.teletravail ? `<span class="chip full">${t("Télétravail possible", "Remote")}</span>` : ""}<span class="chip new">${t("Visa parrainé selon l'annonce", "Visa sponsorship per the listing")}</span>${o.sponsor_agree ? `<span class="chip emploi" title="${t("Nom trouvé dans le registre officiel des employeurs agréés du Home Office", "Name found in the Home Office register of licensed sponsors")}">✓ ${t("Employeur agréé par le Home Office", "Home Office licensed sponsor")}</span>` : ""}</div>
+<h3>${esc(o.titre)}</h3>
+<div class="meta"><span>${t("Employeur", "Employer")} : <b>${esc(o.entreprise || t("non précisé", "not specified"))}</b></span><span>${t("Lieu", "Location")} : <b>${esc(o.pays && o.lieu && o.lieu !== o.pays && !/^[A-Z]{1,2}\d/.test(o.lieu) && o.lieu.length < 40 ? `${o.lieu}, ${o.pays}` : o.pays || o.lieu || "")}</b></span>${o.contrat ? `<span>${t("Contrat", "Contract")} : <b>${esc(o.contrat)}</b></span>` : ""}</div>
+${o.salaire ? `<div class="meta"><span>${t("Salaire annoncé", "Advertised salary")} : <b>${salTxt(o.salaire)}</b></span></div>` : ""}
+<div class="foot"><span class="src">${srcLink(o)} · ${t("publiée le", "posted")} ${fmt(o.publie)}</span><a class="btn primary" href="${esc(o.postuler)}" target="_blank" rel="nofollow noopener">${t("Lire l'annonce et postuler", "Read and apply")}</a></div>
+</article>`;
+    const vlist = [...VISA_OPEN].sort((a, b) => (b.publie || "").localeCompare(a.publie || ""));
+    const regs = VREG.filter(([k]) => vlist.some((o) => o.region === k));
+    // Offres du Guichet-Emplois du Canada déjà publiées sur le site (employeurs qui acceptent les candidats sans permis canadien)
+    const caJobs = open.filter((o) => countryOf(o) === "Canada" && /guichetemplois|jobbank/.test(o.lien || "")).slice(0, 12);
+    const GUIDES_VISA = [
+      ["visa-skilled-worker-royaume-uni", "🇬🇧", t("Royaume-Uni : le visa Skilled Worker", "United Kingdom: the Skilled Worker visa")],
+      ["eimt-canada-offre-emploi-visa", "🇨🇦", t("Canada : l'EIMT et le permis de travail", "Canada: LMIA and work permit")],
+      ["carte-bleue-europeenne-travailler-europe", "🇪🇺", t("Europe : la carte bleue européenne", "Europe: the EU Blue Card")],
+      ["visa-travail-golfe-emirats-qatar-arabie", "🌙", t("Golfe : visas de travail aux Émirats, au Qatar et en Arabie saoudite", "Gulf: work visas in the UAE, Qatar and Saudi Arabia")],
+    ].filter(([g]) => articles.some((a) => a.slug === g));
+    const visaFaq = [
+      [t("Qu'est-ce qu'un emploi avec visa parrainé ?", "What is a visa-sponsored job?"), t("C'est un poste dont l'employeur accepte de faire les démarches pour que vous obteniez un visa de travail : au Royaume-Uni, il vous délivre un certificat de parrainage ; au Canada, il demande une EIMT ; en Europe, il signe le contrat qui ouvre droit à la carte bleue ou à un autre titre de séjour. Sans cet engagement de l'employeur, la plupart de ces visas sont impossibles à obtenir.", "It is a job where the employer agrees to handle the steps so you can get a work visa: in the UK it issues a certificate of sponsorship; in Canada it applies for an LMIA; in Europe it signs the contract that makes you eligible for the Blue Card or another permit. Without that commitment from the employer, most of these visas cannot be obtained.")],
+      [t("Faut-il payer quelque chose à l'employeur ?", "Do I have to pay the employer?"), t("Non. Un vrai employeur ne vous demande jamais d'argent pour le visa, le contrat ou un « dossier ». Les seuls frais normaux sont les frais officiels du visa, payés directement à l'administration du pays, et dans plusieurs pays c'est même l'employeur qui doit les payer.", "No. A genuine employer never asks you for money for the visa, the contract or a \"file\". The only normal costs are official visa fees paid directly to the government, and in several countries the employer must pay them.")],
+      [t("Ces offres sont-elles vérifiées ?", "Are these offers checked?"), t("Elles sont collectées chaque matin sur des plateformes d'emploi reconnues, et nous gardons seulement celles dont le texte annonce un parrainage de visa sans le contredire ailleurs. Nous ne contrôlons pas chaque annonce à la main : lisez toujours l'annonce complète sur le site de l'employeur et vérifiez que le parrainage y est bien écrit avant de postuler.", "They are collected every morning from recognised job platforms, and we keep only those whose text offers visa sponsorship without contradicting it elsewhere. We do not check every listing by hand: always read the full listing on the employer's site and make sure sponsorship is clearly stated before you apply.")],
+      [t("Pourquoi le salaire est-il affiché en FCFA ?", "Why is the salary shown in CFA francs?"), t(`Pour vous aider à comparer. Le montant d'origine est converti en francs CFA par mois avec le taux de change du ${VISA.taux_date && VISA.taux_date !== "secours" ? fmt(VISA.taux_date) : "jour"} (1 euro = 655,957 FCFA). Le coût de la vie est beaucoup plus élevé à l'étranger : comparez aussi le loyer, les transports et les impôts du pays.`, `To help you compare. The original amount is converted into CFA francs per month at the exchange rate of ${VISA.taux_date && VISA.taux_date !== "secours" ? fmt(VISA.taux_date) : "the day"} (1 euro = 655.957 CFA francs). The cost of living is much higher abroad: also compare rent, transport and taxes.`)],
+    ];
+    const alertBox = `<div class="visa-alert" role="note"><span class="ico" aria-hidden="true">⚠️</span><div><h2>${t("Un vrai employeur ne vous demande jamais d'argent pour le visa.", "A genuine employer never asks you for money for a visa.")}</h2>${t("<ul><li>Aucun recruteur, aucune agence ne peut « garantir » un visa : seule l'administration du pays décide.</li><li>Ne payez jamais de « frais de dossier », de « réservation de billet » ou d'« assurance » par Mobile Money ou transfert d'argent.</li><li>Les frais officiels se paient directement au gouvernement, sur son site ou au centre de visas.</li><li>Une offre envoyée par WhatsApp ou depuis une adresse Gmail, sans entretien, est presque toujours une arnaque.</li></ul>", "<ul><li>No recruiter or agency can \"guarantee\" a visa: only the country's government decides.</li><li>Never pay \"processing fees\", \"ticket booking\" or \"insurance\" by mobile money or money transfer.</li><li>Official fees are paid directly to the government, on its website or at the visa centre.</li><li>An offer sent on WhatsApp or from a Gmail address, without an interview, is almost always a scam.</li></ul>")}<p style="margin:8px 0 0"><a href="/guides/eviter-arnaques-bourses-emplois/">${t("Les signes d'une fausse offre", "Signs of a fake offer (in French)")}</a></p></div></div>`;
+    const body = `<section class="hero"><div class="wrap"><h1>${t("Emplois avec <em>visa parrainé</em>", "Jobs with <em>visa sponsorship</em>")}</h1><p class="lede">${t("Des employeurs du Royaume-Uni, des États-Unis, du Canada, d'Europe, d'Australie et du Golfe qui annoncent un parrainage de visa. Mises à jour chaque matin, avec le salaire converti en francs CFA et le lien vers l'annonce d'origine.", "Employers in the UK, the US, Canada, Europe, Australia and the Gulf that offer visa sponsorship. Updated every morning, with the salary converted into CFA francs and a link to the original listing.")}</p>${VISA.maj ? `<div class="stats"><div><b>${fmt(VISA.maj)}</b>${t("dernière mise à jour", "last update")}</div></div>` : ""}</div></section>
+${countryBar("/emplois-avec-visa/")}
+<div class="tools"><div class="wrap">${regs.length > 1 ? `<div role="group" aria-label="${t("Destination", "Destination")}" style="display:flex;gap:6px;flex-wrap:wrap"><button class="tab" type="button" data-t="tout" aria-pressed="true">${t("Toutes", "All")}</button>${regs.map(([k, f, fr, en]) => `<button class="tab" type="button" data-t="${k}" aria-pressed="false">${f} ${t(fr, en)}</button>`).join("")}</div>` : ""}<input type="search" id="q" placeholder="${t("Rechercher : métier, pays, employeur…", "Search: job, country, employer…")}" aria-label="${t("Rechercher une offre avec visa", "Search visa jobs")}"></div></div>
+<main class="wrap layout"><section aria-label="${t("Offres avec visa", "Visa jobs")}">
+${alertBox}
+<p class="notice">${t("Ces annonces viennent de plateformes d'emploi internationales et ne sont pas rédigées par notre équipe. Le parrainage du visa est celui que l'employeur annonce : relisez l'annonce complète sur son site avant de postuler, car les conditions peuvent changer.", "These listings come from international job platforms and are not written by our team. Visa sponsorship is what the employer states: read the full listing on its site before applying, as conditions can change.")}</p>
+<div class="list">
+${vlist.map((o, i) => vcard(o) + (i === 5 ? promoCV("cand") : "")).join("\n")}
+</div><p class="empty" id="empty" ${vlist.length ? "hidden" : ""}>${vlist.length ? t("Aucune offre ne correspond. Essayez un autre mot-clé.", "No matching offer. Try another keyword.") : t("Pas de nouvelle offre avec visa ce matin. Revenez demain, ou consultez les programmes officiels ci-dessous.", "No new visa job this morning. Come back tomorrow, or see the official programmes below.")}</p>
+${caJobs.length ? `<section class="page" style="margin-top:28px"><h2>🇨🇦 ${t("Canada : offres du Guichet-Emplois ouvertes aux candidats de l'étranger", "Canada: Job Bank offers open to candidates abroad")}</h2><p>${t("Ces employeurs canadiens acceptent les candidats sans permis de travail canadien. S'ils vous retiennent, ils doivent en général obtenir une EIMT avant votre demande de permis.", "These Canadian employers accept candidates without a Canadian work permit. If they hire you, they usually need an LMIA before you apply for a work permit.")}</p><div class="list">${caJobs.map((o) => offerCard(o, "h3")).join("\n")}</div></section>` : ""}
+${GUIDES_VISA.length ? `<section class="page" style="margin-top:28px"><h2>📘 ${t("Nos guides pour obtenir un visa de travail", "Our guides to getting a work visa (in French)")}</h2><div class="guide-grid">${GUIDES_VISA.map(([g, f, titre]) => { const a = articles.find((x) => x.slug === g); return `<a href="/guides/${g}/"><span aria-hidden="true">${f}</span><b>${esc(titre)}</b><span>${esc(a.resume)}</span></a>`; }).join("")}</div><p>${t(`Voir aussi : <a href="/guides/travailler-canada-depuis-afrique/">travailler au Canada depuis l'Afrique</a>, <a href="/guides/travailler-allemagne-carte-opportunite/">la carte d'opportunité en Allemagne</a> et les <a href="/etranger/">programmes officiels de recrutement par pays</a>.`, `See also the <a href="/etranger/">official recruitment programmes by country</a>.`)}</p></section>` : ""}
+<section class="page" style="margin-top:28px"><h2>${t("Comment postuler à un emploi avec visa depuis l'Afrique", "How to apply for a visa-sponsored job from Africa")}</h2>${t("<ol><li><b>Vérifiez que le poste correspond à votre profil.</b> Les employeurs qui parrainent un visa recrutent surtout des profils qualifiés et expérimentés : santé, ingénierie, informatique, finance, métiers techniques.</li><li><b>Lisez la phrase sur le visa dans l'annonce d'origine.</b> « Visa sponsorship available » ou « we can sponsor » est un bon signe ; « must have the right to work » veut dire que le parrainage n'est pas proposé.</li><li><b>Adaptez votre CV au pays visé</b> : en anglais pour le Royaume-Uni, les États-Unis, le Canada anglophone et le Golfe, souvent sur deux pages et sans photo.</li><li><b>Préparez votre test de langue</b> (IELTS, TEF, TCF, Goethe…) : plusieurs visas exigent un niveau minimum.</li><li><b>Postulez uniquement par le lien de l'employeur</b>, jamais par un intermédiaire qui vous écrit sur WhatsApp.</li></ol>", "<ol><li><b>Check that the job matches your profile.</b> Employers that sponsor visas mostly hire qualified, experienced people: health, engineering, IT, finance, technical trades.</li><li><b>Read the visa sentence in the original listing.</b> \"Visa sponsorship available\" or \"we can sponsor\" is a good sign; \"must have the right to work\" means sponsorship is not offered.</li><li><b>Tailor your CV to the target country</b>: in English for the UK, the US, English-speaking Canada and the Gulf, often two pages and without a photo.</li><li><b>Prepare your language test</b> (IELTS, TEF, TCF, Goethe…): several visas require a minimum level.</li><li><b>Apply only through the employer's link</b>, never through an intermediary who contacts you on WhatsApp.</li></ol>")}<p>${t(`Préparez un CV en anglais adapté à chaque annonce avec notre <a href="/outil-cv/">outil CV</a>.`, `Prepare an English CV tailored to each listing with our <a href="/outil-cv/">CV tool</a>.`)}</p>
+<h2>${t("Questions fréquentes", "Frequently asked questions")}</h2>${visaFaq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${esc(r)}</p>`).join("")}
+<p class="crumbs">${t("Sources des offres : ", "Listing sources: ")}${[...new Set(vlist.map((o) => o.source))].map((k) => k === "adzuna" ? `<a class="adz" href="https://www.adzuna.co.uk/" target="_blank" rel="noopener">Jobs by Adzuna</a>` : `<a href="${SRC[k] ? SRC[k][1] : "#"}" target="_blank" rel="noopener">${esc(SRC[k] ? SRC[k][0] : k)}</a>`).join(", ") || "—"}${caJobs.length ? `, ${t("Guichet-Emplois du gouvernement du Canada", "Government of Canada Job Bank")}` : ""}.${VISA.registre_date ? ` ${t(`La mention « Employeur agréé par le Home Office » vient du registre officiel des employeurs agréés du Royaume-Uni (version du ${fmt(VISA.registre_date)}) : elle confirme la licence de l'employeur, pas que ce poste sera parrainé. Contient des informations du secteur public publiées sous la licence Open Government v3.0.`, `The \"Home Office licensed sponsor\" mention comes from the official UK register of licensed sponsors (version of ${fmt(VISA.registre_date)}): it confirms the employer's licence, not that this job will be sponsored. Contains public sector information licensed under the Open Government Licence v3.0.`)}` : ""}</p></section>
+</section>${sideBar(open)}</main>${filterScript}`;
+    write("emplois-avec-visa/index.html", layout({ title: t(`Emplois avec visa parrainé à l'étranger (${MOIS_MAJ()})`, `Visa-sponsored jobs abroad (${MOIS_MAJ()})`), description: t("Offres d'emploi avec parrainage de visa au Royaume-Uni, aux États-Unis, au Canada, en Europe et dans le Golfe, salaires convertis en FCFA, guides visa et conseils pour éviter les arnaques.", "Jobs with visa sponsorship in the UK, the US, Canada, Europe and the Gulf, salaries converted into CFA francs, visa guides and tips to avoid scams."), pathname: "/emplois-avec-visa/",
+      jsonld: [breadcrumbLd([[t("Accueil", "Home"), "/"], [t("Emplois avec visa", "Visa jobs"), "/emplois-avec-visa/"]]), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: visaFaq.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: r } })) }],
+      body }));
+  }
+
   // ─── Outil CV ───
   write("outil-cv/index.html", layout({ title: t("Outil CV avec IA : CV et lettre de motivation", "AI CV tool: CV and cover letter"), description: t("Créez un CV et une lettre de motivation adaptés à chaque offre, simulez un entretien, ou classez automatiquement les candidatures reçues : ResumeAI Pro, 3 essais gratuits par jour.", "Create a CV and cover letter tailored to each offer, practise interviews, or automatically rank the applications you receive: ResumeAI Pro, 3 free tries per day."), pathname: "/outil-cv/",
     jsonld: [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "ResumeAI Pro", applicationCategory: "BusinessApplication", operatingSystem: "Web", url: RESUMEAI_URL, inLanguage: LANG, offers: { "@type": "Offer", price: "0", priceCurrency: "XOF", description: t("3 actions IA gratuites par jour ; Pass payant pour un usage intensif.", "3 free AI actions per day; paid Pass for heavy use.") } }],
@@ -895,9 +963,61 @@ function cvPosts() {
   }
   return out;
 }
+// Post « Emplois avec visa » le lundi à midi (UTC). Pas de liste d'offres dans le texte : les conditions de
+// Himalayas interdisent de faire passer leurs offres par un flux, et celles d'Adzuna de publier des chiffres
+// tirés de leurs offres. Le post donne un conseil tiré d'un de nos guides et renvoie vers la rubrique.
+const VISA_URL = `${SITE}/emplois-avec-visa/`;
+const VISA_POSTS = [
+  { guide: "visa-skilled-worker-royaume-uni", titre: "Travailler au Royaume-Uni avec un visa parrainé", texte:
+    `🇬🇧 Travailler au Royaume-Uni avec un visa parrainé : ce qu'il faut savoir\n\n` +
+    `✅ Il faut une offre d'un employeur agréé par le Home Office (la liste des employeurs agréés est publique sur gov.uk)\n` +
+    `✅ L'employeur vous délivre un « certificate of sponsorship », puis vous demandez le visa en ligne\n` +
+    `✅ Un niveau d'anglais B2 est exigé et la plupart des postes doivent être de niveau licence\n` +
+    `❌ Aucun recruteur ne peut vous vendre ce certificat : c'est illégal\n\n` +
+    `👉 Les offres avec visa parrainé, mises à jour chaque matin, avec le salaire en FCFA : ${VISA_URL}\n\n` +
+    `💬 Quel pays rêvez-vous de rejoindre pour travailler ? Dites-le en commentaire.\n\n` +
+    `#VisaTravail #RoyaumeUni #EmploiAfrique` },
+  { guide: "eimt-canada-offre-emploi-visa", titre: "Canada : l'EIMT expliquée simplement", texte:
+    `🇨🇦 Une offre d'emploi au Canada vous demande une « EIMT » ? Voici comment ça marche\n\n` +
+    `1️⃣ L'employeur canadien demande l'EIMT au gouvernement et paie lui-même les frais de 1 000 $\n` +
+    `2️⃣ Si l'EIMT est accordée, il vous envoie la lettre et le numéro d'EIMT\n` +
+    `3️⃣ Vous demandez votre permis de travail en ligne sur le site d'IRCC\n\n` +
+    `⚠️ La loi interdit à l'employeur de vous faire payer l'EIMT. Celui qui vous demande de l'argent pour une EIMT vous arnaque.\n\n` +
+    `👉 Notre guide et les offres avec visa : ${VISA_URL}\n\n` +
+    `#Canada #EIMT #EmploiAfrique` },
+  { guide: "carte-bleue-europeenne-travailler-europe", titre: "La carte bleue européenne pour les diplômés africains", texte:
+    `🇪🇺 Diplômé·e avec une offre d'emploi en Europe ? La carte bleue européenne peut être votre visa\n\n` +
+    `✅ Un diplôme de l'enseignement supérieur (ou une expérience prouvée dans l'informatique)\n` +
+    `✅ Un contrat d'au moins 6 mois avec un salaire au-dessus du seuil du pays\n` +
+    `✅ En Allemagne en 2026 : 50 700 € bruts par an, ou 45 934 € pour les métiers en pénurie et les jeunes diplômés\n\n` +
+    `👉 Les offres d'employeurs européens qui parrainent un visa : ${VISA_URL}\n\n` +
+    `✅ La demande se fait à l'ambassade ou au centre de visas officiel, jamais par une agence qui « garantit » le visa.\n\n` +
+    `#CarteBleue #Allemagne #EmploiAfrique` },
+  { guide: "visa-travail-golfe-emirats-qatar-arabie", titre: "Travailler aux Émirats, au Qatar ou en Arabie saoudite sans se faire piéger", texte:
+    `🌙 Travailler dans le Golfe (Dubaï, Doha, Riyad) : les règles qui vous protègent\n\n` +
+    `✅ C'est l'employeur qui demande et paie votre visa de travail\n` +
+    `✅ Aux Émirats et au Qatar, il est interdit de faire payer des frais de recrutement au travailleur\n` +
+    `✅ Votre passeport vous appartient : personne n'a le droit de le garder\n` +
+    `❌ Méfiez-vous des « agents » qui demandent de l'argent pour un contrat ou un billet\n\n` +
+    `👉 Guide complet et offres avec visa parrainé : ${VISA_URL}\n\n` +
+    `#Dubai #Qatar #EmploiAfrique` },
+];
+function visaPosts() {
+  const out = [];
+  const d0 = new Date(data.maj + "T00:00:00Z");
+  for (let k = 0; k < 8 && !out.length; k++) {
+    const x = new Date(d0.getTime() - k * 86400000);
+    if (x.getUTCDay() !== 1) continue;
+    const day = x.toISOString().slice(0, 10);
+    const v = VISA_POSTS[Math.floor(x.getTime() / 86400000 / 7) % VISA_POSTS.length];
+    if (!articles.some((a) => a.slug === v.guide)) continue;
+    out.push({ day, titre: v.titre, texte: v.texte, lien: VISA_URL, guid: `oe-social-visa-${day}`, heure: "12:00", image: null });
+  }
+  return out;
+}
 const socialDays = [...new Set(open.map((o) => o.publie).filter((x) => x && x <= data.maj))].sort().reverse().slice(0, 5);
 const socialItems = socialDays.map(socialPost).filter(Boolean);
-const feedItems = [...socialItems, ...cvPosts()].sort((a, b) => (b.day + b.heure).localeCompare(a.day + a.heure));
+const feedItems = [...socialItems, ...cvPosts(), ...visaPosts()].sort((a, b) => (b.day + b.heure).localeCompare(a.day + a.heure));
 write("social.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>${xmlEsc(NAME)} – publications du jour</title><link>${SITE}/</link><description>Le post quotidien pour LinkedIn et Facebook.</description><language>fr</language>
 ${feedItems.map((it) => `<item><title>${xmlEsc(it.titre)}</title><link>${it.lien}</link><guid isPermaLink="false">${it.guid}</guid><pubDate>${new Date(`${it.day}T${it.heure}:00Z`).toUTCString()}</pubDate>${it.image ? `<enclosure url="${it.image}" type="image/png" length="0"/>` : ""}<description>${xmlEsc(it.texte)}</description></item>`).join("\n")}
@@ -912,6 +1032,7 @@ const urls = [
   ...all.filter(isOpen).map((o) => [`/offres/${o.id}/`, o.publie, true]),
   ...articles.map((a) => [`/guides/${a.slug}/`, a.date, false]),
   ["/international/", data.maj, true],
+  ["/emplois-avec-visa/", VISA.maj || data.maj, true],
   ["/outil-cv/", data.maj, true],
   ...(PROG.length ? [["/etranger/", data.maj, true], ...PROG.map((p) => [`/etranger/${p.slug}/`, data.maj, true])] : []),
   ...COUNTRY_PAGES.map((c) => [`/pays/${c.slug}/`, data.maj, true]),
@@ -940,6 +1061,7 @@ write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /whatsapp/\nDisallow: /o
 ## Pages principales
 - [Offres d'emploi au Togo](${SITE}/pays/togo/) : ${togo.length} offres ouvertes au Togo
 - [Emplois à l'international](${SITE}/international/) : postes ouverts à toutes les nationalités
+- [Emplois avec visa parrainé](${SITE}/emplois-avec-visa/) : offres d'employeurs qui annoncent un parrainage de visa (Royaume-Uni, États-Unis, Canada, Europe, Golfe), salaires en FCFA
 - [Travailler à l'étranger](${SITE}/etranger/) : offres et programmes officiels d'immigration (Canada, Québec, Allemagne, Luxembourg, France, Belgique, Royaume-Uni, Portugal)
 - [Emplois dans les ONG](${SITE}/ong/)
 - [Bourses d'études](${SITE}/bourses/) · [Stages](${SITE}/stages/) · [Formations](${SITE}/formations/) · [Emplois](${SITE}/emplois/)

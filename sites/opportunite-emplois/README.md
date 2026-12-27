@@ -66,3 +66,26 @@ Champs facultatifs d'une offre, affichés en rubriques sur sa page :
 - `postuler` : comment postuler (pièces, adresse, objet, date limite) ;
 - `conseil` : un conseil original et propre au poste.
 Même champs traduits dans `data/offres_en.json` (listes en anglais). Ne jamais inventer : tout doit venir de l'annonce officielle.
+
+## Emplois avec visa parrainé (/emplois-avec-visa/, depuis le 27/12/2026)
+
+`scripts/visa_jobs.py` (lancé chaque matin par le workflow quotidien) écrit `data/visa.json` : offres dont l'annonce
+propose un parrainage de visa, salaire converti en FCFA par mois (taux BCE du jour, 1 € = 655,957 FCFA).
+- **Himalayas** et **Jobicy** : gratuits, sans clé. Conditions : lien visible vers la source, bouton « Postuler » =
+  lien fourni par la source, **jamais de données JobPosting** pour ces offres ni de reprise dans un flux (social.xml
+  ne liste donc aucune de ces offres), offres expirées retirées.
+- **Adzuna** : actif seulement avec les secrets GitHub `ADZUNA_APP_ID` et `ADZUNA_APP_KEY` (compte gratuit sur
+  developer.adzuna.com). Logo « Jobs by Adzuna » d'au moins 116 × 23 px avec lien à côté de chaque offre ; pas de
+  description complète ; pas de chiffres tirés de leurs offres (nombre d'offres par pays, salaire moyen).
+- **Reed** (Royaume-Uni) : actif seulement avec le secret GitHub `REED_API_KEY` (clé gratuite sur reed.co.uk/developers).
+  Lien vers l'annonce Reed à côté de chaque offre ; l'annonce complète est lue pour vérifier le parrainage (60 par jour au plus).
+- **Registre des employeurs agréés du Home Office** (gov.uk, Open Government Licence v3) : téléchargé chaque jour, il
+  ajoute le badge « Employeur agréé par le Home Office » aux offres du Royaume-Uni dont l'employeur y figure (route Skilled Worker).
+- **Adzuna** : retiré du plan le 27/12/2026 (pour un site avec publicité : 14 jours d'essai puis contrat payant). Le code reste,
+  inactif sans les secrets.
+- **Arbeitnow** : désactivé (`ARBEITNOW_OK=1` pour l'activer) car son auteur demande un forfait pour l'usage commercial.
+- Filtre : une phrase qui propose le visa ET aucune phrase qui le refuse (« no sponsorship », « right to work »…).
+- Guides liés : `articles/visa-skilled-worker-royaume-uni.html`, `eimt-canada-offre-emploi-visa.html`,
+  `carte-bleue-europeenne-travailler-europe.html`, `visa-travail-golfe-emirats-qatar-arabie.html` (chiffres à revoir
+  chaque année : seuils de salaire, niveau de langue).
+- Post « visa » dans social.xml le lundi à 12 h (UTC), en rotation sur les 4 guides, sans liste d'offres.
