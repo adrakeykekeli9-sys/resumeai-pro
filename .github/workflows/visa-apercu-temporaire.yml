@@ -1,0 +1,36 @@
+name: Aperçu temporaire – offres avec visa (branche visa-emplois)
+
+# Fichier TEMPORAIRE : il sert seulement à tester la collecte des offres avec visa sur la branche visa-emplois,
+# avant la mise en ligne. Il sera supprimé avant la fusion sur main.
+on:
+  push:
+    branches: [visa-emplois]
+    paths: ["sites/opportunite-emplois/scripts/visa_jobs.py", ".github/workflows/visa-apercu-temporaire.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  apercu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: sites/opportunite-emplois
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecter les offres avec visa
+        env:
+          REED_API_KEY: ${{ secrets.REED_API_KEY }}
+        run: python3 -I scripts/visa_jobs.py
+      - name: Enregistrer le résultat sur la branche
+        run: |
+          git config user.name "opportunite-emplois-bot"
+          git config user.email "opportunite-emplois-bot@users.noreply.github.com"
+          git add data/visa.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Aperçu : offres avec visa collectées le $(date -u +%d/%m/%Y)"
+          git push origin HEAD:visa-emplois
