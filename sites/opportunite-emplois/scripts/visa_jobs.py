@@ -234,6 +234,8 @@ def salaire(mn, mx, devise, periode, taux):
     mn, mx = mn or mx, mx or mn
     if mx < mn:
         mn, mx = mx, mn
+    if mx > 3 * mn:
+        return None  # fourchette trop large pour être une vraie information (ex. 10 000 – 100 000)
     xof = EUR_XOF / taux[devise]
     arr = lambda v: int(round(par_mois(v, periode) * xof / 10000.0) * 10000)
     f_mn, f_mx = arr(mn), arr(mx)
@@ -401,7 +403,7 @@ def reed(taux):
                     continue
                 desc = o.get("jobDescription") or ""
                 # L'extrait de recherche est court : on lit l'annonce complète pour vérifier le parrainage (60 au plus)
-                if details < 60:
+                if details < 150:
                     d = get_json(f"https://www.reed.co.uk/api/1.0/jobs/{jid}", auth=cle) or {}
                     details += 1
                     desc = d.get("jobDescription") or desc
@@ -419,6 +421,28 @@ def reed(taux):
                 break
             time.sleep(1)
     return out
+
+
+# ─── Royaume-Uni : écarter les postes qui ne peuvent pas ouvrir droit au visa Skilled Worker ───
+# Depuis juillet 2025, les postes doivent être de niveau licence (RQF 6) et le seuil le plus bas pour un nouveau
+# candidat est d'environ 33 400 £ par an. Le visa de « care worker » est fermé aux nouveaux candidats venant de
+# l'étranger depuis le 22 juillet 2025 : ces annonces visent des personnes déjà au Royaume-Uni.
+UK_SEUIL_MIN = 33400
+UK_NON_ELIGIBLE = re.compile(
+    r"\b(care (assistant|worker|giver)|carer|support worker|healthcare assistant|domiciliary|invigilator|cleaner|"
+    r"kitchen porter|warehouse|picker|packer|labourer|casual|teaching assistant|learning support|cover supervisor|"
+    r"receptionist|waiter|waitress|barista|delivery driver|van driver|security officer|apprentice)\b", re.I)
+
+
+def uk_eligible(o):
+    if o.get("region") != "uk":
+        return True
+    if UK_NON_ELIGIBLE.search(o.get("titre") or ""):
+        return False
+    sal = o.get("salaire")
+    if sal and sal.get("devise") == "GBP" and sal.get("periode", "annual").startswith(("ann", "year")) and sal["max"] < UK_SEUIL_MIN:
+        return False
+    return True
 
 
 # ─── Registre des employeurs agréés du Home Office (Royaume-Uni) ───
@@ -524,6 +548,9 @@ def main():
     for o in sorted(offres, key=lambda x: x.get("publie") or "", reverse=True):
         k = (re.sub(r"\W+", "", (o.get("titre") or "").lower()), re.sub(r"\W+", "", (o.get("entreprise") or "").lower()))
         if k in cles or not o.get("postuler") or not o.get("titre"):
+            continue
+        if not uk_eligible(o):
+            log(f"  écartée (Royaume-Uni, poste hors visa Skilled Worker) : {o.get('titre')}")
             continue
         cles.add(k)
         uniques.append(o)
