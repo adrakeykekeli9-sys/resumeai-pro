@@ -652,7 +652,7 @@ ${o.salaire ? `<div class="meta"><span>${t("Salaire annoncé", "Advertised salar
     const vlist = [...VISA_OPEN].sort((a, b) => (b.publie || "").localeCompare(a.publie || ""));
     const regs = VREG.filter(([k]) => vlist.some((o) => o.region === k));
     // Offres du Guichet-Emplois du Canada déjà publiées sur le site (employeurs qui acceptent les candidats sans permis canadien)
-    const caJobs = open.filter((o) => countryOf(o) === "Canada").slice(0, 12);
+    const caJobs = open.filter((o) => countryOf(o) === "Canada" && /guichetemplois|jobbank/.test(o.lien || "")).slice(0, 12);
     const GUIDES_VISA = [
       ["visa-skilled-worker-royaume-uni", "🇬🇧", t("Royaume-Uni : le visa Skilled Worker", "United Kingdom: the Skilled Worker visa")],
       ["eimt-canada-offre-emploi-visa", "🇨🇦", t("Canada : l'EIMT et le permis de travail", "Canada: LMIA and work permit")],
