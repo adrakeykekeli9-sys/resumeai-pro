@@ -431,7 +431,7 @@ UK_SEUIL_MIN = 33400
 UK_NON_ELIGIBLE = re.compile(
     r"\b(care (assistant|worker|giver)|carer|support worker|healthcare assistant|domiciliary|invigilator|cleaner|"
     r"kitchen porter|warehouse|picker|packer|labourer|casual|teaching assistant|learning support|cover supervisor|"
-    r"receptionist|waiter|waitress|barista|delivery driver|van driver|security officer|apprentice)\b", re.I)
+    r"receptionist|waiter|waitress|barista|delivery driver|van driver|security officer|apprentice)s?\b", re.I)
 
 
 def uk_eligible(o):
