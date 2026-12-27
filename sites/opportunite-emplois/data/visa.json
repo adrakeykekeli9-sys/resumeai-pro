@@ -1,6 +1,7 @@
 {
  "maj": "2026-12-27",
  "taux_date": "2026-12-24",
+ "registre_date": "2026-12-24",
  "taux": {
   "EUR": 1.0,
   "AUD": 1.6412,
@@ -40,6 +41,7 @@
   "KWD": 0.328336
  },
  "sources": {
+  "reed": 0,
   "himalayas": 1,
   "jobicy": 2,
   "adzuna": 0,
