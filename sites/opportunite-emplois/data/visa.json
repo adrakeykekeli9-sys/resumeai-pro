@@ -124,93 +124,11 @@
    "region": "uk",
    "teletravail": false,
    "contrat": "",
-   "salaire": {
-    "min": 10000.0,
-    "max": 100000.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 650000,
-    "fcfa_mois_max": 6530000
-   },
+   "salaire": null,
    "postuler": "https://www.reed.co.uk/jobs/teacher-of-mathematics/57701961",
    "page_source": "https://www.reed.co.uk/jobs/teacher-of-mathematics/57701961",
    "publie": "2026-12-21",
    "expire": "2027-02-01",
-   "vu_le": "2026-12-27",
-   "sponsor_agree": true
-  },
-  {
-   "id": "reed-57697380",
-   "source": "reed",
-   "titre": "Pastoral Leader",
-   "entreprise": "Aldridge Education",
-   "lieu": "Darwen",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 26287.0,
-    "max": 30448.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 1720000,
-    "fcfa_mois_max": 1990000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/pastoral-leader/57697380",
-   "page_source": "https://www.reed.co.uk/jobs/pastoral-leader/57697380",
-   "publie": "2026-12-18",
-   "expire": "2027-01-29",
-   "vu_le": "2026-12-27",
-   "sponsor_agree": true
-  },
-  {
-   "id": "reed-57694233",
-   "source": "reed",
-   "titre": "Learning Support Assistant",
-   "entreprise": "Aldridge Education",
-   "lieu": "Darwen",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 23092.0,
-    "max": 24606.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 1510000,
-    "fcfa_mois_max": 1610000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/learning-support-assistant/57694233",
-   "page_source": "https://www.reed.co.uk/jobs/learning-support-assistant/57694233",
-   "publie": "2026-12-17",
-   "expire": "2027-01-28",
-   "vu_le": "2026-12-27",
-   "sponsor_agree": true
-  },
-  {
-   "id": "reed-57694250",
-   "source": "reed",
-   "titre": "Behaviour Manager",
-   "entreprise": "Aldridge Education",
-   "lieu": "Darwen",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 30203.0,
-    "max": 33137.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 1970000,
-    "fcfa_mois_max": 2160000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/behaviour-manager/57694250",
-   "page_source": "https://www.reed.co.uk/jobs/behaviour-manager/57694250",
-   "publie": "2026-12-17",
-   "expire": "2027-01-28",
    "vu_le": "2026-12-27",
    "sponsor_agree": true
   },
@@ -240,24 +158,6 @@
    "sponsor_agree": true
   },
   {
-   "id": "reed-57690128",
-   "source": "reed",
-   "titre": "Casual Exam Invigilator",
-   "entreprise": "Aldridge Education",
-   "lieu": "Brighton",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": null,
-   "postuler": "https://www.reed.co.uk/jobs/casual-exam-invigilator/57690128",
-   "page_source": "https://www.reed.co.uk/jobs/casual-exam-invigilator/57690128",
-   "publie": "2026-12-16",
-   "expire": "2027-01-27",
-   "vu_le": "2026-12-27",
-   "sponsor_agree": true
-  },
-  {
    "id": "reed-57691568",
    "source": "reed",
    "titre": "Senior Electronics Engineer",
@@ -274,31 +174,6 @@
    "expire": "2027-01-27",
    "vu_le": "2026-12-27",
    "sponsor_agree": false
-  },
-  {
-   "id": "reed-57686225",
-   "source": "reed",
-   "titre": "Attendance and Pastoral Officer",
-   "entreprise": "Aldridge Education",
-   "lieu": "Brighton",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 25410.0,
-    "max": 28021.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 1660000,
-    "fcfa_mois_max": 1830000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/attendance-and-pastoral-officer/57686225",
-   "page_source": "https://www.reed.co.uk/jobs/attendance-and-pastoral-officer/57686225",
-   "publie": "2026-12-15",
-   "expire": "2027-01-26",
-   "vu_le": "2026-12-27",
-   "sponsor_agree": true
   },
   {
    "id": "reed-57677472",
@@ -377,31 +252,6 @@
    "expire": "2027-01-15",
    "vu_le": "2026-12-27",
    "sponsor_agree": false
-  },
-  {
-   "id": "reed-57645180",
-   "source": "reed",
-   "titre": "Early Years Practitioner - Visa Sponsorship Available",
-   "entreprise": "Bright Horizons",
-   "lieu": "CB20SZ",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 31158.4,
-    "max": 31158.4,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 2030000,
-    "fcfa_mois_max": 2030000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/early-years-practitioner-visa-sponsorship-available/57645180",
-   "page_source": "https://www.reed.co.uk/jobs/early-years-practitioner-visa-sponsorship-available/57645180",
-   "publie": "2026-12-03",
-   "expire": "2026-12-31",
-   "vu_le": "2026-12-27",
-   "sponsor_agree": true
   }
  ]
 }
