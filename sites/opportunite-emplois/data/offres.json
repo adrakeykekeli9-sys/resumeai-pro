@@ -1,6 +1,49 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "offres": [
+  {
+   "id": "yori-africa-4-postes-sport-loisirs-adidogome-lome",
+   "type": "emploi",
+   "titre": "4 postes de direction (gérant, opérations, commercial), Adidogomé, Lomé",
+   "organisme": "YORI AFRICA (pour un client du sport, des loisirs et de la restauration)",
+   "pays": "Togo (Lomé, Adidogomé)",
+   "dateLimite": "2027-01-10",
+   "international": false,
+   "lien": "https://www.emploitogo.info/yori-africa-recrute-10-01-2027-04-postes/",
+   "description": "Avis de recrutement à Lomé : le cabinet YORI AFRICA recrute quatre cadres pour un client du sport, des loisirs, de la restauration et de l'événementiel installé à Adidogomé : gérant(e) du site, responsable des opérations, responsable commercial(e) et marketing, et directeur(trice) des opérations Groupe. Profils expérimentés avec de solides compétences de management. Candidature par e-mail jusqu'au 10 janvier 2027. Annonce relayée par EmploiTogo.",
+   "postuler": "Envoyez votre CV et une lettre de motivation à contact@yoriafrica.com, en précisant le poste visé dans l'objet du mail, au plus tard le 10 janvier 2027. Les missions et profils détaillés de chaque poste figurent sur le visuel de l'annonce EmploiTogo.",
+   "conseil": "Une seule adresse reçoit les quatre postes : n'envoyez qu'un dossier par poste, avec l'intitulé exact dans l'objet. Pour la restauration et l'événementiel, chiffrez votre expérience (nombre de couverts, d'événements ou d'employés encadrés).",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "zircon-supply-responsable-commercial-energie-solaire-lome",
+   "type": "emploi",
+   "contrat": "CDD",
+   "titre": "Responsable commercial (H/F), énergie solaire, Lomé-Sanguera",
+   "organisme": "Cabinet ZIRCON SUPPLY (pour une entreprise d'énergie solaire)",
+   "pays": "Togo (Lomé, Sanguera)",
+   "niveau": "Bac+2 ou Bac+3 en commerce, marketing ou gestion commerciale",
+   "dateLimite": "2027-01-10",
+   "international": false,
+   "lien": "https://www.emploitogo.info/responsable-commercial-h-f/",
+   "description": "Recrutement à Lomé : le cabinet ZIRCON SUPPLY recrute, pour une entreprise de distribution d'équipements solaires, un responsable commercial junior ou senior basé à Sanguera. Il bâtit la stratégie commerciale et développe le portefeuille de clients particuliers, professionnels et institutionnels. Essai de trois mois puis CDD pouvant évoluer en CDI, candidature par e-mail jusqu'au 10 janvier 2027. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Élaborer et mettre en œuvre la stratégie commerciale et fixer les objectifs de vente.",
+    "Prospecter des clients particuliers, professionnels et institutionnels et développer le portefeuille.",
+    "Promouvoir et vendre les équipements et solutions solaires de l'entreprise.",
+    "Rédiger les offres, négocier les conditions de vente et suivre les contrats.",
+    "Organiser l'équipe de vente, fidéliser la clientèle et rendre compte à la Direction générale."
+   ],
+   "profil": [
+    "Bac+2, Bac+3 ou plus en commerce, marketing, gestion commerciale ou management.",
+    "Maîtrise de la prospection, de la vente et de la négociation ; les profils juniors à fort potentiel sont acceptés.",
+    "Sens de l'analyse, de l'organisation et du reporting.",
+    "La connaissance des énergies renouvelables et du solaire est un atout ; disponibilité immédiate."
+   ],
+   "postuler": "Envoyez votre CV avec photo à equipe1zirconsupply@gmail.com, en indiquant dans le CV et dans l'objet du mail « RESPONSABLE COMMERCIAL – ENERGIE SOLAIRE », au plus tard le 10 janvier 2027. Le cabinet demande de suivre ces étapes à la lettre.",
+   "conseil": "Le cabinet élimine les dossiers mal présentés : vérifiez l'objet exact du mail avant l'envoi. Si vous n'avez jamais vendu de solaire, citez une vente B2B que vous avez conclue et expliquez comment vous calculeriez les économies d'un client qui passe au solaire.",
+   "publie": "2026-12-27"
+  },
   {
    "id": "onu-habitat-consultant-national-sante-urbaine-le-caire",
    "type": "emploi",
