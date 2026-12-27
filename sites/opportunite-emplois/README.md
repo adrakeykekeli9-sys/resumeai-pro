@@ -77,6 +77,12 @@ propose un parrainage de visa, salaire converti en FCFA par mois (taux BCE du jo
 - **Adzuna** : actif seulement avec les secrets GitHub `ADZUNA_APP_ID` et `ADZUNA_APP_KEY` (compte gratuit sur
   developer.adzuna.com). Logo « Jobs by Adzuna » d'au moins 116 × 23 px avec lien à côté de chaque offre ; pas de
   description complète ; pas de chiffres tirés de leurs offres (nombre d'offres par pays, salaire moyen).
+- **Reed** (Royaume-Uni) : actif seulement avec le secret GitHub `REED_API_KEY` (clé gratuite sur reed.co.uk/developers).
+  Lien vers l'annonce Reed à côté de chaque offre ; l'annonce complète est lue pour vérifier le parrainage (60 par jour au plus).
+- **Registre des employeurs agréés du Home Office** (gov.uk, Open Government Licence v3) : téléchargé chaque jour, il
+  ajoute le badge « Employeur agréé par le Home Office » aux offres du Royaume-Uni dont l'employeur y figure (route Skilled Worker).
+- **Adzuna** : retiré du plan le 27/12/2026 (pour un site avec publicité : 14 jours d'essai puis contrat payant). Le code reste,
+  inactif sans les secrets.
 - **Arbeitnow** : désactivé (`ARBEITNOW_OK=1` pour l'activer) car son auteur demande un forfait pour l'usage commercial.
 - Filtre : une phrase qui propose le visa ET aucune phrase qui le refuse (« no sponsorship », « right to work »…).
 - Guides liés : `articles/visa-skilled-worker-royaume-uni.html`, `eimt-canada-offre-emploi-visa.html`,

@@ -6,6 +6,9 @@ Sources (API publiques, conditions lues le 27/12/2026) :
 - Jobicy (gratuit, sans clé) : on garde l'URL canonique Jobicy, une seule synchronisation par jour.
 - Adzuna (clé gratuite) : seulement si ADZUNA_APP_ID et ADZUNA_APP_KEY existent. Logo Adzuna obligatoire
   à côté de chaque offre, pas de description complète.
+- Reed (Royaume-Uni, clé gratuite) : seulement si REED_API_KEY existe. Lien visible vers l'annonce Reed.
+- Registre officiel des employeurs agréés du Home Office (gov.uk, licence Open Government v3) : sert à marquer
+  les offres du Royaume-Uni dont l'employeur a bien une licence de parrainage « Skilled Worker ».
 - Arbeitnow : désactivé par défaut, car son auteur demande un forfait pour l'usage commercial (site avec
   publicité). Mettre ARBEITNOW_OK=1 seulement après accord avec Arbeitnow.
 
@@ -43,7 +46,7 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
-def get_json(url, essais=3):
+def get_json(url, essais=3, auth=None):
     if FIXTURES is not None:
         nom = re.sub(r"[^a-z0-9]+", "_", url.lower())[:150] + ".json"
         f = os.path.join(FIXTURES, nom)
@@ -53,14 +56,26 @@ def get_json(url, essais=3):
         with open(f, encoding="utf-8") as fh:
             return json.load(fh)
     for k in range(essais):
-        r = subprocess.run(["curl", "-sL", "-m", "40", "-A", UA, "-H", "Accept: application/json", url],
-                           capture_output=True, text=True, errors="ignore")
+        cmd = ["curl", "-sL", "-m", "40", "-A", UA, "-H", "Accept: application/json"]
+        if auth:
+            cmd += ["-u", auth + ":"]
+        r = subprocess.run(cmd + [url], capture_output=True, text=True, errors="ignore")
         try:
             return json.loads(r.stdout)
         except ValueError:
             time.sleep(5 * (k + 1))
     log("  échec :", url.split("?")[0])
     return None
+
+
+def get_texte(url, auth=None):
+    if FIXTURES is not None:
+        nom = re.sub(r"[^a-z0-9]+", "_", url.lower())[:150] + ".txt"
+        f = os.path.join(FIXTURES, nom)
+        return open(f, encoding="utf-8", errors="ignore").read() if os.path.exists(f) else ""
+    cmd = ["curl", "-sL", "-m", "120", "-A", UA, url]
+    r = subprocess.run(cmd, capture_output=True, text=True, errors="ignore")
+    return r.stdout
 
 
 def texte(h):
@@ -354,6 +369,97 @@ def adzuna(taux):
     return None if echecs == len(ADZUNA_PAYS) - 1 else out
 
 
+def reed(taux):
+    cle = os.environ.get("REED_API_KEY", "")
+    if not cle:
+        log("  Reed : pas de clé (REED_API_KEY), source ignorée")
+        return []
+    out, vus, details = [], set(), 0
+    for q in ("visa sponsorship", "sponsorship available", "skilled worker visa"):
+        for skip in (0, 100, 200):
+            url = "https://www.reed.co.uk/api/1.0/search?" + urllib.parse.urlencode({"keywords": q, "resultsToTake": 100, "resultsToSkip": skip})
+            j = get_json(url, auth=cle)
+            if j is None:
+                return None if not out else out
+            res = j.get("results") or []
+            for o in res:
+                jid = o.get("jobId")
+                if not jid or jid in vus:
+                    continue
+                vus.add(jid)
+                publie = None
+                m = re.match(r"(\d{2})/(\d{2})/(\d{4})", str(o.get("date") or ""))
+                if m:
+                    publie = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+                expire = None
+                m = re.match(r"(\d{2})/(\d{2})/(\d{4})", str(o.get("expirationDate") or ""))
+                if m:
+                    expire = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+                if expire and expire < AUJS:
+                    continue
+                if not recent(publie):
+                    continue
+                desc = o.get("jobDescription") or ""
+                # L'extrait de recherche est court : on lit l'annonce complète pour vérifier le parrainage (60 au plus)
+                if details < 60:
+                    d = get_json(f"https://www.reed.co.uk/api/1.0/jobs/{jid}", auth=cle) or {}
+                    details += 1
+                    desc = d.get("jobDescription") or desc
+                    time.sleep(0.5)
+                if not propose_visa(o.get("jobTitle"), desc):
+                    continue
+                page = o.get("jobUrl") or f"https://www.reed.co.uk/jobs/{jid}"
+                out.append({
+                    "id": ident("reed", jid), "source": "reed", "titre": court(texte(o.get("jobTitle")), 120),
+                    "entreprise": court(o.get("employerName") or "", 70), "lieu": o.get("locationName") or "Royaume-Uni",
+                    "pays": "Royaume-Uni", "region": "uk", "teletravail": False, "contrat": "",
+                    "salaire": salaire(o.get("minimumSalary"), o.get("maximumSalary"), o.get("currency") or "GBP", "annual", taux),
+                    "postuler": page, "page_source": page, "publie": publie, "expire": expire})
+            if len(res) < 100:
+                break
+            time.sleep(1)
+    return out
+
+
+# ─── Registre des employeurs agréés du Home Office (Royaume-Uni) ───
+SUFFIXES = re.compile(r"\b(ltd|limited|plc|llp|llc|inc|uk|u k|group|the|co|company|services|t a|t/a)\b")
+
+
+def nom_cle(x):
+    x = html.unescape(str(x or "")).lower().replace("&", " and ")
+    x = re.sub(r"\(.*?\)", " ", x)
+    x = re.sub(r"[^a-z0-9 ]+", " ", x)
+    x = SUFFIXES.sub(" ", x)
+    return re.sub(r"\s+", " ", x).strip()
+
+
+def registre_sponsors():
+    import csv
+    import io
+    j = get_json("https://www.gov.uk/api/content/government/publications/register-of-licensed-sponsors-workers")
+    atts = ((j or {}).get("details") or {}).get("attachments") or []
+    url = next((a.get("url") for a in atts if str(a.get("url", "")).lower().endswith(".csv")), None)
+    if not url:
+        log("  registre du Home Office introuvable")
+        return None, None
+    brut = get_texte(url)
+    if len(brut) < 100000:
+        log("  registre du Home Office : téléchargement incomplet")
+        return None, None
+    m = re.search(r"(\d{4}-\d{2}-\d{2})", url)
+    noms = set()
+    for row in csv.DictReader(io.StringIO(brut)):
+        route = " ".join(str(v) for k, v in row.items() if k and "route" in k.lower())
+        if "skilled worker" not in route.lower():
+            continue
+        nom = row.get("Organisation Name") or next(iter(row.values()), "")
+        k = nom_cle(nom)
+        if len(k) >= 3:
+            noms.add(k)
+    log(f"  registre du Home Office : {len(noms)} employeurs « Skilled Worker »")
+    return noms, (m.group(1) if m else AUJS)
+
+
 def arbeitnow(taux):
     if os.environ.get("ARBEITNOW_OK") != "1":
         log("  Arbeitnow : désactivé (usage commercial soumis à un forfait, voir l'en-tête du script)")
@@ -390,7 +496,7 @@ def main():
             precedent = json.load(fh)
     taux, taux_date = taux_du_jour(precedent)
     offres, etat = [], {}
-    for nom, f in (("himalayas", himalayas), ("jobicy", jobicy), ("adzuna", adzuna), ("arbeitnow", arbeitnow)):
+    for nom, f in (("reed", reed), ("himalayas", himalayas), ("jobicy", jobicy), ("adzuna", adzuna), ("arbeitnow", arbeitnow)):
         log(f"Source {nom}…")
         for k in STATS:
             STATS[k] = 0
@@ -421,7 +527,20 @@ def main():
             continue
         cles.add(k)
         uniques.append(o)
-    res = {"maj": AUJS, "taux_date": taux_date, "taux": {k: round(v, 6) for k, v in taux.items()},
+    # Employeurs du Royaume-Uni : agréés ou non par le Home Office ?
+    log("Registre des employeurs agréés du Home Office…")
+    try:
+        registre, registre_date = registre_sponsors()
+    except Exception as e:
+        log(f"  erreur registre : {e!r}")
+        registre, registre_date = None, None
+    if registre:
+        for o in uniques:
+            if o.get("region") == "uk":
+                o["sponsor_agree"] = nom_cle(o.get("entreprise")) in registre
+    else:
+        registre_date = precedent.get("registre_date")
+    res = {"maj": AUJS, "taux_date": taux_date, "registre_date": registre_date, "taux": {k: round(v, 6) for k, v in taux.items()},
            "sources": etat, "offres": uniques[:300]}
     os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
     with open(SORTIE, "w", encoding="utf-8") as fh:
