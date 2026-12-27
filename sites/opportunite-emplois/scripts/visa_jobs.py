@@ -87,11 +87,20 @@ NEGATIF = re.compile(
     r"authori[sz]ed to work (in|for)[^.]{0,30}without)", re.I)
 
 
+STATS = {"lues": 0, "refus_explicite": 0, "sans_mention": 0, "gardees": 0}
+
+
 def propose_visa(*morceaux):
     t = " ".join(texte(m) for m in morceaux if m)
+    STATS["lues"] += 1
     if NEGATIF.search(t):
+        STATS["refus_explicite"] += 1
         return False
-    return bool(POSITIF.search(t))
+    if not POSITIF.search(t):
+        STATS["sans_mention"] += 1
+        return False
+    STATS["gardees"] += 1
+    return True
 
 
 # ─── Pays et régions ───
@@ -383,6 +392,8 @@ def main():
     offres, etat = [], {}
     for nom, f in (("himalayas", himalayas), ("jobicy", jobicy), ("adzuna", adzuna), ("arbeitnow", arbeitnow)):
         log(f"Source {nom}…")
+        for k in STATS:
+            STATS[k] = 0
         try:
             res = f(taux)
         except Exception as e:  # une source en panne ne doit pas bloquer la mise à jour du site
@@ -401,7 +412,7 @@ def main():
                 o["vu_le"] = AUJS
             offres += res
             etat[nom] = len(res)
-            log(f"  {nom} : {len(res)} offres avec visa")
+            log(f"  {nom} : {len(res)} offres avec visa (annonces lues : {STATS})")
     # Doublons (même poste, même entreprise sur deux sources)
     uniques, cles = [], set()
     for o in sorted(offres, key=lambda x: x.get("publie") or "", reverse=True):
