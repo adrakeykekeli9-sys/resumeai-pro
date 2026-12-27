@@ -2124,7 +2124,22 @@
   "description": "The World Food Programme is recruiting a Budget and Programming Officer based in Algiers, on an 8-month Special Service Agreement within its Budget Management unit. The role mainly involves leading country strategic plan budgets, monitoring financial performance against budgets, and coordinating resource and funding management. Applications must be submitted only through WFP's official recruitment portal before 2 January 2027.",
   "niveau": "SSA-L8 level budgeting and programming role; detailed profile not visible in the announcement excerpt",
   "financement": "Special Service Agreement (SSA) contract, 8 months",
-  "pays": "Algeria (Algiers)"
+  "pays": "Algeria (Algiers)",
+  "missions": [
+   "Lead preparation and revision of the country strategic plan budgets and the office management plan.",
+   "Monitor budget execution through financial analysis and advise managers on adjustments.",
+   "Manage the resource pipeline (food, cash transfers) and lead a monthly working group on shortfalls.",
+   "Programme incoming funds by priority and donor conditions, and coordinate donor reports.",
+   "Supervise a team, train staff on budget management and write standard operating procedures."
+  ],
+  "profil": [
+   "Advanced university degree in business administration, finance, economics or a related field (or a first degree with extra experience).",
+   "At least 5 years of experience in budgets, management reports, project financial monitoring and the grant cycle.",
+   "Advanced Excel, PowerPoint and SAP skills.",
+   "English and French at level C required."
+  ],
+  "postuler": "Apply online on WFP's recruitment portal by 2 January 2027 at 23:59 (Algiers time). Special Service Agreement (SSA-L8), 8 months.",
+  "conseil": "Give a quantified example of a fund reallocation you proposed when a pipeline break loomed: that is exactly what this job does. Mention SAP if you have used it."
  },
  "monusco-logistics-officer-p4-beni": {
   "titre": "Logistics Officer (P-4), Beni",
@@ -2693,7 +2708,22 @@
   "description": "Médecins du Monde Belgique is recruiting a Country Program Manager based in Bamako to design, steer and evaluate its programme in Mali, under the supervision of the Sahel Regional Director. The role combines team management, country strategy, fundraising and representation with authorities and partners. Applications are submitted directly through the organisation's official recruitment portal at the address provided.",
   "niveau": "University degree in political science, management, law, health or equivalent, with at least 5 years of project management experience, ideally in humanitarian and development work",
   "financement": "Not specified in the announcement",
-  "pays": "Mali (Bamako)"
+  "pays": "Mali (Bamako)",
+  "missions": [
+   "Define and roll out MdM Belgium's programme strategy in Mali with the Sahel Regional Director.",
+   "Plan and coordinate activities, oversee indicator monitoring and data quality.",
+   "Oversee accounting and budget follow-up and draft project documents, reports and grant applications.",
+   "Manage a team of 4 to 5 people and uphold integrity standards (PSEAH, anti-fraud).",
+   "Seek funding and represent the organisation with authorities, donors and clusters."
+  ],
+  "profil": [
+   "University degree in political science, management, law, health or equivalent.",
+   "At least 5 years of project management experience, ideally humanitarian and development, including consortium management.",
+   "Experience in migration, sexual and reproductive health (SRHR) or One Health, and in advocacy.",
+   "Knowledge of the Sahel and donors in Mali; perfect French and good English."
+  ],
+  "postuler": "Apply online by 10 January 2027. One-year contract under Malian law with a one-month trial, renewable; start date 1 February 2027 in Bamako.",
+  "conseil": "Highlight a consortium you led (donor, amount, number of partners) and your knowledge of donors in Mali: these two criteria make the difference."
  },
  "iades-togo-animateur-caf": {
   "titre": "Project Facilitator – Women's Empowerment Collectives",
@@ -2978,7 +3008,21 @@
   "description": "Enabel is recruiting a finance intern for a 6-month internship based in Gemena, DR Congo, starting February 2027. The intern will support archiving of files, preparation of payment and Mobile Money records. Applications must be submitted online through the official Enabel portal by 31 December 2026, with a CV, cover letter, transcript certificate and fitness-to-work certificate, followed by a mandatory eliminatory test.",
   "niveau": "BAC+3 minimum in economics, accounting, finance or administration; Congolese nationality; under 30 years old as of 12/02/2027",
   "financement": "6-month internship agreement with a flat monthly allowance for transport and a daily snack",
-  "pays": "DR Congo (Gemena)"
+  "pays": "DR Congo (Gemena)",
+  "missions": [
+   "Support physical and electronic filing of financial records.",
+   "Prepare mission documents, payment files and Mobile Money files.",
+   "Help process payments on time.",
+   "Check financial files are complete before filing."
+  ],
+  "profil": [
+   "Congolese nationality, under 30 on 12 February 2027.",
+   "At least a three-year degree in economics, accounting, finance or administration.",
+   "Basic administrative and financial management, digital filing and good command of Excel, Word and Outlook.",
+   "Good written and spoken French, rigour, discretion and team spirit."
+  ],
+  "postuler": "Apply online on the Enabel portal by 31 December 2026, PDF only: CV, cover letter, official transcript of your highest degree and a medical fitness certificate. A job-related multiple-choice test is eliminatory. Recruitment is free.",
+  "conseil": "The multiple-choice test eliminates outright: revise accounting basics and Excel (filters, sums, pivot tables). Do not forget the fitness certificate, which many candidates leave out."
  },
  "wv-rdc-suivi-contacts-beni": {
   "titre": "Contact Tracer Officer (4 posts) – Ebola response",
@@ -3459,7 +3503,22 @@
   "titre": "Country Director, Rwanda",
   "description": "Leading the country programme of CBM, an NGO specialised in disability and eye health. Read the official posting for the exact profile and how to apply.",
   "niveau": "Senior executive",
-  "financement": "Paid position"
+  "financement": "Paid position",
+  "missions": [
+   "Lead CBM's operations in Rwanda and the national programme on disability-inclusive development.",
+   "Develop and implement the country plan in line with the CBM Federation strategy.",
+   "Ensure strong financial discipline and meet financial reporting requirements with partners.",
+   "Identify new programme opportunities and promote the country plan's vision.",
+   "Represent CBM with partners, government, donors, media and communities, and build a high-quality team."
+  ],
+  "profil": [
+   "At least 10 years of experience, including 5 in senior management in an NGO or international development organisation, preferably in disability.",
+   "Experience in strategic planning and overseeing complex programmes.",
+   "Strong financial management expertise: budgets, controls, compliance and institutional grants.",
+   "Track record in advocacy, partnerships and policy influence; identification with CBM's Christian values and mandate."
+  ],
+  "postuler": "Apply only online on CBM's candidate portal, with a cover letter, CV and professional references. CBM especially welcomes applications from people with disabilities.",
+  "conseil": "Show your financial discipline with numbers (size of country budget managed, clean audits) and cite a disability policy you helped move forward."
  },
  "growthafrica-cafe-de-l-innovation-sama-kenya-2026": {
   "titre": "SAMA Innovation Café Kenya 2026",
@@ -6929,5 +6988,158 @@
   "niveau": "Bachelor+5 (engineer or Master 2 in QHSE, occupational health and safety, or environment) and at least 7 years of industrial experience, including 3 years as SHE/HSE Manager",
   "financement": "Permanent contract (CDI), position available from 1 March 2027",
   "pays": "Senegal (Dakar)"
+ },
+ "monusco-claims-assistant-g5-kinshasa": {
+  "titre": "Claims Assistant (G-5), MONUSCO, Kinshasa",
+  "organisme": "MONUSCO (UN Organization Stabilization Mission in the DR Congo)",
+  "pays": "DR Congo (Kinshasa)",
+  "description": "MONUSCO is hiring a Claims Assistant (G-5) in Kinshasa, a locally recruited post. The assistant prepares cases for the property survey and claims review boards and analyses compensation claims for loss or damage to property. French required, apply by 1 January 2027.",
+  "niveau": "High school diploma, technical certificate and 5 years of experience",
+  "missions": [
+   "Prepare cases for the Local Property Survey Board (LPSB) and the Claims Review Board (CRB) and follow up on their recommendations.",
+   "Provide administrative support to the CRB Chairperson and circulate decisions to the units concerned.",
+   "Prepare and check administrative write-off cases in line with UN rules.",
+   "Review compensation claims and documents received (police, staff, third parties or lawyers) for loss or damage to property.",
+   "Manage accident and incident reports and damage discrepancy reports (DDR) for the boards."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "Technical or vocational certificate in administrative services, finance, human resources or management.",
+   "At least 5 years of experience in claims, property survey or legal/paralegal functions, preferably in the UN.",
+   "French required, English desirable; G-level post (local recruitment)."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291090 by 1 January 2027. Open to candidates who can be recruited locally in the DR Congo.",
+  "conseil": "The deadline is very close: apply now. Describe in your profile real compensation cases you handled (type of loss, documents checked, outcome): that is the core of the job."
+ },
+ "monusco-property-management-assistant-g5-goma": {
+  "titre": "Property Management Assistant (G-5), MONUSCO, Goma",
+  "organisme": "MONUSCO (UN Organization Stabilization Mission in the DR Congo)",
+  "pays": "DR Congo (Goma)",
+  "description": "MONUSCO is hiring a Property Management Assistant (G-5) in Goma, a locally recruited post. The assistant inspects and inventories mission property, keeps records in the inventory system and reports discrepancies and damage. French required, apply by 1 January 2027.",
+  "niveau": "High school diploma and 5 years of experience",
+  "missions": [
+   "Physically inspect mission property and check its condition and presence.",
+   "Work with self-accounting units, procurement and the joint logistics operations centre.",
+   "Prepare receiving and inspection, discrepancy and disposal reports.",
+   "Check goods receipts in Umoja and keep accurate daily inventory records.",
+   "Help units apply property management rules and procedures."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "At least 5 years of experience in property management, statistics, data analysis, inventory control, logistics or procurement.",
+   "Rigour in record keeping and comfortable with inventory software.",
+   "French required, English desirable; G-level post (local recruitment)."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291103 by 1 January 2027. Open to candidates who can be recruited locally in the DR Congo.",
+  "conseil": "The deadline is very close: apply now. Quantify your stock experience (items tracked, inventories done, discrepancies fixed) and name the software you used."
+ },
+ "onu-habitat-directeur-gestion-programmes-d2-nairobi": {
+  "titre": "Director, Programme Management (D-2), UN-Habitat, Nairobi",
+  "organisme": "UN-Habitat (United Nations Human Settlements Programme)",
+  "description": "UN-Habitat is hiring a Director, Programme Management (D-2) in Nairobi to lead its Global Solutions Division. The role sets the division's vision in urban planning, urban governance, housing and informal settlements, and represents it with partners. Open to all nationalities, English required, apply by 31 January 2027.",
+  "niveau": "Master's degree in urban planning, public policy, economics or development and 15 years of experience",
+  "missions": [
+   "Lead UN-Habitat's Global Solutions Division and set its vision, priorities and work programme.",
+   "Provide strategic leadership on urban development, governance and finance, housing and informal settlements.",
+   "Ensure standards, tools and solutions are built into programme design and delivery.",
+   "Feed field lessons back into normative work and advise regional and country offices.",
+   "Represent the organisation and share accountability for governance and programme results."
+  ],
+  "profil": [
+   "Master's degree in urban planning, urban development, public policy, economics, international development, environment or architecture (a bachelor's with two more years of experience may be accepted).",
+   "At least 15 years in urban development or programme management, including 10 years leading large teams and international portfolios.",
+   "At least 10 years in policy development, strategic planning and change management.",
+   "English required."
+  ],
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 288039 by 31 January 2027.",
+  "conseil": "At this level the panel expects proof of leadership: cite the size of teams and portfolios you led, in dollars, and an urban reform you got adopted."
+ },
+ "vnu-unfpa-charge-vbg-mobilisation-ressources-lome": {
+  "titre": "Gender-Based Violence and Resource Mobilisation Officer (international UN Volunteer), UNFPA, Lomé",
+  "organisme": "United Nations Volunteers (UNV), for UNFPA",
+  "pays": "Togo (Lomé)",
+  "niveau": "Degree in health, gender or a related field and 3 years of experience",
+  "description": "The UNV programme is recruiting, for UNFPA in Lomé, an international volunteer for gender-based violence (GBV) and resource mobilisation. The role strengthens GBV prevention and response in Togolese universities (GIN project) and prepares an advocacy and funding strategy. 12-month assignment, apply by 5 January 2027.",
+  "missions": [
+   "Build the capacity of institutions, civil society and service providers in GBV prevention and response.",
+   "Set up coordination and survivor referral mechanisms in universities.",
+   "Support community outreach, advocacy and action against harmful social norms (GIN project).",
+   "Improve GBV data monitoring and reporting and integrate GBV and sexual and reproductive health services.",
+   "Identify potential donors and develop an advocacy and resource mobilisation strategy."
+  ],
+  "profil": [
+   "Degree in a relevant field; training in public health, gender or resource mobilisation is an asset.",
+   "At least 3 years of experience managing health programmes.",
+   "Command of sexual and reproductive health services and proven knowledge of GBV case management.",
+   "Resource mobilisation skills, excellent written French, Word, Excel, PowerPoint and social media."
+  ],
+  "postuler": "Apply online on the UN Volunteers portal (app.unv.org) by 5 January 2027. 12-month international volunteer assignment, extendable, on site in Lomé.",
+  "conseil": "Create your UNV profile today: the deadline is close. Highlight funding you helped secure and your hands-on experience supporting survivors."
+ },
+ "vnu-unfpa-ingenieur-genie-civil-lome": {
+  "titre": "Civil Engineer (international UN Volunteer), UNFPA, Lomé",
+  "organisme": "United Nations Volunteers (UNV), for UNFPA",
+  "pays": "Togo (Lomé)",
+  "niveau": "Degree in civil engineering, public works or architecture and 3 years of experience",
+  "description": "The UNV programme is recruiting, for UNFPA in Lomé, a civil engineer as an international volunteer. The engineer follows construction and rehabilitation of health facilities supported by UNFPA in Togo, from planning to site supervision. 12-month assignment, apply by 5 January 2027.",
+  "missions": [
+   "Prepare the country office's annual work plan for construction and rehabilitation.",
+   "Provide technical support to Programme and Operations teams to identify infrastructure needs and draft terms of reference.",
+   "Draft scopes of work, expected deliverables and payment terms.",
+   "Ensure projects meet national standards, good practice and safety, accessibility and sustainability requirements.",
+   "Monitor site progress and prepare progress reports and presentations."
+  ],
+  "profil": [
+   "Degree in civil engineering, public works, architecture or a related technical field.",
+   "At least 3 years of experience in construction project monitoring, site supervision or quality assurance.",
+   "Experience with social infrastructure, especially health, and with a UN agency is an asset.",
+   "Sound understanding of the full construction project cycle, from procurement to works monitoring."
+  ],
+  "postuler": "Apply online on the UN Volunteers portal (app.unv.org) by 5 January 2027. 12-month international volunteer assignment, extendable, on site in Lomé.",
+  "conseil": "Add to your profile a health or school site you supervised, with its budget and timeline: UNFPA wants someone who keeps costs and standards on track."
+ },
+ "acf-mali-coordinateur-audit-controle-interne-bamako": {
+  "titre": "Audit and Internal Control Coordinator, Action Against Hunger, Bamako",
+  "organisme": "Action Against Hunger (ACF)",
+  "pays": "Mali (Bamako)",
+  "niveau": "Degree in management control, audit, finance or administration and 3 years of experience",
+  "description": "Action Against Hunger is hiring an Audit and Internal Control Coordinator in Bamako (ref. 12743), with regular field visits. The role audits the mission and its partners, assesses risks and investigates fraud. 12-month contract from 1 February 2027 subject to funding, apply by 10 January 2027.",
+  "missions": [
+   "Plan and carry out internal audits and controls of the mission, including partner organisations.",
+   "Check cost eligibility and the reliability of financial and operational systems.",
+   "Identify and assess risks, run workshops with teams and follow up recommendations.",
+   "Investigate fraud and propose corrective and preventive measures.",
+   "Train staff and partner NGOs on internal procedures and donor rules."
+  ],
+  "profil": [
+   "Degree in management control, internal audit, finance, administration or equivalent; an accounting certification is an asset.",
+   "At least 3 years of experience in audit, finance, management or administration.",
+   "Experience in a developing country or with a development aid partner.",
+   "Skills in audit, internal control, risk management, budgeting and financial analysis."
+  ],
+  "postuler": "Apply only on Action Against Hunger's recruitment portal (ref. 12743) by 10 January 2027. As the post is urgent, selection may close earlier.",
+  "conseil": "Recruitment may close early: apply this week. Describe a partner audit you led and the ineligible costs you found."
+ },
+ "acted-rca-responsable-meal-pays-bangui": {
+  "titre": "Country MEAL Manager, Acted, Bangui",
+  "organisme": "Acted",
+  "pays": "Central African Republic (Bangui)",
+  "niveau": "Advanced degree in political science, development, economics or statistics and 2 to 5 years of experience",
+  "description": "Acted is hiring its Country MEAL Manager (surveys, monitoring, control and evaluation) in Bangui. The role builds and runs the monitoring and evaluation system of a mission of about 25 projects and 400 staff in the Central African Republic. International post, apply by 23 January 2027.",
+  "missions": [
+   "Design and implement a survey, monitoring, control and evaluation system in line with Acted's MEAL procedures.",
+   "Check that projects and programmes are delivered as planned.",
+   "Run the beneficiary complaints and feedback mechanism.",
+   "Capture and share lessons learned from projects.",
+   "Coordinate and manage the MEAL team."
+  ],
+  "profil": [
+   "Advanced degree in political science, international relations, development, economics or equivalent (anthropology, sociology, statistics).",
+   "2 to 5 years of experience in monitoring and evaluation of humanitarian or development projects.",
+   "Experience with participatory evaluations and project cycle management.",
+   "Excellent French and English; eligibility for an international contract required."
+  ],
+  "postuler": "Apply online on Acted's recruitment site by 23 January 2027. Acted never charges fees at any stage of recruitment.",
+  "conseil": "Show a monitoring system you built (number of projects, tools such as KoBo or ODK) and a complaints mechanism you ran in the field."
  }
 }

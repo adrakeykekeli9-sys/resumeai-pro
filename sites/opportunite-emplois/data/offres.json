@@ -2,6 +2,216 @@
  "maj": "2026-12-27",
  "offres": [
   {
+   "id": "acted-rca-responsable-meal-pays-bangui",
+   "type": "emploi",
+   "secteur": "ong",
+   "contrat": "CDD",
+   "titre": "Responsable MEAL pays (suivi-évaluation), Acted, Bangui",
+   "organisme": "Acted",
+   "pays": "Centrafrique (Bangui)",
+   "niveau": "Diplôme supérieur en sciences politiques, développement, économie ou statistiques et 2 à 5 ans d'expérience",
+   "dateLimite": "2027-01-23",
+   "international": true,
+   "lien": "https://joinus.acted.org/jobs/8906286-republique-centrafricaine-responsable-meal-pays-bangui",
+   "description": "Acted recrute à Bangui son responsable pays MEAL (enquêtes, suivi, contrôle et évaluation). Le poste bâtit et fait vivre le système de suivi-évaluation d'une mission d'environ 25 projets et 400 salariés en Centrafrique. Poste international, candidature jusqu'au 23 janvier 2027.",
+   "missions": [
+    "Élaborer et mettre en œuvre un système d'enquêtes, de suivi, de contrôle et d'évaluation conforme aux procédures MEAL d'Acted.",
+    "Vérifier que les projets et programmes sont réalisés comme prévu.",
+    "Mettre en œuvre le mécanisme de réponse aux plaintes des bénéficiaires.",
+    "Capitaliser les leçons apprises des projets.",
+    "Coordonner et encadrer l'équipe MEAL."
+   ],
+   "profil": [
+    "Diplôme supérieur en sciences politiques, relations internationales, développement, économie ou équivalent (anthropologie, sociologie, statistiques).",
+    "2 à 5 ans d'expérience en suivi et évaluation de projets humanitaires ou de développement.",
+    "Expérience des évaluations participatives et de la gestion du cycle de projet.",
+    "Excellent français et anglais ; éligibilité à un contrat international requise."
+   ],
+   "postuler": "Postulez en ligne sur le site de recrutement d'Acted avant le 23 janvier 2027. Acted ne demande aucun frais à aucun stade du recrutement.",
+   "conseil": "Montrez un système de suivi que vous avez monté (nombre de projets, outils comme KoBo ou ODK) et un mécanisme de plaintes que vous avez fait fonctionner sur le terrain.",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "acf-mali-coordinateur-audit-controle-interne-bamako",
+   "type": "emploi",
+   "secteur": "ong",
+   "contrat": "CDD",
+   "titre": "Coordinateur(trice) audit et contrôle interne, Action contre la Faim, Bamako",
+   "organisme": "Action contre la Faim (ACF)",
+   "pays": "Mali (Bamako)",
+   "niveau": "Diplôme en contrôle de gestion, audit, finance ou administration et 3 ans d'expérience",
+   "dateLimite": "2027-01-10",
+   "international": false,
+   "lien": "https://employ.acf-e.org/index.php/positions/view/12743/Coordinateurrice-Audit-et-Contrle-Interne/",
+   "description": "Action contre la Faim recrute à Bamako un coordinateur ou une coordinatrice audit et contrôle interne (réf. 12743), avec des visites régulières sur le terrain. Le poste conduit les audits de la mission et de ses partenaires, évalue les risques et mène les enquêtes en cas de fraude. Contrat de 12 mois à partir du 1er février 2027 sous réserve de financement, candidature jusqu'au 10 janvier 2027.",
+   "missions": [
+    "Planifier et conduire les audits et contrôles internes de la mission, y compris chez les organisations partenaires.",
+    "Contrôler l'éligibilité des coûts et la fiabilité des systèmes financiers et opérationnels.",
+    "Identifier et évaluer les risques, animer des ateliers avec les équipes et suivre les recommandations.",
+    "Mener les enquêtes en cas de fraude et proposer des mesures correctives et préventives.",
+    "Former le personnel et les ONG partenaires aux procédures internes et aux règles des bailleurs."
+   ],
+   "profil": [
+    "Formation en contrôle de gestion, audit interne, finance, administration ou équivalent ; une certification comptable est un atout.",
+    "Au moins 3 ans d'expérience en audit, finance, gestion ou administration.",
+    "Expérience dans un pays en développement ou avec un partenaire de l'aide au développement.",
+    "Compétences en audit, contrôle interne, gestion des risques, gestion budgétaire et analyse financière."
+   ],
+   "postuler": "Postulez uniquement sur le portail de recrutement d'Action contre la Faim (réf. 12743) avant le 10 janvier 2027. Le poste étant urgent, la sélection peut être close avant cette date.",
+   "conseil": "Le recrutement peut fermer avant la date : postulez cette semaine. Décrivez un audit de partenaire que vous avez mené et les coûts inéligibles que vous avez repérés.",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "vnu-unfpa-ingenieur-genie-civil-lome",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Volontariat",
+   "titre": "Ingénieur(e) génie civil (volontaire international), UNFPA, Lomé",
+   "organisme": "Programme des Volontaires des Nations Unies (VNU), pour l'UNFPA",
+   "pays": "Togo (Lomé)",
+   "niveau": "Diplôme en génie civil, travaux publics ou architecture et 3 ans d'expérience",
+   "dateLimite": "2027-01-05",
+   "international": true,
+   "lien": "https://app.unv.org/opportunities/1784888021274990",
+   "description": "Le programme VNU recrute pour l'UNFPA à Lomé un ingénieur en génie civil, volontaire international. Il suit les travaux de construction et de réhabilitation des structures de santé appuyées par l'UNFPA au Togo, de la préparation des plans jusqu'au contrôle des chantiers. Mission de 12 mois, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Préparer le plan de travail annuel des activités de construction et de réhabilitation du bureau pays.",
+    "Apporter un appui technique aux équipes Programme et Opérations pour identifier les besoins en infrastructures et rédiger les termes de référence.",
+    "Élaborer les descriptifs de travaux, les livrables attendus et les modalités de paiement.",
+    "Vérifier que les projets respectent les normes nationales, les règles de l'art et les exigences de sécurité, d'accessibilité et de durabilité.",
+    "Suivre l'avancement des chantiers et préparer les rapports et présentations d'étape."
+   ],
+   "profil": [
+    "Diplôme en génie civil, travaux publics, architecture ou domaine technique voisin.",
+    "Au moins 3 ans d'expérience dans le suivi de projets de construction, la supervision de chantiers ou l'assurance qualité.",
+    "L'expérience d'infrastructures sociales, notamment de santé, et d'une agence de l'ONU est un atout.",
+    "Bonne compréhension du cycle complet d'un projet de construction, des achats au suivi des travaux."
+   ],
+   "postuler": "Postulez en ligne sur le portail des Volontaires des Nations Unies (app.unv.org) avant le 5 janvier 2027. Volontariat international de 12 mois, prolongeable, sur site à Lomé.",
+   "conseil": "Joignez à votre profil un chantier de santé ou d'école que vous avez suivi, avec son budget et son délai : l'UNFPA cherche quelqu'un qui tient les coûts et les normes.",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "vnu-unfpa-charge-vbg-mobilisation-ressources-lome",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Volontariat",
+   "titre": "Chargé(e) VBG et mobilisation des ressources (volontaire international), UNFPA, Lomé",
+   "organisme": "Programme des Volontaires des Nations Unies (VNU), pour l'UNFPA",
+   "pays": "Togo (Lomé)",
+   "niveau": "Diplôme en santé, genre ou domaine voisin et 3 ans d'expérience",
+   "dateLimite": "2027-01-05",
+   "international": true,
+   "lien": "https://app.unv.org/opportunities/1784888021274989",
+   "description": "Le programme VNU recrute pour l'UNFPA à Lomé un volontaire international chargé de la lutte contre les violences basées sur le genre (VBG) et de la mobilisation des ressources. Le poste renforce la prévention et la prise en charge des VBG dans les universités togolaises (projet GIN) et prépare une stratégie de plaidoyer et de financement. Mission de 12 mois, candidature jusqu'au 5 janvier 2027.",
+   "missions": [
+    "Renforcer les capacités des institutions, des associations et des prestataires dans la prévention et la prise en charge des VBG.",
+    "Mettre en place dans les universités des mécanismes de coordination et de référencement des survivantes.",
+    "Appuyer la sensibilisation communautaire, le plaidoyer et la lutte contre les normes sociales néfastes (projet GIN).",
+    "Améliorer le suivi et la remontée des données sur les VBG et intégrer les services VBG et santé sexuelle et reproductive.",
+    "Identifier les bailleurs potentiels et élaborer une stratégie de plaidoyer et de mobilisation des ressources."
+   ],
+   "profil": [
+    "Diplôme dans un domaine pertinent ; une formation en santé publique, genre ou mobilisation des ressources est un atout.",
+    "Au moins 3 ans d'expérience en gestion de programmes de santé.",
+    "Maîtrise des services de santé sexuelle et reproductive et connaissance avérée de la gestion des cas de VBG.",
+    "Compétences en mobilisation des ressources, très bon français écrit, Word, Excel, PowerPoint et réseaux sociaux."
+   ],
+   "postuler": "Postulez en ligne sur le portail des Volontaires des Nations Unies (app.unv.org) avant le 5 janvier 2027. Volontariat international de 12 mois, prolongeable, sur site à Lomé.",
+   "conseil": "Créez votre profil VNU dès aujourd'hui : la date est proche. Mettez en avant un financement que vous avez aidé à obtenir et votre expérience concrète de prise en charge des survivantes.",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "onu-habitat-directeur-gestion-programmes-d2-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Directeur(trice) de la gestion des programmes (D-2), ONU-Habitat, Nairobi",
+   "organisme": "ONU-Habitat (Programme des Nations Unies pour les établissements humains)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Master en urbanisme, politiques publiques, économie ou développement et 15 ans d'expérience",
+   "dateLimite": "2027-01-31",
+   "international": true,
+   "description": "ONU-Habitat recrute à Nairobi un directeur ou une directrice de la gestion des programmes (D-2) pour diriger sa Division des solutions mondiales. Le poste fixe la vision de la division en urbanisme, gouvernance urbaine, logement et quartiers informels, et la représente auprès des partenaires. Ouvert à toutes nationalités, anglais exigé, candidature jusqu'au 31 janvier 2027.",
+   "missions": [
+    "Diriger la Division des solutions mondiales d'ONU-Habitat et définir sa vision, ses priorités et son programme de travail.",
+    "Assurer le leadership stratégique en développement urbain, gouvernance et finances, logement et quartiers informels.",
+    "Veiller à ce que normes, outils et solutions soient intégrés dans la conception et la mise en œuvre des programmes.",
+    "Faire remonter les leçons du terrain pour renforcer le travail normatif et conseiller les bureaux régionaux et pays.",
+    "Représenter l'organisation et partager la responsabilité de la gouvernance et des résultats du programme."
+   ],
+   "profil": [
+    "Master en urbanisme, développement urbain, politiques publiques, économie, développement international, environnement ou architecture (une licence avec deux ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 15 ans d'expérience en développement urbain ou gestion de programmes, dont 10 ans à la tête de grandes équipes et de portefeuilles internationaux.",
+    "Au moins 10 ans en élaboration de politiques, planification stratégique et conduite du changement.",
+    "Anglais exigé."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 288039 avant le 31 janvier 2027.",
+   "conseil": "À ce niveau, le jury attend des preuves de direction : citez la taille des équipes et des portefeuilles que vous avez dirigés, en dollars, et une réforme urbaine que vous avez fait adopter.",
+   "lien": "https://careers.un.org/jobSearchDescription/288039?language=fr",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "monusco-property-management-assistant-g5-goma",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Assistant(e) à la gestion des biens (G-5), MONUSCO, Goma",
+   "organisme": "MONUSCO (Mission de l'ONU pour la stabilisation en RD Congo)",
+   "pays": "RD Congo (Goma)",
+   "niveau": "Diplôme d'études secondaires et 5 ans d'expérience",
+   "dateLimite": "2027-01-01",
+   "international": false,
+   "description": "La MONUSCO recrute à Goma un assistant à la gestion des biens (G-5), poste de recrutement local. Il inspecte et inventorie le matériel de la mission, tient les registres dans le système d'inventaire et signale les écarts et dommages. Français exigé, candidature jusqu'au 1er janvier 2027.",
+   "missions": [
+    "Inspecter physiquement les biens de la mission et contrôler leur état et leur présence.",
+    "Travailler avec les unités autocomptables, les achats et le centre logistique conjoint.",
+    "Préparer les rapports de réception et d'inspection, de divergence et de mise au rebut.",
+    "Vérifier les réceptions de marchandises dans Umoja et tenir à jour chaque jour des registres d'inventaire fiables.",
+    "Aider les services à appliquer les règles et procédures de gestion des biens."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires ou équivalent.",
+    "Au moins 5 ans d'expérience en gestion des biens, statistiques, analyse de données, contrôle des stocks, logistique ou achats.",
+    "Rigueur dans la tenue de registres et à l'aise avec les logiciels d'inventaire.",
+    "Français exigé, anglais souhaité ; poste de catégorie G (recrutement local)."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291103 avant le 1er janvier 2027. Poste réservé aux candidats pouvant être recrutés localement en RD Congo.",
+   "conseil": "La date est très proche : postulez sans attendre. Chiffrez votre expérience de stock (nombre d'articles suivis, inventaires réalisés, écarts corrigés) et citez le logiciel utilisé.",
+   "lien": "https://careers.un.org/jobSearchDescription/291103?language=fr",
+   "publie": "2026-12-27"
+  },
+  {
+   "id": "monusco-claims-assistant-g5-kinshasa",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Assistant(e) aux réclamations (G-5), MONUSCO, Kinshasa",
+   "organisme": "MONUSCO (Mission de l'ONU pour la stabilisation en RD Congo)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Diplôme d'études secondaires, certificat technique et 5 ans d'expérience",
+   "dateLimite": "2027-01-01",
+   "international": false,
+   "description": "La MONUSCO recrute à Kinshasa un assistant aux réclamations (G-5), poste de recrutement local. Il prépare les dossiers des comités d'examen des biens et des réclamations et analyse les demandes d'indemnisation pour pertes ou dommages matériels. Français exigé, candidature jusqu'au 1er janvier 2027.",
+   "missions": [
+    "Préparer les dossiers soumis au Comité local d'examen des biens (LPSB) et au Comité d'examen des réclamations (CRB) et suivre leurs recommandations.",
+    "Apporter un appui administratif au président du CRB et diffuser ses décisions aux services concernés.",
+    "Préparer et vérifier les dossiers de passation en pertes et profits, dans le respect des règles de l'ONU.",
+    "Examiner les demandes d'indemnisation et les pièces reçues (police, personnel, tiers ou avocats) pour pertes ou dommages matériels.",
+    "Gérer les rapports d'accidents et d'incidents et les rapports de divergence (DDR) à présenter aux comités."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires ou équivalent.",
+    "Certificat technique ou professionnel en services administratifs, finance, ressources humaines ou gestion.",
+    "Au moins 5 ans d'expérience en réclamations, examen des biens ou fonctions juridiques ou parajuridiques, de préférence à l'ONU.",
+    "Français exigé, anglais souhaité ; poste de catégorie G (recrutement local)."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291090 avant le 1er janvier 2027. Poste réservé aux candidats pouvant être recrutés localement en RD Congo.",
+   "conseil": "La date est très proche : postulez sans attendre. Décrivez dans votre notice des dossiers d'indemnisation concrets que vous avez instruits (type de sinistre, pièces vérifiées, décision), c'est le cœur du poste.",
+   "lien": "https://careers.un.org/jobSearchDescription/291090?language=fr",
+   "publie": "2026-12-27"
+  },
+  {
    "id": "yori-africa-4-postes-sport-loisirs-adidogome-lome",
    "type": "emploi",
    "titre": "4 postes de direction (gérant, opérations, commercial), Adidogomé, Lomé",
@@ -3025,7 +3235,22 @@
    "dateLimite": "2026-12-31",
    "publie": "2026-11-15",
    "description": "Direction du programme pays de CBM, ONG spécialisée dans le handicap et la santé oculaire. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://jobs.cbm.org/Country-Director-Rwanda-eng-j1111.html"
+   "lien": "https://jobs.cbm.org/Country-Director-Rwanda-eng-j1111.html",
+   "missions": [
+    "Diriger les opérations de CBM au Rwanda et le programme national de développement inclusif des personnes handicapées.",
+    "Élaborer et mettre en œuvre le plan pays en lien avec la stratégie de la Fédération CBM.",
+    "Assurer une forte discipline financière et respecter avec les partenaires les exigences de rapports financiers.",
+    "Repérer de nouvelles opportunités de programmes et promouvoir la vision du plan pays.",
+    "Représenter CBM auprès des partenaires, du gouvernement, des bailleurs, des médias et des communautés, et bâtir une équipe de qualité."
+   ],
+   "profil": [
+    "Au moins 10 ans d'expérience, dont 5 ans en haute direction dans une ONG ou une organisation internationale de développement, de préférence dans le handicap.",
+    "Expérience en planification stratégique et supervision de programmes complexes.",
+    "Solide expertise en gestion financière : budgets, contrôles, conformité et subventions institutionnelles.",
+    "Réussites en plaidoyer, partenariats et influence sur les politiques ; identification aux valeurs chrétiennes et au mandat de CBM."
+   ],
+   "postuler": "Candidature uniquement en ligne sur le portail candidat de CBM, avec lettre de motivation, CV et références professionnelles. CBM encourage les candidatures de personnes en situation de handicap.",
+   "conseil": "Montrez votre discipline financière par des chiffres (taille du budget pays géré, audits sans réserve) et citez une politique publique sur le handicap que vous avez fait avancer."
   },
   {
    "id": "one-acre-superviseur-district-rwanda",
@@ -10649,7 +10874,21 @@
    "publie": "2026-12-18",
    "description": "Enabel recrute un stagiaire aux finances pour un stage de 6 mois basé à Gemena, en RD Congo, à partir de février 2027. Le stagiaire appuiera l'archivage des dossiers, la préparation des pièces de paiement et des dossiers Mobile Money. La candidature se fait en ligne sur le portail officiel d'Enabel avant le 31 décembre 2026, avec CV, lettre de motivation, attestation de notes et certificat d'aptitude, puis un QCM éliminatoire.",
    "lien": "https://jobs.enabel.be/job/Gemena-Stagiaire-aux-finances/1467393933/",
-   "international": false
+   "international": false,
+   "missions": [
+    "Appuyer l'archivage physique et électronique des dossiers financiers.",
+    "Préparer les documents de mission, les dossiers de paiement et les dossiers Mobile Money.",
+    "Contribuer au traitement des paiements dans les délais.",
+    "Vérifier que les dossiers financiers sont complets avant leur classement."
+   ],
+   "profil": [
+    "Nationalité congolaise, moins de 30 ans au 12 février 2027.",
+    "Bac+3 au minimum en économie, comptabilité, finances ou administration.",
+    "Notions de gestion administrative et financière, d'archivage numérique et maîtrise d'Excel, Word et Outlook.",
+    "Bon français écrit et oral, rigueur, discrétion et esprit d'équipe."
+   ],
+   "postuler": "Postulez en ligne sur le portail Enabel au plus tard le 31 décembre 2026, en PDF uniquement : CV, lettre de motivation, relevé officiel des notes du diplôme le plus élevé et certificat d'aptitude au travail. Un QCM lié au poste est éliminatoire. Recrutement gratuit.",
+   "conseil": "Le QCM élimine d'office : révisez les bases de la comptabilité et d'Excel (filtres, sommes, tableaux croisés). N'oubliez pas le certificat d'aptitude, souvent oublié par les candidats."
   },
   {
    "id": "enabel-stagiaire-en-agroforesterie-et-foresterie",
@@ -11547,7 +11786,22 @@
    "publie": "2026-12-21",
    "description": "Le Programme alimentaire mondial recrute un(e) chargé(e) de budget et de programmation basé(e) à Alger, pour un contrat de services spéciaux de 8 mois au sein de l'unité Gestion budgétaire. Le poste consiste notamment à piloter les plans budgétaires des plans stratégiques de pays, à suivre la performance financière des opérations et à coordonner la gestion des ressources et des financements. La candidature se fait uniquement sur le portail officiel de recrutement du PAM avant le 2 janvier 2027.",
    "lien": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings/job/Algiers-Algeria-The-People-DemRe/Budget---Programming-Officer-SSA-8_JR129459",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Diriger la préparation et la révision des budgets du plan stratégique de pays et du plan de gestion du bureau.",
+    "Suivre l'exécution budgétaire par des analyses financières et conseiller les responsables sur les ajustements.",
+    "Gérer le pipeline des ressources (vivres, transferts monétaires) et animer un groupe de travail mensuel sur les pénuries.",
+    "Programmer les fonds reçus selon les priorités et les conditions des donateurs, et coordonner les rapports aux bailleurs.",
+    "Encadrer une équipe, former le personnel à la gestion budgétaire et rédiger des procédures (SOP)."
+   ],
+   "profil": [
+    "Diplôme universitaire supérieur en administration des affaires, finance, économie ou domaine voisin (ou licence avec expérience supplémentaire).",
+    "Au moins 5 ans d'expérience en budgets, rapports à la direction, suivi financier de projets et cycle des subventions.",
+    "Très bonne maîtrise d'Excel, PowerPoint et SAP.",
+    "Anglais et français au niveau C exigés."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du PAM avant le 2 janvier 2027 à 23 h 59 (heure d'Alger). Contrat de services spéciaux (SSA-L8) de 8 mois.",
+   "conseil": "Citez un exemple chiffré de réallocation de fonds que vous avez proposée face à une rupture de pipeline : c'est exactement ce que fait ce poste. Mentionnez SAP si vous l'avez utilisé."
   },
   {
    "id": "canada-jobbank-50895792",
@@ -12145,7 +12399,22 @@
    "publie": "2026-12-23",
    "description": "Médecins du Monde Belgique recrute un Country Program Manager basé à Bamako pour concevoir, piloter et évaluer son programme au Mali, sous la supervision du Directeur Régional Sahel. Le poste combine management d'équipe, stratégie institutionnelle, recherche de financements et représentation auprès des autorités et partenaires. La candidature se fait directement via le portail de recrutement officiel de l'organisation, à l'adresse indiquée.",
    "lien": "https://jobpage.cvwarehouse.com/ApplicationForm/AppForm?companyguid=14dacb70-fd86-419f-baa7-a286e0565aac&lang=fr-FR&job=399060&q=Country-Program-Manager-Mali-f-h-x-&channel=own_website",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Définir et déployer la stratégie du programme de MdM Belgique au Mali avec le Directeur régional Sahel.",
+    "Planifier et coordonner les activités, superviser le suivi des indicateurs et la qualité des données.",
+    "Superviser la gestion comptable et budgétaire et rédiger documents de projets, rapports et demandes de subvention.",
+    "Encadrer une équipe de 4 à 5 personnes et veiller aux normes d'intégrité (PSEAH, lutte contre la fraude).",
+    "Rechercher des financements et représenter l'organisation auprès des autorités, des bailleurs et des clusters."
+   ],
+   "profil": [
+    "Diplôme universitaire en sciences politiques, gestion, droit, santé ou équivalent.",
+    "Au moins 5 ans d'expérience en gestion de projet, idéalement humanitaire et développement, dont la gestion de consortiums.",
+    "Expérience en migration, santé sexuelle et reproductive (SDSR) ou One Health, et en plaidoyer.",
+    "Connaissance du Sahel et des bailleurs au Mali ; français parfait et bon anglais."
+   ],
+   "postuler": "Postulez en ligne avant le 10 janvier 2027. Contrat de droit malien d'un an avec un mois d'essai, renouvelable ; prise de poste le 1er février 2027 à Bamako.",
+   "conseil": "Mettez en avant un consortium que vous avez piloté (bailleur, montant, nombre de partenaires) et votre connaissance des bailleurs présents au Mali : ce sont les deux critères qui départagent."
   },
   {
    "id": "acted-volontaire-securite-pays",
