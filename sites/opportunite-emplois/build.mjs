@@ -455,6 +455,8 @@ ${related.length ? `<h2 style="font-family:var(--display);margin:28px 0 12px">${
       if (a === tt && !clash) {
         const suf = place && !tt.toLowerCase().includes(place.split(" (")[0].toLowerCase()) ? place : t("recrutement", "job opening");
         if (`${tt} – ${suf}`.length <= 60) return `${tt} – ${suf}`;
+        // Lieu trop long : suffixe court, pour que le titre reste différent du H1 (avertissement Vigie SEO du 28/12/2026)
+        for (const s of [t("recrutement", "job opening"), t("offre", "job")]) if (`${tt} – ${s}`.length <= 60) return `${tt} – ${s}`;
       }
       if (a.length <= 60 && !clash) return a;
       const room = 60 - place.length - 3;

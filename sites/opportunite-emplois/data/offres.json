@@ -2,6 +2,161 @@
  "maj": "2026-12-28",
  "offres": [
   {
+   "id": "onu-habitat-assistant-administratif-principal-g7-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Assistant(e) administratif(ve) principal(e) (G-7), ONU-Habitat, Nairobi",
+   "organisme": "ONU-Habitat (Programme des Nations Unies pour les établissements humains)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Diplôme d'études secondaires (licence souhaitée)",
+   "financement": "Poste G-7 de recrutement local",
+   "dateLimite": "2027-01-16",
+   "international": false,
+   "description": "ONU-Habitat recrute à Nairobi un assistant administratif principal (G-7) au cabinet du chef de cabinet. Il coordonne la gestion des ressources humaines et du budget du bureau dans Umoja. Poste de recrutement local au Kenya, anglais exigé.",
+   "missions": [
+    "Coordonner les actes de gestion du personnel du bureau (recrutement, promotions, évaluations, départs) selon les règles de l'ONU.",
+    "Traiter les actes administratifs dans Umoja et suivre les tableaux d'effectifs.",
+    "Conseiller le personnel sur les conditions d'emploi, les droits et les visas.",
+    "Aider à préparer le budget et le programme de travail et suivre les dépenses des fonds et fonds d'affectation spéciale.",
+    "Préparer des rapports financiers sur mesure à partir des bases de données."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires ; une licence en relations internationales, administration publique, sciences politiques ou gestion est souhaitée.",
+    "Au moins 10 ans d'expérience en appui aux programmes, gestion de bureau ou administration (8 ans avec une licence).",
+    "Expérience exigée au sein du système des Nations Unies ou d'une organisation internationale comparable.",
+    "Anglais exigé ; maîtrise d'Umoja ou d'Inspira appréciée."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289735 avant le 16 janvier 2027. Poste réservé aux candidats pouvant être recrutés localement au Kenya.",
+   "conseil": "L'annonce valorise l'usage d'outils numériques et d'automatisation : donnez un exemple précis de procédure administrative que vous avez simplifiée et le temps gagné.",
+   "lien": "https://careers.un.org/jobSearchDescription/289735?language=fr",
+   "publie": "2026-12-28"
+  },
+  {
+   "id": "onun-assistant-informatique-g6-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Assistant(e) en informatique (G-6), Office des Nations Unies à Nairobi",
+   "organisme": "Office des Nations Unies à Nairobi (ONUN)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Diplôme d'études secondaires + formation en informatique",
+   "financement": "Poste G-6 de recrutement local",
+   "dateLimite": "2027-01-12",
+   "international": false,
+   "description": "L'Office des Nations Unies à Nairobi recrute un assistant en informatique (G-6) pour la Division des services de conférence. Il assure l'assistance technique sur les logiciels de conférence de l'ONU et anime le service d'assistance. Poste de recrutement local au Kenya, anglais exigé.",
+   "missions": [
+    "Assurer le fonctionnement quotidien des systèmes d'information de la Division des services de conférence.",
+    "Assister le personnel sur les logiciels spécialisés de l'ONU (gMeets, gDoc, eLuna, eDelegate, UN Journal, ODS…).",
+    "Installer, configurer et dépanner les logiciels avec la section informatique de l'ONUN.",
+    "Évaluer les besoins des utilisateurs, proposer des solutions et rédiger les manuels.",
+    "Assurer la liaison avec les offices de l'ONU à Vienne, Genève et New York pour la mise à jour des systèmes."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires et formation complémentaire en programmation ou informatique.",
+    "Au moins 7 ans d'expérience comme responsable d'équipe de service d'assistance avec suivi d'indicateurs (5 ans avec une licence).",
+    "Prince2 ou PMP et une expérience en analyse de données sont des atouts.",
+    "Anglais exigé, français souhaité ; poste de recrutement local."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289472 avant le 12 janvier 2027. Poste réservé aux candidats pouvant être recrutés localement au Kenya.",
+   "conseil": "Montrez vos résultats de service d'assistance en chiffres (délai de réponse, taux de résolution, taille de l'équipe) : c'est l'exigence principale de l'annonce.",
+   "lien": "https://careers.un.org/jobSearchDescription/289472?language=fr",
+   "publie": "2026-12-28"
+  },
+  {
+   "id": "monusco-assistant-controle-inventaire-fs5-beni",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Assistant(e) au contrôle des biens et à l'inventaire (FS-5), MONUSCO, Beni",
+   "organisme": "MONUSCO (Mission de l'ONU pour la stabilisation en RD Congo)",
+   "pays": "RD Congo (Beni)",
+   "niveau": "Diplôme d'études secondaires",
+   "financement": "Poste FS-5 du Service mobile de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-01",
+   "international": true,
+   "description": "La MONUSCO recrute à Beni (RD Congo) un assistant au contrôle des biens et à l'inventaire (FS-5), poste du Service mobile ouvert à l'international. Il inspecte le matériel de la mission sur le terrain, tient des registres vérifiables et prépare les rapports de performance de la gestion des biens. Anglais exigé, français souhaité.",
+   "missions": [
+    "Aider à planifier les opérations de gestion des biens et suivre leur avancement par l'analyse des données.",
+    "Effectuer des visites de terrain et des inspections physiques du matériel de l'ONU.",
+    "Tenir des registres exacts et vérifiables, papier et électroniques, conformes aux procédures de la mission.",
+    "Surveiller la base de données d'inventaire et traiter les anomalies dans des rapports d'écart.",
+    "Préparer les rapports trimestriels et aider à rédiger les procédures et à encadrer l'équipe."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires ou équivalent.",
+    "Au moins 8 ans d'expérience en gestion, contrôle ou administration des biens.",
+    "Une expérience dans une opération de maintien de la paix et la maîtrise des bases de données d'inventaire sont des atouts.",
+    "Anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290791 avant le 1er janvier 2027.",
+   "conseil": "La date est très proche. Comme le poste est à Beni, montrez que vous savez travailler sur le terrain dans un contexte sécuritaire difficile, et chiffrez les inventaires que vous avez conduits.",
+   "lien": "https://careers.un.org/jobSearchDescription/290791?language=fr",
+   "publie": "2026-12-28"
+  },
+  {
+   "id": "monusco-property-disposal-officer-p3-entebbe",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Spécialiste de la cession des biens (P-3), MONUSCO, Entebbe",
+   "organisme": "MONUSCO (Mission de l'ONU pour la stabilisation en RD Congo)",
+   "pays": "Ouganda (Entebbe)",
+   "niveau": "Master (ou licence avec expérience)",
+   "financement": "Poste P-3 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-01",
+   "international": true,
+   "description": "La MONUSCO recrute à Entebbe (Ouganda) un spécialiste de la cession des biens (P-3), poste international. Il organise l'élimination des déchets dangereux et des biens réformés de la mission (vente, don, destruction, transfert) dans le respect des normes environnementales. Anglais exigé, français souhaité.",
+   "missions": [
+    "Organiser la cession des biens réformés et l'élimination des déchets dangereux en évitant toute pollution.",
+    "Diriger les opérations et l'équipe de l'unité de cession des biens.",
+    "Préparer avec les achats les contrats de cession (vente, reprise, don, destruction ou transfert à une autre mission) et en contrôler l'exécution.",
+    "Rédiger les cahiers des charges et approuver les demandes d'achat de services de cession.",
+    "Tenir la base de données des cessions dans le système ERP et la documentation utile à la liquidation."
+   ],
+   "profil": [
+    "Master en administration des affaires, administration publique, gestion logistique ou domaine proche (une licence avec expérience pertinente peut être acceptée).",
+    "Au moins 5 ans d'expérience progressive dans un poste similaire.",
+    "Une expérience dans une opération de terrain de l'ONU et dans l'analyse de données est un atout.",
+    "Anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290781 avant le 1er janvier 2027.",
+   "conseil": "Postulez sans attendre. Citez des opérations de cession concrètes (volumes, mode de cession, normes environnementales respectées) : le jury cherche quelqu'un qui maîtrise à la fois la logistique et l'environnement.",
+   "lien": "https://careers.un.org/jobSearchDescription/290781?language=fr",
+   "publie": "2026-12-28"
+  },
+  {
+   "id": "monusco-claims-officer-p3-entebbe",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Spécialiste des réclamations (P-3), MONUSCO, Entebbe",
+   "organisme": "MONUSCO (Mission de l'ONU pour la stabilisation en RD Congo)",
+   "pays": "Ouganda (Entebbe)",
+   "niveau": "Master (ou licence + 2 ans d'expérience)",
+   "financement": "Poste P-3 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-01",
+   "international": true,
+   "description": "La MONUSCO recrute à Entebbe (Ouganda) un spécialiste des réclamations (P-3), poste international. Il instruit les demandes d'indemnisation (décès, invalidité, accidents de véhicules, dommages à des tiers) et tient le secrétariat des comités d'examen des biens et des réclamations. Anglais exigé, français souhaité.",
+   "missions": [
+    "Assurer le secrétariat administratif du Comité local d'examen des biens (LPSB) et du Comité d'examen des réclamations (CRB).",
+    "Vérifier dans Umoja les pièces jointes aux réclamations (factures, rapports de réception, rapports de commission d'enquête) et leur conformité aux règles de l'ONU.",
+    "Examiner les demandes d'indemnités pour décès et invalidité à partir des rapports médicaux et des certificats.",
+    "Enquêter sur les réclamations de tiers liées aux accidents de véhicules de l'ONU non assurés ou à l'occupation de locaux.",
+    "Encadrer les agents des services généraux chargés de la vérification courante et produire statistiques et rapports."
+   ],
+   "profil": [
+    "Master en finance, administration des affaires ou domaine proche (une licence avec 2 ans d'expérience supplémentaires peut être acceptée).",
+    "Au moins 5 ans d'expérience progressive en finance, réclamations ou administration des indemnisations.",
+    "Une expérience dans une opération de terrain de l'ONU ou une organisation internationale comparable est un atout.",
+    "Anglais exigé, français souhaité."
+   ],
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290778 avant le 1er janvier 2027.",
+   "conseil": "La date est très proche : postulez dès aujourd'hui. Mettez en avant un dossier d'indemnisation complexe que vous avez tranché, en expliquant comment vous avez établi la responsabilité et le montant.",
+   "lien": "https://careers.un.org/jobSearchDescription/290778?language=fr",
+   "publie": "2026-12-28"
+  },
+  {
    "id": "acted-rca-responsable-meal-pays-bangui",
    "type": "emploi",
    "secteur": "ong",
@@ -10291,7 +10446,22 @@
    "description": "L'UNFPA, agence des Nations Unies pour la santé sexuelle et reproductive, recrute un(e) assistant(e) au programme pour son bureau de pays à Lomé. Le poste appuie la conception, la planification, le suivi des projets en population, santé reproductive et genre, ainsi que la logistique et la mobilisation des ressources. La candidature se fait en ligne sur le portail de recrutement officiel de l'UNFPA avant le 7 janvier 2027, sans frais.",
    "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38575",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Participer à la préparation des documents de projet et des plans de travail, avec tableaux et données statistiques.",
+    "Appuyer le suivi et l'évaluation des activités, effectuer des visites de terrain et contribuer aux rapports d'avancement.",
+    "Assurer la mise en œuvre courante des projets avec les homologues nationaux et coordonner la mise à disposition des ressources.",
+    "Organiser réunions, ateliers et événements et former le personnel des projets aux procédures d'exécution nationale.",
+    "Appuyer le plaidoyer et la mobilisation de ressources du bureau auprès des donateurs."
+   ],
+   "profil": [
+    "Licence (Bac+3) en administration, santé publique, gestion de projet de développement ou discipline proche.",
+    "Deux ans d'expérience pertinente en gestion de programmes ou de projets.",
+    "Maîtrise des logiciels bureautiques et des systèmes informatiques institutionnels.",
+    "Français courant exigé ; l'anglais est souhaitable."
+   ],
+   "postuler": "Candidature en ligne sur le portail de recrutement de l'UNFPA (lien officiel ci-dessous) avant le 7 janvier 2027. Poste GS-5 à durée déterminée basé à Lomé, de recrutement local.",
+   "conseil": "Ce poste à Lomé touche la santé reproductive et le genre : citez un projet que vous avez suivi dans ces domaines, avec un indicateur que vous avez renseigné, et montrez votre aisance avec les tableaux de suivi."
   },
   {
    "id": "programme-alimentaire-mondial-adjoint-e-aux-programmes-nutrition",
@@ -10594,7 +10764,22 @@
    "description": "ONU Femmes recrute un(e) consultant(e) national(e) pour mener une analyse des impacts de la crise liée au Moyen-Orient sur les femmes et les groupes exposés au risque d'être laissés pour compte au Sénégal, avec des indicateurs et des mesures de sauvegarde. Le travail, basé à Dakar, alimentera une note de politique et un atelier national, en coordination avec le HCDH, le PNUD et le Bureau du Coordonnateur résident. La candidature se fait sur le portail officiel de recrutement d'ONU Femmes via le lien fourni.",
    "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/38581",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Rédiger un rapport de démarrage : cadre d'analyse, méthodologie, cartographie des données et plan de consultation.",
+    "Analyser, par canal, par groupe et par région, les impacts de la crise au Moyen-Orient sur les femmes et les groupes vulnérables au Sénégal.",
+    "Évaluer les réponses des politiques publiques et proposer des indicateurs et des mesures de sauvegarde chiffrées.",
+    "Organiser une consultation avec la société civile, les organisations de femmes, de jeunes et de personnes handicapées.",
+    "Produire le rapport final qui alimentera une note de politique et un atelier national."
+   ],
+   "profil": [
+    "Master ou plus en économie, économie du développement, statistique, politiques publiques, études de genre ou droits humains.",
+    "Au moins 10 ans d'expérience, dont l'analyse de genre appliquée aux politiques économiques ou au secteur informel.",
+    "Solides compétences quantitatives en microdonnées d'enquêtes ménages (Stata, R ou équivalent).",
+    "Bonne connaissance du système statistique et de la protection sociale au Sénégal."
+   ],
+   "postuler": "Candidature en ligne sur le portail de recrutement d'ONU Femmes (lien officiel ci-dessous) avant le 1er février 2027. Consultation nationale de 40 jours à temps partiel, sur 5 mois, basée à Dakar.",
+   "conseil": "Joignez un exemple d'analyse désagrégée par sexe que vous avez produite à partir d'une enquête ménages (ESPS, EHCVM…) : c'est la compétence que le jury vérifiera en premier."
   },
   {
    "id": "impact-initiatives-charge-e-de-finance-pour-l-afrique-centrale-rdc-et-",
@@ -12456,7 +12641,22 @@
    "publie": "2026-12-26",
    "description": "La Société financière internationale (IFC), membre du Groupe de la Banque mondiale, recrute un(e) conseiller(ère) principal(e) auprès du directeur de division de la sous-région Afrique de l'Ouest 1, pour coordonner le bureau, les décisions stratégiques et le suivi du portefeuille. Le poste est basé à Dakar, au Sénégal. Pour postuler, il faut déposer une candidature en ligne sur le portail de recrutement du Groupe de la Banque mondiale (référence req39975) avant le 15 janvier 2027. Annonce relayée par HumanitaireHub.",
    "lien": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39975?c=worldbankgroup",
-   "international": true
+   "international": true,
+   "missions": [
+    "Coordonner le bureau du directeur de division : flux de travail, décisions, analyses et recommandations.",
+    "Préparer les visites de haut niveau et les assemblées annuelles et de printemps : notes, présentations et discours.",
+    "Appuyer le directeur dans l'examen des projets d'investissement et de conseil et coordonner les contributions de l'IFC aux stratégies du Groupe.",
+    "Suivre le portefeuille, consolider les rapports mensuels et signaler risques et écarts.",
+    "Assurer la circulation de l'information avec la direction régionale et les responsables pays des neuf pays de la sous-région."
+   ],
+   "profil": [
+    "Master ou équivalent en gestion, finance, économie ou domaine proche.",
+    "Au moins 8 ans d'expérience pertinente en conseil en management, investissement ou conseil.",
+    "Bonne connaissance des produits d'investissement et de conseil de l'IFC ; une expérience à la BIRD, à la MIGA ou dans une autre institution de développement est un plus.",
+    "Anglais excellent exigé ; le français est un atout, le portugais apprécié."
+   ],
+   "postuler": "Candidature en ligne sur le site de recrutement du Groupe de la Banque mondiale (référence req39975) avant le 15 janvier 2027 à 23 h 59 (heure universelle). Poste à durée indéterminée, recrutement international, basé à Dakar.",
+   "conseil": "Le poste couvre le Sahel et l'Afrique de l'Ouest : montrez une analyse de portefeuille que vous avez présentée à une direction générale, et votre capacité à résumer un dossier complexe en une page."
   },
   {
    "id": "programme-des-volontaires-des-nations-unies-mentor-de-communaute-volon",
@@ -12499,7 +12699,22 @@
    "publie": "2026-12-26",
    "description": "La FAO en Tunisie recrute un(e) volontaire des Nations Unies pour appuyer la communication et la mobilisation des communautés rurales dans les gouvernorats de Gafsa, Médenine et Kébili. Le poste, soutenu par l'Ambassade de Suisse dans le cadre d'une initiative sur l'inclusion des jeunes, consiste à faciliter le dialogue avec les agriculteurs, collecter les besoins locaux et appuyer les activités de terrain. La candidature se fait via le portail officiel du Programme des Volontaires des Nations Unies avant le 3 janvier 2027.",
    "lien": "https://app.unv.org/opportunities/1784888021271601",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Organiser des séances de sensibilisation et des rencontres de terrain avec les communautés rurales.",
+    "Diffuser l'information sur les programmes de la FAO auprès des agriculteurs et des groupes cibles.",
+    "Recueillir les avis et besoins des communautés et les transmettre à l'équipe du programme.",
+    "Apporter un appui logistique aux visites de terrain et au suivi des activités.",
+    "Faciliter le dialogue entre les communautés, la FAO et les partenaires locaux, dans une approche participative et inclusive."
+   ],
+   "profil": [
+    "Études secondaires et au moins 1 an d'expérience.",
+    "Arabe et français courants exigés ; anglais souhaité.",
+    "Bonne connaissance des communautés des gouvernorats de Gafsa, Médenine et Kébili.",
+    "Bonnes capacités de communication orale et écrite et sens du travail avec des partenaires variés."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme des Volontaires des Nations Unies (app.unv.org), après avoir créé votre compte et votre profil VNU, avant le 3 janvier 2027. Volontariat national de 6 mois en Tunisie, réservé aux candidats de nationalité ou de résidence tunisienne ; l'initiative met l'accent sur l'inclusion des jeunes en situation de handicap.",
+   "conseil": "Décrivez une activité de sensibilisation que vous avez animée dans votre région (public, message, participation obtenue) : la connaissance du terrain local est le critère décisif."
   },
   {
    "id": "volontaires-des-nations-unies-interprete-traducteur-trice-associe-e-di",
@@ -12543,7 +12758,22 @@
    "description": "Le HCR et le programme VNU recrutent un volontaire national pour renforcer la communication et la visibilité des réfugiés, déplacés internes et communautés hôtes au Mali, ainsi que celles des partenaires et bailleurs. Le poste, d'une durée de 12 mois à partir de janvier 2027, est basé à Bamako ou Bandiagara. Les candidatures se font en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027.",
    "lien": "https://app.unv.org/opportunities/1784888021274523",
    "secteur": "onu",
-   "international": false
+   "international": false,
+   "missions": [
+    "Filmer, photographier et monter des vidéos sur l'action du HCR au Mali, puis les archiver sur la plateforme Refugees Media.",
+    "Rédiger des récits humains et des textes pour les réseaux sociaux.",
+    "Gérer le matériel et les supports de visibilité du bureau.",
+    "Conseiller les collègues et les partenaires sur la visibilité et couvrir les événements du HCR.",
+    "Entretenir un réseau de médias et répondre aux demandes des journalistes."
+   ],
+   "profil": [
+    "Licence et au moins 2 ans d'expérience en communication, multimédia ou reportage photo et vidéo.",
+    "Maîtrise de la photo, du montage vidéo et des outils numériques.",
+    "Excellentes capacités rédactionnelles ; français exigé, anglais apprécié.",
+    "Autonomie, sens de l'organisation et intérêt pour l'action humanitaire."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme des Volontaires des Nations Unies (app.unv.org), après avoir créé votre compte et votre profil VNU, avant le 3 janvier 2027. Volontariat national de 12 mois à partir de janvier 2027, à Bamako ou à Bandiagara.",
+   "conseil": "Préparez un petit portfolio en ligne (3 à 5 photos, une vidéo courte, un récit) sur un sujet social : pour un poste multimédia, le jury veut voir votre travail, pas seulement le lire."
   },
   {
    "id": "volontaires-des-nations-unies-charge-e-du-fonds-africain-pour-les-urge",
@@ -12557,7 +12787,22 @@
    "publie": "2026-12-26",
    "description": "Les Volontaires des Nations Unies recrutent un(e) chargé(e) pour gérer le cycle complet du Fonds africain pour les urgences de santé publique (APHEF), qui finance la riposte rapide aux urgences sanitaires dans la Région africaine de l'OMS. Le poste de 12 mois est basé à Brazzaville. Les candidatures se font en ligne sur la plateforme UNV avec un compte requis, avant le 3 janvier 2027, en préparant le dossier en anglais.",
    "lien": "https://app.unv.org/opportunities/1784888021274710",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Émettre les appels à contributions du Fonds africain pour les urgences de santé publique et suivre paiements et promesses.",
+    "Gérer les allocations et vérifier la disponibilité des fonds selon les règles de l'OMS et des bailleurs.",
+    "Assurer le secrétariat du groupe de revue technique qui examine les demandes des pays.",
+    "Préparer les décaissements, vérifier les rapports des pays et appuyer les audits.",
+    "Tenir les bases de données, tableaux de bord et rapports périodiques du Fonds."
+   ],
+   "profil": [
+    "Master et au moins 7 ans d'expérience en gestion de fonds ou de subventions, finances ou budget.",
+    "Expérience du suivi financier dans une organisation internationale ou à l'ONU.",
+    "Excellent niveau sur Excel et en rédaction de rapports.",
+    "Anglais et français exigés ; l'expérience des urgences de santé publique est souhaitée."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme des Volontaires des Nations Unies (app.unv.org), après avoir créé votre compte et votre profil VNU, avant le 3 janvier 2027. Volontariat international de 12 mois basé à Brazzaville, à partir de janvier 2027 ; préparez votre dossier en anglais.",
+   "conseil": "Chiffrez votre expérience de gestion de fonds (montants suivis, nombre de bénéficiaires, audits passés) : le poste couvre tout le cycle, de la collecte au décaissement."
   },
   {
    "id": "oms-afrique-responsable-technique-medecine-traditionnelle",
@@ -12571,7 +12816,22 @@
    "publie": "2026-12-26",
    "description": "Le Bureau régional de l'OMS pour l'Afrique recrute un volontaire pour appuyer les États membres sur la réglementation et l'intégration de la médecine traditionnelle dans leurs systèmes de santé, depuis Brazzaville à partir de janvier 2027. La candidature se fait en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027, avec un dossier rédigé en anglais.",
    "lien": "https://app.unv.org/opportunities/1784888021273277",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Appuyer les pays africains dans leurs politiques, lois, codes de pratique et l'enregistrement des tradipraticiens.",
+    "Préparer les réunions du comité régional d'experts et la Journée africaine de la médecine traditionnelle.",
+    "Renforcer la réglementation, la qualité et la surveillance des médicaments à base de plantes.",
+    "Contribuer aux publications, à la pharmacopée régionale et au programme de recherche.",
+    "Suivre les partenariats mondiaux, le plan de travail et le budget, et préparer le Sommet mondial de 2027."
+   ],
+   "profil": [
+    "Master et au moins 7 ans d'expérience en santé publique, systèmes pharmaceutiques, réglementation ou médecine traditionnelle.",
+    "Bonne connaissance de la médecine traditionnelle et complémentaire.",
+    "Rédaction technique et organisation de réunions avec des gouvernements et des experts.",
+    "Français et anglais exigés ; le portugais est un atout."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme des Volontaires des Nations Unies (app.unv.org), après avoir créé votre compte et votre profil VNU, avant le 3 janvier 2027. Volontariat international de 12 mois au Bureau régional de l'OMS à Brazzaville, à partir de janvier 2027 ; préparez votre dossier en anglais.",
+   "conseil": "Citez un texte réglementaire ou un enregistrement de médicaments à base de plantes auquel vous avez contribué dans un ministère : c'est la preuve concrète que recherche l'OMS."
   },
   {
    "id": "volontaires-des-nations-unies-charge-e-de-veille-medias-et-communicati",
@@ -12585,7 +12845,22 @@
    "publie": "2026-12-26",
    "description": "Le groupe Préparation et riposte aux urgences de l'OMS Afrique, qui suit plus de 100 urgences sanitaires par an, recrute un volontaire en communication stratégique et relations médias auprès du directeur des urgences. Le poste, basé à Brazzaville, couvre la communication de crise, la veille médias et la gestion des réseaux sociaux. Les candidatures se font en ligne sur la plateforme des Volontaires des Nations Unies, avec un compte UNV, avant le 3 janvier 2027.",
    "lien": "https://app.unv.org/opportunities/1784888021270836",
-   "secteur": "onu"
+   "secteur": "onu",
+   "missions": [
+    "Rédiger discours, éléments de langage, articles web, bulletins et supports pour les bailleurs du programme d'urgences de l'OMS Afrique.",
+    "Appuyer la communication de crise et la communication sur les risques pendant les flambées épidémiques.",
+    "Mettre en œuvre la stratégie de visibilité et préparer les réunions de haut niveau.",
+    "Assurer la veille médias et coordonner avec l'unité communication, les médias et les partenaires.",
+    "Animer les réseaux sociaux de l'équipe et suivre leurs statistiques."
+   ],
+   "profil": [
+    "Licence et 3 à 5 ans d'expérience en communication ou relations publiques ; l'expérience des urgences ou de l'ONU est un atout.",
+    "Excellentes capacités rédactionnelles et sens de la vulgarisation.",
+    "Anglais exigé, français apprécié.",
+    "Capacité à travailler sous pression et expérience en Afrique."
+   ],
+   "postuler": "Postulez en ligne sur la plateforme des Volontaires des Nations Unies (app.unv.org), après avoir créé votre compte et votre profil VNU, avant le 3 janvier 2027. Volontariat international de 12 mois basé à Brazzaville ; préparez votre dossier en anglais.",
+   "conseil": "Montrez un exemple de communication de crise que vous avez gérée (épidémie, catastrophe, incident) : message clé, canaux utilisés et résultat mesuré."
   },
   {
    "id": "nestle-senegal-delegue-e-medical-e-nutrition-infantile",
@@ -12630,33 +12905,6 @@
    "international": false
   },
   {
-   "id": "cabinet-zircon-supply-responsable-commercial-energie-solaire-h-f",
-   "type": "emploi",
-   "titre": "Responsable Commercial, énergie solaire (H/F)",
-   "organisme": "Cabinet ZIRCON SUPPLY (pour une entreprise de distribution d'équipements solaires)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Bac+2 ou plus en commerce, marketing ou gestion ; profil junior ou senior accepté, expérience en vente et atout en énergies renouvelables",
-   "financement": "Contrat d'essai de 3 mois suivi d'un CDD évolutif vers un CDI, temps plein, rémunération selon profil et expérience",
-   "dateLimite": "2027-01-10",
-   "publie": "2026-12-28",
-   "description": "Annonce relayée par JobRelais. Le Cabinet ZIRCON SUPPLY recrute pour une entreprise spécialisée dans les énergies renouvelables et la distribution d'équipements solaires, basée à Lomé (Sanguera), un Responsable Commercial chargé de structurer et développer les ventes. Les candidatures se font par e-mail avec CV et photo, en respectant scrupuleusement le format d'objet indiqué dans l'avis avant la date limite du 10 janvier 2027.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b31da0ed5156-le-cabinet-zircon-supply-recrute",
-   "international": false
-  },
-  {
-   "id": "yori-africa-gerant-e-de-site-responsable-des-operations-responsable-co",
-   "type": "emploi",
-   "titre": "Gérant(e) de site, responsable des opérations, responsable commercial(e) et marketing, directeur(trice) des opérations (4 postes)",
-   "organisme": "YORI AFRICA",
-   "pays": "Togo (Lomé, Adidogomé)",
-   "niveau": "Professionnels expérimentés, dynamiques, orientés résultats, avec de solides compétences managériales",
-   "financement": "Non précisé dans l'annonce",
-   "dateLimite": "2027-01-10",
-   "publie": "2026-12-28",
-   "description": "YORI AFRICA recrute quatre profils de direction pour un client du secteur du sport, des loisirs, de la restauration et de l'événementiel, à Adidogomé (Lomé). Les candidatures se font par e-mail avec un CV et une lettre de motivation, en précisant le poste visé. Les missions détaillées figurent dans un visuel absent de l'annonce relayée, à consulter sur l'annonce originale. Annonce relayée par JobRelais.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b31d904b9b57-yori-africa-recrute-04-postes"
-  },
-  {
    "id": "african-parks-network-responsable-marketing-et-communication",
    "type": "emploi",
    "titre": "Responsable marketing et communication",
@@ -12668,7 +12916,22 @@
    "publie": "2026-12-28",
    "description": "African Parks Network recrute un responsable marketing et communication pour le Parc national de Gambella, en Éthiopie. Le poste vise à renforcer la visibilité, le rayonnement et l'attractivité touristique du parc, notamment via les réseaux sociaux, le site web, les supports promotionnels et les relations avec les médias. Les candidatures se font en ligne sur le portail de recrutement d'African Parks avant le 31 décembre 2026.",
    "lien": "https://africanparks.simplify.hr/Vacancy/216484",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Élaborer et réviser la stratégie de communication, de marketing et de relations publiques du parc national de Gambella avec l'unité de gestion du parc.",
+    "Gérer les réseaux sociaux et le site web du parc et y publier actualités et articles sur la conservation, le tourisme et les communautés.",
+    "Produire des contenus écrits, photo et vidéo et tenir une photothèque organisée.",
+    "Concevoir brochures, présentations et supports promotionnels, et préparer la participation aux salons du tourisme et événements sur la biodiversité.",
+    "Entretenir les relations avec les médias, les opérateurs touristiques et les partenaires, et organiser les visites de presse."
+   ],
+   "profil": [
+    "Licence en communication, relations publiques, marketing ou domaine proche.",
+    "Au moins 5 ans d'expérience en stratégie de communication, relations publiques et relations avec les médias.",
+    "Maîtrise de la gestion des réseaux sociaux, de l'engagement du public et de l'analyse des performances.",
+    "Compétences en création de contenus écrits et visuels pour le web et les supports marketing."
+   ],
+   "postuler": "Candidature en ligne sur le portail de recrutement d'African Parks (lien officiel ci-dessous) avant le 31 décembre 2026. Poste basé au parc national de Gambella, en Éthiopie.",
+   "conseil": "La date est très proche : postulez sans attendre. Joignez des liens vers des contenus que vous avez produits sur la nature, le tourisme ou une cause sociale, avec les résultats obtenus (abonnés gagnés, portée)."
   },
   {
    "id": "ciaud-canada-coordinateur-terrain-en-securite-alimentaire-et-nutrition",
@@ -12682,7 +12945,22 @@
    "publie": "2026-12-28",
    "description": "Le CIAUD-Canada, ONG internationale de droit canadien présente au Tchad, recrute un coordinateur terrain pour piloter les distributions d'assistance alimentaire et nutritionnelle dans les sites de Guéréda, dans le Wadi Fira. Le poste consiste à superviser les équipes terrain, la fiabilité des données et le suivi nutritionnel, sous la responsabilité du chef de projet. Pour postuler, il faut passer par le portail de recrutement officiel du CIAUD-Canada avant le 15 janvier 2027.",
    "lien": "https://jobs.ciaud.org/jobs/6b303410e9bb0b45dfcf4c86",
-   "secteur": "ong"
+   "secteur": "ong",
+   "missions": [
+    "Élaborer les plans de travail et calendriers de distribution par site et les faire valider par le chef de projet.",
+    "Coordonner avant chaque opération le personnel, la logistique, les magasins et les outils de collecte.",
+    "Piloter au quotidien l'assistance alimentaire et nutritionnelle sur les sites de Guéréda, dans le respect de la sécurité et de la dignité des personnes.",
+    "Encadrer quatre superviseurs terrain en sécurité alimentaire et en nutrition.",
+    "Vérifier la fiabilité des données opérationnelles et rendre compte des progrès et difficultés."
+   ],
+   "profil": [
+    "Bac+4/5 en sécurité alimentaire, nutrition, agronomie, développement rural, santé publique ou gestion de projets humanitaires.",
+    "Au moins 10 ans d'expérience en programmes de sécurité alimentaire, d'assistance alimentaire ou de nutrition, dont la coordination d'opérations de terrain.",
+    "Expérience confirmée au Tchad dans la supervision de distributions alimentaires au sein d'une ONG ou d'une agence humanitaire.",
+    "Expérience exigée dans la province du Wadi Fira ; une connaissance de Guéréda est un atout majeur."
+   ],
+   "postuler": "Candidature sur la plateforme de recrutement de CIAUD-Canada (lien officiel ci-dessous) au plus tard le 15 janvier 2027 à 17 h. Les résidents de Guéréda peuvent aussi déposer leur dossier au bureau de CIAUD. Contrat de 12 mois.",
+   "conseil": "L'expérience dans le Wadi Fira est exigée : citez précisément les sites, les années et le nombre de ménages servis lors des distributions que vous avez supervisées."
   },
   {
    "id": "international-rescue-committee-assistante-protection-et-autonomisation",
