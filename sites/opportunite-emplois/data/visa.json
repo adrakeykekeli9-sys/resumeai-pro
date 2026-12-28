@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "taux_date": "2026-12-24",
  "registre_date": "2026-12-24",
  "taux": {
@@ -43,15 +43,15 @@
  "sources": {
   "reed": 18,
   "himalayas": 1,
-  "jobicy": 2,
+  "jobicy": 1,
   "adzuna": 0,
   "arbeitnow": 0
  },
  "offres": [
   {
-   "id": "jobicy-172135",
+   "id": "jobicy-172296",
    "source": "jobicy",
-   "titre": "Member of Technical Staff - Security Eng.",
+   "titre": "Head of Product",
    "entreprise": "Prime Intellect",
    "lieu": "USA",
    "pays": "États-Unis",
@@ -59,42 +59,18 @@
    "teletravail": true,
    "contrat": "Full-Time",
    "salaire": {
-    "min": 225000.0,
-    "max": 425000.0,
+    "min": 200000.0,
+    "max": 300000.0,
     "devise": "USD",
     "periode": "yearly",
-    "fcfa_mois_min": 11500000,
-    "fcfa_mois_max": 21720000
+    "fcfa_mois_min": 10220000,
+    "fcfa_mois_max": 15330000
    },
-   "postuler": "https://jobicy.com/jobs/172135-member-of-technical-staff-security-eng",
-   "page_source": "https://jobicy.com/jobs/172135-member-of-technical-staff-security-eng",
+   "postuler": "https://jobicy.com/jobs/172296-head-of-product-4",
+   "page_source": "https://jobicy.com/jobs/172296-head-of-product-4",
    "publie": "2026-12-27",
    "expire": null,
-   "vu_le": "2026-12-27"
-  },
-  {
-   "id": "jobicy-172126",
-   "source": "jobicy",
-   "titre": "Research Engineer - RL Infrastructure",
-   "entreprise": "Prime Intellect",
-   "lieu": "USA",
-   "pays": "États-Unis",
-   "region": "usa",
-   "teletravail": true,
-   "contrat": "Full-Time",
-   "salaire": {
-    "min": 150000.0,
-    "max": 350000.0,
-    "devise": "USD",
-    "periode": "yearly",
-    "fcfa_mois_min": 7670000,
-    "fcfa_mois_max": 17890000
-   },
-   "postuler": "https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure",
-   "page_source": "https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure",
-   "publie": "2026-12-27",
-   "expire": null,
-   "vu_le": "2026-12-27"
+   "vu_le": "2026-12-28"
   },
   {
    "id": "reed-57701954",
@@ -111,7 +87,7 @@
    "page_source": "https://www.reed.co.uk/jobs/teacher-of-modern-foreign-languages/57701954",
    "publie": "2026-12-21",
    "expire": "2027-02-01",
-   "vu_le": "2026-12-27",
+   "vu_le": "2026-12-28",
    "sponsor_agree": true
   },
   {
@@ -129,7 +105,7 @@
    "page_source": "https://www.reed.co.uk/jobs/teacher-of-mathematics/57701961",
    "publie": "2026-12-21",
    "expire": "2027-02-01",
-   "vu_le": "2026-12-27",
+   "vu_le": "2026-12-28",
    "sponsor_agree": true
   },
   {
@@ -154,7 +130,7 @@
    "page_source": "https://www.reed.co.uk/jobs/estates-officer/57692868",
    "publie": "2026-12-17",
    "expire": "2027-01-28",
-   "vu_le": "2026-12-27",
+   "vu_le": "2026-12-28",
    "sponsor_agree": true
   },
   {
@@ -172,7 +148,7 @@
    "page_source": "https://www.reed.co.uk/jobs/senior-electronics-engineer/57691568",
    "publie": "2026-12-16",
    "expire": "2027-01-27",
-   "vu_le": "2026-12-27",
+   "vu_le": "2026-12-28",
    "sponsor_agree": false
   },
   {
@@ -190,7 +166,7 @@
    "page_source": "https://www.reed.co.uk/jobs/business-sales-executive/57677472",
    "publie": "2026-12-11",
    "expire": "2027-01-22",
-   "vu_le": "2026-12-27",
+   "vu_le": "2026-12-28",
    "sponsor_agree": false
   },
   {
@@ -208,7 +184,7 @@
    "page_source": "https://himalayas.app/companies/cultural-vistas/jobs/program-assistant",
    "publie": "2026-12-07",
    "expire": "2027-02-05",
-   "vu_le": "2026-12-27"
+   "vu_le": "2026-12-28"
   },
   {
    "id": "reed-57652093",
@@ -232,7 +208,7 @@
    "page_source": "https://www.reed.co.uk/jobs/head-of-production-paper-manufacturing/57652093",
    "publie": "2026-12-04",
    "expire": "2027-01-15",
-   "vu_le": "2026-12-27",
+   "vu_le": "2026-12-28",
    "sponsor_agree": false
   }
  ]

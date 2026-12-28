@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "offres": [
   {
    "id": "acted-rca-responsable-meal-pays-bangui",
@@ -2966,33 +2966,6 @@
    "lien": "https://recruiting2.ultipro.com/MER1024MERCY/JobBoard/7ecc7a0d-504b-4f2d-a0d7-bdc1d62a7449/OpportunityDetail?opportunityId=b275bbb9-a7da-46d7-894c-c9a5616704a0"
   },
   {
-   "id": "wv-suivi-bien-etre-enfant-rdc",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chargé(e) de suivi du bien-être de l'enfant, Kinshasa / Ngandu",
-   "organisme": "World Vision International",
-   "pays": "RD Congo",
-   "niveau": "Professionnel",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-13",
-   "description": "Suivi des indicateurs de bien-être des enfants dans les programmes de World Vision en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/details/Child-Well-being-Tracking-Officer_JR53998-1"
-  },
-  {
-   "id": "pam-gestion-info-nouakchott",
-   "type": "emploi",
-   "titre": "Officier gestion de l'information opérationnelle et rapports de performance (poste national)",
-   "organisme": "Programme alimentaire mondial (PAM)",
-   "pays": "Mauritanie (Nouakchott)",
-   "niveau": "Professionnel (ressortissants mauritaniens)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-13",
-   "description": "Poste national au bureau du PAM à Nouakchott, centré sur la gestion de l'information opérationnelle et les rapports de performance. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Nouakchott-Mauritania-The-Islamic-Re/Operational-Information-Management---Performance-Reporting-Officer_JR128401"
-  },
-  {
    "id": "drc-chef-projet-protection-rdc",
    "type": "emploi",
    "secteur": "ong",
@@ -3130,20 +3103,6 @@
    "lien": "https://apply.workable.com/j/CB30A94E9D/apply"
   },
   {
-   "id": "ficr-preparation-catastrophes-kinshasa",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Agent de préparation et de réponse aux catastrophes",
-   "organisme": "Fédération internationale de la Croix-Rouge (FICR)",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Professionnel (gestion des catastrophes)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-15",
-   "description": "Poste basé à Kinshasa, avec des déploiements fréquents pour appuyer les Sociétés nationales de la Croix-Rouge de la région sur la préparation et la réponse aux urgences. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162052&jobTitle=Officer+Disaster+Preparedness++Response+"
-  },
-  {
    "id": "irc-directeur-pays-tchad",
    "type": "emploi",
    "secteur": "ong",
@@ -3182,19 +3141,6 @@
    "publie": "2026-11-15",
    "description": "Mission de volontariat national des Nations Unies au Bénin sur un poste d'assistant(e) à la relation client. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://app.unv.org/opportunities/1784888021273786"
-  },
-  {
-   "id": "unfpa-stage-tic-yaounde",
-   "type": "stage",
-   "titre": "Stagiaire TIC, UNFPA Yaoundé",
-   "organisme": "Fonds des Nations Unies pour la population (UNFPA)",
-   "pays": "Cameroun (Yaoundé)",
-   "niveau": "Étudiant ou jeune diplômé en informatique",
-   "financement": "Stage (vérifier l'indemnité sur la fiche)",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-15",
-   "description": "Stage au bureau de l'UNFPA à Yaoundé, en appui à l'équipe adolescents et jeunes sur les outils numériques. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38068"
   },
   {
    "id": "corus-chauffeur-mweka",
@@ -3323,20 +3269,6 @@
    "lien": "https://alliance.alima.ngo/jobs/referent-e-action-environnementale-senegal-h-f-553"
   },
   {
-   "id": "dca-directeur-pays-mali",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Directeur(trice) pays, Mali",
-   "organisme": "DanChurchAid (DCA)",
-   "pays": "Mali",
-   "niveau": "Cadre dirigeant",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-16",
-   "description": "Direction du programme de DanChurchAid au Mali. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://dca.career.emply.com/en/ad/danchurchaid-dca-is-looking-for-a-country-director-for-mali/f64ssb"
-  },
-  {
    "id": "arche-nova-chef-mission-mali",
    "type": "emploi",
    "secteur": "ong",
@@ -3390,19 +3322,6 @@
    "publie": "2026-11-17",
    "description": "Contrat de 60 mois à partir de janvier 2027 pour diriger sur le plan technique un projet de LuxDev consacré à la qualité et à la sécurité des soins au Togo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://careers.luxdev.lu/job/Conseiller-technique-principal-Projet-Qualiso/1376710655/"
-  },
-  {
-   "id": "expertise-france-moyens-generaux-togo",
-   "type": "emploi",
-   "titre": "Assistant(e) moyens généraux et logistique",
-   "organisme": "Expertise France",
-   "pays": "Togo (Lomé)",
-   "niveau": "Professionnel (logistique, administration)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-17",
-   "description": "Poste de terrain basé à Lomé, avec des déplacements dans le pays et au Bénin, pour gérer la logistique et les moyens généraux d'un projet d'Expertise France. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://expertise-france.gestmax.fr/16687/1/assistant-moyens-generaux-et-logistique-togo-h-f/fr_FR"
   },
   {
    "id": "oim-securite-togo",
@@ -3693,20 +3612,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Medecin-Consultant_JR00006093-1"
   },
   {
-   "id": "wv-wash-ndjamena",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable principal(e) WASH",
-   "organisme": "World Vision International",
-   "pays": "Tchad (N'Djamena)",
-   "niveau": "Cadre expérimenté (eau, hygiène, assainissement)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-19",
-   "description": "Direction des programmes eau, hygiène et assainissement de World Vision au Tchad, depuis le siège de N'Djamena. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Ndjamena---Head-office-Chad/Senior-Wash-Manager_JR54124"
-  },
-  {
    "id": "wv-supply-chain-bangui",
    "type": "emploi",
    "secteur": "ong",
@@ -3733,20 +3638,6 @@
    "publie": "2026-11-19",
    "description": "Appui à la gestion financière de la mission de Solidarités International en RD Congo, basé à Goma. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=117937"
-  },
-  {
-   "id": "tgh-projet-eha-amdjarass",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable de projet EHA",
-   "organisme": "Triangle Génération Humanitaire (TGH)",
-   "pays": "Tchad (Amdjarass, Ennedi Est)",
-   "niveau": "Professionnel expérimenté (eau, hygiène, assainissement)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-19",
-   "description": "Gestion d'un projet eau, hygiène et assainissement de TGH dans l'Ennedi Est, avec des déplacements fréquents. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://www.trianglegh.org/recrutements/responsable-de-projet-eha/?IdOffre=426"
   },
   {
    "id": "inso-analyste-regional-dakar",
@@ -3898,20 +3789,6 @@
    "international": true,
    "description": "Langue de travail : anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50730827"
-  },
-  {
-   "id": "canada-jobbank-50723029",
-   "type": "emploi",
-   "titre": "Journalier(ère) en construction, Edmonton",
-   "organisme": "JMK Constructions",
-   "pays": "Canada (Edmonton, AB)",
-   "niveau": "Travail manuel",
-   "financement": "Salaire : 28 $ CAD de l'heure",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-19",
-   "international": true,
-   "description": "Langue de travail : anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50723029"
   },
   {
    "id": "canada-jobbank-50681312",
@@ -4084,34 +3961,6 @@
    "lien": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18213"
   },
   {
-   "id": "wv-tchad-specialiste-education-protection",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Spécialiste éducation et protection de l'enfance",
-   "organisme": "World Vision",
-   "pays": "Tchad (N'Djamena)",
-   "niveau": "Expérience en éducation et protection de l'enfance",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-20",
-   "description": "World Vision Tchad recrute un spécialiste en éducation et protection de l'enfance au siège de N'Djamena. Candidature sur le portail officiel de World Vision (JR54125).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Ndjamena---Head-office-Chad/Education---Child-Protection-Specialist_JR54125"
-  },
-  {
-   "id": "helvetas-burkina-mobilisation-ressources",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Conseiller(ère) de programme – mobilisation de ressources",
-   "organisme": "Helvetas",
-   "pays": "Burkina Faso (Ouagadougou)",
-   "niveau": "Expérience en rédaction de propositions et relations bailleurs",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-20",
-   "description": "Helvetas Burkina Faso recrute un(e) conseiller(ère) pour la mobilisation de ressources, basé(e) à Ouagadougou. Candidature sur le site officiel d'Helvetas.",
-   "lien": "https://www.helvetas.org/bfa/opportunites/Conseillere-de-programme-pour-la-mobilisation-de-ressources-100_job_15316"
-  },
-  {
    "id": "alima-rca-coordinateur-financier",
    "type": "emploi",
    "secteur": "ong",
@@ -4180,20 +4029,6 @@
    "lien": "https://www.wahooas.org/web-ooas/news/call-applications-36-doctoral-and-masters-scholarships-public-health-2026-2027"
   },
   {
-   "id": "wv-rdc-protection-sauvegarde-bunia",
-   "type": "emploi",
-   "titre": "Responsable de la protection et de la sauvegarde de l'enfance",
-   "organisme": "World Vision",
-   "pays": "RD Congo (Bunia)",
-   "niveau": "Expérience en protection de l'enfance",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-22",
-   "description": "World Vision RDC recrute à Bunia un(e) responsable chargé(e) de la protection et de la sauvegarde des enfants dans ses programmes. Candidature sur le portail officiel de World Vision (JR54181).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/details/Child-Protection-and-Safeguarding-Officer_JR54181",
-   "secteur": "ong"
-  },
-  {
    "id": "corus-lwr-togo-analyste-mel-profit",
    "type": "emploi",
    "titre": "Analyste suivi, évaluation et apprentissage (MEL) – projet PROFIT",
@@ -4219,20 +4054,6 @@
    "publie": "2026-11-22",
    "description": "PATH recrute à Dakar un(e) responsable senior pour son programme sur la dynamique des marchés de la santé au Sénégal. Candidature sur le portail officiel de PATH (JR2955).",
    "lien": "https://path.wd1.myworkdayjobs.com/External/job/Senegal-Dakar-Country-Program-Office/Market-Dynamics-Program--Senegal-Lead_JR2955",
-   "secteur": "ong"
-  },
-  {
-   "id": "wv-rca-responsable-produits-sante",
-   "type": "emploi",
-   "titre": "Responsable des produits de santé",
-   "organisme": "World Vision",
-   "pays": "Centrafrique (Bangui)",
-   "niveau": "Formation en pharmacie ou chaîne d'approvisionnement santé",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-22",
-   "description": "World Vision Centrafrique recrute à Bangui un(e) responsable de la gestion des produits de santé. Candidature sur le portail officiel de World Vision (JR54099).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Bangui-Central-African-Republic/Health-Product-Lead_JR54099",
    "secteur": "ong"
   },
   {
@@ -4644,21 +4465,6 @@
    "description": "World Vision Centrafrique recrute à Bangui un manager pour l'engagement communautaire et la promotion de la santé, dans le cadre de sa subvention du Fonds mondial. Poste réservé aux candidats locaux ; candidature sur le portail officiel de World Vision (JR54116).",
    "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Bangui-Central-African-Republic/Manager-Engagement-Communautaire---Promotion-de-la-Sant_JR54116-1",
    "secteur": "ong",
-   "international": false
-  },
-  {
-   "id": "pnud-mali-assistant-technique-climatisation",
-   "type": "emploi",
-   "titre": "Assistant technique adjoint (climatisation)",
-   "organisme": "PNUD – Services communs des Nations Unies",
-   "pays": "Mali (Bamako)",
-   "niveau": "Formation technique en froid et climatisation",
-   "financement": "Poste rémunéré (NPSA-4)",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-23",
-   "description": "Le PNUD recrute à Bamako un assistant technique pour l'entretien de la climatisation de la Maison commune des Nations Unies. Candidature sur le portail officiel du PNUD (offre 35997).",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35997",
-   "secteur": "onu",
    "international": false
   },
   {
@@ -5306,20 +5112,6 @@
    "international": true
   },
   {
-   "id": "auda-nepad-energize-africa-health-fellows",
-   "type": "formation",
-   "titre": "Programme Energize Africa Health Fellows 2026/2027 (15 places)",
-   "organisme": "AUDA-NEPAD",
-   "pays": "Afrique",
-   "niveau": "Jeunes professionnels africains en santé publique ou politiques publiques",
-   "financement": "Allocation de 27 200 $ US par an",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-25",
-   "description": "L'AUDA-NEPAD recrute 15 jeunes professionnels africains pour un programme de bourse en santé publique et développement. Candidature sur la page carrières officielle de l'AUDA-NEPAD.",
-   "lien": "https://www.nepad.org/work-with-us/careers/energize-africa-health-fellows-15-positions",
-   "international": true
-  },
-  {
    "id": "gsma-fonds-innovation-ia-sante-financiere-2026",
    "type": "bourse",
    "titre": "Fonds d'innovation GSMA 2026 – santé financière grâce à l'IA",
@@ -5889,20 +5681,6 @@
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50348070",
    "contrat": "Temps plein"
-  },
-  {
-   "id": "ecobank-togo-drh",
-   "type": "emploi",
-   "titre": "Directeur(trice) des ressources humaines",
-   "organisme": "Ecobank Togo",
-   "pays": "Togo (Lomé)",
-   "niveau": "Bac+4/5 et solide expérience en gestion RH",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-27",
-   "publie": "2026-11-26",
-   "description": "Ecobank Togo recrute son directeur ou sa directrice des ressources humaines, membre de l'équipe de direction. Candidature sur le portail de recrutement officiel d'Ecobank (offre 1514).",
-   "lien": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1514/",
-   "international": false
   },
   {
    "id": "iades-togo-animateur-caf",
@@ -12835,6 +12613,91 @@
    "publie": "2026-12-27",
    "description": "Nestlé Sénégal recrute un responsable santé, sécurité et environnement rattaché à la direction de l'usine de Dakar. Le poste couvre l'usine, le centre de distribution, le siège et la force de vente, avec la gestion des risques industriels, la conformité aux normes ISO 45001 et ISO 14001 et la préparation aux urgences. Les candidatures se font en ligne sur le portail carrières de Nestlé avant le 31 décembre 2026.",
    "lien": "https://jobdetails.nestle.com/job/Dakar-Safety-Health-&-Environment-Manager-BP-796/1466111433/?feedId=256801&utm_source=NestleCareers"
+  },
+  {
+   "id": "fhi-360-conseiller-ere-technique-securite-sanitaire-mondiale-sgh-ghs",
+   "type": "emploi",
+   "titre": "Conseiller(ère) technique, Sécurité sanitaire mondiale (SGH/GHS)",
+   "organisme": "FHI 360",
+   "pays": "Ghana (Accra)",
+   "niveau": "Expertise technique en sécurité sanitaire, surveillance des maladies, laboratoires et résistance aux antimicrobiens ; profil complet sur le portail de candidature",
+   "financement": "Temps plein ; salaire annuel de base de 26 061 à 35 000 USD",
+   "dateLimite": "2027-01-08",
+   "publie": "2026-12-28",
+   "description": "FHI 360 recrute un(e) conseiller(ère) technique pour le projet America First Global Health Strategy à Accra, au Ghana, afin de renforcer la surveillance des maladies, les systèmes de laboratoire et la préparation aux menaces infectieuses. Le poste est ouvert aux ressortissants ghanéens et aux résidents disposant d'une autorisation de travail indépendante. La candidature se fait en ligne avant le 8 janvier 2027 via le portail carrière officiel de FHI 360.",
+   "lien": "https://fhi.wd1.myworkdayjobs.com/fr-CA/FHI_360_External_Career_Portal/job/Accra-Ghana/Technical-Advisor--GHS_Requisition-2026201852",
+   "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "cabinet-zircon-supply-responsable-commercial-energie-solaire-h-f",
+   "type": "emploi",
+   "titre": "Responsable Commercial, énergie solaire (H/F)",
+   "organisme": "Cabinet ZIRCON SUPPLY (pour une entreprise de distribution d'équipements solaires)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+2 ou plus en commerce, marketing ou gestion ; profil junior ou senior accepté, expérience en vente et atout en énergies renouvelables",
+   "financement": "Contrat d'essai de 3 mois suivi d'un CDD évolutif vers un CDI, temps plein, rémunération selon profil et expérience",
+   "dateLimite": "2027-01-10",
+   "publie": "2026-12-28",
+   "description": "Annonce relayée par JobRelais. Le Cabinet ZIRCON SUPPLY recrute pour une entreprise spécialisée dans les énergies renouvelables et la distribution d'équipements solaires, basée à Lomé (Sanguera), un Responsable Commercial chargé de structurer et développer les ventes. Les candidatures se font par e-mail avec CV et photo, en respectant scrupuleusement le format d'objet indiqué dans l'avis avant la date limite du 10 janvier 2027.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b31da0ed5156-le-cabinet-zircon-supply-recrute",
+   "international": false
+  },
+  {
+   "id": "yori-africa-gerant-e-de-site-responsable-des-operations-responsable-co",
+   "type": "emploi",
+   "titre": "Gérant(e) de site, responsable des opérations, responsable commercial(e) et marketing, directeur(trice) des opérations (4 postes)",
+   "organisme": "YORI AFRICA",
+   "pays": "Togo (Lomé, Adidogomé)",
+   "niveau": "Professionnels expérimentés, dynamiques, orientés résultats, avec de solides compétences managériales",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-10",
+   "publie": "2026-12-28",
+   "description": "YORI AFRICA recrute quatre profils de direction pour un client du secteur du sport, des loisirs, de la restauration et de l'événementiel, à Adidogomé (Lomé). Les candidatures se font par e-mail avec un CV et une lettre de motivation, en précisant le poste visé. Les missions détaillées figurent dans un visuel absent de l'annonce relayée, à consulter sur l'annonce originale. Annonce relayée par JobRelais.",
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b31d904b9b57-yori-africa-recrute-04-postes"
+  },
+  {
+   "id": "african-parks-network-responsable-marketing-et-communication",
+   "type": "emploi",
+   "titre": "Responsable marketing et communication",
+   "organisme": "African Parks Network",
+   "pays": "Éthiopie (Gambella)",
+   "niveau": "Licence en communication, relations publiques, marketing ou domaine connexe, avec 5 ans d'expérience en stratégie de communication, gestion des réseaux sociaux et relations médias",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2026-12-31",
+   "publie": "2026-12-28",
+   "description": "African Parks Network recrute un responsable marketing et communication pour le Parc national de Gambella, en Éthiopie. Le poste vise à renforcer la visibilité, le rayonnement et l'attractivité touristique du parc, notamment via les réseaux sociaux, le site web, les supports promotionnels et les relations avec les médias. Les candidatures se font en ligne sur le portail de recrutement d'African Parks avant le 31 décembre 2026.",
+   "lien": "https://africanparks.simplify.hr/Vacancy/216484",
+   "secteur": "ong"
+  },
+  {
+   "id": "ciaud-canada-coordinateur-terrain-en-securite-alimentaire-et-nutrition",
+   "type": "emploi",
+   "titre": "Coordinateur terrain en sécurité alimentaire et nutrition",
+   "organisme": "CIAUD-Canada",
+   "pays": "Tchad (Guéréda)",
+   "niveau": "Diplôme Bac+4/5 en sécurité alimentaire, nutrition, agronomie ou santé publique, et au moins 10 ans d'expérience en programmes de sécurité alimentaire ou de nutrition, dont une expérience confirmée au Tchad et dans la province du Wadi Fira",
+   "financement": "Contrat de 12 mois (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-15",
+   "publie": "2026-12-28",
+   "description": "Le CIAUD-Canada, ONG internationale de droit canadien présente au Tchad, recrute un coordinateur terrain pour piloter les distributions d'assistance alimentaire et nutritionnelle dans les sites de Guéréda, dans le Wadi Fira. Le poste consiste à superviser les équipes terrain, la fiabilité des données et le suivi nutritionnel, sous la responsabilité du chef de projet. Pour postuler, il faut passer par le portail de recrutement officiel du CIAUD-Canada avant le 15 janvier 2027.",
+   "lien": "https://jobs.ciaud.org/jobs/6b303410e9bb0b45dfcf4c86",
+   "secteur": "ong"
+  },
+  {
+   "id": "international-rescue-committee-assistante-protection-et-autonomisation",
+   "type": "emploi",
+   "titre": "Assistante protection et autonomisation des femmes et des filles (PAF)",
+   "organisme": "International Rescue Committee (IRC)",
+   "pays": "Burundi (Bujumbura)",
+   "niveau": "Diplôme en travail social, psychologie, sociologie ou domaine connexe; expérience en prévention et réponse aux VBG et/ou en travail social; maîtrise du français et du kirundi, bonne maîtrise du swahili",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-03",
+   "publie": "2026-12-28",
+   "description": "L'IRC, financé par ECHO, recrute une assistante sociale pour son secteur protection au Burundi, afin d'accueillir en sécurité les survivantes de violences basées sur le genre parmi les réfugiés et demandeurs d'asile et d'assurer leur suivi et leur référencement. Le poste est basé à Bujumbura et les candidatures se font par voie électronique, en un seul fichier PDF, sur le portail officiel de l'IRC avant le 3 janvier 2027.",
+   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Bujumbura-Burundi/Assistante-PAF_JR00006600",
+   "secteur": "ong",
+   "international": false
   }
  ]
 }
