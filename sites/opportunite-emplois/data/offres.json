@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "offres": [
   {
    "id": "onu-habitat-assistant-administratif-principal-g7-nairobi",
@@ -3135,19 +3135,6 @@
    "lien": "https://drc.ngo/jobs/job/?id=177177"
   },
   {
-   "id": "pnud-medecin-chef-clinique-niamey",
-   "type": "emploi",
-   "titre": "Médecin-chef de la clinique des Nations Unies, Niamey",
-   "organisme": "PNUD (Clinique des Nations Unies)",
-   "pays": "Niger (Niamey)",
-   "niveau": "Médecin expérimenté",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-14",
-   "description": "Direction médicale de la clinique qui soigne le personnel des Nations Unies à Niamey. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37751"
-  },
-  {
    "id": "pam-services-gestion-fort-dauphin",
    "type": "emploi",
    "titre": "Officier des services de gestion (poste national NOA)",
@@ -3201,20 +3188,6 @@
    "publie": "2026-11-14",
    "description": "Coordination de la logistique de Solidarités International en RD Congo, en CDD de 12 mois à partir de mi-décembre. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=117888"
-  },
-  {
-   "id": "pui-coordinateur-zone-ansongo",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Coordinateur(trice) de zone Ansongo-Kidal",
-   "organisme": "Première Urgence Internationale (PUI)",
-   "pays": "Mali (Ansongo)",
-   "niveau": "Cadre expérimenté",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-14",
-   "description": "Coordination des activités de Première Urgence Internationale dans la zone Ansongo-Kidal. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://premiere-urgence.csod.com/ux/ats/careersite/4/home/requisition/1866?c=premiere-urgence"
   },
   {
    "id": "unesco-assistant-admin-dakar",
@@ -3615,34 +3588,6 @@
    "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23916"
   },
   {
-   "id": "wv-cluster-manager-kenge",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Gestionnaire de cluster, Kenge",
-   "organisme": "World Vision International",
-   "pays": "RD Congo (Kenge)",
-   "niveau": "Cadre expérimenté",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-17",
-   "description": "Gestion des programmes de World Vision dans le cluster de Kenge. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/details/Cluster-Manager_JR54057"
-  },
-  {
-   "id": "wv-protection-enfance-kinshasa",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Coordinateur(trice) de la protection et de la sauvegarde de l'enfance",
-   "organisme": "World Vision International",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Professionnel expérimenté (protection de l'enfance)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-17",
-   "description": "Coordination de la protection de l'enfance et des règles de sauvegarde de World Vision en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/details/Child-Protection-and-Safeguarding-Coordinator_JR54045"
-  },
-  {
    "id": "eddap-secretaire-commerciale-lome",
    "type": "emploi",
    "titre": "Secrétaire commercial(e)",
@@ -3932,20 +3877,6 @@
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50760149"
   },
   {
-   "id": "canada-jobbank-50730827",
-   "type": "emploi",
-   "titre": "Conducteur(trice) de camion longue distance",
-   "organisme": "Nu-Tech Freight Brokers",
-   "pays": "Canada (Ballinafad, ON)",
-   "niveau": "Permis poids lourd et expérience",
-   "financement": "Salaire : 37 $ CAD de l'heure",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-19",
-   "international": true,
-   "description": "Langue de travail : anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50730827"
-  },
-  {
    "id": "canada-jobbank-50681312",
    "type": "emploi",
    "titre": "Ébéniste, Mississauga",
@@ -3958,34 +3889,6 @@
    "international": true,
    "description": " Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50681312"
-  },
-  {
-   "id": "irc-assistante-psychosociale-birao",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Assistante psychosociale (Birao, Tiringoulou, Sikikédé)",
-   "organisme": "International Rescue Committee (IRC)",
-   "pays": "Centrafrique (Birao)",
-   "niveau": "Formation en psychologie, travail social ou équivalent",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-20",
-   "description": "L'IRC recrute une assistante psychosociale pour ses activités de soutien aux femmes et aux enfants autour de Birao. Candidature uniquement sur le portail carrières officiel de l'IRC (offre JR00006116).",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Birao-Central-African-Republic/Assistante-Psychosociale_JR00006116"
-  },
-  {
-   "id": "irc-assistante-psychosociale-amdafock",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Assistante psychosociale (Amdafock)",
-   "organisme": "International Rescue Committee (IRC)",
-   "pays": "Centrafrique (Amdafock)",
-   "niveau": "Formation en psychologie, travail social ou équivalent",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-20",
-   "description": "Deuxième poste d'assistante psychosociale de l'IRC, basé à Amdafock (rattaché à Birao). Candidature sur le portail officiel de l'IRC (offre JR00006118).",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Birao-Central-African-Republic/Assistante-Psychosociale_JR00006118"
   },
   {
    "id": "pam-rdc-charge-programme-beni-kalemie",
@@ -4898,20 +4801,6 @@
    "secteur": "ong"
   },
   {
-   "id": "nrc-rca-acces-humanitaire-paoua",
-   "type": "emploi",
-   "titre": "Responsable de l'accès humanitaire et de la sécurité",
-   "organisme": "Conseil norvégien pour les réfugiés (NRC)",
-   "pays": "Centrafrique (Paoua)",
-   "niveau": "Expérience en sécurité et accès humanitaire",
-   "financement": "Contrat de 12 mois renouvelable",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-25",
-   "description": "Le NRC recrute à Paoua un(e) responsable de l'accès humanitaire et de la sécurité. Candidature sur le portail officiel du NRC (22167).",
-   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22167",
-   "secteur": "ong"
-  },
-  {
    "id": "crs-guinee-charge-projet-chaine-approvisionnement",
    "type": "emploi",
    "titre": "Chargé(e) de projet senior – chaîne d'approvisionnement",
@@ -5778,34 +5667,6 @@
    "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Project-Manager-Infrastructure-Chad-ICS-11/5248",
    "secteur": "onu",
    "international": true
-  },
-  {
-   "id": "imc-rdc-responsable-sante-bunia",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable santé",
-   "organisme": "International Medical Corps (IMC)",
-   "pays": "RD Congo (Bunia)",
-   "niveau": "Professionnel de santé, expérience en programmes d'urgence",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-26",
-   "description": "International Medical Corps recrute à Bunia un(e) responsable santé pour planifier et suivre ses programmes de santé d'urgence. Candidature sur le portail officiel d'IMC (offre 5763).",
-   "lien": "https://internationalmedicalcorps.hua.hrsmart.com/hr/ats/Posting/view/5763"
-  },
-  {
-   "id": "imc-rdc-responsable-principal-sante-bunia",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable principal(e) santé",
-   "organisme": "International Medical Corps (IMC)",
-   "pays": "RD Congo (Bunia)",
-   "niveau": "Professionnel de santé expérimenté, encadrement d'équipes",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-28",
-   "publie": "2026-11-26",
-   "description": "International Medical Corps recrute à Bunia un(e) responsable principal(e) santé pour planifier et suivre ses programmes de santé d'urgence. Candidature sur le portail officiel d'IMC (offre 5761).",
-   "lien": "https://internationalmedicalcorps.hua.hrsmart.com/hr/ats/Posting/view/5761"
   },
   {
    "id": "canada-jobbank-50373783",
@@ -12974,6 +12835,64 @@
    "publie": "2026-12-28",
    "description": "L'IRC, financé par ECHO, recrute une assistante sociale pour son secteur protection au Burundi, afin d'accueillir en sécurité les survivantes de violences basées sur le genre parmi les réfugiés et demandeurs d'asile et d'assurer leur suivi et leur référencement. Le poste est basé à Bujumbura et les candidatures se font par voie électronique, en un seul fichier PDF, sur le portail officiel de l'IRC avant le 3 janvier 2027.",
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Bujumbura-Burundi/Assistante-PAF_JR00006600",
+   "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "cabinet-zircon-supply-stagiaire-ou-alternant-commercial-licence-ou-mas",
+   "type": "stage",
+   "titre": "Stagiaire ou alternant commercial (Licence ou Master)",
+   "organisme": "Cabinet Zircon Supply",
+   "pays": "Togo (Lomé)",
+   "niveau": "Étudiant en fin de Licence en commerce, marketing ou gestion commerciale (stage), ou étudiant en Master en commerce, marketing ou management (alternance)",
+   "financement": "Stage ou alternance ; rémunération non précisée dans l'annonce",
+   "dateLimite": "2027-01-15",
+   "publie": "2026-12-29",
+   "description": "Le cabinet Zircon Supply, spécialisé dans l'accompagnement en développement commercial, recrute un stagiaire ou un alternant commercial pour renforcer ses activités à Lomé. Le poste implique la prospection de clients, la présentation des offres et le suivi commercial. Pour postuler, il faut envoyer son CV avec photo par e-mail à l'adresse indiquée dans l'annonce, en précisant « STAGIAIRE » ou « ALTERNANT » dans l'objet, avant le 15 janvier 2027. Annonce relayée par EmploiTogo.",
+   "lien": "https://www.emploitogo.info/le-cabinet-zircon-supply-recrute/",
+   "international": false
+  },
+  {
+   "id": "fao-assistant-e-de-programme-sur-les-changements-climatiques",
+   "type": "emploi",
+   "titre": "Assistant(e) de programme sur les changements climatiques",
+   "organisme": "FAO (Organisation des Nations Unies pour l'alimentation et l'agriculture)",
+   "pays": "Égypte (Le Caire)",
+   "niveau": "1 mois d'expérience requise ; ressortissant chinois affilié à une université participant au programme CYVA ; âge 18 à 80 ans",
+   "financement": "Volontariat des Nations Unies financé par CYVA (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-11",
+   "publie": "2026-12-29",
+   "description": "La FAO recrute un(e) Volontaire des Nations Unies pour appuyer son travail sur le changement climatique au Caire, en Égypte. Le poste porte sur l'organisation d'ateliers et de webinaires, la préparation de supports d'information et le soutien à des projets sur la gestion des ressources naturelles. La candidature se fait en ligne sur le portail des Volontaires des Nations Unies avant le 11 janvier 2027, en réservant la priorité aux candidats remplissant les critères spécifiques du programme CYVA.",
+   "lien": "https://app.unv.org/opportunities/1784888021273327",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "onu-habitat-stagiaire-communication-et-multimedia",
+   "type": "stage",
+   "titre": "Stagiaire – Communication et multimédia",
+   "organisme": "ONU-Habitat",
+   "pays": "Égypte (Le Caire)",
+   "niveau": "Étudiant inscrit en dernière année de licence, en master ou en doctorat, ou diplômé d'une licence ou d'un master dans un domaine lié (sciences politiques, relations internationales, développement, économie, urbanisme, gestion). Maîtrise de la suite Microsoft Office et d'un excellent anglais et arabe requise.",
+   "financement": "Stage non rémunéré ; frais de voyage, visa et hébergement à la charge du stagiaire ou de l'institution qui le parraine.",
+   "dateLimite": "2027-01-11",
+   "publie": "2026-12-29",
+   "description": "ONU-Habitat, le programme des Nations Unies pour les établissements humains, recrute un stagiaire pour son Bureau régional des États arabes au Caire. Le poste soutient la préparation de réunions, la rédaction de notes et de documents programmatiques, ainsi que la coordination d'événements. La candidature se fait en ligne sur le portail officiel des carrières des Nations Unies avant le 11 janvier 2027.",
+   "lien": "https://careers.un.org/jobSearchDescription/290950?language=fr",
+   "secteur": "onu"
+  },
+  {
+   "id": "winrock-international-stagiaires-du-programme-annuel-de-transformation",
+   "type": "stage",
+   "titre": "Stagiaires du programme annuel de transformation du cajou (WEECAP)",
+   "organisme": "Winrock International",
+   "pays": "Côte d'Ivoire (Anyama, Bouaké, Vridi)",
+   "niveau": "Jeune diplômé de moins de 35 ans, titulaire d'un BT, BP, BTS, Licence, Master ou équivalent dans un domaine technique, qualité, RH, finance, achats, logistique, informatique ou communication, avec maîtrise de Word, Excel, PowerPoint et Outlook",
+   "financement": "Stage de 6 mois avec prime forfaitaire mensuelle (montant non précisé)",
+   "dateLimite": "2027-02-19",
+   "publie": "2026-12-29",
+   "description": "Winrock International recrute de jeunes diplômés pour des stages de six mois dans les usines de transformation de cajou d'Olam Foods Ingredients, dans le cadre du programme WEECAP. Les postes se situent à Anyama, Bouaké et Vridi, en Côte d'Ivoire, dans des fonctions techniques, qualité, support ou transverses. Pour postuler, envoyez un CV et une lettre de motivation dans un seul document sur le portail officiel de Winrock avant le 19 février 2027 à 12h.",
+   "lien": "https://winrock.org/work-with-us/careers/job-openings/?gh_jid=8998646002",
    "secteur": "ong",
    "international": false
   }
