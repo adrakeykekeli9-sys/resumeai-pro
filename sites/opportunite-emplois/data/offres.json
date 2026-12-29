@@ -2,6 +2,38 @@
  "maj": "2026-12-29",
  "offres": [
   {
+   "id": "unfpa-assistant-programme-g5-lome",
+   "type": "emploi",
+   "contrat": "CDD",
+   "titre": "Assistant(e) au programme (G-5), UNFPA, Lomé",
+   "organisme": "UNFPA (Fonds des Nations Unies pour la population)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Licence (Bac+3) ; 2 ans d'expérience en gestion de programmes ou de projets ; français courant",
+   "financement": "Poste des services généraux G-5, contrat à durée déterminée (Fixed Term Appointment) ; salaire net, congés annuels et assurance maladie selon le barème de l'ONU",
+   "dateLimite": "2027-01-07",
+   "international": false,
+   "secteur": "onu",
+   "lien": "https://www.unfpa.org/jobs/programme-assistant-gs5-fta-lom%C3%A9-togo",
+   "description": "Avis de recrutement de l'UNFPA au Togo : le Fonds des Nations Unies pour la population recrute un(e) assistant(e) au programme (G-5) pour son bureau de Lomé, en contrat à durée déterminée. Le poste appuie la conception, le suivi et la gestion des projets du programme de pays (santé reproductive, genre, population et développement). Candidature sur le portail officiel de l'UNFPA avant le 7 janvier 2027.",
+   "missions": [
+    "Participer à l'élaboration des projets : documents de projet, plans de travail, tableaux et données statistiques.",
+    "Appuyer l'évaluation des activités, effectuer des visites de terrain et contribuer aux rapports d'avancement.",
+    "Assurer la mise en œuvre courante des projets avec les homologues nationaux et coordonner la mise à disposition des ressources.",
+    "Organiser réunions, ateliers et événements, et former le personnel des projets aux procédures d'exécution nationale.",
+    "Appuyer le plaidoyer et la mobilisation de ressources du bureau : contacts avec les donateurs, documents de référence.",
+    "Contribuer à la gestion des connaissances en capitalisant les leçons apprises et les bonnes pratiques."
+   ],
+   "profil": [
+    "Licence (Bac+3) en administration, santé publique, gestion de projets de développement, gestion des organisations ou domaine proche.",
+    "Deux ans d'expérience pertinente en gestion de programmes ou de projets.",
+    "Maîtrise des logiciels de bureautique courants et des systèmes informatiques institutionnels.",
+    "Français courant ; la connaissance de l'anglais est souhaitée."
+   ],
+   "postuler": "Postulez en ligne avec le bouton « Apply Now » de l'annonce officielle de l'UNFPA (lien de l'offre, job n° 38575) avant le 7 janvier 2027 à 17 h 30, heure de New York (22 h 30 à Lomé). Poste G-5 des services généraux, recruté localement. L'UNFPA ne demande aucun frais à aucune étape du recrutement ; les candidatures féminines sont fortement encouragées.",
+   "conseil": "L'annonce insiste sur le suivi de projets et la mobilisation de ressources : dans votre CV, citez un projet dont vous avez préparé le plan de travail ou un rapport d'avancement, et une réunion de bailleurs ou un atelier que vous avez organisé, avec des chiffres (budget, nombre de participants).",
+   "publie": "2026-12-29"
+  },
+  {
    "id": "bad-secretaire-general-pseg-abidjan",
    "type": "emploi",
    "contrat": "CDD",
