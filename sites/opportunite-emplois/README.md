@@ -89,3 +89,14 @@ propose un parrainage de visa, salaire converti en FCFA par mois (taux BCE du jo
   `carte-bleue-europeenne-travailler-europe.html`, `visa-travail-golfe-emirats-qatar-arabie.html` (chiffres à revoir
   chaque année : seuils de salaire, niveau de langue).
 - Post « visa » dans social.xml le lundi à 12 h (UTC), en rotation sur les 4 guides, sans liste d'offres.
+
+## Source à fouiller : cDiscussion.com (demandée par le propriétaire le 29/12/2026)
+
+À parcourir de temps en temps, au moins chaque mardi, jeudi et samedi (jours sans grande fouille ONU/ONG), après le Togo :
+https://www.cdiscussion.com/offres-emploi (pages `?type_offre=Offre+d%27emploi&page=1` à `3`), puis `/appels-offres`
+et `/formations`. C'est un agrégateur basé à Cotonou (Bénin et Togo) : il signale beaucoup d'offres ONU, ONG, banques
+et employeurs d'Afrique de l'Ouest, mais le texte complet est souvent un document caché derrière « Voir comment postuler ».
+On ne publie donc jamais avec un lien cDiscussion : chaque piste est confirmée sur le portail officiel de l'employeur
+(règle de vérification, point a), ou, pour un employeur local sans portail, sur l'annonce d'origine nommée et datée.
+Les annonces examinées vont dans data/vus.json (adresse `https://www.cdiscussion.com/offres-emploi?details-job=<n°>`).
+Dans le rapport : ligne « cDiscussion : examinées / publiées / écartées (raison) ».
