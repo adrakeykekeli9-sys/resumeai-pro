@@ -2,6 +2,99 @@
  "maj": "2026-12-29",
  "offres": [
   {
+   "id": "bad-secretaire-general-pseg-abidjan",
+   "type": "emploi",
+   "contrat": "CDD",
+   "titre": "Secrétaire général(e) (EL4), Banque africaine de développement, Abidjan",
+   "organisme": "Banque africaine de développement (BAD)",
+   "pays": "Côte d'Ivoire (Abidjan)",
+   "niveau": "Master ; au moins 10 ans d'expérience en gouvernance institutionnelle, dont 5 ans à un poste de direction",
+   "financement": "Poste de grade EL4 avec statut et conditions d'emploi internationaux (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-07",
+   "international": true,
+   "lien": "https://www.afdb.org/fr/poste-vacant/secretaire-generale-pseg-99534",
+   "description": "La Banque africaine de développement recrute son ou sa Secrétaire général(e), poste de direction de grade EL4 basé à Abidjan et rattaché directement au Président. Le titulaire dirige le Secrétariat général : affaires des conseils d'administration et des gouverneurs, protocole, immunités et privilèges, services linguistiques et archives. Réservé aux ressortissants des pays membres de la BAD ; candidature en ligne avant le 7 janvier 2027.",
+   "missions": [
+    "Conseiller le Président et la haute direction et bâtir le consensus sur les questions soumises aux conseils.",
+    "Assurer le secrétariat du Conseil d'administration et des Conseils des gouverneurs de la BAD et du Fonds africain de développement.",
+    "Coordonner les relations statutaires avec les gouvernements des pays membres.",
+    "Superviser la publication et la diffusion des documents internes, les archives centrales et l'usage des sceaux de la Banque.",
+    "Vérifier le respect des accords signés avec les États et organisations, et diriger traduction, interprétation et protocole."
+   ],
+   "profil": [
+    "Au moins un Master en sciences politiques, droit, gouvernance d'entreprise, administration des affaires ou domaine proche.",
+    "Au moins 10 ans d'expérience pertinente et vérifiable en gouvernance institutionnelle ou gestion de conseils d'administration, dont les 5 dernières années à un poste de direction.",
+    "Expérience de la gestion des accords de siège et des relations avec les gouvernements et le corps diplomatique.",
+    "Excellente communication en anglais et/ou en français, avec une bonne connaissance pratique de l'autre langue.",
+    "Être ressortissant(e) d'un pays membre de la BAD (la double nationalité n'est pas acceptée)."
+   ],
+   "postuler": "Postulez en ligne avec le bouton « Postuler » de l'annonce officielle (lien de l'offre) avant le 7 janvier 2027. Seules les candidatures en ligne avec un CV complet et les copies des diplômes exigés sont examinées ; une pièce d'identité officielle doit être téléversée. La BAD ne demande aucun frais à aucune étape du recrutement.",
+   "conseil": "Mettez en avant des résultats concrets de direction d'un secrétariat de conseil ou d'une institution (réunions de conseils organisées, accords de siège négociés, équipes dirigées) : le poste exige 5 ans récents à un poste de direction, donc chiffrez cette expérience.",
+   "publie": "2026-12-29"
+  },
+  {
+   "id": "hcr-assistant-informatique-g4-hadjer-hadid",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Assistant(e) informatique (GS-4), HCR, Hadjer Hadid",
+   "organisme": "HCR (UNHCR)",
+   "pays": "Tchad (Hadjer Hadid)",
+   "niveau": "Diplôme d'études secondaires + 1 an d'expérience, ou licence ; français exigé (niveau B2)",
+   "financement": "Poste des services généraux, grade GS4, prise de fonction prévue le 1er février 2027 (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-11",
+   "international": false,
+   "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/job/Hadjer-Hadid-Chad/IT-Assistant_JR2670951-1",
+   "description": "Le HCR recrute un(e) assistant(e) informatique pour son bureau de Hadjer Hadid, dans l'est du Tchad, lieu d'affectation non familial classé E (difficulté maximale). Le titulaire assure le support informatique et télécoms : réseau local, matériel, radios VHF et téléphones satellites, inventaire. Poste de recrutement local ; candidature sur le portail officiel du HCR avant le 11 janvier 2027.",
+   "missions": [
+    "Surveiller et entretenir le réseau local : serveurs, routeurs, commutateurs, points d'accès, imprimantes.",
+    "Rétablir rapidement les services en cas de panne et faire les sauvegardes régulières.",
+    "Installer les logiciels et assurer la maintenance de base du matériel informatique et télécoms.",
+    "Former le personnel à la messagerie, aux radios VHF et au téléphone, et ajouter ou retirer les utilisateurs du réseau.",
+    "Tenir l'inventaire du matériel informatique et télécoms et suivre ses mouvements."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires avec 1 an d'expérience pertinente, ou licence ; certificat en informatique ou télécommunications.",
+    "Expérience pratique du support informatique et des réseaux LAN/Wi-Fi.",
+    "Maîtrise de Windows, Microsoft Office et Microsoft 365 ; notions de radio VHF et de téléphones satellites.",
+    "Français exigé (niveau B2) ; anglais et arabe souhaités."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du HCR (lien de l'offre) avant le 11 janvier 2027. Poste GS-4 de recrutement local : il faut être autorisé à travailler au Tchad. Seuls les candidats présélectionnés sont contactés et peuvent passer un test écrit ou oral.",
+   "conseil": "Citez précisément le matériel que vous savez installer et dépanner (VSAT, Starlink, Thuraya, radios VHF, Fortinet ou Meraki) : ce sont les atouts listés par le HCR pour ce poste de terrain.",
+   "publie": "2026-12-29"
+  },
+  {
+   "id": "hcr-associe-reporting-g6-yaounde",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Associé(e) au reporting (GS-6), HCR, Yaoundé",
+   "organisme": "HCR (UNHCR)",
+   "pays": "Cameroun (Yaoundé)",
+   "niveau": "Licence exigée ; 3 ans d'expérience pertinente ; français et anglais (niveau B2 minimum)",
+   "financement": "Poste des services généraux, grade GS6, prise de fonction prévue le 1er mars 2027 (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-06",
+   "international": false,
+   "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/job/Yaounde-Cameroon/Reporting-Associate_JR2670099-2",
+   "description": "Le HCR recrute un(e) associé(e) au reporting pour son bureau de Yaoundé, au Cameroun, lieu d'affectation familial. Le titulaire prépare notes d'information, rapports périodiques, fiches d'information et rapports aux bailleurs, en lien avec les partenaires et l'unité de gestion de l'information. Poste de recrutement local ; candidature sur le portail officiel du HCR avant le 6 janvier 2027.",
+   "missions": [
+    "Suivre l'évolution des opérations et aider à préparer notes d'information et rapports.",
+    "Consolider les données et préparer les rapports périodiques : sitreps, fiches d'information et rapports d'activité.",
+    "Recueillir l'information auprès des partenaires internes et externes.",
+    "Contribuer aux demandes de financement, appels de fonds et rapports aux bailleurs.",
+    "Rédiger et diffuser les comptes rendus de réunion."
+   ],
+   "profil": [
+    "Licence exigée ; au moins 3 ans d'expérience professionnelle pertinente.",
+    "Excellentes capacités rédactionnelles en français et en anglais (niveau B2 minimum dans les deux langues).",
+    "Expérience de la rédaction de notes conceptuelles.",
+    "Capacité à gérer plusieurs tâches et à travailler sous pression."
+   ],
+   "postuler": "Postulez en ligne sur le portail de recrutement du HCR (lien de l'offre) avant le 6 janvier 2027. Poste GS-6 de recrutement local : il faut être autorisé à travailler au Cameroun.",
+   "conseil": "Joignez à votre dossier (ou citez dans votre CV) un rapport, une fiche d'information ou une note conceptuelle que vous avez rédigé : pour un poste de reporting, la qualité de l'écrit en français et en anglais est décisive.",
+   "publie": "2026-12-29"
+  },
+  {
    "id": "itc-consultant-national-strategie-export-mozambique",
    "type": "emploi",
    "secteur": "onu",
