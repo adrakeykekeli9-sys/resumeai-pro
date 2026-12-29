@@ -722,7 +722,21 @@
   "titre": "Farm supervisor, Heffley Creek",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "24,50 CA$ per hour"
+  "financement": "24,50 CA$ per hour",
+  "missions": [
+   "Plan work and set ranch priorities.",
+   "Monitor and care for cattle.",
+   "Keep livestock performance, production and quality records.",
+   "Supervise breeding and reproduction programmes."
+  ],
+  "profil": [
+   "No diploma required.",
+   "2 to 3 years of beef cattle experience.",
+   "Able to drive a tractor; physical, outdoor work in a rural area.",
+   "English required; candidates bring their own steel-toed boots."
+  ],
+  "postuler": "On Job Bank posting 50975999, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 5 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "State how many head of cattle you have handled and your calving experience: a ranch wants someone independent from day one."
  },
  "drc-mmc-senegal-charge-projet": {
   "titre": "Project Officer – Mixed Migration Centre (MMC)",
@@ -1145,7 +1159,22 @@
   "titre": "Manager, restaurant, London",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "5 500 CA$ MONTH par mois / 30 à 35 heure"
+  "financement": "5 500 CA$ MONTH par mois / 30 à 35 heure",
+  "missions": [
+   "Prepare and analyse the restaurant budget and monitor labour costs.",
+   "Plan daily operations and adjust methods and prices.",
+   "Recruit, train and supervise a team of 3 to 4 people.",
+   "Keep inventory, enforce hygiene and deal with suppliers.",
+   "Manage events, catering and customer complaints."
+  ],
+  "profil": [
+   "Bachelor's degree required.",
+   "Only 1 to 7 months of experience.",
+   "Managing a budget of $100,001 to $500,000.",
+   "English required; Hindi, Tamil or Malayalam are assets. On-site work in London (Ontario)."
+  ],
+  "postuler": "On Job Bank posting 50968955, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 4 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "Little experience is required but a degree is: put your degree forward and add any restaurant internship or job, even a short one."
  },
  "federation-lutherienne-mondiale-chef-fe-de-projet-d-urgence": {
   "titre": "Emergency Project Manager",
@@ -1482,7 +1511,22 @@
   "titre": "Cafeteria supervisor, Yamachiche",
   "description": "French-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "17,50 CA$ à 20,00 CA$ per hour"
+  "financement": "17,50 CA$ à 20,00 CA$ per hour",
+  "missions": [
+   "Organize work and set team schedules.",
+   "Order food and supplies and estimate quantities.",
+   "Supervise food preparation and train staff in hygiene and safety.",
+   "Check food and service quality and handle complaints.",
+   "Keep records of stock, sales and losses."
+  ],
+  "profil": [
+   "No diploma required.",
+   "1 to 2 years of food service experience.",
+   "Customer focus, flexibility and team spirit.",
+   "French required; on-site work in Yamachiche (Quebec)."
+  ],
+  "postuler": "On Job Bank posting 50894861, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 4 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "This Quebec job is in French: an asset for French-speaking African candidates. Highlight your experience leading a small fast-food team."
  },
  "fonds-des-nations-unies-pour-l-enfance-responsable-des-approvisionneme": {
   "titre": "Supply Manager (P-4)",
@@ -2419,7 +2463,22 @@
   "titre": "Maintenance mechanic, Edmonton",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "45,73 CA$ à 51,27 CA$ per hour"
+  "financement": "45,73 CA$ à 51,27 CA$ per hour",
+  "missions": [
+   "Inspect machinery and troubleshoot breakdowns.",
+   "Repair or replace faulty parts and machine parts with machine tools.",
+   "Carry out routine maintenance of industrial machines.",
+   "Install machinery and use hoisting equipment.",
+   "Work on conveyors, hydraulic and pneumatic systems, pumps and compressors."
+  ],
+  "profil": [
+   "No diploma required.",
+   "3 to 5 years of industrial mechanic experience.",
+   "Experience in troubleshooting, alignment, bearings and vibration analysis.",
+   "Able to handle up to 45 kg; English required, on-site work in Edmonton."
+  ],
+  "postuler": "On Job Bank posting 50938012, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 6 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "Describe a specific breakdown you diagnosed and fixed (machine, cause, downtime avoided): it is the best proof of experience for this trade."
  },
  "oim-guinee-medecin-sante-migrations": {
   "titre": "National Migration Health Physician (NO-B)",
@@ -3730,7 +3789,22 @@
   "titre": "Assistant manager, hotel, Sudbury",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "40,00 CA$ per hour"
+  "financement": "40,00 CA$ per hour",
+  "missions": [
+   "Set up policies and procedures for daily hotel operations.",
+   "Recruit, train and supervise staff and set work schedules.",
+   "Prepare budgets and monitor revenues and expenses.",
+   "Negotiate with suppliers and manage events.",
+   "Handle complaints and assist guests with special needs."
+  ],
+  "profil": [
+   "College diploma from a 1 to 2-year programme.",
+   "2 to 3 years of hotel experience.",
+   "Team spirit, excellent oral communication, able to work under pressure.",
+   "English required, on-site work in Sudbury."
+  ],
+  "postuler": "On Job Bank posting 50960278, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 8 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "Put figures on your experience: team size, number of rooms or occupancy rates you tracked. An assistant manager is judged on keeping a budget."
  },
  "unesco-priority-africa-intern": {
   "titre": "Priority Africa and External Relations internship (UNESCO)",
@@ -3936,7 +4010,21 @@
   "titre": "Administrative officer, Oakville",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "40,00 CA$ per hour"
+  "financement": "40,00 CA$ per hour",
+  "missions": [
+   "Implement and evaluate new administrative procedures.",
+   "Set priorities and make sure deadlines are met.",
+   "Draft letters, manuals and periodic reports.",
+   "Supervise and coordinate office administrative services."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "No experience required (training provided).",
+   "Proficiency in MS Office and databases.",
+   "English required; Mandarin or Cantonese are assets. On-site work in Oakville (Ontario)."
+  ],
+  "postuler": "On Job Bank posting 50885866, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 7 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "Since training is provided, stress your rigour and your command of Excel and Word, with an example of a report or procedure you wrote."
  },
  "unesco-assistant-admin-dakar": {
   "titre": "Senior Administrative Assistant, Dakar",
@@ -4398,7 +4486,22 @@
   "titre": "Concrete finisher, Burlington",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "36,92 CA$ per hour"
+  "financement": "36,92 CA$ per hour",
+  "missions": [
+   "Check formwork, granular base and steel reinforcement before pouring.",
+   "Pour concrete into forms to the required slope, then spread and level it.",
+   "Compact layers with rollers and finish surfaces with hand or power tools.",
+   "Set anchor bolts, steel plates and door sills, then apply curing and sealing compounds.",
+   "Repair damaged concrete work and estimate costs and materials from blueprints."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "1 to 2 years of concrete work experience.",
+   "Able to read blueprints and work at heights or on scaffolding.",
+   "English required; on-site work, willing to relocate."
+  ],
+  "postuler": "On Job Bank posting 50986970, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 14 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "List in your CV the types of concrete work you have poured (slabs, sidewalks, foundations) with their size: a construction employer judges hands-on skill first."
  },
  "haut-commissariat-des-nations-unies-pour-les-refugies-assistant-e-prin-4": {
   "titre": "Senior IT Assistant",
@@ -4505,7 +4608,22 @@
   "titre": "Front desk manager, Merritt",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "40,00 CA$ per hour"
+  "financement": "40,00 CA$ per hour",
+  "missions": [
+   "Set up front desk procedures.",
+   "Supervise, train and evaluate front desk staff and set schedules.",
+   "Perform front desk duties and inform guests about facilities.",
+   "Prepare marketing plans and manage events.",
+   "Resolve complaints and assist guests with special needs."
+  ],
+  "profil": [
+   "College diploma from a 1 to 2-year programme, or equivalent experience.",
+   "1 to 2 years of hotel front desk experience.",
+   "Excellent oral communication and attention to detail.",
+   "English required, on-site work in Merritt (British Columbia)."
+  ],
+  "postuler": "On Job Bank posting 50958038, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 8 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "Name the booking software you master and an example of a well-handled guest complaint: these are the two core skills of the job."
  },
  "canada-jobbank-50840831": {
   "titre": "Food service supervisor, Red Deer",
@@ -5145,7 +5263,22 @@
   "titre": "Restaurant manager, Abbotsford",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
-  "financement": "35,00 CA$ à 39,00 CA$ per hour"
+  "financement": "35,00 CA$ à 39,00 CA$ per hour",
+  "missions": [
+   "Prepare and analyse the restaurant budget (food, beverages, supplies).",
+   "Plan daily operations and adjust menu prices.",
+   "Recruit, train, supervise and evaluate staff and set schedules.",
+   "Balance the cash, keep inventory and enforce health and safety rules.",
+   "Negotiate with suppliers and take part in marketing."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "3 to 5 years of restaurant experience.",
+   "Reliable, organized and flexible.",
+   "English required; on-site work in Abbotsford (British Columbia)."
+  ],
+  "postuler": "On Job Bank posting 50945357, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 7 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
+  "conseil": "Show you can manage costs: give an example where you cut food or labour costs. That is what a restaurant owner expects."
  },
  "unops-directeur-trice-du-bureau-multipays-pour-l-afrique-de-l-ouest": {
   "titre": "Director, Multi-Country Office for West Africa",
@@ -7271,21 +7404,22 @@
   "description": "Cabinet Zircon Supply, a business development consultancy, is recruiting a sales intern or sales apprentice to support its activities in Lomé. The role involves prospecting clients, presenting offers and following up on sales. To apply, send your CV with a photo by e-mail to the address given in the advertisement, writing \"STAGIAIRE\" or \"ALTERNANT\" in the subject line, before 15 January 2027. Advertisement relayed by EmploiTogo.",
   "niveau": "Final-year Bachelor's student in business, marketing or sales management (internship), or Master's student in business, marketing or management (apprenticeship)",
   "financement": "Internship or apprenticeship; pay not specified in the advertisement",
-  "pays": "Togo (Lomé)"
- },
- "fao-assistant-e-de-programme-sur-les-changements-climatiques": {
-  "titre": "Programme Assistant on Climate Change",
-  "description": "FAO is recruiting a United Nations Volunteer to support its climate change work in Cairo, Egypt. The role covers organising workshops and webinars, preparing information materials and supporting natural resource management projects. Applications must be submitted online through the UN Volunteers portal before 11 January 2027, and candidates must meet the specific CYVA programme criteria.",
-  "niveau": "1 month of required experience; Chinese national affiliated with a university participating in the CYVA programme; age 18 to 80",
-  "financement": "UN Volunteer assignment funded by CYVA (remuneration not specified in the announcement)",
-  "pays": "Egypt (Cairo)"
- },
- "onu-habitat-stagiaire-communication-et-multimedia": {
-  "titre": "Intern – Communications and Multimedia",
-  "description": "UN-Habitat, the United Nations human settlements programme, is recruiting an intern for its Regional Office for Arab States in Cairo. The role supports meeting preparation, drafting of briefing notes and programme documents, and event coordination. Applications must be submitted online through the official United Nations careers portal before 11 January 2027.",
-  "niveau": "Student in the final year of a bachelor's programme, enrolled in a master's or doctoral programme, or holding a bachelor's, master's or doctoral degree in a related field (political science, international relations, development studies, economics, urban planning, management). Proficiency in Microsoft Office and excellent English and Arabic required.",
-  "financement": "Unpaid internship; travel, visa and accommodation costs are the responsibility of the intern or sponsoring institution.",
-  "pays": "Egypt (Cairo)"
+  "pays": "Togo (Lomé)",
+  "missions": [
+   "Identify and prospect new clients.",
+   "Book meetings and take part in sales negotiations.",
+   "Present Zircon Supply's offers and services.",
+   "Follow up prospects and clients and help grow the client portfolio.",
+   "Help track sales performance and targets."
+  ],
+  "profil": [
+   "Internship: final-year bachelor's student in sales, marketing, business or equivalent, looking for a training internship.",
+   "Work-study: master's student in sales, marketing, management or equivalent.",
+   "Strong interest in sales, prospecting and business development.",
+   "Open to women and men, based in Lomé."
+  ],
+  "postuler": "Send your CV with a photo to the e-mail address given in the announcement, writing \"STAGIAIRE\" or \"ALTERNANT\" in the subject line, by 15 January 2027.",
+  "conseil": "State clearly which profile you apply for (internship or work-study) in the subject and CV, and add any sales experience, even small (summer job, online selling, student club): the firm mainly wants a prospector's temperament."
  },
  "winrock-international-stagiaires-du-programme-annuel-de-transformation": {
   "titre": "Interns for the WEECAP annual cashew processing programme",
@@ -7293,5 +7427,139 @@
   "niveau": "Young graduate under 35 with a BT, BP, BTS, Bachelor's, Master's or equivalent in a technical, quality, HR, finance, procurement, logistics, IT or communication field, with proficiency in Word, Excel, PowerPoint and Outlook",
   "financement": "Six-month internship with a monthly lump-sum allowance (amount not specified)",
   "pays": "Côte d'Ivoire (Anyama, Bouaké, Vridi)"
+ },
+ "cea-assistant-finances-g6-addis-abeba": {
+  "titre": "Finance Assistant (G-6), ECA, Addis Ababa",
+  "organisme": "Economic Commission for Africa (ECA)",
+  "pays": "Ethiopia (Addis Ababa)",
+  "niveau": "High school diploma (accounting diploma desirable)",
+  "financement": "Locally recruited G-6 post",
+  "description": "The Economic Commission for Africa (ECA) is hiring a Finance Assistant (G-6) in Addis Ababa in its administration division. The assistant handles day-to-day accounting: bank reconciliations, cash vouchers, exchange differences and receivables. Locally recruited post, English required and French desirable.",
+  "missions": [
+   "Reconcile the cash book with bank statements in the accounting system and correct differences.",
+   "Check supporting documents for completeness, accuracy and validity of charges.",
+   "Compute exchange gains and losses between local and foreign currencies and post adjusting entries.",
+   "Prepare cash receipt vouchers, payment vouchers and staff loan cheques.",
+   "Track receivables with an aging summary and follow up with debtors."
+  ],
+  "profil": [
+   "High school diploma; a certificate or diploma in accounting or finance is desirable.",
+   "At least 7 years of experience in financial or budget management (5 years with a bachelor's degree).",
+   "Knowledge of UN Financial Rules and 1 year of data analytics experience are assets.",
+   "English required, French desirable."
+  ],
+  "conseil": "Cite a difficult bank reconciliation you cleared and the software you used: the job is mostly precise control work, and the panel wants proof you can spot an error.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291102 by 26 January 2027. Locally recruited post: you must be authorized to work in the country."
+ },
+ "onu-habitat-stage-mobilisation-ressources-nairobi": {
+  "titre": "Resource Mobilization and Donor Relations Intern, UN-Habitat, Nairobi",
+  "organisme": "UN-Habitat (United Nations Human Settlements Programme)",
+  "pays": "Kenya (Nairobi)",
+  "niveau": "Final-year bachelor's, master's or graduate",
+  "financement": "6-month full-time, in-person internship",
+  "description": "UN-Habitat offers a 6-month internship in Nairobi in its Donor Relations and Resource Mobilization Unit, within the Office of the Executive Director. The intern supports donor intelligence, research and the monitoring of funding opportunities. Open to students and recent graduates of all nationalities, fluent English required.",
+  "missions": [
+   "Gather information on donors and their funding priorities.",
+   "Carry out research and analysis to prepare donor meetings.",
+   "Monitor calls for proposals and funding opportunities.",
+   "Keep internal partnership tracking tools up to date.",
+   "Support coordination with thematic branches and regional offices."
+  ],
+  "profil": [
+   "Be enrolled in a master's programme or the final year of a bachelor's, or hold a bachelor's, master's or PhD.",
+   "Studies in business, finance, public administration, international relations, development or diplomacy preferred.",
+   "Computer literacy in Microsoft Office.",
+   "Fluent written and spoken English; another UN language is an asset."
+  ],
+  "postuler": "Create your profile on careers.un.org and apply to job opening 291083 by 11 January 2027, with your cover letter. No work experience is required.",
+  "conseil": "In your letter, name two or three urban development donors you know and what they fund: it immediately shows you understand the donor intelligence work."
+ },
+ "pnue-cites-consultant-guinee-conakry": {
+  "titre": "Consultant – Implementation of CITES in Guinea, UNEP, Conakry",
+  "organisme": "UNEP – CITES Secretariat",
+  "pays": "Guinea (Conakry)",
+  "niveau": "Bachelor's degree (law, environment, biology, wildlife…)",
+  "financement": "6-month consultancy",
+  "description": "The CITES Secretariat, administered by UNEP, is hiring a consultant based in Conakry for 6 months to help Guinea implement the convention on trade in endangered wild species. The assignment covers wildlife crime enforcement and follow-up of the country's commitments. English and French required.",
+  "missions": [
+   "Support the Guinean authorities in implementing CITES, including compliance matters.",
+   "Contribute to activities against illegal wildlife trade and to enforcement.",
+   "Coordinate and monitor project activities.",
+   "Draft progress reports for the CITES Secretariat."
+  ],
+  "profil": [
+   "Bachelor's degree in law, environmental studies, biology, wildlife management, nature protection or public administration (or high school diploma + 10 years of experience).",
+   "At least 7 years of experience in CITES, wildlife conservation, wildlife trade or crime, or environmental governance.",
+   "Required experience supporting CITES implementation and in project coordination.",
+   "Fluent English and French required."
+  ],
+  "conseil": "Describe a concrete seizure, CITES permit or border control case you worked on: field experience of compliance is the criterion that will make the difference.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289039 by 6 January 2027."
+ },
+ "onun-assistant-principal-ressources-humaines-g7-nairobi": {
+  "titre": "Senior Human Resources Assistant (G-7), UNON, Nairobi",
+  "organisme": "United Nations Office at Nairobi (UNON)",
+  "pays": "Kenya (Nairobi)",
+  "niveau": "High school diploma (bachelor's in HR desirable)",
+  "financement": "Locally recruited G-7 post, initial one-year contract",
+  "description": "The United Nations Office at Nairobi (UNON) is hiring a Senior Human Resources Assistant (G-7). The assistant administers staff benefits and entitlements (allowances, insurance, pension, leave, travel) and HR transactions in the UN ERP system. Locally recruited post in Kenya, initial one-year contract.",
+  "missions": [
+   "Administer staff benefits and entitlements: allowances, insurance, pension, leave, family benefits, travel and shipment.",
+   "Execute and monitor onboarding, offboarding, contract extensions, salaries and benefits in the ERP system.",
+   "Determine eligibility for benefits under the Staff Regulations and Rules and document exceptional cases.",
+   "Monitor staff contractual status: appointments, transfers, reassignments, loans and secondments."
+  ],
+  "profil": [
+   "High school diploma; a bachelor's degree in human resources or business administration is desirable.",
+   "At least 10 years of experience in human resources and personnel administration (8 years with a bachelor's).",
+   "Required experience with an ERP system such as SAP; administering benefits for dispersed staff is an asset.",
+   "English required, French desirable."
+  ],
+  "conseil": "Highlight the caseload you handled and a complex entitlement case you decided based on the rules: the panel tests regulatory rigor.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289799 by 16 January 2027. Locally recruited post: you must be authorized to work in the country."
+ },
+ "bsca-specialiste-gestion-programmes-p4-new-york": {
+  "titre": "Programme Management Officer (P-4), Office of the Special Adviser on Africa, New York",
+  "organisme": "Office of the Special Adviser on Africa (OSAA), United Nations",
+  "pays": "United States (New York)",
+  "niveau": "Master's degree (or bachelor's + 2 years of experience)",
+  "financement": "UN P-4 post, salary and allowances on the international scale",
+  "description": "The Office of the Special Adviser on Africa (OSAA) is hiring a Programme Management Officer (P-4) in New York, an international post. The officer runs the Under-Secretary-General's front office, analyses Africa's development agenda and drafts briefing notes and speeches. English required, French desirable.",
+  "missions": [
+   "Develop, implement and evaluate front office programmes and advise the Under-Secretary-General on budget and human resources.",
+   "Analyse trends and research Africa's development agenda.",
+   "Manage front office work: priorities, decision tracking, communication.",
+   "Draft analytical reports, briefing notes, speeches and talking points."
+  ],
+  "profil": [
+   "Master's degree in management, business administration, economics or a related field (or bachelor's + 2 years of experience).",
+   "At least 7 years of experience in programme management or administration.",
+   "At least 3 years supporting a senior executive on Africa development strategies, and front office coordination experience.",
+   "English required, French desirable; applicants from under-represented countries, including several African countries, are encouraged."
+  ],
+  "conseil": "Have ready an example of a note or speech you drafted for a senior leader on an African topic: the written test will very likely be this kind of exercise.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289685 by 28 January 2027."
+ },
+ "itc-consultant-national-strategie-export-mozambique": {
+  "titre": "National Consultant for Mozambique's National Export Promotion Strategy, ITC, Maputo",
+  "organisme": "International Trade Centre (ITC)",
+  "pays": "Mozambique (Maputo)",
+  "niveau": "Master's degree in development, economics or business",
+  "financement": "3.5-month consultancy, based in Maputo",
+  "description": "The International Trade Centre (ITC) is hiring a national consultant in Maputo for 3.5 months. The consultant supports Mozambique's APIEX agency in designing the National Export Promotion Strategy: research, stakeholder mapping and coordination of the national core team. English and Portuguese required.",
+  "missions": [
+   "Collect and review trade data, policies and previous strategies (output due 1 February 2027).",
+   "Map trade support institutions, their mandates and coordination gaps.",
+   "Analyse export opportunities, competitiveness constraints and priority sectors.",
+   "Mobilize national stakeholders and hold at least four core team meetings with APIEX (by 1 March 2027)."
+  ],
+  "profil": [
+   "Master's degree in development studies, economics, business administration or a related field (extensive experience may replace it).",
+   "At least 8 years of professional experience, preferably in the private sector and trade development.",
+   "Experience with public-private dialogue and economic research is an asset.",
+   "Fluent English and Portuguese required."
+  ],
+  "conseil": "Show that you already know Mozambique's export players (APIEX, chambers of commerce, value chains): a national consultant is chosen first for their network.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289549 by 9 January 2027."
  }
 }
