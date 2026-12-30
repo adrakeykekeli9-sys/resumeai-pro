@@ -2,6 +2,190 @@
  "maj": "2026-12-30",
  "offres": [
   {
+   "id": "pnue-consultant-assistant-gestion-programmes-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Consultance",
+   "titre": "Consultant(e) assistant(e) à la gestion de programmes, PNUE, Nairobi",
+   "organisme": "Programme des Nations Unies pour l'environnement (PNUE)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Diplôme d'études secondaires ; expérience en administration de projets",
+   "financement": "Consultance de 6 mois à Nairobi",
+   "dateLimite": "2027-01-06",
+   "international": true,
+   "description": "Le PNUE recrute à Nairobi, pour 6 mois, un consultant assistant à la gestion de programmes au sein de son unité Mobilité durable. Il tient les plans de travail, les dossiers des partenaires, les suivis budgétaires et l'organisation des réunions des programmes ACCESS et ACCESS+. Le poste demande un diplôme d'études secondaires et de l'expérience en appui administratif ; anglais exigé.",
+   "missions": [
+    "Tenir à jour plans de travail, calendriers, registres des livrables et suivis d'actions, et signaler les retards.",
+    "Gérer les dossiers administratifs des accords de partenariat et suivre signatures et documents en attente.",
+    "Mettre à jour les suivis budgétaires et de dépenses, et vérifier les pièces des demandes de paiement.",
+    "Rassembler les contributions des partenaires aux rapports et contrôler leur complétude.",
+    "Organiser les réunions du consortium, préparer ordres du jour et comptes rendus, et classer les documents sur SharePoint."
+   ],
+   "profil": [
+    "Diplôme d'études secondaires ou équivalent.",
+    "Expérience en administration ou coordination de projets : plans de travail, suivis, dossiers financiers.",
+    "Maîtrise de Microsoft Office (Excel, Word, Outlook) ; SharePoint ou Teams est un atout.",
+    "Anglais courant exigé, espagnol souhaité ; une expérience à l'ONU ou sur des programmes multipays est un atout."
+   ],
+   "conseil": "Ce poste est ouvert avec un simple diplôme d'études secondaires : mettez en avant la rigueur de votre suivi (un tableau de bord Excel que vous avez tenu, le nombre de dossiers ou de partenaires suivis).",
+   "lien": "https://careers.un.org/jobSearchDescription/291016?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291016 avant le 6 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "dppa-stage-affaires-politiques-innovation-new-york",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage en affaires politiques (cellule Innovation), DPPA, New York",
+   "organisme": "Département des affaires politiques et de la consolidation de la paix (DPPA), ONU",
+   "pays": "États-Unis (New York)",
+   "niveau": "Licence (dernière année), Master ou diplômé",
+   "financement": "Stage non rémunéré de 6 mois, en présentiel, début souhaité le 1er avril 2027",
+   "dateLimite": "2027-01-11",
+   "international": true,
+   "description": "Le Département des affaires politiques et de la consolidation de la paix de l'ONU (DPPA) propose à New York un stage de 6 mois dans sa cellule Innovation. Le stagiaire appuie des projets d'analyse de données, de dialogues numériques et d'intelligence artificielle au service de la paix. Ouvert à toutes nationalités, sans expérience exigée, anglais courant obligatoire.",
+   "missions": [
+    "Appuyer la planification, la mise en œuvre et l'évaluation de projets d'innovation au siège et dans les missions.",
+    "Faire des recherches sur l'innovation, l'analyse des conflits, la médiation et la consolidation de la paix.",
+    "Préparer notes d'information, présentations et éléments de langage.",
+    "Contribuer à l'analyse des réseaux sociaux, aux dialogues numériques et aux travaux sur l'IA générative.",
+    "Assister aux réunions, en faire la synthèse et aider à la coordination des partenaires."
+   ],
+   "profil": [
+    "Être en dernière année de licence, en Master ou en doctorat, ou titulaire d'un de ces diplômes, dans un domaine proche.",
+    "Fort intérêt pour les dialogues numériques, l'IA générative et l'analyse des réseaux sociaux au service de la paix.",
+    "Des notions d'automatisation (Python, GitHub) sont souhaitées.",
+    "Anglais courant à l'oral et à l'écrit exigé."
+   ],
+   "conseil": "Si vous savez coder, joignez le lien d'un petit projet (analyse de tweets, tableau de bord, script Python) : pour une cellule Innovation, une démonstration concrète vaut plus qu'une lettre.",
+   "lien": "https://careers.un.org/jobSearchDescription/290648?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290648 avant le 11 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement. Stage non rémunéré : les frais de voyage, de visa et de logement sont à la charge du stagiaire.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "undrr-stage-gestion-programmes-geneve-distance",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage en gestion de programmes, UNDRR, Genève ou à distance",
+   "organisme": "Bureau des Nations Unies pour la réduction des risques de catastrophe (UNDRR)",
+   "pays": "Suisse (Genève ou à distance)",
+   "niveau": "Licence (dernière année), Master ou diplômé",
+   "financement": "Stage non rémunéré de 6 mois (1er mars – 31 août 2027), à distance possible",
+   "dateLimite": "2027-01-12",
+   "international": true,
+   "description": "L'UNDRR propose un stage de 6 mois, du 1er mars au 31 août 2027, dans son unité de coopération interagences, à Genève ou à distance. Le stagiaire rédige notes et rapports, organise des réunions et contribue à la recherche sur la réduction des risques de catastrophe. Ouvert à toutes nationalités, sans expérience exigée ; le télétravail le rend accessible depuis l'Afrique.",
+   "missions": [
+    "Rédiger documents de fond, rapports, notes, éléments de langage, articles et comptes rendus.",
+    "Aider à organiser réunions, ateliers et événements parallèles avec les partenaires de l'ONU.",
+    "Apporter un appui logistique aux réunions virtuelles et hybrides.",
+    "Collecter et analyser l'information sur les pratiques de réduction des risques, y compris avec l'aide de l'IA.",
+    "Mettre à jour bases de données, espaces partenaires, sites web et produits de communication."
+   ],
+   "profil": [
+    "Être en dernière année de licence, en Master ou en doctorat, ou titulaire d'un de ces diplômes.",
+    "Études dans un domaine lié à l'offre (risques, développement, relations internationales, communication…).",
+    "Aucune expérience professionnelle exigée.",
+    "Anglais courant exigé ; une autre langue de l'ONU est un atout."
+   ],
+   "conseil": "Choisissez l'option à distance si vous ne pouvez pas financer un séjour à Genève, et dites-le dans votre candidature : c'est une rare occasion de faire un stage au siège de l'ONU depuis chez vous.",
+   "lien": "https://careers.un.org/jobSearchDescription/290986?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290986 avant le 12 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement. Stage non rémunéré : les frais de voyage, de visa et de logement sont à la charge du stagiaire.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "cea-consultant-coordination-partenaires-sante-addis-abeba",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "Consultance",
+   "titre": "Consultant(e) coordination des partenaires, financement de la santé, CEA, Addis-Abeba",
+   "organisme": "Commission économique pour l'Afrique (CEA)",
+   "pays": "Éthiopie (Addis-Abeba)",
+   "niveau": "Master (économie, politiques publiques, développement…) ; 15 ans d'expérience dont 7 en direction",
+   "financement": "Consultance de 11 mois, rémunérée en 11 versements mensuels",
+   "dateLimite": "2027-01-04",
+   "international": true,
+   "description": "La Commission économique pour l'Afrique (CEA) recrute à Addis-Abeba un consultant senior pour 11 mois afin de coordonner les partenaires de mise en œuvre de son initiative « Transformer le financement de la santé en Afrique ». Il suit les résultats de chaque partenaire, les risques et les rapports aux bailleurs. Consultance internationale, anglais et français exigés.",
+   "missions": [
+    "Établir la situation de départ, la cartographie des partenaires et le suivi des actions de l'initiative.",
+    "Construire le cadre de performance des partenaires et le plan de travail intégré, puis intégrer chaque partenaire.",
+    "Conduire des revues trimestrielles du portefeuille et proposer les mesures correctives.",
+    "Analyser les risques et le calendrier critique des engagements dans les pays.",
+    "Rédiger une note de synthèse pour les ministères des Finances, les rapports aux bailleurs et le rapport final."
+   ],
+   "profil": [
+    "Master en économie, politiques publiques, administration publique, études du développement ou gestion (ou licence + expérience).",
+    "Au moins 15 ans d'expérience en gestion de programmes ou de portefeuilles de développement, dont 7 ans à un niveau de direction.",
+    "Expérience obligatoire de la gestion d'un portefeuille multipays de partenaires ou de bénéficiaires de subventions.",
+    "Anglais ET français courants exigés ; une certification en gestion de programmes est un atout."
+   ],
+   "conseil": "Montrez que vous savez piloter des partenaires par les résultats : citez un portefeuille que vous avez géré (nombre de partenaires, de pays, budget) et une décision de renouvellement ou d'arrêt que vous avez recommandée.",
+   "lien": "https://careers.un.org/jobSearchDescription/291106?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291106 avant le 4 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "pnue-specialiste-gestion-programmes-p4-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Spécialiste de la gestion des programmes (P-4), PNUE, Nairobi",
+   "organisme": "Programme des Nations Unies pour l'environnement (PNUE)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Master (gestion, économie, suivi-évaluation, statistiques…) ; 7 ans d'expérience",
+   "financement": "Poste P-4 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-12",
+   "international": true,
+   "description": "Le PNUE recrute à son siège de Nairobi un spécialiste P-4 de la gestion des programmes, dans la section planification stratégique, rapports et impact. Il coordonne les rapports de performance de l'organisation, conçoit les indicateurs et mesure l'impact des programmes. Poste international ouvert à toutes nationalités, anglais exigé.",
+   "missions": [
+    "Contribuer à la stratégie à moyen terme, aux programmes de travail et au budget du PNUE.",
+    "Coordonner les rapports de performance de l'organisation et rédiger les synthèses pour la direction et les organes directeurs.",
+    "Concevoir des outils de collecte de données, des indicateurs et des évaluations d'impact, y compris par méthodes quasi expérimentales.",
+    "Animer des ateliers, des formations et des missions de terrain complexes.",
+    "Coordonner la préparation budgétaire des programmes et les rapports aux bailleurs."
+   ],
+   "profil": [
+    "Master en gestion, économie, politique environnementale, politiques publiques, suivi-évaluation, statistiques ou science des données (ou licence + expérience).",
+    "Au moins 7 ans d'expérience en gestion de programmes, dont planification et suivi de la performance.",
+    "Expérience obligatoire de la coordination de rapports institutionnels et des cadres de résultats.",
+    "Expérience obligatoire des méthodes quasi expérimentales d'évaluation d'impact ; anglais exigé."
+   ],
+   "conseil": "Le poste exige explicitement des méthodes quasi expérimentales : nommez dans votre candidature la méthode utilisée (double différence, appariement…), le programme évalué et le résultat obtenu.",
+   "lien": "https://careers.un.org/jobSearchDescription/289583?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289583 avant le 12 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "cnulcd-programme-officer-financement-innovant-p4-bonn",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Spécialiste financement innovant et secteur privé (P-4), CNULCD, Bonn",
+   "organisme": "Convention des Nations Unies sur la lutte contre la désertification (CNULCD)",
+   "pays": "Allemagne (Bonn)",
+   "niveau": "Master (finance, économie, gestion, développement durable…) ; 7 ans d'expérience",
+   "financement": "Poste P-4 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-27",
+   "international": true,
+   "description": "Le Mécanisme mondial de la Convention des Nations Unies sur la lutte contre la désertification (CNULCD) recrute à Bonn un spécialiste P-4 du financement innovant et de l'engagement du secteur privé. Il conçoit des montages de financement mixte pour la restauration des terres et la résilience à la sécheresse, et pilote l'initiative Business for Land. Poste international, anglais exigé et français souhaité.",
+   "missions": [
+    "Concevoir et mettre en œuvre le programme de financement innovant et mixte du Mécanisme mondial, dont la facilité d'investissement pour la résilience à la sécheresse (DRIF).",
+    "Structurer des solutions de financement : partage des risques, financement axé sur les résultats, garanties, prêts concessionnels.",
+    "Évaluer la solidité technique, la viabilité financière et la conformité des montages proposés.",
+    "Préparer des propositions prêtes à l'investissement pour mobiliser capitaux publics et privés contre la dégradation des terres.",
+    "Piloter la stratégie d'engagement du secteur privé et l'initiative Business for Land (B4L) avec entreprises et investisseurs."
+   ],
+   "profil": [
+    "Master en finance, économie, gestion, économie de l'environnement, développement international ou durable (ou licence + 2 ans d'expérience).",
+    "Au moins 7 ans d'expérience internationale en financement innovant ou mixte, investissement d'impact, financement du développement ou mobilisation de ressources.",
+    "Expérience obligatoire de la structuration d'instruments financiers (garanties, prêts concessionnels, partage des risques).",
+    "Anglais exigé, français souhaité ; une expérience avec les banques de développement ou l'ONU est un atout."
+   ],
+   "conseil": "Décrivez dans votre notice un montage financier précis que vous avez structuré (montant, instrument, partenaires) : le jury cherche la preuve d'une transaction réelle, pas seulement une connaissance théorique du financement mixte.",
+   "lien": "https://careers.un.org/jobSearchDescription/291257?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291257 avant le 27 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2026-12-30"
+  },
+  {
    "id": "clinique-sedegbe-infirmier-diplome-etat-calavi",
    "type": "emploi",
    "titre": "Infirmier(ère) diplômé(e) d'État, Clinique Sèdégbé, Abomey-Calavi",
@@ -3215,7 +3399,21 @@
    "international": true,
    "concours": true,
    "description": "L'Alliance des universités de recherche africaines (ARUA), avec la Fondation Mastercard, ouvre la 3e cohorte de son programme de bourses de recherche en début de carrière : 40 jeunes chercheurs africains titulaires d'un doctorat passeront 6 mois dans une université d'un autre pays africain liée à un centre d'excellence ARUA, de mai-juin à octobre-novembre 2027. Il faut avoir 35 ans au plus ; au moins 70 % des bourses iront à des femmes. Candidature en ligne sur le site officiel de l'ARUA avant le 15 février 2027.",
-   "lien": "https://arua.org.za/early-career-research-fellowships/"
+   "lien": "https://arua.org.za/early-career-research-fellowships/",
+   "missions": [
+    "Mener un projet de recherche ciblé pendant six mois, de mai-juin à octobre-novembre 2027.",
+    "Être accueilli dans une institution hors de son pays, liée à l'un des 13 centres d'excellence ou des 22 clusters Afrique–Europe de l'ARUA.",
+    "Collaborer avec des chercheurs expérimentés et bénéficier d'un mentorat structuré.",
+    "Produire des travaux de recherche de qualité et renforcer son réseau scientifique.",
+    "Se libérer de ses charges d'enseignement pour se consacrer à la recherche et au développement professionnel."
+   ],
+   "profil": [
+    "Nationalité d'un pays africain.",
+    "Doctorat dans une discipline en lien avec un centre d'excellence ARUA.",
+    "35 ans au plus à la date de candidature, sauf dérogation prévue par l'appel.",
+    "Au moins 70 % des 40 bourses sont réservées aux femmes."
+   ],
+   "maj": "2026-12-30"
   },
   {
    "id": "stsl-auditeur-interne-lome",

@@ -6225,7 +6225,20 @@
   "description": "The African Research Universities Alliance (ARUA), with the Mastercard Foundation, has opened the 3rd cohort of its Early Career Research Fellowship Programme: 40 young African researchers with a PhD will spend 6 months at a university in another African country linked to an ARUA centre of excellence, from May–June to October–November 2027. Applicants must be 35 or younger; at least 70% of fellowships go to women. Apply online on ARUA's official website by 15 February 2027.",
   "niveau": "PhD, aged 35 or under, African national",
   "financement": "Funded 6-month research stay outside the home country",
-  "pays": "Africa (ARUA centre of excellence universities)"
+  "pays": "Africa (ARUA centre of excellence universities)",
+  "missions": [
+   "Carry out a focused six-month research project, from May-June to October-November 2027.",
+   "Be hosted at an institution outside your home country, linked to one of ARUA's 13 Centres of Excellence or 22 Africa–Europe Clusters.",
+   "Collaborate with experienced researchers and benefit from structured mentorship.",
+   "Produce high-quality research outputs and strengthen your research network.",
+   "Step away from teaching duties to focus on research and professional development."
+  ],
+  "profil": [
+   "Nationality of an African country.",
+   "PhD in a discipline related to an ARUA Centre of Excellence.",
+   "Aged 35 or younger at the time of application, unless an exemption under the call applies.",
+   "At least 70% of the 40 fellowships go to women."
+  ]
  },
  "fao-benin-representant-p5": {
   "titre": "FAO Representative in Benin (P-5)",
@@ -7673,5 +7686,143 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "25,00 CA$ à 30,00 CA$ per hour"
+ },
+ "cnulcd-programme-officer-financement-innovant-p4-bonn": {
+  "titre": "Programme Officer, Private Sector and Innovative Financing (P-4), UNCCD, Bonn",
+  "organisme": "United Nations Convention to Combat Desertification (UNCCD)",
+  "pays": "Germany (Bonn)",
+  "niveau": "Master's degree (finance, economics, business, sustainable development…); 7 years of experience",
+  "financement": "UN P-4 post, salary and allowances under the international scale",
+  "description": "The Global Mechanism of the United Nations Convention to Combat Desertification (UNCCD) is hiring in Bonn a P-4 Programme Officer for innovative finance and private sector engagement. The officer designs blended finance structures for land restoration and drought resilience and leads the Business for Land initiative. International post, English required and French desirable.",
+  "missions": [
+   "Design and implement the Global Mechanism's innovative and blended finance programme, including the Drought Resilience Investment Facility (DRIF).",
+   "Structure financing solutions: risk sharing, results-based finance, guarantees, concessional loans.",
+   "Assess the technical soundness, financial viability and compliance of proposed structures.",
+   "Prepare investment-ready proposals to mobilize public and private capital against land degradation.",
+   "Lead the private sector engagement strategy and the Business for Land (B4L) initiative with companies and investors."
+  ],
+  "profil": [
+   "Master's degree in finance, economics, business, environmental economics, international or sustainable development (or bachelor's + 2 years of experience).",
+   "At least 7 years of international experience in innovative or blended finance, impact investing, development finance or resource mobilization.",
+   "Required experience structuring financial instruments (guarantees, concessional loans, risk sharing).",
+   "English required, French desirable; experience with development banks or the UN is an asset."
+  ],
+  "conseil": "Describe in your profile a specific financing deal you structured (amount, instrument, partners): the panel wants proof of a real transaction, not just theoretical knowledge of blended finance.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291257 by 27 January 2027. The UN charges no fee at any stage of recruitment."
+ },
+ "pnue-specialiste-gestion-programmes-p4-nairobi": {
+  "titre": "Programme Management Officer (P-4), UNEP, Nairobi",
+  "organisme": "United Nations Environment Programme (UNEP)",
+  "pays": "Kenya (Nairobi)",
+  "niveau": "Master's degree (management, economics, M&E, statistics…); 7 years of experience",
+  "financement": "UN P-4 post, salary and allowances under the international scale",
+  "description": "UNEP is hiring at its Nairobi headquarters a P-4 Programme Management Officer in the Strategic Planning, Reporting and Impact Section. The officer coordinates corporate performance reports, designs indicators and measures programme impact. International post open to all nationalities, English required.",
+  "missions": [
+   "Contribute to UNEP's Medium-Term Strategy, programmes of work and budget.",
+   "Coordinate corporate performance reports and draft syntheses for senior management and governing bodies.",
+   "Design data collection tools, indicators and impact assessments, including quasi-experimental methods.",
+   "Facilitate workshops, training sessions and complex field missions.",
+   "Coordinate programme budget preparation and donor reporting."
+  ],
+  "profil": [
+   "Master's degree in management, economics, environmental policy, public policy, M&E, statistics or data science (or bachelor's + experience).",
+   "At least 7 years of experience in programme management, including planning and performance monitoring.",
+   "Required experience coordinating corporate reports and results frameworks.",
+   "Required experience with quasi-experimental impact evaluation methods; English required."
+  ],
+  "conseil": "The post explicitly requires quasi-experimental methods: name in your application the method used (difference-in-differences, matching…), the programme evaluated and the result.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289583 by 12 January 2027. The UN charges no fee at any stage of recruitment."
+ },
+ "cea-consultant-coordination-partenaires-sante-addis-abeba": {
+  "titre": "Consultant – Implementing Partner Coordination, Health Financing, ECA, Addis Ababa",
+  "organisme": "Economic Commission for Africa (ECA)",
+  "pays": "Ethiopia (Addis Ababa)",
+  "niveau": "Master's degree (economics, public policy, development…); 15 years of experience including 7 in senior roles",
+  "financement": "11-month consultancy, paid in 11 monthly instalments",
+  "description": "The Economic Commission for Africa (ECA) is hiring in Addis Ababa a senior consultant for 11 months to coordinate the implementing partners of its 'Transforming Health Financing in Africa' initiative. The consultant tracks each partner's results, risks and donor reporting. International consultancy, English and French required.",
+  "missions": [
+   "Set the delivery baseline, partner portfolio map and action tracker of the initiative.",
+   "Build the partner performance framework and integrated workplan, then onboard each partner.",
+   "Run quarterly portfolio reviews and propose corrective actions.",
+   "Analyse risks and the critical path of country commitments.",
+   "Draft an evidence note for finance ministries, donor reporting inputs and the final report."
+  ],
+  "profil": [
+   "Master's degree in economics, public policy, public administration, development studies or business (or bachelor's + experience).",
+   "At least 15 years of experience in development programme or portfolio management, including 7 at senior leadership level.",
+   "Required experience managing a multi-country portfolio of partners or grantees.",
+   "Fluent English AND French required; a programme management certification is an asset."
+  ],
+  "conseil": "Show you can manage partners by results: cite a portfolio you managed (number of partners, countries, budget) and a renewal or exit decision you recommended.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291106 by 4 January 2027. The UN charges no fee at any stage of recruitment."
+ },
+ "undrr-stage-gestion-programmes-geneve-distance": {
+  "titre": "Programme Management Intern, UNDRR, Geneva or remote",
+  "organisme": "United Nations Office for Disaster Risk Reduction (UNDRR)",
+  "pays": "Switzerland (Geneva or remote)",
+  "niveau": "Final-year bachelor's, master's or graduate",
+  "financement": "6-month unpaid internship (1 March – 31 August 2027), remote possible",
+  "description": "UNDRR offers a 6-month internship, from 1 March to 31 August 2027, in its Interagency Cooperation Unit, in Geneva or remotely. The intern drafts notes and reports, organizes meetings and supports research on disaster risk reduction. Open to all nationalities, no experience required; remote work makes it accessible from Africa.",
+  "missions": [
+   "Draft background documents, reports, briefs, talking points, articles and minutes.",
+   "Help organize meetings, workshops and side events with UN partners.",
+   "Provide logistical support for virtual and hybrid meetings.",
+   "Collect and analyse information on risk reduction practices, including with AI support.",
+   "Update databases, partner workspaces, websites and communication products."
+  ],
+  "profil": [
+   "Be in the final year of a bachelor's, in a master's or PhD, or hold one of these degrees.",
+   "Studies in a field related to the opening (risk, development, international relations, communication…).",
+   "No work experience required.",
+   "Fluent English required; another UN language is an asset."
+  ],
+  "conseil": "Pick the remote option if you cannot fund a stay in Geneva, and say so in your application: it is a rare chance to intern at UN headquarters from home.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290986 by 12 January 2027. The UN charges no fee at any stage of recruitment. Unpaid internship: travel, visa and living costs are covered by the intern."
+ },
+ "dppa-stage-affaires-politiques-innovation-new-york": {
+  "titre": "Political Affairs Intern (Innovation Cell), DPPA, New York",
+  "organisme": "UN Department of Political and Peacebuilding Affairs (DPPA)",
+  "pays": "United States (New York)",
+  "niveau": "Final-year bachelor's, master's or graduate",
+  "financement": "6-month unpaid, in-person internship, desired start 1 April 2027",
+  "description": "The UN Department of Political and Peacebuilding Affairs (DPPA) offers a 6-month internship in New York in its Innovation Cell. The intern supports data analytics, digital dialogue and artificial intelligence projects for peace. Open to all nationalities, no experience required, fluent English mandatory.",
+  "missions": [
+   "Support planning, implementation and evaluation of innovation projects at headquarters and in missions.",
+   "Research innovation, conflict analysis, mediation and peacebuilding.",
+   "Prepare briefing notes, presentations and talking points.",
+   "Contribute to social media analysis, digital dialogues and generative AI work.",
+   "Attend meetings, summarize discussions and help coordinate partners."
+  ],
+  "profil": [
+   "Be in the final year of a bachelor's, in a master's or PhD, or hold one of these degrees, in a related field.",
+   "Strong interest in digital dialogues, generative AI and social media analysis for peace.",
+   "Basic automation skills (Python, GitHub) are desirable.",
+   "Fluent spoken and written English required."
+  ],
+  "conseil": "If you can code, attach a link to a small project (tweet analysis, dashboard, Python script): for an Innovation Cell, a concrete demo is worth more than a letter.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 290648 by 11 January 2027. The UN charges no fee at any stage of recruitment. Unpaid internship: travel, visa and living costs are covered by the intern."
+ },
+ "pnue-consultant-assistant-gestion-programmes-nairobi": {
+  "titre": "Consultant – Programme Management Assistant, UNEP, Nairobi",
+  "organisme": "United Nations Environment Programme (UNEP)",
+  "pays": "Kenya (Nairobi)",
+  "niveau": "High school diploma; experience in project administration",
+  "financement": "6-month consultancy in Nairobi",
+  "description": "UNEP is hiring in Nairobi, for 6 months, a consultant programme management assistant in its Sustainable Mobility Unit. The consultant maintains workplans, partner records, budget trackers and meeting arrangements for the ACCESS and ACCESS+ programmes. The role requires a high school diploma and administrative support experience; English required.",
+  "missions": [
+   "Keep workplans, schedules, deliverable registers and action trackers up to date, and flag delays.",
+   "Manage administrative records of partner agreements and track signatures and pending documents.",
+   "Update budget and expenditure trackers and check supporting documents of payment requests.",
+   "Compile partner reporting inputs and check completeness.",
+   "Arrange consortium meetings, prepare agendas and minutes, and file documents on SharePoint."
+  ],
+  "profil": [
+   "High school diploma or equivalent.",
+   "Experience in project administration or coordination: workplans, trackers, financial records.",
+   "Proficiency in Microsoft Office (Excel, Word, Outlook); SharePoint or Teams is an asset.",
+   "Fluent English required, Spanish desirable; UN or multi-country programme experience is an asset."
+  ],
+  "conseil": "This post is open with a high school diploma: highlight the rigor of your tracking (an Excel dashboard you maintained, the number of files or partners you followed).",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291016 by 6 January 2027. The UN charges no fee at any stage of recruitment."
  }
 }
