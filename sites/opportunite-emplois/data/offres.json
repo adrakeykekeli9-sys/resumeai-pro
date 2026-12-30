@@ -3565,33 +3565,6 @@
    "lien": "https://recruiting2.ultipro.com/MER1024MERCY/JobBoard/7ecc7a0d-504b-4f2d-a0d7-bdc1d62a7449/OpportunityDetail?opportunityId=b275bbb9-a7da-46d7-894c-c9a5616704a0"
   },
   {
-   "id": "drc-chef-projet-protection-rdc",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chef de projet Protection",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "RD Congo",
-   "niveau": "Professionnel expérimenté (protection)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-14",
-   "description": "Gestion d'un projet de protection du Conseil danois pour les réfugiés en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://drc.ngo/jobs/job/?id=177177"
-  },
-  {
-   "id": "pam-services-gestion-fort-dauphin",
-   "type": "emploi",
-   "titre": "Officier des services de gestion (poste national NOA)",
-   "organisme": "Programme alimentaire mondial (PAM)",
-   "pays": "Madagascar (Fort-Dauphin)",
-   "niveau": "Professionnel (ressortissants malgaches)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-14",
-   "description": "Poste national d'un an renouvelable au bureau de zone du PAM à Fort-Dauphin, chargé des services administratifs et de gestion. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Fort-Dauphin-Madagascar-The-Democratic/Management-Services-Officer-NOA_JR128413"
-  },
-  {
    "id": "alima-communication-dakar",
    "type": "emploi",
    "secteur": "ong",
@@ -3618,20 +3591,6 @@
    "publie": "2026-11-14",
    "description": "Appui à un projet de recherche clinique sur Ebola Bundibugyo, avec des missions en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://alliance.alima.ngo/jobs/referent-e-recherche-clinique-projet-ebo-pep-561"
-  },
-  {
-   "id": "si-coordinateur-logistique-goma",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable du département logistique (coordinateur logistique), Goma",
-   "organisme": "Solidarités International",
-   "pays": "RD Congo (Goma)",
-   "niveau": "Cadre expérimenté (logistique)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-14",
-   "description": "Coordination de la logistique de Solidarités International en RD Congo, en CDD de 12 mois à partir de mi-décembre. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=117888"
   },
   {
    "id": "unesco-assistant-admin-dakar",
@@ -3661,20 +3620,6 @@
    "lien": "https://people.acf-e.org/employ/index.php/positions/view/12575/Directeur-Pays/"
   },
   {
-   "id": "hi-protection-genre-inclusion-madagascar",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Spécialiste protection, genre et inclusion",
-   "organisme": "Humanité & Inclusion (HI)",
-   "pays": "Madagascar (Antananarivo)",
-   "niveau": "Professionnel expérimenté, contrat international",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-14",
-   "description": "Contrat de 12 mois basé à Antananarivo avec une courte mission au Mozambique. Les candidatures sont examinées au fil de l'eau : postulez tôt. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://apply.workable.com/j/CB30A94E9D/apply"
-  },
-  {
    "id": "irc-directeur-pays-tchad",
    "type": "emploi",
    "secteur": "ong",
@@ -3689,19 +3634,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/NDjamena-Chad/Country-Director_JR00006020"
   },
   {
-   "id": "unv-unicef-mobilisateurs-rca",
-   "type": "emploi",
-   "titre": "20 mobilisateurs(trices) communautaires, Volontaires nationaux des Nations Unies",
-   "organisme": "UNICEF / Volontaires des Nations Unies (VNU)",
-   "pays": "République centrafricaine (8 localités)",
-   "niveau": "À partir de 18 ans, nationaux, résidents ou réfugiés en Centrafrique",
-   "financement": "Volontariat indemnisé",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-15",
-   "description": "Vingt volontaires nationaux pour six mois afin de sensibiliser les communautés au risque Ebola et appuyer la surveillance communautaire, dans des localités comme Mobaye, Bangassou, Obo et Zemio. Mission indemnisée.",
-   "lien": "https://app.unv.org/opportunities/1784888021274076"
-  },
-  {
    "id": "unv-assistant-relation-client-benin",
    "type": "emploi",
    "titre": "Assistant(e) à la relation client (volontaire national)",
@@ -3713,20 +3645,6 @@
    "publie": "2026-11-15",
    "description": "Mission de volontariat national des Nations Unies au Bénin sur un poste d'assistant(e) à la relation client. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://app.unv.org/opportunities/1784888021273786"
-  },
-  {
-   "id": "corus-chauffeur-mweka",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chauffeur, projet PMNS (Mweka)",
-   "organisme": "IMA World Health / Corus International",
-   "pays": "RD Congo (Mweka)",
-   "niveau": "Permis de conduire, expérience de chauffeur",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-15",
-   "description": "Poste de chauffeur pour un projet de santé de Corus International à Mweka, en présentiel du lundi au vendredi. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://corus.applicantpro.com/jobs/4273603"
   },
   {
    "id": "expertise-france-raf-rwanda",
@@ -3883,45 +3801,6 @@
    "lien": "https://reliefweb.int/job/4236406/coordinador-programas-burkina-faso"
   },
   {
-   "id": "luxdev-qualiso-lome",
-   "type": "emploi",
-   "titre": "Conseiller technique principal, projet Qualiso",
-   "organisme": "LuxDev (Coopération luxembourgeoise)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Cadre expérimenté (santé, qualité des soins)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-17",
-   "description": "Contrat de 60 mois à partir de janvier 2027 pour diriger sur le plan technique un projet de LuxDev consacré à la qualité et à la sécurité des soins au Togo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://careers.luxdev.lu/job/Conseiller-technique-principal-Projet-Qualiso/1376710655/"
-  },
-  {
-   "id": "oim-securite-togo",
-   "type": "emploi",
-   "titre": "Senior Security Associate (Lomé / Dapaong)",
-   "organisme": "Organisation internationale pour les migrations (OIM)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Professionnel (sécurité)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-17",
-   "description": "Poste de sécurité de l'OIM basé à Lomé, avec supervision directe à Dapaong, dans le nord du Togo. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23968"
-  },
-  {
-   "id": "oim-securite-benin",
-   "type": "emploi",
-   "titre": "Senior Security Associate (Cotonou / Natitingou)",
-   "organisme": "Organisation internationale pour les migrations (OIM)",
-   "pays": "Bénin (Cotonou)",
-   "niveau": "Professionnel (sécurité)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-17",
-   "description": "Poste de sécurité de l'OIM basé à Cotonou, avec supervision directe à Natitingou, dans le nord du Bénin. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23967"
-  },
-  {
    "id": "unicef-representant-adjoint-abidjan",
    "type": "emploi",
    "titre": "Représentant(e) adjoint(e), programmes (P-5)",
@@ -4017,19 +3896,6 @@
    "publie": "2026-11-17",
    "description": "Contrat de 6 mois à partir de janvier pour gérer les ressources humaines de la base d'Action contre la Faim à Diffa. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://employ.acf-e.org/index.php/positions/view/12560/Charg-des-Ressources-Humaines-Base-de-Diffa/"
-  },
-  {
-   "id": "oim-protection-migrants-bangui",
-   "type": "emploi",
-   "titre": "Migrant Protection Officer (retour volontaire assisté)",
-   "organisme": "Organisation internationale pour les migrations (OIM)",
-   "pays": "République centrafricaine (Bangui)",
-   "niveau": "Professionnel international (P)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-17",
-   "description": "Protection et gestion de cas des migrants dans le programme de retour volontaire assisté de l'OIM en Centrafrique. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23916"
   },
   {
    "id": "eddap-secretaire-commerciale-lome",
@@ -4170,34 +4036,6 @@
    "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Bangui-Central-African-Republic/Coordinateur-Supply-Chain-et-Contrats_JR54100"
   },
   {
-   "id": "si-adjoint-finance-goma",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Adjoint(e) responsable de département finance",
-   "organisme": "Solidarités International",
-   "pays": "RD Congo (Goma)",
-   "niveau": "Professionnel expérimenté (finances)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-19",
-   "description": "Appui à la gestion financière de la mission de Solidarités International en RD Congo, basé à Goma. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/detail-offre/?id=117937"
-  },
-  {
-   "id": "inso-analyste-regional-dakar",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Analyste régional(e), Afrique de l'Ouest et du Centre",
-   "organisme": "INSO (International NGO Safety Organisation)",
-   "pays": "Sénégal (Dakar)",
-   "niveau": "Professionnel expérimenté (analyse sécuritaire)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-19",
-   "description": "Contrat de 12 mois renouvelable pour analyser la situation sécuritaire au profit des ONG de la région. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://recruitment.cezannehr.com/shared/job/regional-analyst-west-central-africa-c5a54"
-  },
-  {
    "id": "enabel-projets-evenements-abidjan",
    "type": "emploi",
    "titre": "Chargé(e) de projets et d'événements, programme CALAO",
@@ -4263,20 +4101,6 @@
    "publie": "2026-11-19",
    "description": "Appui administratif au bureau de terrain du PAM à Kankan. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings/job/Kankan-Guinea-The-Republic-Of/Assistante-aux-Services-de-Gestion--MS-Assistant--Kankan--SC-L5_JR123805"
-  },
-  {
-   "id": "technoserve-office-manager-cotonou",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Gestionnaire de bureau bilingue",
-   "organisme": "TechnoServe",
-   "pays": "Bénin (Cotonou)",
-   "niveau": "Professionnel (administration), bilingue français-anglais",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-19",
-   "description": "Gestion administrative du bureau de TechnoServe à Cotonou, en français et en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=31be5a0b-9ca2-4836-91f5-69477e8caafd"
   },
   {
    "id": "canada-jobbank-50714041",
@@ -4433,34 +4257,6 @@
    "publie": "2026-11-20",
    "description": "Le DRC recrute un chef de projet basé à Bamenda pour ses interventions dans les régions du Nord-Ouest et du Sud-Ouest. Candidature sur le portail officiel du DRC (projet 177228).",
    "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177228&DepartmentId=19109&MediaId=5"
-  },
-  {
-   "id": "stc-rdc-gestionnaire-wash-bunia",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Gestionnaire WASH (réponse Ebola)",
-   "organisme": "Save the Children",
-   "pays": "RD Congo (Bunia)",
-   "niveau": "Formation en eau, hygiène et assainissement",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-20",
-   "description": "Save the Children recrute un gestionnaire WASH à Bunia pour sa réponse à Ebola en Ituri. Candidature sur le portail officiel de Save the Children (réf. 17628).",
-   "lien": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17628"
-  },
-  {
-   "id": "stc-rdc-caissier-kinshasa",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Caissier",
-   "organisme": "Save the Children",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Formation en comptabilité, expérience de caisse",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-20",
-   "description": "Poste de caissier au département Finances de Save the Children à Kinshasa. Candidature sur le portail officiel de Save the Children (réf. 18213).",
-   "lien": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18213"
   },
   {
    "id": "alima-rca-coordinateur-financier",
@@ -4800,20 +4596,6 @@
    "secteur": "ong"
   },
   {
-   "id": "wv-tchad-charge-programme-principal",
-   "type": "emploi",
-   "titre": "Chargé de programme principal",
-   "organisme": "World Vision",
-   "pays": "Tchad (N'Djamena)",
-   "niveau": "Expérience confirmée en gestion de programmes",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-22",
-   "description": "World Vision Tchad recrute un chargé de programme principal à son siège de N'Djamena. Candidature sur le portail officiel de World Vision (JR54176).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Ndjamena---Head-office-Chad/Senior-Programme-Officer_JR54176",
-   "secteur": "ong"
-  },
-  {
    "id": "wv-rca-manager-vih",
    "type": "emploi",
    "titre": "Manager par maladie – VIH",
@@ -4870,19 +4652,6 @@
    "conseil": "Le dossier incomplet est rejeté d'office : vérifiez les quatre pièces avant l'envoi et attendez l'accusé de réception annoncé. Dans la lettre, décrivez un lancement que vous avez mené de zéro, avec les chiffres des premiers mois."
   },
   {
-   "id": "oci-chef-section-rh-djeddah",
-   "type": "emploi",
-   "titre": "Chef de la section des ressources humaines",
-   "organisme": "Organisation de la Coopération Islamique (OCI)",
-   "pays": "Arabie saoudite (Djeddah)",
-   "niveau": "Expérience confirmée en gestion des ressources humaines",
-   "financement": "Poste rémunéré (CDI)",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-22",
-   "description": "L'OCI recrute un chef de la section des ressources humaines à son siège de Djeddah. Annonce relayée par JobRelais ; la candidature s'envoie à l'adresse officielle de l'OCI indiquée dans l'annonce.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b004c6a60ffd-recrutement-chef-de-la-section-des-ressources-humaines"
-  },
-  {
    "id": "bourse-mastercard-cambridge-2027",
    "type": "bourse",
    "titre": "Bourses Fondation Mastercard à l'Université de Cambridge 2027/2028",
@@ -4923,21 +4692,6 @@
    "description": "L'UIT recrute la deuxième promotion de son conseil consultatif des jeunes, qui conseille le Secrétaire général sur le numérique. Candidature sur la page officielle de l'UIT.",
    "lien": "https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx",
    "international": true
-  },
-  {
-   "id": "wv-rca-coordonnateur-risques-conformite",
-   "type": "emploi",
-   "titre": "Coordonnateur(trice) des risques et de la conformité (Fonds mondial)",
-   "organisme": "World Vision",
-   "pays": "Centrafrique (Bangui)",
-   "niveau": "Expérience en audit, contrôle interne ou conformité",
-   "financement": "Poste rémunéré (CDD)",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-23",
-   "description": "World Vision Centrafrique recrute à Bangui un(e) coordonnateur(trice) des risques et de la conformité pour sa subvention du Fonds mondial. Poste réservé aux candidats locaux ; candidature sur le portail officiel de World Vision (JR54102).",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Bangui-Central-African-Republic/Risk-and-Compliance-Coordinator-1_JR54102",
-   "secteur": "ong",
-   "international": false
   },
   {
    "id": "wv-rca-gestionnaire-sr-osc",
@@ -5141,21 +4895,6 @@
    "description": "L'IRC recrute à Bunia un(e) superviseur(e) des risques environnementaux et sociaux pour le projet STAR-RDC de riposte à Ebola, financé par la Banque mondiale. Candidature sur le portail officiel de l'IRC (JR00006187).",
    "lien": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/SUPERVISEUR-E--GESTION-DES-RISQUES-ET-IMPACTS-ENVIRONNEMENTAUX-ET-SOCIAUX_JR00006187-1",
    "secteur": "ong"
-  },
-  {
-   "id": "plan-tchad-coordonnateur-financier-gffo",
-   "type": "emploi",
-   "titre": "Coordonnateur(trice) financier(ère) – projet GFFO",
-   "organisme": "Plan International",
-   "pays": "Tchad (Adré)",
-   "niveau": "Expérience en gestion financière de projets",
-   "financement": "Poste rémunéré (CDD jusqu'en juillet 2027)",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-25",
-   "description": "Plan International Tchad recrute à Adré un(e) coordonnateur(trice) financier(ère) pour un projet financé par l'Allemagne. Candidature sur le portail officiel de Plan International.",
-   "lien": "https://jobs.plan-international.org/job/ADRE-Coordonnateurtrice-financier-du-projet-GFFO/1416546933/",
-   "secteur": "ong",
-   "international": false
   },
   {
    "id": "oms-rca-assistant-securite-locale",
@@ -5435,21 +5174,6 @@
    "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23915",
    "secteur": "onu",
    "international": true
-  },
-  {
-   "id": "unicef-niger-consultant-fiscalite-locale",
-   "type": "emploi",
-   "titre": "Consultant(e) national(e) – stratégie de mobilisation des ressources fiscales locales",
-   "organisme": "UNICEF",
-   "pays": "Niger (Niamey, travail à domicile)",
-   "niveau": "Expertise en finances publiques locales",
-   "financement": "Consultance de 4 mois",
-   "dateLimite": "2026-11-29",
-   "publie": "2026-11-25",
-   "description": "L'UNICEF Niger cherche un(e) consultant(e) national(e) pour élaborer la stratégie de mobilisation des ressources fiscales des collectivités territoriales. Candidature sur le site officiel de l'UNICEF (597130).",
-   "lien": "https://jobs.unicef.org/jobs/consultance-nationale-a-l-elaboration-de-la-strategie-nationale-de-mobilisation-des-ressources-fiscales-locales-des-collectivites-territoriales-niamey-niger-politiques-sociales-4-mois-a-domic",
-   "secteur": "onu",
-   "international": false
   },
   {
    "id": "ocdi-caritas-dapaong-pharmacien",
@@ -13458,6 +13182,109 @@
    "lien": "https://winrock.org/work-with-us/careers/job-openings/?gh_jid=8998646002",
    "secteur": "ong",
    "international": false
+  },
+  {
+   "id": "world-vision-international-responsable-senior-des-ressources-humaines-",
+   "type": "emploi",
+   "titre": "Responsable senior des ressources humaines et de la culture",
+   "organisme": "World Vision International",
+   "pays": "Mauritanie (Nouakchott)",
+   "niveau": "Profil senior en ressources humaines et culture d'entreprise (niveau d'études et années d'expérience non précisés dans l'annonce)",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-05",
+   "publie": "2026-12-30",
+   "description": "World Vision International recrute un responsable senior des ressources humaines et de la culture pour son bureau national en Mauritanie, basé à Nouakchott. Le poste porte sur l'élaboration et le pilotage de la stratégie RH et culturelle, le bien-être du personnel, le développement du leadership et la gestion des talents, y compris dans les contextes fragiles. Pour postuler, il faut passer par le portail officiel de recrutement de World Vision (Workday).",
+   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Senior-People---Culture-Manager_JR54463",
+   "secteur": "ong"
+  },
+  {
+   "id": "hcr-assistant-e-de-direction-principal-e",
+   "type": "emploi",
+   "titre": "Assistant(e) de direction principal(e)",
+   "organisme": "HCR (UNHCR)",
+   "pays": "Centrafrique (Bangui)",
+   "niveau": "Diplôme d'études secondaires avec 2 ans d'expérience pertinente, ou licence avec 1 an d'expérience ; maîtrise de l'informatique, des règles administratives ONU/HCR et de la rédaction ; anglais requis.",
+   "financement": "Poste d'agent des services généraux (G5), rémunération non précisée dans l'annonce.",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-30",
+   "description": "Le HCR recrute un(e) assistant(e) de direction principal(e) pour appuyer le chef de bureau ou son supérieur hiérarchique en Centrafrique, à Bangui. Le poste comprend la gestion d'agendas, l'organisation de réunions, la rédaction de correspondances et la tenue des dossiers administratifs. Pour postuler, utilisez le portail officiel de recrutement du HCR via le lien indiqué.",
+   "lien": "https://unhcr.wd3.myworkdayjobs.com/fr-FR/External/jobs/details/Snr-Executive-Support-Asst_JR2669818-2",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "croix-rouge-francaise-referent-technique-sdsn-regional-afrique-du-nord",
+   "type": "emploi",
+   "titre": "Référent technique SDSN régional (Afrique du Nord et de l'Ouest)",
+   "organisme": "Croix-Rouge française",
+   "pays": "Togo (Lomé)",
+   "niveau": "Master 1 minimum et au moins 3 ans d'expérience en renforcement de capacités organisationnelles et institutionnelles ; anglais courant requis",
+   "financement": "CDD expatrié de droit français de 12 mois, prime de précarité, prime de fin d'année équivalant à un 13e mois au prorata, perdiem journalier, couverture santé et prévoyance",
+   "dateLimite": "2027-01-31",
+   "publie": "2026-12-30",
+   "description": "La Croix-Rouge française recrute un référent technique chargé de l'approche SDSN (soutien au développement des Sociétés nationales) pour l'Afrique du Nord et de l'Ouest, poste basé à Lomé. Le titulaire renforcera le développement organisationnel des Sociétés nationales partenaires et accompagnera les opérations régionales. Les candidatures se font via le portail de recrutement officiel de la Croix-Rouge française.",
+   "lien": "https://www.croix-rouge.fr/jobs/form?jobId=Q9DFK026203F3VBQBLOV4QWUD-60942&langCode=fr_FR",
+   "secteur": "ong"
+  },
+  {
+   "id": "organisation-des-nations-unies-pour-l-alimentation-et-l-agriculture-sp-2",
+   "type": "emploi",
+   "titre": "Spécialiste national(e) AVEC (Associations Villageoises d'Épargne et de Crédit)",
+   "organisme": "Organisation des Nations Unies pour l'alimentation et l'agriculture (FAO)",
+   "pays": "Cameroun (Kousseri)",
+   "niveau": "Diplôme universitaire en économie, agroéconomie, microfinance, développement rural ou sciences sociales, avec au moins 3 ans d'expérience dans les AVEC, l'inclusion financière ou l'appui aux organisations de producteurs ; français courant ; nationalité camerounaise ou résidence avec permis de travail.",
+   "financement": "Poste national de la FAO (contrat non précisé dans l'annonce)",
+   "dateLimite": "2027-01-14",
+   "publie": "2026-12-30",
+   "description": "La FAO, à travers son bureau de liaison au Cameroun, recrute un(e) spécialiste national(e) AVEC pour le projet d'autonomisation des personnes déplacées de force dans l'Extrême-Nord, à Kousseri. Le poste porte sur la structuration des associations d'épargne et de crédit, la formation financière et le soutien aux activités génératrices de revenus. Pour postuler, il faut déposer sa candidature en ligne sur le portail de recrutement officiel de la FAO avant le 14 janvier 2027, la FAO ne demandant aucun frais.",
+   "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602586&tz=GMT0000&tzname=UTC",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "canada-jobbank-51009364",
+   "type": "emploi",
+   "titre": "Ouvrier/ouvrière de vignoble, Osoyoos",
+   "organisme": "Bordertown Vineyard & Estate Winery Ltd.",
+   "pays": "Canada (Osoyoos, BC)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "18,25 $ CA de l'heure",
+   "dateLimite": "2027-01-11",
+   "publie": "2026-12-30",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51009364",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "canada-jobbank-50984889",
+   "type": "emploi",
+   "titre": "Ouvrier/ouvrière de pépinière, Grand Forks",
+   "organisme": "Kalco Nurseries Ltd.",
+   "pays": "Canada (Grand Forks, BC)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "18,25 $ CA de l'heure",
+   "dateLimite": "2027-01-07",
+   "publie": "2026-12-30",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50984889",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "canada-jobbank-50978722",
+   "type": "emploi",
+   "titre": "Coordonnateur/coordonnatrice à l'expédition, Coquitlam",
+   "organisme": "Pro Office Service",
+   "pays": "Canada (Coquitlam, BC)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "25,00 $ CA à 30,00 $ CA de l'heure",
+   "dateLimite": "2027-01-12",
+   "publie": "2026-12-30",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50978722",
+   "contrat": "Temps plein"
   }
  ]
 }
