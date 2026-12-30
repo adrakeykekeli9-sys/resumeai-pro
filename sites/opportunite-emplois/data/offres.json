@@ -1,6 +1,144 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "offres": [
+  {
+   "id": "clinique-sedegbe-infirmier-diplome-etat-calavi",
+   "type": "emploi",
+   "titre": "Infirmier(ère) diplômé(e) d'État, Clinique Sèdégbé, Abomey-Calavi",
+   "organisme": "Clinique Médicale Sèdégbé",
+   "pays": "Bénin (Abomey-Calavi)",
+   "niveau": "Diplôme d'infirmier d'État",
+   "financement": "1 poste",
+   "dateLimite": "2027-01-15",
+   "international": false,
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b33a76f137d5-recrutement-infirmierere-diplomee-detat-hf",
+   "description": "Recrutement santé au Bénin : la Clinique Médicale Sèdégbé de Zogbadjè, à Abomey-Calavi, recrute un(e) infirmier(ère) diplômé(e) d'État. Le dossier complet se dépose en main propre au secrétariat de la clinique, au plus tard le 15 janvier 2027 à 18 h. Annonce relayée par JobRelais.",
+   "profil": [
+    "Diplôme d'infirmier d'État, avec l'authenticité et l'équivalence du diplôme (ou leurs récépissés de dépôt).",
+    "L'autorisation d'exercice en clientèle privée est demandée si vous l'avez."
+   ],
+   "postuler": "Déposez au secrétariat de la clinique (pas à l'accueil), avant le 15 janvier 2027 à 18 h : une demande manuscrite adressée au directeur, les copies légalisées du diplôme d'infirmier d'État, de son authenticité et de son équivalence (ou récépissés), l'autorisation d'exercice si vous l'avez, le dernier diplôme académique, un CV détaillé, l'acte de naissance, la CIP ou la carte d'identité, et la fiche de renseignements de la clinique à remplir sur place. Le tout dans une chemise à rabat portant vos nom, adresse, téléphone et profil, puis signez le registre. Renseignements : WhatsApp 94 69 96 06.",
+   "conseil": "Commencez tout de suite les démarches d'authenticité et d'équivalence du diplôme si vous ne les avez pas : un simple récépissé de dépôt est accepté, mais il faut l'avoir avant la date limite.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "has-voyage-agent-administratif-dossiers-visa-lome",
+   "type": "emploi",
+   "contrat": "CDI",
+   "titre": "Agent(e) administratif(ve) dossiers de visa, HAS VOYAGE, Lomé",
+   "organisme": "HAS VOYAGE (DKOM GROUP)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Excellente maîtrise du français écrit et de l'informatique ; formation assurée à l'intégration",
+   "financement": "CDI à temps plein, prise de fonction immédiate",
+   "dateLimite": "2027-01-10",
+   "international": false,
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b3397b6b59ef-recrutement-agente-administratifve-hf",
+   "description": "Recrutement à Lomé : HAS VOYAGE, département de DKOM GROUP, recrute en CDI un(e) agent(e) administratif(ve) chargé(e) de la gestion et du suivi des dossiers de visa de ses clients. Le poste demande une très bonne rédaction en français et une grande aisance avec l'ordinateur ; une formation est assurée à l'arrivée. Candidature par e-mail jusqu'au 10 janvier 2027. Annonce relayée par JobRelais.",
+   "missions": [
+    "Recevoir, vérifier, monter et suivre les dossiers de visa des clients.",
+    "Rédiger courriels professionnels, lettres administratives et correspondances.",
+    "Créer et gérer des comptes de messagerie selon les besoins du service.",
+    "Classer et archiver les documents papier et numériques.",
+    "Suivre les échéances et les pièces manquantes, et tenir les clients informés de l'avancement."
+   ],
+   "profil": [
+    "Excellente maîtrise du français écrit et bonne rédaction administrative.",
+    "Très bonne maîtrise de l'informatique et de la bureautique, rapidité d'exécution.",
+    "Organisation, rigueur, discrétion et respect de la confidentialité.",
+    "Une expérience en secrétariat ou en dossiers de visa, et la connaissance de Campus France ou du visa Schengen, sont des atouts."
+   ],
+   "postuler": "Envoyez votre candidature à rh@dkomgroup.com au plus tard le 10 janvier 2027, avec l'objet obligatoire « Agent(e) administratif(ve) – Gestion et suivi des dossiers de visa ».",
+   "conseil": "Votre e-mail de candidature est votre premier test de rédaction : soignez l'objet exact demandé, l'orthographe et la mise en forme, et proposez de passer un exercice pratique de saisie ou de rédaction.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "centralresource-charge-reporting-communication-ong-lome",
+   "type": "emploi",
+   "secteur": "ong",
+   "contrat": "CDD",
+   "titre": "Chargé(e) de reporting et de communication, ONG, Lomé",
+   "organisme": "CentralResource (pour une ONG internationale)",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+3 minimum (communication, journalisme, gestion de projets…) ; 3 ans d'expérience",
+   "financement": "CDD pouvant aboutir à un CDI, prise de fonction le 1er mars 2027",
+   "dateLimite": "2027-01-20",
+   "international": false,
+   "lien": "https://www.emploitogo.info/une-chargee-de-reporting-et-de-communication-rco-20-01-2027/",
+   "description": "Avis de recrutement ONG au Togo : le cabinet CentralResource recrute, pour une ONG internationale humanitaire, un(e) chargé(e) de reporting et de communication basé(e) à Lomé. Le poste coordonne les rapports aux bailleurs, contribue aux propositions de projets et gère la communication et la visibilité. CDD pouvant devenir un CDI, candidature par e-mail jusqu'au 20 janvier 2027. Annonce relayée par EmploiTogo.",
+   "missions": [
+    "Planifier et coordonner les rapports intermédiaires et finaux destinés aux bailleurs, dans les délais.",
+    "Participer à la préparation des notes conceptuelles et des propositions de projets.",
+    "Produire les supports de communication et valoriser photos, vidéos et témoignages des activités.",
+    "Suivre les obligations de visibilité des bailleurs et mettre à jour les outils de suivi des subventions.",
+    "Former les équipes et les partenaires aux exigences de reporting et archiver les documents."
+   ],
+   "profil": [
+    "Bac+3 minimum en communication, journalisme, relations internationales, gestion de projets, sciences sociales ou développement.",
+    "Au moins 3 ans d'expérience à un poste similaire ou proche.",
+    "Expérience en rédaction de rapports, propositions de projets et communication institutionnelle.",
+    "Une expérience en ONG ou organisation internationale est fortement appréciée."
+   ],
+   "postuler": "Envoyez un CV, une copie de la pièce d'identité, les copies des diplômes et une lettre de motivation à contact@centralresource.net avant le 20 janvier 2027, avec l'objet « CANDIDATURE – CHARGÉ(E) DE REPORTING ET DE COMMUNICATION (RCO) ». Les candidatures féminines sont encouragées.",
+   "conseil": "Joignez un court exemple de votre travail, comme un extrait de rapport aux bailleurs ou une publication de visibilité que vous avez produite : pour un poste qui associe rédaction et communication, une preuve concrète vaut mieux qu'une liste de compétences.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "nsia-banque-togo-auditeur-interne-lome",
+   "type": "emploi",
+   "titre": "Auditeur interne (H/F), NSIA Banque Togo, Lomé",
+   "organisme": "NSIA Banque Togo",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+4/5 en comptabilité, contrôle-audit, banque ou finance ; 3 ans d'expérience",
+   "financement": "Poste rattaché au chef du département Audit interne",
+   "dateLimite": "2027-01-06",
+   "international": false,
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b3456112df08-nsia-banque-togo-recrute",
+   "description": "Recrutement banque au Togo : NSIA Banque Togo recrute un(e) auditeur interne pour son siège de Lomé. Rattaché au chef du département Audit interne, il participe aux missions d'audit des processus et des agences et au suivi des recommandations. Il faut un Bac+4/5 et trois ans d'expérience en contrôle ; candidature par e-mail jusqu'au 6 janvier 2027. Annonce relayée par JobRelais.",
+   "missions": [
+    "Participer aux missions d'audit des processus et des entités de la banque selon le plan annuel.",
+    "Contribuer à la rédaction des rapports d'audit et à la restitution des conclusions.",
+    "Participer aux investigations.",
+    "Suivre la mise en œuvre des recommandations et contribuer aux rapports périodiques."
+   ],
+   "profil": [
+    "Bac+4/5 en comptabilité, contrôle-audit, banque ou finance.",
+    "Au moins trois ans d'expérience dans une fonction de contrôle.",
+    "Bonne connaissance de la méthodologie d'audit et du contrôle interne."
+   ],
+   "postuler": "Envoyez votre CV et une lettre de motivation à recrutement.togo@nsiabanque.com au plus tard le 6 janvier 2027, en indiquant le poste visé (Auditeur interne) dans l'objet de l'e-mail.",
+   "conseil": "Citez dans votre CV le nombre de missions d'audit ou de contrôle que vous avez menées, les processus couverts (crédit, caisse, conformité…) et une recommandation que vous avez fait appliquer : c'est ce que regarde un chef d'audit bancaire.",
+   "publie": "2026-12-30"
+  },
+  {
+   "id": "scantogo-mines-agent-production-tabligbo",
+   "type": "emploi",
+   "contrat": "CDI",
+   "titre": "Agent de production (4 postes), SCANTOGO Mines, Tabligbo",
+   "organisme": "SCANTOGO Mines (Heidelberg Materials)",
+   "pays": "Togo (Tabligbo)",
+   "niveau": "Baccalauréat scientifique ou technique ; 1 an d'expérience à un poste similaire",
+   "financement": "4 postes en CDI, Direction technique",
+   "dateLimite": "2027-01-08",
+   "international": false,
+   "lien": "https://www.jobrelais.com/opportunities/jobs/6b344f4ad1a66-scantogo-mines-groupe-heidelberg-materials-recrute",
+   "description": "Avis de recrutement au Togo : SCANTOGO Mines, filiale du groupe cimentier Heidelberg Materials, recrute 4 agents de production en CDI pour son site de Tabligbo. Le poste porte sur l'inspection et la surveillance des équipements, la maintenance productive et l'encadrement des équipes de nettoyage de l'usine. Candidature par e-mail jusqu'au 8 janvier 2027. Annonce relayée par JobRelais et EmploiTogo.",
+   "missions": [
+    "Inspecter les ateliers avant chaque démarrage, remplir la check-list et faire les rondes horaires.",
+    "Surveiller et vérifier les équipements, et signaler toute anomalie à l'opérateur de la salle de contrôle.",
+    "Réaliser la maintenance productive avant, pendant et après les arrêts d'atelier.",
+    "Coordonner le nettoyage de l'usine et encadrer l'équipe de journée en toute sécurité.",
+    "Démarrer les équipements de secours si besoin et participer aux enquêtes après incident."
+   ],
+   "profil": [
+    "Baccalauréat scientifique ou technique.",
+    "Au moins 1 an d'expérience à un poste similaire.",
+    "Bonnes connaissances en secourisme et en lutte contre l'incendie, respect des règles de santé et sécurité.",
+    "Esprit d'équipe, écoute et sens de l'organisation."
+   ],
+   "postuler": "Envoyez un CV à jour, une lettre de motivation et une copie légalisée du dernier diplôme (ou une attestation de travail) à Recruitment.hctogo@hcafrica.com avant le 8 janvier 2027, avec l'objet « AVIS DE RECRUTEMENT D'UN AGENT DE PRODUCTION ». Nommez le fichier du CV avec vos nom et prénoms. Les postes sont aussi ouverts aux stagiaires et aux agents mis à disposition.",
+   "conseil": "Dans une cimenterie, la sécurité passe avant tout : mentionnez dans votre lettre vos formations en secourisme ou en lutte contre l'incendie, avec leur date, et un exemple d'anomalie que vous avez repérée et signalée sur une machine.",
+   "publie": "2026-12-30"
+  },
   {
    "id": "unfpa-assistant-programme-g5-lome",
    "type": "emploi",
