@@ -7749,16 +7749,46 @@
  "centralresource-responsable-d-exploitation-experimente-e-securite-priv": {
   "titre": "Experienced Operations Manager (private security)",
   "description": "CentralResource is recruiting, on behalf of a private security and guarding company based in Conakry, an experienced operations manager to coordinate operations, guard teams and service quality. Applications are made by e-mail, using the subject line given in the advertisement, with a CV, cover letter, diplomas and work certificates before 15 January 2027. Announcement relayed by EmploiTogo.",
-  "niveau": "Bachelor's degree (Bac+3) minimum in management, administration, security or an equivalent field, and at least 5 years of experience in private security or guarding, including 2 to 3 years in a management role",
+  "niveau": "Bachelor's degree minimum (management, administration, security, defence…); 5 years of experience",
   "financement": "Fixed-term contract (CDD) with possible transition to permanent contract (CDI); salary not specified",
-  "pays": "Guinea (Conakry)"
+  "pays": "Guinea (Conakry)",
+  "missions": [
+   "Organise, coordinate and supervise all operations of a guarding company.",
+   "Manage security guards and set schedules, rotations and site assignments.",
+   "Check service quality on site and compliance with client contracts.",
+   "Handle incidents, identify risks and propose preventive measures.",
+   "Help recruit and train guards, and produce reports and dashboards."
+  ],
+  "profil": [
+   "Bachelor's degree minimum in management, administration, security or defence.",
+   "At least 5 years in private security, guarding or safety.",
+   "At least 2 to 3 years in a security operations management role.",
+   "Experience managing teams of guards; multi-site experience is a plus."
+  ],
+  "postuler": "Send a detailed CV, cover letter, copies of diplomas and work certificates to contact@centralresource.net with the subject « Candidature – Responsable d'Exploitation », no later than 15 January 2027. Applications from women are encouraged.",
+  "conseil": "The job starts immediately in Guinea: state your availability and mobility at the top of your letter, and quantify your experience (guards managed, sites run)."
  },
  "centralresource-directeur-d-exploitation-btp": {
   "titre": "Operations Director (Construction and Civil Works)",
   "description": "CentralResource is recruiting on behalf of a construction and civil works company based in Guinea-Conakry for an Operations Director to oversee day-to-day operations, construction sites and technical teams. Applications (updated CV, cover letter, diplomas and references) must be sent by email to the address given in the advertisement, with the subject line \"Candidature – Directeur d'Exploitation BTP\", before 15 January 2027. Ad relayed by EmploiTogo.",
-  "niveau": "Minimum Bac+3 in civil engineering, building, public works or an equivalent technical field; at least 5 years of construction experience, including 3 to 5 years in a management or operational responsibility role",
+  "niveau": "Bachelor's degree minimum (civil engineering, construction, infrastructure); 5 years of experience",
   "financement": "Fixed-term contract (CDD) with prospect of permanent contract (CDI), immediate availability",
-  "pays": "Guinea (Conakry)"
+  "pays": "Guinea (Conakry)",
+  "missions": [
+   "Lead the operational strategy of a construction company with senior management.",
+   "Oversee all sites and coordinate works supervisors, site managers and subcontractors.",
+   "Track progress, deadlines, budgets and availability of equipment and materials.",
+   "Contribute to tender responses and oversee technical studies.",
+   "Ensure quality, occupational safety and relations with project owners and inspection firms."
+  ],
+  "profil": [
+   "Bachelor's degree minimum in civil engineering, building, public works or infrastructure.",
+   "At least 5 years in construction.",
+   "At least 3 to 5 years in a management or operational leadership role.",
+   "Experience running several sites at once is highly valued."
+  ],
+  "postuler": "Send a detailed CV, cover letter, copies of diplomas, work certificates and, if possible, references for sites you supervised to contact@centralresource.net with the subject « Candidature – Directeur d'Exploitation BTP », no later than 15 January 2027.",
+  "conseil": "Attach a short list of your main projects (type of structure, value, duration, your role): it is the reference the listing asks for and what convinces most for a leadership role."
  },
  "vsf-suisse-consultant-pour-le-controle-de-travaux-d-infrastructures-11": {
   "titre": "Consultant for supervision of infrastructure works (11 lots)",
@@ -7813,5 +7843,95 @@
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
   "niveau": "See the requirements in the official posting",
   "financement": "35,00 CA$ à 37,00 CA$ per hour"
+ },
+ "hcdh-stage-droits-humains-bruxelles": {
+  "titre": "Human Rights Intern, OHCHR Representation Office to the EU, Brussels",
+  "organisme": "Office of the United Nations High Commissioner for Human Rights (OHCHR)",
+  "pays": "Belgium (Brussels)",
+  "niveau": "Enrolled in a master's, final year of a bachelor's, or graduated within the last year (law, political science, international relations…)",
+  "financement": "6-month unpaid internship",
+  "description": "The OHCHR Representation Office to the European Union offers a 6-month internship in Brussels. The intern follows EU institutions' work on human rights and helps draft notes and organise workshops. Fluent English and knowledge of French are required; open to all nationalities.",
+  "missions": [
+   "Monitor EU policies and legislative initiatives with human rights implications.",
+   "Support OHCHR and UN special procedures' engagement with EU institutions.",
+   "Draft thematic notes on non-discrimination, rule of law, civic space, migration or business and human rights.",
+   "Help organise workshops and seminars, attend meetings and take notes."
+  ],
+  "profil": [
+   "Enrolled in a master's, in the final year of a bachelor's, or graduated within the last year.",
+   "Studies preferably in law, political science, international relations or social sciences.",
+   "Fluent English and knowledge of French required.",
+   "Interest in human rights and EU policy."
+  ],
+  "conseil": "Show in your letter that you already follow a specific EU file (for example the migration pact or corporate due diligence): the office wants interns who can produce useful notes from week one.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291171 by 15 January 2027. The UN charges no fee at any stage of recruitment. Unpaid internship: travel, visa and living costs are covered by the intern."
+ },
+ "daes-stage-cooperation-fiscale-internationale-new-york": {
+  "titre": "Intern, International Tax Cooperation, UN DESA, New York",
+  "organisme": "United Nations Department of Economic and Social Affairs (DESA)",
+  "pays": "United States (New York)",
+  "niveau": "Enrolled in or holding a master's, or final year of a bachelor's (economics, tax law, public finance…)",
+  "financement": "3 to 6-month unpaid internship starting February 2027 (remote work possible in some cases)",
+  "description": "UN DESA is recruiting an intern for its International Tax and Development Cooperation Branch in New York from February 2027. The internship supports the UN Committee of Experts on International Cooperation in Tax Matters. Full-time for 3 to 6 months, with remote or hybrid work possible depending on the candidate's situation.",
+  "missions": [
+   "Help draft, review and format studies, presentations and reports on taxation.",
+   "Research and analyse information on AI use by tax administrations, taxation of the digital economy or of high-net-worth individuals.",
+   "Prepare briefing notes and talking points for senior UN officials.",
+   "Follow General Assembly and ECOSOC meetings on tax and draft summaries.",
+   "Support capacity-development activities."
+  ],
+  "profil": [
+   "Enrolled in a master's (or higher), in the final year of a bachelor's, or graduated within the last year.",
+   "Studies in economics, law, public finance or a related field.",
+   "Fluent English; another UN official language is an asset.",
+   "Good research and writing skills."
+  ],
+  "conseil": "If you wrote a thesis on taxation, profit shifting or revenue mobilisation in Africa, mention it in the first line: it is exactly the Committee's work, and the remote option makes this internship reachable from Africa.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289833 by 22 January 2027. The UN charges no fee at any stage of recruitment. Unpaid internship: travel, visa and living costs are covered by the intern."
+ },
+ "pnue-programme-officer-donnees-ia-p3-nairobi": {
+  "titre": "Programme Management Officer, Data and AI (P-3), UNEP, Nairobi",
+  "organisme": "United Nations Environment Programme (UNEP)",
+  "pays": "Kenya (Nairobi)",
+  "niveau": "Master's (or bachelor's + 2 years) in project management, M&E, statistics, data science…; 5 years of experience",
+  "financement": "UN P-3 post, salary and allowances per the international scale",
+  "description": "UNEP is recruiting a P-3 Programme Management Officer in Nairobi for its Data Analytics and Country Engagement Section. The role tracks UNEP project performance through dashboards and develops AI-assisted analysis tools. International post open to all nationalities.",
+  "missions": [
+   "Monitor and report on the performance of UNEP projects and programmes, and propose corrective actions.",
+   "Feed integrated dashboards and synthesise trends across the global portfolio.",
+   "Analyse data from multiple systems, using AI tools where useful.",
+   "Design and pilot AI-assisted project review tools, and validate their findings against source data."
+  ],
+  "profil": [
+   "Master's in project management, M&E, economics, statistics, data science or environment (or bachelor's plus 2 extra years).",
+   "At least 5 years in environmental project management or monitoring and reporting.",
+   "At least 2 years in data science with Python, and 1 year building performance dashboards.",
+   "At least 1 year designing AI agent workflows; fluent English."
+  ],
+  "conseil": "The technical requirements are very specific (Python, dashboards, AI agents, S-curves): describe a concrete project for each in your Personal History Profile, with the tool and result, or automated screening will drop you.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 288833 by 29 January 2027. The UN charges no fee at any stage of recruitment."
+ },
+ "dppa-political-affairs-officer-sanctions-p3-new-york": {
+  "titre": "Political Affairs Officer, Sanctions (P-3), DPPA, New York",
+  "organisme": "United Nations Department of Political and Peacebuilding Affairs (DPPA)",
+  "pays": "United States (New York)",
+  "niveau": "Master's (or bachelor's + 2 years) in political science, international relations, law…; 5 years of experience",
+  "financement": "UN P-3 post, salary and allowances per the international scale",
+  "description": "DPPA is recruiting a P-3 Political Affairs Officer in New York to support a Security Council panel of experts for a sanctions regime. English and French are required, as is experience with Security Council sanctions; knowledge of peace issues in Africa is an asset.",
+  "missions": [
+   "Gather and analyse information on political developments in countries on the Security Council agenda.",
+   "Provide technical and substantive support for the implementation of Council and subsidiary body mandates.",
+   "Liaise with member states, other UN entities and panels of experts.",
+   "Handle the panel's administrative matters (budget, consultant recruitment, security).",
+   "Take part in missions and in servicing Council and committee meetings."
+  ],
+  "profil": [
+   "Master's in political science, international relations, international economics, law or public administration (or bachelor's plus 2 extra years).",
+   "At least 5 years of progressively responsible experience in these fields.",
+   "Required experience supporting Security Council sanctions regimes, committees or panels of experts.",
+   "English and French required; experience with peace and security issues in Africa is desirable."
+  ],
+  "conseil": "French is required and Africa is listed as an asset: a francophone African candidate has a real chance here. Highlight any experience with a peace mission or sanctions committee, even as a consultant.",
+  "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 286799 by 13 February 2027. The UN charges no fee at any stage of recruitment."
  }
 }

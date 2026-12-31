@@ -2,6 +2,126 @@
  "maj": "2026-12-31",
  "offres": [
   {
+   "id": "dppa-political-affairs-officer-sanctions-p3-new-york",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Political Affairs Officer, sanctions (P-3), DPPA, New York",
+   "organisme": "Département des affaires politiques et de la consolidation de la paix de l'ONU (DPPA)",
+   "pays": "États-Unis (New York)",
+   "niveau": "Master (ou Licence + 2 ans) en sciences politiques, relations internationales, droit… ; 5 ans d'expérience",
+   "financement": "Poste P-3 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-02-13",
+   "international": true,
+   "description": "Le Département des affaires politiques et de la consolidation de la paix de l'ONU (DPPA) recrute à New York un Political Affairs Officer P-3 pour appuyer un groupe d'experts du Conseil de sécurité chargé d'un régime de sanctions. Le poste exige l'anglais et le français, et une expérience des sanctions du Conseil de sécurité ; une connaissance des enjeux de paix en Afrique est un atout.",
+   "missions": [
+    "Recueillir et analyser l'information sur les évolutions politiques liées aux pays inscrits à l'ordre du jour du Conseil de sécurité.",
+    "Fournir un appui technique et de fond à la mise en œuvre des mandats du Conseil et de ses organes subsidiaires.",
+    "Assurer les contacts avec les États membres, les autres entités de l'ONU et les groupes d'experts.",
+    "Gérer les questions administratives du groupe d'experts (budget, recrutement de consultants, sécurité).",
+    "Participer aux missions et au secrétariat des réunions du Conseil et de ses comités."
+   ],
+   "profil": [
+    "Master en sciences politiques, relations internationales, économie internationale, droit ou administration publique (ou Licence et 2 ans d'expérience en plus).",
+    "Au moins 5 ans d'expérience progressive dans ces domaines.",
+    "Expérience exigée de l'appui aux régimes de sanctions, comités ou groupes d'experts du Conseil de sécurité.",
+    "Anglais et français exigés ; une expérience des enjeux de paix et de sécurité en Afrique est souhaitée."
+   ],
+   "conseil": "Le français est exigé et l'Afrique est citée comme atout : c'est un poste où un candidat africain francophone a une vraie carte à jouer. Mettez en avant toute expérience avec une mission de paix ou un comité de sanctions, même comme consultant.",
+   "lien": "https://careers.un.org/jobSearchDescription/286799?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 286799 avant le 13 février 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2026-12-31"
+  },
+  {
+   "id": "pnue-programme-officer-donnees-ia-p3-nairobi",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Programme Management Officer données et IA (P-3), PNUE, Nairobi",
+   "organisme": "Programme des Nations Unies pour l'environnement (PNUE)",
+   "pays": "Kenya (Nairobi)",
+   "niveau": "Master (ou Licence + 2 ans) en gestion de projet, suivi-évaluation, statistiques, data science… ; 5 ans d'expérience",
+   "financement": "Poste P-3 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-29",
+   "international": true,
+   "description": "Le Programme des Nations Unies pour l'environnement (PNUE) recrute à Nairobi un Programme Management Officer P-3 dans sa section d'analyse des données et d'engagement pays. Le poste suit la performance des projets du PNUE grâce à des tableaux de bord et développe des outils d'analyse assistés par l'intelligence artificielle. Poste international ouvert à toutes les nationalités.",
+   "missions": [
+    "Suivre et rendre compte de la performance des projets et programmes du PNUE, et proposer des mesures correctives.",
+    "Alimenter les tableaux de bord intégrés et synthétiser les tendances du portefeuille mondial.",
+    "Analyser des données issues de plusieurs systèmes, avec des outils d'IA quand c'est utile.",
+    "Concevoir et tester des outils d'examen de projets assistés par l'IA, et vérifier leurs résultats par rapport aux sources."
+   ],
+   "profil": [
+    "Master en gestion de projet, suivi-évaluation, économie, statistiques, data science ou environnement (ou Licence et 2 ans d'expérience en plus).",
+    "Au moins 5 ans d'expérience en gestion de projets environnementaux ou en suivi et reporting.",
+    "Au moins 2 ans en data science avec Python, et 1 an en tableaux de bord de suivi de performance.",
+    "Au moins 1 an d'expérience dans la conception de flux de travail avec agents d'IA ; anglais courant."
+   ],
+   "conseil": "Les exigences techniques sont très précises (Python, tableaux de bord, agents d'IA, courbes en S) : décrivez dans votre notice personnelle un projet concret pour chacune, avec l'outil utilisé et le résultat, sinon la présélection automatique vous écartera.",
+   "lien": "https://careers.un.org/jobSearchDescription/288833?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 288833 avant le 29 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2026-12-31"
+  },
+  {
+   "id": "daes-stage-cooperation-fiscale-internationale-new-york",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage coopération fiscale internationale, DAES ONU, New York",
+   "organisme": "Département des affaires économiques et sociales de l'ONU (DAES)",
+   "pays": "États-Unis (New York)",
+   "niveau": "Master en cours ou diplômé, ou dernière année de Licence (économie, droit fiscal, finances publiques…)",
+   "financement": "Stage de 3 à 6 mois non rémunéré, début en février 2027 (télétravail possible selon les cas)",
+   "dateLimite": "2027-01-22",
+   "international": true,
+   "description": "Le Département des affaires économiques et sociales de l'ONU (DAES) recrute un stagiaire pour sa branche de coopération fiscale internationale, à New York, à partir de février 2027. Le stage appuie le Comité d'experts de l'ONU sur la coopération internationale en matière fiscale. Stage à plein temps de 3 à 6 mois, avec possibilité de travail à distance ou hybride selon la situation du candidat.",
+   "missions": [
+    "Aider à rédiger, relire et mettre en forme des études, présentations et rapports sur la fiscalité.",
+    "Rechercher et analyser des informations sur l'usage de l'intelligence artificielle par les administrations fiscales, la fiscalité de l'économie numérique ou des grandes fortunes.",
+    "Préparer des notes d'information et éléments de langage pour les hauts responsables de l'ONU.",
+    "Suivre les réunions de l'Assemblée générale et de l'ECOSOC sur la fiscalité et en rédiger des résumés.",
+    "Appuyer l'organisation d'activités de renforcement des capacités."
+   ],
+   "profil": [
+    "Être inscrit en Master (ou plus), en dernière année de Licence, ou diplômé depuis moins d'un an.",
+    "Études en économie, droit, finances publiques ou domaine proche.",
+    "Anglais courant ; la connaissance d'une autre langue officielle de l'ONU est un atout.",
+    "Bonnes capacités de recherche et de rédaction."
+   ],
+   "conseil": "Si vous avez écrit un mémoire sur la fiscalité, le transfert de bénéfices ou la mobilisation des recettes en Afrique, citez-le dès la première ligne : c'est exactement le travail du Comité d'experts, et l'option de télétravail rend ce stage accessible depuis l'Afrique.",
+   "lien": "https://careers.un.org/jobSearchDescription/289833?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289833 avant le 22 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement. Stage non rémunéré : les frais de voyage, de visa et de logement sont à la charge du stagiaire.",
+   "publie": "2026-12-31"
+  },
+  {
+   "id": "hcdh-stage-droits-humains-bruxelles",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage droits humains, HCDH, bureau auprès de l'UE, Bruxelles",
+   "organisme": "Haut-Commissariat des Nations Unies aux droits de l'homme (HCDH)",
+   "pays": "Belgique (Bruxelles)",
+   "niveau": "Master en cours, dernière année de Licence ou diplômé depuis moins d'un an (droit, sciences politiques, relations internationales…)",
+   "financement": "Stage de 6 mois non rémunéré",
+   "dateLimite": "2027-01-15",
+   "international": true,
+   "description": "Le bureau de représentation du Haut-Commissariat des Nations Unies aux droits de l'homme (HCDH) auprès de l'Union européenne propose un stage de 6 mois à Bruxelles. Le stagiaire suit l'actualité des institutions européennes sur les droits humains et aide à rédiger des notes et à organiser des ateliers. Anglais courant et connaissance du français exigés ; stage ouvert à toutes les nationalités.",
+   "missions": [
+    "Suivre les politiques et les initiatives législatives de l'Union européenne qui touchent aux droits humains.",
+    "Appuyer les échanges du HCDH et des procédures spéciales de l'ONU avec les institutions européennes.",
+    "Rédiger des notes thématiques sur la non-discrimination, l'État de droit, l'espace civique, les migrations ou les entreprises et droits humains.",
+    "Aider à organiser des ateliers et séminaires, assister aux réunions et en faire le compte rendu."
+   ],
+   "profil": [
+    "Être inscrit en Master, en dernière année de Licence, ou diplômé depuis moins d'un an.",
+    "Études de préférence en droit, sciences politiques, relations internationales ou sciences sociales.",
+    "Anglais courant et connaissance du français exigés.",
+    "Intérêt pour les droits humains et les politiques européennes."
+   ],
+   "conseil": "Montrez dans votre lettre que vous suivez déjà un dossier européen précis (par exemple le pacte sur la migration ou le devoir de vigilance des entreprises) : le bureau cherche des stagiaires capables de produire des notes utiles dès la première semaine.",
+   "lien": "https://careers.un.org/jobSearchDescription/291171?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291171 avant le 15 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement. Stage non rémunéré : les frais de voyage, de visa et de logement sont à la charge du stagiaire.",
+   "publie": "2026-12-31"
+  },
+  {
    "id": "talents-plus-benin-cuisiniers-zinvie",
    "type": "emploi",
    "titre": "Cuisiniers (2 postes), restauration, Zinvié, Bénin",
@@ -13245,12 +13365,28 @@
    "titre": "Responsable d'exploitation expérimenté(e) (sécurité privée)",
    "organisme": "CentralResource (pour le compte d'une société partenaire)",
    "pays": "Guinée (Conakry)",
-   "niveau": "Bac+3 minimum en gestion, management, administration, sécurité ou domaine équivalent, et au moins 5 ans d'expérience dans la sécurité privée ou le gardiennage, dont 2 à 3 ans à un poste de responsabilité",
+   "niveau": "Bac+3 minimum (gestion, management, sécurité, défense…) ; 5 ans d'expérience",
    "financement": "CDD avec perspective de passage en CDI (rémunération non précisée)",
    "dateLimite": "2027-01-15",
    "publie": "2026-12-31",
    "description": "CentralResource recrute, pour le compte d'une société de sécurité privée et de gardiennage implantée à Conakry, un(e) responsable d'exploitation chargé(e) de coordonner les opérations, les équipes d'agents et la qualité des prestations. Les candidatures se font par e-mail, avec l'objet indiqué dans l'annonce, en joignant CV, lettre de motivation, diplômes et attestations de travail avant le 15 janvier 2027. Annonce relayée par EmploiTogo.",
-   "lien": "https://www.emploitogo.info/une-responsable-dexploitation-experimentee-guinee-conakry/"
+   "lien": "https://www.emploitogo.info/une-responsable-dexploitation-experimentee-guinee-conakry/",
+   "contrat": "CDD",
+   "missions": [
+    "Organiser, coordonner et superviser toutes les opérations d'une société de gardiennage.",
+    "Encadrer les agents de sécurité et établir les plannings, rotations et affectations sur les sites.",
+    "Contrôler sur place la qualité des prestations et le respect des contrats clients.",
+    "Gérer les incidents, identifier les risques et proposer des mesures préventives.",
+    "Participer au recrutement et à la formation des agents, et produire des rapports et tableaux de bord."
+   ],
+   "profil": [
+    "Bac+3 minimum en gestion, management, administration, sécurité ou défense.",
+    "Au moins 5 ans d'expérience dans la sécurité privée, le gardiennage ou la sûreté.",
+    "2 à 3 ans au moins dans un poste de responsabilité des opérations de sécurité.",
+    "Expérience de l'encadrement d'équipes d'agents ; une expérience multisite est très appréciée."
+   ],
+   "postuler": "Envoyez un CV détaillé, une lettre de motivation, les copies de vos diplômes et vos certificats de travail à contact@centralresource.net, avec l'objet « Candidature – Responsable d'Exploitation », au plus tard le 15 janvier 2027. Les candidatures féminines sont encouragées.",
+   "conseil": "Le poste est à prise de fonction immédiate en Guinée : précisez votre disponibilité et votre mobilité dès le début de la lettre, et chiffrez votre expérience (nombre d'agents encadrés, de sites gérés)."
   },
   {
    "id": "centralresource-directeur-d-exploitation-btp",
@@ -13258,12 +13394,28 @@
    "titre": "Directeur d'exploitation BTP",
    "organisme": "CentralResource (pour le compte d'une société partenaire)",
    "pays": "Guinée (Conakry)",
-   "niveau": "Bac+3 minimum en génie civil, bâtiment, travaux publics ou domaine technique équivalent ; au moins 5 ans d'expérience dans le BTP, dont 3 à 5 ans à un poste de direction ou de responsabilité opérationnelle",
+   "niveau": "Bac+3 minimum (génie civil, BTP, infrastructures) ; 5 ans d'expérience",
    "financement": "CDD avec perspective de passage en CDI, disponibilité immédiate",
    "dateLimite": "2027-01-15",
    "publie": "2026-12-31",
    "description": "Le cabinet CentralResource recrute pour le compte d'une société du bâtiment et des travaux publics implantée en Guinée-Conakry un directeur d'exploitation chargé de piloter les activités opérationnelles, les chantiers et les équipes techniques. Les candidatures complètes (CV, lettre de motivation, diplômes et références) se font par e-mail à l'adresse indiquée dans l'annonce, avec l'objet « Candidature – Directeur d'Exploitation BTP », avant le 15 janvier 2027. Annonce relayée par EmploiTogo.",
-   "lien": "https://www.emploitogo.info/une-societe-specialisee-dans-le-btp-recrute-en-guinee-conakry/"
+   "lien": "https://www.emploitogo.info/une-societe-specialisee-dans-le-btp-recrute-en-guinee-conakry/",
+   "contrat": "CDD",
+   "missions": [
+    "Piloter la stratégie opérationnelle d'une entreprise de BTP avec la Direction générale.",
+    "Superviser tous les chantiers et coordonner conducteurs de travaux, chefs de chantier et sous-traitants.",
+    "Suivre l'avancement, les délais, les budgets et la disponibilité des engins et matériaux.",
+    "Participer aux réponses aux appels d'offres et superviser les études techniques.",
+    "Garantir la qualité, la sécurité au travail et les relations avec maîtres d'ouvrage et bureaux de contrôle."
+   ],
+   "profil": [
+    "Bac+3 minimum en génie civil, bâtiment, travaux publics ou ingénierie des infrastructures.",
+    "Au moins 5 ans d'expérience dans le BTP.",
+    "3 à 5 ans au moins dans un poste de direction ou de responsabilité opérationnelle.",
+    "Expérience de la gestion simultanée de plusieurs chantiers, très appréciée."
+   ],
+   "postuler": "Envoyez un CV détaillé, une lettre de motivation, les copies de vos diplômes, vos certificats de travail et, si possible, des références sur les chantiers supervisés à contact@centralresource.net, avec l'objet « Candidature – Directeur d'Exploitation BTP », au plus tard le 15 janvier 2027.",
+   "conseil": "Joignez une liste courte de vos principaux chantiers (type d'ouvrage, montant, durée, votre rôle) : c'est la référence que demande l'annonce et ce qui convainc le plus pour un poste de direction."
   },
   {
    "id": "vsf-suisse-consultant-pour-le-controle-de-travaux-d-infrastructures-11",
