@@ -3569,32 +3569,6 @@
    "lien": "https://www.jobrelais.com/opportunities/jobs/6b0f56f1924c5-recrutement-auditeur-interne-hf"
   },
   {
-   "id": "onu-ypp-2026",
-   "type": "emploi",
-   "titre": "Programme Jeunes Professionnels de l'ONU (YPP) 2026 : examen « Développement et durabilité »",
-   "organisme": "Nations Unies",
-   "pays": "International",
-   "niveau": "Jeune diplômé (Licence minimum)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-06",
-   "description": "Concours d'entrée de l'ONU pour les jeunes diplômés (poste P-2), cette année dans le domaine développement et durabilité. Seuls les ressortissants des pays participants de 2026 peuvent postuler : la liste figure sur l'annonce officielle. Candidature sur le portail Inspira avant le 30 novembre 2026.",
-   "lien": "https://careers.un.org/jobSearchDescription/285586"
-  },
-  {
-   "id": "yenching-2027",
-   "type": "bourse",
-   "titre": "Yenching Academy (Université de Pékin) : master, rentrée 2027",
-   "organisme": "Université de Pékin",
-   "pays": "Chine",
-   "niveau": "Master",
-   "financement": "Bourse",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-07",
-   "description": "Master en études chinoises de l'Université de Pékin, ouvert aux candidats internationaux non chinois. Environ 120 étudiants admis par an. La date limite officielle pour la promotion 2027 est le 30 novembre 2026 à 9 h, heure de Pékin.",
-   "lien": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm"
-  },
-  {
    "id": "berkeley-mcf",
    "type": "bourse",
    "titre": "Mastercard Foundation Scholars Program à UC Berkeley",
@@ -3860,20 +3834,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Mongo-Chad/Superviseur-Sante-de-Reproduction_JR00005996"
   },
   {
-   "id": "drc-dir-adj-finances-bunia",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Directeur(trice) adjoint(e) des finances, Bunia",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "RD Congo (Bunia)",
-   "niveau": "Cadre expérimenté (finances)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-13",
-   "description": "Poste de direction adjointe des finances du Conseil danois pour les réfugiés, basé à Bunia. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://drc.ngo/jobs/job/?id=177164"
-  },
-  {
    "id": "pui-administrateur-base-beni",
    "type": "emploi",
    "secteur": "ong",
@@ -3971,19 +3931,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/NDjamena-Chad/Country-Director_JR00006020"
   },
   {
-   "id": "unv-assistant-relation-client-benin",
-   "type": "emploi",
-   "titre": "Assistant(e) à la relation client (volontaire national)",
-   "organisme": "Volontaires des Nations Unies (VNU)",
-   "pays": "Bénin",
-   "niveau": "Volontaire national",
-   "financement": "Volontariat indemnisé",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-15",
-   "description": "Mission de volontariat national des Nations Unies au Bénin sur un poste d'assistant(e) à la relation client. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://app.unv.org/opportunities/1784888021273786"
-  },
-  {
    "id": "expertise-france-raf-rwanda",
    "type": "emploi",
    "titre": "Responsable administratif et financier, USP",
@@ -4054,34 +4001,6 @@
    "lien": "https://grnh.se/792ph2611us"
   },
   {
-   "id": "action-education-directeur-niger",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Directeur(trice) pays, Niger",
-   "organisme": "Action Education",
-   "pays": "Niger",
-   "niveau": "Cadre dirigeant",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-16",
-   "description": "Direction de la représentation d'Action Education au Niger, ONG spécialisée dans l'accès à l'éducation. Annonce publiée par l'organisation sur ReliefWeb ; la candidature se fait selon les instructions de la fiche.",
-   "lien": "https://reliefweb.int/job/4238219/directeurtrice-pays"
-  },
-  {
-   "id": "drc-plaidoyer-communication-dakar",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Conseiller(ère) plaidoyer et communication (Afrique de l'Ouest)",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "Sénégal (Dakar, hub régional)",
-   "niveau": "Professionnel expérimenté (plaidoyer, communication)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-16",
-   "description": "Poste régional du Conseil danois pour les réfugiés couvrant l'Afrique de l'Ouest, l'Afrique du Nord et les Amériques, avec représentation dans les groupes de plaidoyer inter-ONG. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://drc.ngo/jobs/job/?id=177155"
-  },
-  {
    "id": "alima-action-environnementale-senegal",
    "type": "emploi",
    "secteur": "ong",
@@ -4108,34 +4027,6 @@
    "publie": "2026-11-16",
    "description": "Direction de la mission de l'ONG allemande arche noVa au Mali (eau, assainissement, aide humanitaire). Fiche en anglais. Annonce publiée par l'organisation sur ReliefWeb ; la candidature se fait selon les instructions de la fiche.",
    "lien": "https://reliefweb.int/job/4236525/head-mission-mali-fmd"
-  },
-  {
-   "id": "mdmb-evaluation-dgd-benin",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Consultance : évaluation du programme DGD quinquennal, Bénin",
-   "organisme": "Médecins du Monde Belgique",
-   "pays": "Bénin",
-   "niveau": "Consultant(e) en évaluation",
-   "financement": "Consultance rémunérée",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-16",
-   "description": "Consultance pour évaluer un programme quinquennal de Médecins du Monde Belgique financé par la coopération belge (DGD). Annonce publiée par l'organisation sur ReliefWeb ; la candidature se fait selon les instructions de la fiche.",
-   "lien": "https://reliefweb.int/job/4237242/consultance-evaluation-programme-dgd-quiquennal-benin"
-  },
-  {
-   "id": "mdm-espagne-coordinateur-burkina",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Coordinateur(trice) des programmes, Burkina Faso",
-   "organisme": "Médicos del Mundo (Médecins du Monde Espagne)",
-   "pays": "Burkina Faso",
-   "niveau": "Cadre expérimenté (gestion de programmes)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-16",
-   "description": "Coordination des programmes de santé de Médecins du Monde Espagne au Burkina Faso. Fiche en espagnol. Annonce publiée par l'organisation sur ReliefWeb ; la candidature se fait selon les instructions de la fiche.",
-   "lien": "https://reliefweb.int/job/4236406/coordinador-programas-burkina-faso"
   },
   {
    "id": "unicef-representant-adjoint-abidjan",
@@ -4179,20 +4070,6 @@
    "lien": "https://fhi.wd1.myworkdayjobs.com/fr-FR/FHI_360_External_Career_Portal/details/Coordonnateur-trice--des-quipes-de-reponse-rapide---RTT-Surge-Coordinator_Requisition-2026201663"
   },
   {
-   "id": "african-parks-rh-tchad",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable RH, parc national",
-   "organisme": "African Parks",
-   "pays": "Tchad (Haraze)",
-   "niveau": "Professionnel expérimenté (ressources humaines)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-17",
-   "description": "Gestion des ressources humaines d'un parc national géré par African Parks dans le sud-est du Tchad. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://africanparks.simplify.hr/Vacancy/211977"
-  },
-  {
    "id": "drc-gestion-fonds-srf-ouaga",
    "type": "emploi",
    "secteur": "ong",
@@ -4221,33 +4098,6 @@
    "lien": "https://drc.ngo/jobs/job/?id=177197"
   },
   {
-   "id": "acf-rh-diffa",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chargé(e) des ressources humaines, base de Diffa",
-   "organisme": "Action contre la Faim (ACF)",
-   "pays": "Niger (Diffa)",
-   "niveau": "Professionnel (ressources humaines)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-17",
-   "description": "Contrat de 6 mois à partir de janvier pour gérer les ressources humaines de la base d'Action contre la Faim à Diffa. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://employ.acf-e.org/index.php/positions/view/12560/Charg-des-Ressources-Humaines-Base-de-Diffa/"
-  },
-  {
-   "id": "eddap-secretaire-commerciale-lome",
-   "type": "emploi",
-   "titre": "Secrétaire commercial(e)",
-   "organisme": "GROUPE EDDAP SARL",
-   "pays": "Togo (Lomé, Agoè)",
-   "niveau": "Profil commercial et administratif",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-17",
-   "description": "Poste en CDD dans une entreprise d'entretien professionnel et de placement de personnel, pour des candidats habitant le secteur d'Agoè. Annonce relayée par EmploiTogo ; candidature par e-mail à l'adresse indiquée dans l'annonce.",
-   "lien": "https://www.emploitogo.info/groupe-eddap-sarl-recrute-30-11-2026/"
-  },
-  {
    "id": "fhi360-donnees-vih-senegal",
    "type": "emploi",
    "secteur": "ong",
@@ -4260,34 +4110,6 @@
    "publie": "2026-11-18",
    "description": "Gestion des données d'un programme VIH de FHI 360 en Casamance. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Senegal-Any/HIV-Data-Officer_Requisition-2026201672"
-  },
-  {
-   "id": "wateraid-people-hub-lead",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "People Hub Lead (Afrique)",
-   "organisme": "WaterAid",
-   "pays": "Rwanda (Kigali), Ghana ou autre bureau africain",
-   "niveau": "Cadre expérimenté (ressources humaines)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-18",
-   "description": "Poste RH hybride de WaterAid, à baser dans l'un de ses bureaux africains, dont Kigali et Accra. Fiche en anglais. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://apply.workable.com/wateraid/j/B0AF89A745/"
-  },
-  {
-   "id": "alafia-consultance-genre-togo",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Consultance : grille d'évaluation genre et inclusion des OSC",
-   "organisme": "ONG ALAFIA",
-   "pays": "Togo",
-   "niveau": "Consultant(e) en genre et renforcement des organisations",
-   "financement": "Consultance rémunérée",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-18",
-   "description": "L'ONG togolaise ALAFIA cherche un(e) consultant(e) pour élaborer une grille d'évaluation et de progression sur le genre transformateur et l'inclusion, destinée à ses organisations partenaires. Annonce relayée par EmploiTogo ; le dossier se dépose par e-mail à l'adresse indiquée dans l'annonce.",
-   "lien": "https://www.emploitogo.info/long-alafia-recrute-30-11-2026/"
   },
   {
    "id": "unicef-approvisionnement-kinshasa",
@@ -4413,20 +4235,6 @@
    "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177227&DepartmentId=19109&SkipAdvertisement=true"
   },
   {
-   "id": "ipas-rh-kinshasa",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Conseiller(ère) en ressources humaines et administration",
-   "organisme": "Ipas",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Professionnel expérimenté (RH)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-19",
-   "description": "Gestion des ressources humaines et de l'administration du bureau d'Ipas en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://ipas.wd5.myworkdayjobs.com/fr-FR/Ipas/job/DRC-Kinshasa/Conseiller-en-Ressources-Humaines-et-Administration_R1461"
-  },
-  {
    "id": "pam-assistant-gestion-kankan",
    "type": "emploi",
    "titre": "Assistant(e) aux services de gestion, Kankan",
@@ -4480,20 +4288,6 @@
    "international": true,
    "description": "Langue de travail : anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50760149"
-  },
-  {
-   "id": "canada-jobbank-50681312",
-   "type": "emploi",
-   "titre": "Ébéniste, Mississauga",
-   "organisme": "Employeur indiqué sur l'annonce",
-   "pays": "Canada (Mississauga, ON)",
-   "niveau": "Expérience en ébénisterie",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-19",
-   "international": true,
-   "description": " Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50681312"
   },
   {
    "id": "pam-rdc-charge-programme-beni-kalemie",
@@ -4625,32 +4419,6 @@
    "lien": "https://www.jobrelais.com/opportunities/jobs/6afec8a8d6601-handicap-international-hi-recrute"
   },
   {
-   "id": "dkom-assistante-direction",
-   "type": "emploi",
-   "titre": "Assistante de direction (HAS Voyage)",
-   "organisme": "DKOM GROUP",
-   "pays": "Togo (Lomé)",
-   "niveau": "Formation en secrétariat ou assistanat de direction",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-20",
-   "description": "DKOM GROUP recrute une assistante de direction pour son département HAS Voyage à Lomé. Annonce relayée par EmploiTogo ; le dossier s'envoie par e-mail à l'adresse RH indiquée dans l'annonce.",
-   "lien": "https://www.emploitogo.info/une-assistante-de-direction-30-11-2026/"
-  },
-  {
-   "id": "umo-interim-techniciens-fibre",
-   "type": "emploi",
-   "titre": "Techniciens d'installation fibre optique (25 postes) et autres profils",
-   "organisme": "UMO Intérim",
-   "pays": "Togo",
-   "niveau": "Bac+2 à Bac+3 en télécoms ou réseaux, 1 à 3 ans d'expérience",
-   "financement": "Postes rémunérés",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-20",
-   "description": "UMO Intérim recrute pour ses clients, dont 25 techniciens d'installation fibre optique. Annonce relayée par EmploiTogo ; le dossier s'envoie par e-mail à l'adresse de recrutement d'UMO Intérim indiquée dans l'annonce.",
-   "lien": "https://www.emploitogo.info/umo-interim-recrute-30-11-2026-plusieurs-postes/"
-  },
-  {
    "id": "bourses-ooas-sante-publique-2026",
    "type": "bourse",
    "titre": "36 bourses de master et doctorat en santé publique (OOAS/CEDEAO)",
@@ -4703,20 +4471,6 @@
    "publie": "2026-11-22",
    "description": "World Vision Centrafrique cherche un(e) responsable des risques et de la conformité basé(e) à Bangui. Candidature sur le portail officiel de World Vision (JR54021).",
    "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Bangui-Central-African-Republic/Risk-and-Compliance-Manager_JR54021",
-   "secteur": "ong"
-  },
-  {
-   "id": "wv-rdc-efficacite-programmes-gemena",
-   "type": "emploi",
-   "titre": "Coordonnateur de l'efficacité des programmes",
-   "organisme": "World Vision",
-   "pays": "RD Congo (Gemena)",
-   "niveau": "Expérience en qualité et suivi des programmes",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-22",
-   "description": "World Vision RDC recrute à Gemena un coordonnateur chargé de la qualité et de l'efficacité de ses programmes. Candidature sur le portail officiel de World Vision.",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Gemena-Congo-The-Democratic-Republic-Of-The/Programme-Effectiveness-Coordinator_JR54145-1",
    "secteur": "ong"
   },
   {
@@ -4833,21 +4587,6 @@
    "international": true
   },
   {
-   "id": "oit-cote-ivoire-chef-projet-p4",
-   "type": "emploi",
-   "titre": "Chef(fe) de projet P4",
-   "organisme": "Organisation internationale du Travail (OIT)",
-   "pays": "Côte d'Ivoire (Abidjan)",
-   "niveau": "Master et au moins 7 ans d'expérience en gestion de projets",
-   "financement": "Poste international rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-22",
-   "description": "L'OIT recrute à Abidjan un(e) chef(fe) de projet de niveau P4. Candidature sur le portail officiel de l'OIT (13961).",
-   "lien": "https://jobs.ilo.org/job/Cheffe-de-projet-P4/13961-fr_FR",
-   "secteur": "onu",
-   "international": true
-  },
-  {
    "id": "drc-mmc-senegal-charge-projet",
    "type": "emploi",
    "titre": "Chargé de projet – Mixed Migration Centre (MMC)",
@@ -4916,20 +4655,6 @@
    "publie": "2026-11-22",
    "description": "La FICR recrute un officier finance à Bangui. Candidature sur le portail carrières officiel de la FICR.",
    "lien": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162174",
-   "secteur": "ong"
-  },
-  {
-   "id": "irc-rca-officiere-psychosociale-sikikede",
-   "type": "emploi",
-   "titre": "Officière psychosociale",
-   "organisme": "International Rescue Committee (IRC)",
-   "pays": "Centrafrique (Birao, Sikikédé)",
-   "niveau": "Formation en psychologie ou travail social",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-22",
-   "description": "L'IRC recrute une officière psychosociale pour Sikikédé, près de Birao. Candidature sur le portail officiel de l'IRC (JR00006124).",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Birao-Central-African-Republic/Officire-Psychosociale_JR00006124",
    "secteur": "ong"
   },
   {
@@ -5307,20 +5032,6 @@
    "international": true
   },
   {
-   "id": "dca-rdc-responsable-financier-goma",
-   "type": "emploi",
-   "titre": "Responsable financier (Finance Manager)",
-   "organisme": "DanChurchAid (DCA)",
-   "pays": "RD Congo (Goma)",
-   "niveau": "Expérience en gestion financière d'ONG",
-   "financement": "Contrat de 6 mois renouvelable",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-25",
-   "description": "DanChurchAid recrute à Goma un responsable financier, avec prise de poste le 15 décembre. Candidature sur le portail officiel de DCA.",
-   "lien": "https://dca.career.emply.com/en/apply/responsable-financier-finance-manager/rs788d",
-   "secteur": "ong"
-  },
-  {
    "id": "crs-guinee-charge-projet-chaine-approvisionnement",
    "type": "emploi",
    "titre": "Chargé(e) de projet senior – chaîne d'approvisionnement",
@@ -5538,45 +5249,6 @@
    "publie": "2026-11-25",
    "description": "La STM SA recrute à son siège de Lomé un(e) chargé(e) des marchés publics, avec des déplacements possibles sur ses sites d'exploitation. Annonce relayée par JobRelais ; le dossier s'envoie à l'adresse officielle de la STM.",
    "lien": "https://www.jobrelais.com/opportunities/jobs/6b063e81a15f7-societe-togolaise-de-manganese-stm-sa-recrute"
-  },
-  {
-   "id": "sgmt-technicien-laboratoire",
-   "type": "emploi",
-   "titre": "Technicien(ne) de laboratoire (CDI)",
-   "organisme": "SGMT (Groupe AVOS)",
-   "pays": "Togo (Lomé)",
-   "niveau": "Formation en analyses de laboratoire ou agroalimentaire",
-   "financement": "CDI",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-25",
-   "description": "La SGMT, industrie agroalimentaire du Groupe AVOS, recrute un(e) technicien(ne) de laboratoire en CDI à Lomé. Annonce relayée par JobRelais ; candidature par e-mail à l'adresse de recrutement indiquée.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b062e806ba2f-recrutement-technicien-de-laboratoire-hf"
-  },
-  {
-   "id": "jolonar-standardistes",
-   "type": "emploi",
-   "titre": "Standardistes (2 postes)",
-   "organisme": "Cabinet Jolonar Concept",
-   "pays": "Togo",
-   "niveau": "Bonne élocution, expérience d'accueil",
-   "financement": "Postes rémunérés",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-25",
-   "description": "Le cabinet RH Jolonar Concept recrute deux standardistes pour le compte d'un client. Annonce relayée par JobRelais ; candidature par e-mail à l'adresse indiquée dans l'annonce.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b063fe88b68b-le-cabinet-jolonar-concept-recrute"
-  },
-  {
-   "id": "raycom-chef-projet-evenementiel",
-   "type": "emploi",
-   "titre": "Chef(fe) de projet événementiel corporate",
-   "organisme": "Raycom Event",
-   "pays": "Togo (Lomé)",
-   "niveau": "Expérience en organisation d'événements d'entreprise",
-   "financement": "Prestation de service",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-25",
-   "description": "Une agence événementielle de Lomé recrute un(e) chef(fe) de projet pour ses événements d'entreprise. Annonce relayée par JobRelais ; candidature par e-mail avant le 30 novembre à 16 h.",
-   "lien": "https://www.jobrelais.com/opportunities/jobs/6b058736b85e1-recrutement-cheffe-de-projet-evenementiel-corporate"
   },
   {
    "id": "lgi-marketing-communication",
@@ -5805,19 +5477,6 @@
    "international": true
   },
   {
-   "id": "arcep-benin-secretaire-executif",
-   "type": "emploi",
-   "titre": "Secrétaire exécutif de l'ARCEP Bénin",
-   "organisme": "ARCEP Bénin (via Centrale d'Expertises Africaines)",
-   "pays": "Bénin (Cotonou)",
-   "niveau": "Haut cadre expérimenté en régulation des télécoms",
-   "financement": "Poste de direction rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-26",
-   "description": "L'autorité de régulation des communications électroniques et de la poste du Bénin recrute son secrétaire exécutif, par l'intermédiaire d'un cabinet. Appel publié sur la page officielle du cabinet recruteur.",
-   "lien": "https://www.expertisesafricaines.com/appels-a-candidatures/secretaire-executif-du-conseil-de-regulation-de-larcep"
-  },
-  {
    "id": "unicef-burkina-consultant-paysage-climatique",
    "type": "emploi",
    "titre": "Consultant(e) international(e) – analyse du paysage climatique pour les enfants",
@@ -5859,20 +5518,6 @@
    "publie": "2026-11-26",
    "description": "Save the Children recrute à Bunia un(e) infirmier(ère) superviseur(e) pour ses activités de santé et nutrition. Candidature sur le portail officiel (17654).",
    "lien": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17654",
-   "secteur": "ong"
-  },
-  {
-   "id": "irc-cameroun-responsable-pedagogique-makary",
-   "type": "emploi",
-   "titre": "Responsable pédagogique – Makary",
-   "organisme": "International Rescue Committee (IRC)",
-   "pays": "Cameroun (Kousseri)",
-   "niveau": "Expérience en gestion de projets éducatifs",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-26",
-   "description": "L'IRC Cameroun recrute un(e) responsable de projet éducatif pour Makary, basé(e) à Kousseri (Extrême-Nord). Candidature sur le portail officiel de l'IRC (JR00006217).",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Kousseri-Cameroon/Education-Project-Manager-Makary_JR00006217",
    "secteur": "ong"
   },
   {
@@ -6625,21 +6270,6 @@
    "secteur": "ong"
   },
   {
-   "id": "unops-rca-chef-projet-bangui",
-   "type": "emploi",
-   "titre": "Chef(fe) de projet",
-   "organisme": "UNOPS",
-   "pays": "Centrafrique (Bangui)",
-   "niveau": "Expérience confirmée en gestion de projets",
-   "financement": "Contrat international (IICA 2)",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-27",
-   "description": "L'UNOPS recrute à Bangui un(e) chef(fe) de projet pour son portefeuille en République centrafricaine. Candidature sur le portail officiel de l'UNOPS (5337).",
-   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Manager/5337",
-   "secteur": "onu",
-   "international": true
-  },
-  {
    "id": "canada-jobbank-50804537",
    "type": "emploi",
    "titre": "Soigneur/soigneuse de bétail, Saint-Urbain-de-Charlevoix",
@@ -7226,20 +6856,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Bocaranga-Central-African-Republic/Manager-Protection_JR00006197",
    "secteur": "ong",
    "international": false
-  },
-  {
-   "id": "irc-assistant-e-finance-partenariat",
-   "type": "emploi",
-   "titre": "Assistant(e) finance partenariat",
-   "organisme": "IRC (International Rescue Committee)",
-   "pays": "Burundi (Bujumbura, Ngozi)",
-   "niveau": "Diplôme universitaire en finance, comptabilité, gestion, audit ou domaine connexe ; expérience requise (détails non lus dans l'annonce)",
-   "financement": "Non précisé dans l'annonce (contrat de projet financé par l'Union européenne)",
-   "dateLimite": "2026-11-30",
-   "publie": "2026-11-28",
-   "description": "L'IRC Burundi recrute un(e) assistant(e) finance pour le guichet unique du projet ISOKO IRAMA/SESA, financé par l'Union européenne et mis en œuvre en consortium. Le poste consiste à vérifier les rapports financiers et pièces justificatives des entreprises subventionnées, basé à Ngozi avec déplacements possibles à Kayanza et Bujumbura. Pour postuler, utilisez le portail officiel de recrutement de l'IRC (offre JR00006247) avant le 30 novembre 2026.",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Bujumbura-Burundi/Assistant-Finance-Partenariat-2_JR00006247-1",
-   "secteur": "ong"
   },
   {
    "id": "irc-chauffeur-e",
@@ -13621,6 +13237,147 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50978722",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "centralresource-responsable-d-exploitation-experimente-e-securite-priv",
+   "type": "emploi",
+   "titre": "Responsable d'exploitation expérimenté(e) (sécurité privée)",
+   "organisme": "CentralResource (pour le compte d'une société partenaire)",
+   "pays": "Guinée (Conakry)",
+   "niveau": "Bac+3 minimum en gestion, management, administration, sécurité ou domaine équivalent, et au moins 5 ans d'expérience dans la sécurité privée ou le gardiennage, dont 2 à 3 ans à un poste de responsabilité",
+   "financement": "CDD avec perspective de passage en CDI (rémunération non précisée)",
+   "dateLimite": "2027-01-15",
+   "publie": "2026-12-31",
+   "description": "CentralResource recrute, pour le compte d'une société de sécurité privée et de gardiennage implantée à Conakry, un(e) responsable d'exploitation chargé(e) de coordonner les opérations, les équipes d'agents et la qualité des prestations. Les candidatures se font par e-mail, avec l'objet indiqué dans l'annonce, en joignant CV, lettre de motivation, diplômes et attestations de travail avant le 15 janvier 2027. Annonce relayée par EmploiTogo.",
+   "lien": "https://www.emploitogo.info/une-responsable-dexploitation-experimentee-guinee-conakry/"
+  },
+  {
+   "id": "centralresource-directeur-d-exploitation-btp",
+   "type": "emploi",
+   "titre": "Directeur d'exploitation BTP",
+   "organisme": "CentralResource (pour le compte d'une société partenaire)",
+   "pays": "Guinée (Conakry)",
+   "niveau": "Bac+3 minimum en génie civil, bâtiment, travaux publics ou domaine technique équivalent ; au moins 5 ans d'expérience dans le BTP, dont 3 à 5 ans à un poste de direction ou de responsabilité opérationnelle",
+   "financement": "CDD avec perspective de passage en CDI, disponibilité immédiate",
+   "dateLimite": "2027-01-15",
+   "publie": "2026-12-31",
+   "description": "Le cabinet CentralResource recrute pour le compte d'une société du bâtiment et des travaux publics implantée en Guinée-Conakry un directeur d'exploitation chargé de piloter les activités opérationnelles, les chantiers et les équipes techniques. Les candidatures complètes (CV, lettre de motivation, diplômes et références) se font par e-mail à l'adresse indiquée dans l'annonce, avec l'objet « Candidature – Directeur d'Exploitation BTP », avant le 15 janvier 2027. Annonce relayée par EmploiTogo.",
+   "lien": "https://www.emploitogo.info/une-societe-specialisee-dans-le-btp-recrute-en-guinee-conakry/"
+  },
+  {
+   "id": "vsf-suisse-consultant-pour-le-controle-de-travaux-d-infrastructures-11",
+   "type": "emploi",
+   "titre": "Consultant pour le contrôle de travaux d'infrastructures (11 lots)",
+   "organisme": "VSF-Suisse",
+   "pays": "Togo (Lomé)",
+   "niveau": "Consultants qualifiés (bureaux d'études ou consultants) pour le contrôle de travaux de construction et d'infrastructures hydro-agricoles, d'élevage et d'eau dans les régions Kara, Savanes et Centrale.",
+   "financement": "Marché de prestation de services de contrôle de travaux, montant non précisé dans l'annonce.",
+   "dateLimite": "2027-01-28",
+   "publie": "2026-12-31",
+   "description": "VSF-Suisse Togo lance un avis de manifestation d'intérêt pour constituer une liste restreinte de consultants chargés du contrôle de onze lots de travaux financés par le Projet FRSD-CF. Les prestataires intéressés doivent télécharger le dossier de préqualification via le portail officiel d'appels d'offres de VSF-Suisse, la date limite de dépôt étant le 28 janvier 2027 à 10h00 GMT.",
+   "lien": "https://service-achat-vsf-suisse-togo.org/appel-offres/enc:eyJpdiI6IlBubmdSb2FvcnRKSFB1NVc3aUxYaXc9PSIsInZhbHVlIjoiVXF2UVJzdytPSk16bVVqRU9XUXdpZz09IiwibWFjIjoiOTZiZGZiMmRlMjdiZjMxZTNjYzliODUxOTcxMTE0NmUzNTYyYzM2NzI3NTk2ZmQxYmI3ZWQ2MmQ4OTA5NDFmMSIsInRhZyI6IiJ9",
+   "secteur": "ong"
+  },
+  {
+   "id": "oim-associe-e-a-la-reintegration",
+   "type": "emploi",
+   "titre": "Associé(e) à la réintégration",
+   "organisme": "OIM (Organisation internationale pour les migrations)",
+   "pays": "Égypte (Le Caire)",
+   "niveau": "Licence en développement, gestion, sciences politiques, droit ou sciences sociales avec 2 ans d'expérience, ou diplôme universitaire équivalent avec 3 ans d'expérience ; maîtrise de l'arabe et de l'anglais requise",
+   "financement": "Contrat spécial de courte durée de six mois (jusqu'à 9 mois), grade G-5, soumis à la disponibilité des financements ; rémunération non précisée",
+   "dateLimite": "2027-01-04",
+   "publie": "2026-12-31",
+   "description": "L'OIM recrute un(e) associé(e) à la réintégration pour son bureau national en Égypte, au sein de la Division de la protection. Le poste assure le suivi des rapatriés égyptiens, la gestion des dossiers dans MiMOSA et l'appui aux subventions de réintégration. Les candidatures se font exclusivement via le portail officiel de recrutement de l'OIM.",
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24493",
+   "secteur": "onu"
+  },
+  {
+   "id": "pnud-specialiste-en-genre-team-leader-de-l-unite-genre",
+   "type": "emploi",
+   "titre": "Spécialiste en Genre (Team Leader de l'Unité Genre)",
+   "organisme": "PNUD (Programme des Nations Unies pour le développement)",
+   "pays": "Centrafrique (Bangui)",
+   "niveau": "Expertise en intégration du genre, leadership technique et coordination d'unité (profil détaillé dans l'annonce)",
+   "financement": "Non précisé dans l'annonce (contrat PNUD)",
+   "dateLimite": "2027-01-06",
+   "publie": "2026-12-31",
+   "description": "Le PNUD en République centrafricaine recrute un(e) spécialiste en genre, qui dirigera également l'Unité Genre du bureau pays. Le poste vise à renforcer l'intégration de l'égalité entre les femmes et les hommes dans les programmes, de la conception au suivi-évaluation. Les candidatures se font exclusivement via le portail officiel de recrutement des Nations Unies.",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38468",
+   "secteur": "onu"
+  },
+  {
+   "id": "medecins-sans-frontieres-coordinateur-des-urgences-cellule-3-base-a-da",
+   "type": "emploi",
+   "titre": "Coordinateur des urgences (Cellule 3), basé à Dakar",
+   "organisme": "Médecins Sans Frontières (MSF)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Diplôme universitaire, au moins 3 ans d'expérience terrain (ou 4 missions), idéalement en contexte d'urgence ou d'insécurité",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-20",
+   "publie": "2026-12-31",
+   "description": "MSF recrute un coordinateur des urgences pour la Cellule 3 (OCG), basé à Dakar, chargé de piloter la préparation et la réponse aux situations d'urgence sur les missions de la cellule. Le poste comprend la coordination des plans de contingence, la gestion des équipes terrain et la représentation de MSF auprès des partenaires. Pour postuler, utilisez le portail officiel de recrutement de MSF.",
+   "lien": "https://www.msf.fr/agir/rejoindre-nos-equipes/toutes-nos-offres-emploi/emergency-coordinator-cell-3-ocg-base-a-dakar",
+   "secteur": "ong"
+  },
+  {
+   "id": "organisation-internationale-pour-les-migrations-commis-aux-donnees-dtm",
+   "type": "emploi",
+   "titre": "Commis aux données (DTM)",
+   "organisme": "Organisation internationale pour les migrations (OIM)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Diplôme universitaire (baccalauréat ou équivalent) en statistiques, sciences des données, gestion de l'information, informatique ou géographie avec au moins 1 an d'expérience pertinente, ou études secondaires complètes avec au moins 3 ans d'expérience ; expérience en gestion et nettoyage de données exigée",
+   "financement": "Contrat à court terme de 6 mois, service général niveau G-3 (stage spécial avec notation jusqu'à 9 mois)",
+   "dateLimite": "2027-01-06",
+   "publie": "2026-12-31",
+   "description": "L'Organisation internationale pour les migrations recrute un commis aux données pour son bureau de pays à Dakar, au sein de la Matrice de suivi des déplacements (DTM). Le poste consiste à mettre à jour et contrôler la qualité des bases de données de suivi des flux et de l'outil DAMT, puis à préparer des statistiques et tableaux de bord sur les migrations. La candidature se fait uniquement via le portail officiel de recrutement de l'OIM.",
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24812",
+   "secteur": "onu",
+   "international": false
+  },
+  {
+   "id": "medecins-sans-frontieres-coordinateur-medical-des-urgences-flying-pura",
+   "type": "emploi",
+   "titre": "Coordinateur médical des urgences (Flying PURACO, Cellule 3)",
+   "organisme": "Médecins Sans Frontières (MSF)",
+   "pays": "Sénégal (Dakar)",
+   "niveau": "Profil de coordination médicale en réponse d'urgence humanitaire ; qualifications détaillées non précisées dans l'annonce",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-20",
+   "publie": "2026-12-31",
+   "description": "Médecins Sans Frontières recrute un coordinateur médical des urgences pour sa cellule d'urgence Flying PURACO 3, basée à Dakar. Le poste consiste à coordonner la réponse d'urgence sur les missions, préparer les plans de contingence et représenter la cellule auprès de partenaires santé et humanitaires. Pour postuler, utilisez l'offre officielle publiée sur le portail de recrutement de MSF.",
+   "lien": "https://www.msf.fr/agir/rejoindre-nos-equipes/toutes-nos-offres-emploi/emergency-medco-flying-puraco-cell-3-base-a-dakar",
+   "secteur": "ong"
+  },
+  {
+   "id": "canada-jobbank-51013742",
+   "type": "emploi",
+   "titre": "Directeur/directrice des ventes au détail, Maidstone",
+   "organisme": "A&S Corner Store",
+   "pays": "Canada (Maidstone, SK)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "44,00 $ CA de l'heure",
+   "dateLimite": "2027-01-19",
+   "publie": "2026-12-31",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51013742",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "canada-jobbank-50976015",
+   "type": "emploi",
+   "titre": "Technicien/technicienne de l'accès par câble, North York",
+   "organisme": "Canada Wide Window Cleaning",
+   "pays": "Canada (North York, ON)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "35,00 $ CA à 37,00 $ CA de l'heure",
+   "dateLimite": "2027-01-12",
+   "publie": "2026-12-31",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50976015",
    "contrat": "Temps plein"
   }
  ]
