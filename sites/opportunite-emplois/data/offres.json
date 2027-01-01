@@ -3733,45 +3733,6 @@
    "lien": "https://www.jobrelais.com/opportunities/jobs/6b0f56f1924c5-recrutement-auditeur-interne-hf"
   },
   {
-   "id": "berkeley-mcf",
-   "type": "bourse",
-   "titre": "Mastercard Foundation Scholars Program à UC Berkeley",
-   "organisme": "Mastercard Foundation / UC Berkeley",
-   "pays": "États-Unis",
-   "niveau": "Master",
-   "financement": "Entièrement financée",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-06",
-   "description": "Bourse complète pour un master de deux ans maximum à UC Berkeley, réservée à des étudiants africains. On ne postule pas directement : il faut d'abord candidater au master, puis le programme invite les candidats retenus. Pour le Master of Development Practice, les dossiers complets reçus avant le 1er décembre 2026 sont seuls pris en compte pour le financement.",
-   "lien": "https://mcfscholarsprogram.berkeley.edu/graduate-application-process"
-  },
-  {
-   "id": "mundus-mapp-2027",
-   "type": "bourse",
-   "titre": "Erasmus Mundus MAPP : master en politique publique (2027-2029)",
-   "organisme": "Union européenne / Consortium Mundus MAPP",
-   "pays": "Pays-Bas, Allemagne, Hongrie…",
-   "niveau": "Master",
-   "financement": "Entièrement financée (frais + 1 400 €/mois)",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-07",
-   "description": "Master conjoint de deux ans en politique publique dans plusieurs universités européennes. Pour obtenir la bourse Erasmus Mundus, il faut candidater avant le 1er décembre 2026 : l'intérêt pour la bourse se coche dans le formulaire, sans dossier séparé. Il faut une licence d'au moins trois ans et de bons résultats (moyenne équivalente à 3,17/4).",
-   "lien": "https://www.mundusmapp.org/how-to-apply/"
-  },
-  {
-   "id": "ellison-graduate-2027",
-   "type": "bourse",
-   "titre": "Ellison Scholars (doctorat, Université d'Oxford), entrée octobre 2027",
-   "organisme": "Ellison Institute of Technology / Université d'Oxford",
-   "pays": "Royaume-Uni",
-   "niveau": "Doctorat",
-   "financement": "Entièrement financée",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-07",
-   "description": "Bourse doctorale liée à certains programmes d'Oxford (biologie générative, fondements de l'IA, immunité). Il faut aussi candidater à Oxford. La FAQ officielle indique le 1er décembre 2026.",
-   "lien": "https://eit.org/education-and-scholarships/faqs"
-  },
-  {
    "id": "sciencespo-mcf",
    "type": "bourse",
    "titre": "Sciences Po Mastercard Foundation Scholars Program",
@@ -4095,19 +4056,6 @@
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/NDjamena-Chad/Country-Director_JR00006020"
   },
   {
-   "id": "expertise-france-raf-rwanda",
-   "type": "emploi",
-   "titre": "Responsable administratif et financier, USP",
-   "organisme": "Expertise France",
-   "pays": "Rwanda (Kigali)",
-   "niveau": "Cadre expérimenté (finances), poste international",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-15",
-   "description": "Gestion administrative et financière d'une unité de projet d'Expertise France à Kigali. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://expertise-france.gestmax.fr/16674/1/responsable-administratif-et-financier-usp-rwanda-h-f/fr_FR"
-  },
-  {
    "id": "cbm-directeur-pays-rwanda",
    "type": "emploi",
    "secteur": "ong",
@@ -4165,20 +4113,6 @@
    "lien": "https://grnh.se/792ph2611us"
   },
   {
-   "id": "alima-action-environnementale-senegal",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Référent(e) action environnementale",
-   "organisme": "ALIMA",
-   "pays": "Sénégal",
-   "niveau": "Professionnel expérimenté (5 à 9 ans)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-16",
-   "description": "Poste chargé de réduire l'impact environnemental des activités médicales et logistiques d'ALIMA. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://alliance.alima.ngo/jobs/referent-e-action-environnementale-senegal-h-f-553"
-  },
-  {
    "id": "arche-nova-chef-mission-mali",
    "type": "emploi",
    "secteur": "ong",
@@ -4193,19 +4127,6 @@
    "lien": "https://reliefweb.int/job/4236525/head-mission-mali-fmd"
   },
   {
-   "id": "unicef-representant-adjoint-abidjan",
-   "type": "emploi",
-   "titre": "Représentant(e) adjoint(e), programmes (P-5)",
-   "organisme": "UNICEF",
-   "pays": "Côte d'Ivoire (Abidjan)",
-   "niveau": "Cadre dirigeant (P-5)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-17",
-   "description": "Poste de direction des programmes au bureau de l'UNICEF en Côte d'Ivoire, à durée déterminée. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://jobs.unicef.org/jobs/deputy-representative-programme-p-5-abidjan-cote-d-ivoire-fixed-term-3074-cote-d-ivoire-cote-d-ivoire"
-  },
-  {
    "id": "irc-grant-manager-ebola-bunia",
    "type": "emploi",
    "secteur": "ong",
@@ -4218,34 +4139,6 @@
    "publie": "2026-11-17",
    "description": "Gestion des financements de la riposte Ebola de l'IRC, basé à Bunia avec des déplacements vers les sites d'intervention. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Bunia-Democratic-Republic-of-the-Congo/Senior-Grant-Manager---Ebola-Response_JR00006032"
-  },
-  {
-   "id": "fhi360-rtt-surge-bunia",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Coordonnateur(trice) des équipes de réponse rapide (RTT/Surge)",
-   "organisme": "FHI 360",
-   "pays": "RD Congo (Bunia)",
-   "niveau": "Professionnel expérimenté (santé publique, urgences)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-17",
-   "description": "Coordination des équipes de réponse rapide de FHI 360 à Bunia. La fiche indique la fourchette de salaire. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://fhi.wd1.myworkdayjobs.com/fr-FR/FHI_360_External_Career_Portal/details/Coordonnateur-trice--des-quipes-de-reponse-rapide---RTT-Surge-Coordinator_Requisition-2026201663"
-  },
-  {
-   "id": "drc-gestion-fonds-srf-ouaga",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Responsable d'unité de gestion de fonds (SRF)",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "Burkina Faso (Ouagadougou)",
-   "niveau": "Cadre expérimenté (gestion de fonds)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-17",
-   "description": "Gestion d'une unité du fonds régional géré par le Conseil danois pour les réfugiés, basée à Ouagadougou. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://drc.ngo/jobs/job/?id=177199"
   },
   {
    "id": "drc-protection-migration-abeche",
@@ -4385,20 +4278,6 @@
    "lien": "https://expertise-france.gestmax.fr/16699/1/expert-e-national-e-en-appui-au-deploiement-programme-adaptaction-en-mauritanie-h-f/fr_FR"
   },
   {
-   "id": "drc-stage-finance-yaounde",
-   "type": "stage",
-   "secteur": "ong",
-   "titre": "Stagiaire en finance",
-   "organisme": "Danish Refugee Council (DRC)",
-   "pays": "Cameroun (Yaoundé)",
-   "niveau": "Étudiant ou jeune diplômé en finance",
-   "financement": "Stage (vérifier l'indemnité sur la fiche)",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-19",
-   "description": "Stage national au sein de l'équipe finance du Conseil danois pour les réfugiés à Yaoundé. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177227&DepartmentId=19109&SkipAdvertisement=true"
-  },
-  {
    "id": "pam-assistant-gestion-kankan",
    "type": "emploi",
    "titre": "Assistant(e) aux services de gestion, Kankan",
@@ -4424,20 +4303,6 @@
    "international": true,
    "description": "Langue de travail : français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50714041"
-  },
-  {
-   "id": "canada-jobbank-50702182",
-   "type": "emploi",
-   "titre": "Cuisinier(ère) de restaurant, Drummondville (Québec)",
-   "organisme": "Employeur indiqué sur l'annonce",
-   "pays": "Canada (Drummondville, QC)",
-   "niveau": "Expérience en cuisine",
-   "financement": "Salaire : 18 $ CAD de l'heure",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-19",
-   "international": true,
-   "description": "Langue de travail : français. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50702182"
   },
   {
    "id": "canada-jobbank-50760149",
@@ -4538,20 +4403,6 @@
    "description": "Le DRC recrute à Dakar un développeur Power Platform pour digitaliser la gestion du Fonds régional pour le Sahel. Candidature sur le site officiel du DRC (offre 177240).",
    "lien": "https://drc.ngo/jobs/job/?id=177240",
    "international": true
-  },
-  {
-   "id": "drc-cameroun-chef-projet-nwsw",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Chef de projet NWSW (Nord-Ouest et Sud-Ouest)",
-   "organisme": "Conseil danois pour les réfugiés (DRC)",
-   "pays": "Cameroun (Bamenda)",
-   "niveau": "Expérience en gestion de projets humanitaires",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-20",
-   "description": "Le DRC recrute un chef de projet basé à Bamenda pour ses interventions dans les régions du Nord-Ouest et du Sud-Ouest. Candidature sur le portail officiel du DRC (projet 177228).",
-   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177228&DepartmentId=19109&MediaId=5"
   },
   {
    "id": "alima-rca-coordinateur-financier",
@@ -4950,21 +4801,6 @@
    "international": false
   },
   {
-   "id": "pnud-tchad-consultant-produits-locaux",
-   "type": "emploi",
-   "titre": "Consultant(e) national(e) – programme de promotion des produits locaux tchadiens",
-   "organisme": "PNUD",
-   "pays": "Tchad",
-   "niveau": "Expertise en développement économique local et chaînes de valeur",
-   "financement": "Consultance rémunérée (120 jours)",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-23",
-   "description": "Le PNUD Tchad cherche un(e) consultant(e) national(e) pour structurer un programme de promotion des produits locaux, sur 120 jours de travail. L'avis officiel (UNDP-TCD-01049) est publié sur le portail des marchés du PNUD.",
-   "lien": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=51937",
-   "secteur": "onu",
-   "international": false
-  },
-  {
    "id": "tgh-tchad-directeur-pays",
    "type": "emploi",
    "titre": "Directeur / Directrice pays",
@@ -5250,21 +5086,6 @@
    "publie": "2026-11-25",
    "description": "INTERSOS recrute à Ndélé un(e) spécialiste WASH pour sa mission en République centrafricaine. Candidature sur le site officiel d'INTERSOS (SR-46-10332).",
    "lien": "https://www.intersos.org/fr/travailler-avec-nous-sur-le-terrain/#intersosorg-vacancies/vacancy-details/6ae2f9d173b6d67209a04d2d/",
-   "secteur": "ong",
-   "international": true
-  },
-  {
-   "id": "wcs-tchad-directeur-parc-sena-oura",
-   "type": "emploi",
-   "titre": "Directeur(trice) du parc national de Sena Oura",
-   "organisme": "Wildlife Conservation Society (WCS)",
-   "pays": "Tchad (parc national de Sena Oura)",
-   "niveau": "Expérience en gestion d'aires protégées, français et anglais",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-25",
-   "description": "WCS Tchad recrute le directeur ou la directrice du parc national de Sena Oura. Candidature sur le portail officiel de WCS.",
-   "lien": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25965&siteid=5168&Areq=5524BR#jobDetails=928815_5168",
    "secteur": "ong",
    "international": true
   },
@@ -6647,20 +6468,6 @@
    "description": "Le Bureau de la coordination des affaires humanitaires (OCHA) recrute un spécialiste chargé de renforcer l'intégration des approches anticipatives dans les interventions humanitaires en Afrique de l'Ouest et du Centre. Le poste est basé au Bureau régional ROWCA à Dakar. Les candidatures se font exclusivement via le portail officiel de recrutement des Nations Unies.",
    "lien": "https://careers.un.org/jobSearchDescription/289064?language=fr",
    "secteur": "onu"
-  },
-  {
-   "id": "norwegian-church-aid-chef-fe-de-projet-fhraoc",
-   "type": "emploi",
-   "titre": "Chef(fe) de projet FHRAOC",
-   "organisme": "Norwegian Church Aid (NCA)",
-   "pays": "Burkina Faso (Dédougou)",
-   "niveau": "Licence minimum en gestion de projet ou domaine pertinent, au moins 3 ans d'expérience en gestion de projets, dont expérience humanitaire ou en ONG internationale, maîtrise du français et de l'anglais",
-   "financement": "CDD d'un an, disponibilité immédiate (rémunération non précisée)",
-   "dateLimite": "2026-12-01",
-   "publie": "2026-11-28",
-   "description": "Norwegian Church Aid recrute un(e) chef(fe) de projet pour piloter un projet multisectoriel de réponse aux crises sécuritaire et humanitaire dans la région du Sourou, financé par le FHRAOC. Le poste, basé à Dédougou avec des déplacements fréquents, couvre la planification, le suivi, les rapports au bailleur et la coordination avec les autorités et partenaires. Pour postuler, envoyer CV, lettre de motivation, copie du diplôme et attestations via le portail de recrutement de NCA avant le 1er décembre 2026 à 12 h.",
-   "lien": "https://ncaco.recman.page/job/494223",
-   "secteur": "ong"
   },
   {
    "id": "oim-consultant-e-independant-e-pour-l-evaluation-finale-conjointe-du-p",
@@ -13574,6 +13381,62 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50976015",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "conseil-norvegien-pour-les-refugies-responsable-de-projet-wash",
+   "type": "emploi",
+   "titre": "Responsable de projet WASH",
+   "organisme": "Conseil norvégien pour les réfugiés (NRC)",
+   "pays": "RD Congo (Goma)",
+   "niveau": "Diplôme universitaire en génie hydraulique, génie civil ou domaine pertinent, et au moins 5 ans d'expérience en gestion de projets WASH en contexte humanitaire, avec supervision d'équipes et gestion budgétaire. Maîtrise du français requise, de l'anglais apprécié.",
+   "financement": "",
+   "dateLimite": "2027-01-15",
+   "publie": "2027-01-01",
+   "description": "Le Conseil norvégien pour les réfugiés recrute un responsable de projet WASH pour piloter un portefeuille de projets eau, hygiène et assainissement dans les provinces du Nord-Kivu et du Sud-Kivu, basé à Goma. Le poste consiste aussi à encadrer l'équipe WASH de la zone, gérer les budgets et renforcer les partenariats locaux. La candidature se fait via le portail de recrutement officiel de NRC.",
+   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22358",
+   "secteur": "ong"
+  },
+  {
+   "id": "mtn-car-fibreco-responsable-des-ventes-sales-infrastructure-fibre-opti",
+   "type": "emploi",
+   "titre": "Responsable des ventes – Sales (infrastructure fibre optique de gros)",
+   "organisme": "MTN – CAR FibreCo",
+   "pays": "Centrafrique (Bangui)",
+   "niveau": "Diplôme universitaire d'au moins 4 ans en administration des affaires, marketing ou commerce ; au moins 5 ans d'expérience en vente dans les télécommunications (B2B ou vente en gros) ; maîtrise courante de l'anglais ; disponibilité pour des déplacements régionaux et internationaux.",
+   "financement": "Non précisé dans l'annonce",
+   "dateLimite": "2027-01-14",
+   "publie": "2027-01-01",
+   "description": "MTN, par l'intermédiaire de sa filiale CAR FibreCo, recrute un responsable des ventes chargé de développer l'activité de gros de son infrastructure fibre optique à Bangui, auprès des filiales du groupe et de clients tiers. Le poste vise à accroître les revenus via la stratégie commerciale, la gestion de la relation client et le suivi des contrats. Pour postuler, utilisez le portail de recrutement officiel de MTN via le lien fourni.",
+   "lien": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/7246"
+  },
+  {
+   "id": "onu-femmes-consultant-e-charge-e-de-la-facilitation-de-la-retraite-ann",
+   "type": "emploi",
+   "titre": "Consultant(e) chargé(e) de la facilitation de la retraite annuelle du bureau",
+   "organisme": "ONU Femmes",
+   "pays": "Sénégal (Dakar, Petite Côte)",
+   "niveau": "Master ou équivalent en développement international, développement organisationnel, sciences sociales, communication ou coaching, et au moins 7 ans d'expérience en facilitation, consolidation d'équipe et coaching. Maîtrise du français et de l'anglais requise.",
+   "financement": "Consultance de courte durée de 9 jours (rémunération non précisée dans l'annonce)",
+   "dateLimite": "2027-01-07",
+   "publie": "2027-01-01",
+   "description": "ONU Femmes Sénégal recrute un(e) consultant(e) pour concevoir et animer la retraite annuelle de son personnel, qui se tiendra hors de Dakar, probablement dans la Petite Côte. La mission couvre la préparation, cinq jours de facilitation et la rédaction du rapport final. Les candidatures se font en ligne via le lien officiel de l'offre avant le 7 janvier 2027.",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/38852",
+   "secteur": "onu"
+  },
+  {
+   "id": "canada-jobbank-50986133",
+   "type": "emploi",
+   "titre": "Technicien/technicienne de systèmes d'alarme, Lethbridge",
+   "organisme": "Guardian Security & Technology Solutions",
+   "pays": "Canada (Lethbridge, AB)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "28,00 $ CA de l'heure",
+   "dateLimite": "2027-01-07",
+   "publie": "2027-01-01",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50986133",
    "contrat": "Temps plein"
   }
  ]

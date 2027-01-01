@@ -48,12 +48,6 @@
   "postuler": "Apply online on the Expertise France recruitment portal by 29 January 2027, 6 pm. Shortlisted candidates receive detailed terms of reference to submit a technical and financial offer (framework contract for individual expertise).",
   "conseil": "Show specific green procurement experience (environmental criteria in tender documents, ecolabels, life-cycle costing): that is what sets assessor 4 apart from the other three."
  },
- "expertise-france-raf-rwanda": {
-  "titre": "Administrative and Financial Manager, PIU",
-  "description": "Administrative and financial management of an Expertise France project unit in Kigali. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Senior (finance), international post",
-  "financement": "Paid position"
- },
  "hcdh-agent-e-d-information-geospatiale": {
   "titre": "Geospatial Information Officer",
   "description": "OHCHR, with the technical assistance team to the Government of the DRC and the Joint United Nations Human Rights Office (MONUSCO), is recruiting a Geospatial Information Officer based in Kinshasa. The role involves producing maps and geospatial analysis to support forensic investigations, developing geospatial databases and dashboards, and ensuring data quality. Applications are submitted online through the United Nations recruitment portal before 3 December 2026.",
@@ -199,13 +193,6 @@
   "niveau": "At least 3 years of relevant experience, including at least 2 years in first- and second-level IT support, a master's degree in computer science or a related field, fluent French and English required, proficiency in Microsoft 365, Active Directory, Azure and Wi-Fi network administration.",
   "financement": "UN International Volunteer, full-time on site, 12 months renewable, expected start date 2 February 2027 (compensation not specified in the announcement).",
   "pays": "Senegal (Dakar)"
- },
- "pnud-tchad-consultant-produits-locaux": {
-  "titre": "National Consultant – Chadian local products promotion programme",
-  "description": "UNDP Chad is seeking a national consultant to design a programme promoting local products, over 120 working days. The official notice (UNDP-TCD-01049) is on UNDP's procurement portal.",
-  "niveau": "Expertise in local economic development and value chains",
-  "financement": "Paid consultancy (120 days)",
-  "pays": "Chad"
  },
  "prix-caine-2027": {
   "titre": "Caine Prize for African Writing 2027",
@@ -1230,12 +1217,6 @@
   "niveau": "Master's degree or equivalent in natural sciences or a closely related field, minimum 7 years of professional experience in science, preferably 3 years at international level, with experience in resource mobilisation and leading multicultural teams.",
   "financement": "Fixed-term 2-year contract, renewable (P-4 grade, post no. 6SNSCS 0006RP)",
   "pays": "Senegal (Dakar)"
- },
- "unicef-representant-adjoint-abidjan": {
-  "titre": "Deputy Representative, Programmes (P-5)",
-  "description": "Programme leadership post at the UNICEF office in Côte d'Ivoire, fixed-term. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Senior executive (P-5)",
-  "financement": "Paid position"
  },
  "oit-cote-ivoire-coordinateur-national-rbc": {
   "titre": "National Project Coordinator – Responsible Business Conduct (NOA)",
@@ -2913,13 +2894,6 @@
   "financement": "Paid positions",
   "pays": "DR Congo (Beni)"
  },
- "wcs-tchad-directeur-parc-sena-oura": {
-  "titre": "Director, Sena Oura National Park",
-  "description": "WCS Chad is recruiting the director of Sena Oura National Park. Apply on WCS's official portal.",
-  "niveau": "Experience managing protected areas, French and English",
-  "financement": "Paid position",
-  "pays": "Chad (Sena Oura National Park)"
- },
  "jaza-ingenieurs-service-terrain": {
   "titre": "Field Service Engineers (6 posts)",
   "description": "Solar energy start-up JAZA is hiring six field engineers in Togo through Talents Plus Conseils. Ad relayed by JobRelais; apply by email to the address given.",
@@ -3309,13 +3283,6 @@
   "niveau": "Experienced professional",
   "financement": "Paid position"
  },
- "norwegian-church-aid-chef-fe-de-projet-fhraoc": {
-  "titre": "Project Manager FHRAOC",
-  "description": "Norwegian Church Aid is recruiting a project manager to lead a multisector response project addressing the security and humanitarian crisis in the Sourou region, funded by the FHRAOC. Based in Dédougou with frequent field travel, the role covers planning, monitoring, donor reporting and coordination with local authorities and partners. To apply, send your CV, cover letter, diploma copy and certificates through NCA's recruitment portal before 1 December 2026 at 12:00.",
-  "niveau": "Minimum bachelor's degree in project management or a relevant field, at least 3 years of project management experience, including humanitarian or international NGO experience, fluent in French and English",
-  "financement": "One-year fixed-term contract (CDD), immediate availability (salary not specified)",
-  "pays": "Burkina Faso (Dédougou)"
- },
  "organisation-des-nations-unies-pour-l-alimentation-et-l-agriculture-ex": {
   "titre": "Environmental and Social Safeguards Expert",
   "description": "FAO is recruiting an environmental and social safeguards expert to support the World Bank-funded Burundi Hill Climate Resilience Project in Bujumbura. The role covers monitoring environmental and social risks, complaints management, and prevention of gender-based violence. Announcement relayed by HumanitaireHub; applications are submitted online through FAO's official recruitment portal (position 2602552) before 30 December 2026.",
@@ -3389,13 +3356,6 @@
   "niveau": "Experience in the field of the post",
   "financement": "Paid position (base salary per scale)",
   "pays": "Central African Republic (Berbérati)"
- },
- "drc-cameroun-chef-projet-nwsw": {
-  "titre": "Project Manager NWSW (North-West and South-West)",
-  "description": "DRC is hiring a project manager based in Bamenda for its work in the North-West and South-West regions. Apply on the official DRC portal (project 177228).",
-  "niveau": "Experience managing humanitarian projects",
-  "financement": "Paid position",
-  "pays": "Cameroon (Bamenda)"
  },
  "dkom-group-assistante-comptable-lome": {
   "titre": "Accounting assistant (M/F)",
@@ -3503,12 +3463,6 @@
   "description": "The World Economic Forum is launching the first cohort of its Hoffmann Leaders for Planetary Futures programme, for leaders from research, business, finance, government, civil society and local communities who want to bring science and evidence into major decisions for the planet. It targets mid-career profiles; apply on the official page by 18 January 2027.",
   "niveau": "Mid-career leaders (about 10 to 15 years' experience)",
   "financement": "Selective programme, see the official page"
- },
- "drc-stage-finance-yaounde": {
-  "titre": "Finance Intern",
-  "description": "National internship in the Danish Refugee Council finance team in Yaoundé. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Student or recent graduate in finance",
-  "financement": "Internship (check the allowance on the posting)"
  },
  "banque-mondiale-economiste-principal-en-agriculture": {
   "titre": "Senior Agricultural Economist",
@@ -3689,13 +3643,6 @@
   "financement": "Paid international post",
   "pays": "Central African Republic (Bangui)"
  },
- "mundus-mapp-2027": {
-  "titre": "Erasmus Mundus MAPP: master's in public policy (2027-2029)",
-  "description": "Two-year joint master's in public policy at several European universities. To get the Erasmus Mundus scholarship, apply before 1 December 2026: you tick the scholarship option in the form, with no separate application. You need a bachelor's of at least three years and good grades (equivalent to 3.17/4).",
-  "niveau": "Master's",
-  "financement": "Fully funded (fees + €1,400/month)",
-  "pays": "Netherlands, Germany, Hungary…"
- },
  "cea-special-assistant-administration-p3-addis-abeba": {
   "titre": "Special Assistant, Administration (P-3), to the Deputy Executive Secretary, ECA, Addis Ababa",
   "organisme": "ECA (United Nations Economic Commission for Africa)",
@@ -3781,12 +3728,6 @@
   ],
   "postuler": "Send your CV and salary expectations by email to recrutement@cifip-ci.com before 10 January 2027 (vacancy reference: 11131345).",
   "conseil": "The vacancy mentions payroll and social and tax declarations: state which payroll software you use and your knowledge of Ivorian labour law (CNPS, ITS). Recruiters check these points at the interview."
- },
- "fhi360-rtt-surge-bunia": {
-  "titre": "Rapid Response Teams Coordinator (RTT/Surge)",
-  "description": "Coordinating FHI 360's rapid response teams in Bunia. The posting shows the salary range. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Experienced professional (public health, emergencies)",
-  "financement": "Paid position"
  },
  "wv-rca-manager-vih": {
   "titre": "Disease Manager – HIV",
@@ -4395,13 +4336,6 @@
   "postuler": "Send a CV, a cover letter stating expected salary and availability, and a certified copy of your licence to grh@hopitalbrauncinkasse.com, subject \"Recrutement Chauffeur\", by 30 December 2026.",
   "conseil": "The job is based in Dapaong with town and rural trips: mention the Savanes region roads you know and the type of truck you have driven. Do not forget the certified licence copy, which is often missing."
  },
- "berkeley-mcf": {
-  "titre": "Mastercard Foundation Scholars Program at UC Berkeley",
-  "description": "Full scholarship for a master's of up to two years at UC Berkeley, reserved for African students. You do not apply directly: you first apply to the master's, then the programme invites selected candidates. For the Master of Development Practice, only complete applications received before 1 December 2026 are considered for funding.",
-  "niveau": "Master's",
-  "financement": "Fully funded",
-  "pays": "United States"
- },
  "canada-jobbank-50958038": {
   "titre": "Front desk manager, Merritt",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
@@ -4455,12 +4389,6 @@
   "niveau": "Young Africans admitted to a Master's at Cambridge",
   "financement": "Full scholarship (fees, accommodation, travel)",
   "pays": "United Kingdom (Cambridge)"
- },
- "alima-action-environnementale-senegal": {
-  "titre": "Environmental Action Lead",
-  "description": "Role in charge of reducing the environmental impact of ALIMA's medical and logistics activities. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Experienced professional (5 to 9 years)",
-  "financement": "Paid position"
  },
  "irc-officier-ere-gestion-des-risques-et-impacts-environnementaux-et-so": {
   "titre": "Environmental and Social Risks and Impacts Officer",
@@ -4833,12 +4761,6 @@
   ],
   "postuler": "Apply online on the Save the Children careers portal by 4 January 2027.",
   "conseil": "Give a concrete example of children brought back to school or enrolment you tracked in a district: the job is judged on enrolment results."
- },
- "canada-jobbank-50702182": {
-  "titre": "Restaurant Cook, Drummondville (Quebec)",
-  "description": "Working language: French. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
-  "niveau": "Cooking experience",
-  "financement": "Salary: 18 $ CAD per hour"
  },
  "canada-jobbank-50803442": {
   "titre": "Logistics coordinator, Laval",
@@ -6029,13 +5951,6 @@
   "postuler": "Apply on careers.un.org (job opening 290199) before 24 December 2026, 11:59 pm New York time.",
   "conseil": "Conflict or post-conflict experience is required: for each job, state the country, the mission and the duration. Do not wait, the post closes on 24 December."
  },
- "ellison-graduate-2027": {
-  "titre": "Ellison Scholars (PhD, University of Oxford), October 2027 entry",
-  "description": "Doctoral scholarship linked to some Oxford programmes (generative biology, foundations of AI, immunity). You must also apply to Oxford. The official FAQ gives 1 December 2026.",
-  "niveau": "PhD",
-  "financement": "Fully funded",
-  "pays": "United Kingdom"
- },
  "hi-operations-officer-bruxelles-lyon": {
   "titre": "Operations Officer – Maghreb programme",
   "description": "HI is recruiting an Operations Officer for its \"Magritte\" geographic directorate to follow projects in the Maghreb (Morocco/Tunisia): strategy monitoring, dashboards, project quality control and expertise on operational partnerships. Based in Brussels or Lyon. Apply online on HI's official portal until 18 December 2026.",
@@ -6277,12 +6192,6 @@
   "niveau": "Nurse experienced in emergency care",
   "financement": "International contract",
   "pays": "DR Congo (Bunia)"
- },
- "drc-gestion-fonds-srf-ouaga": {
-  "titre": "Fund Management Unit Manager (SRF)",
-  "description": "Managing a unit of the regional fund run by the Danish Refugee Council, based in Ouagadougou. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Senior (fund management)",
-  "financement": "Paid position"
  },
  "jsi-research-training-institute-conseiller-ere-technique-en-gestion-du": {
   "titre": "Technical Advisor, LMIS and Supply Chain Management for Medicines and Vaccines",
@@ -7962,5 +7871,32 @@
   ],
   "postuler": "Send a detailed CV, certificates proving your experience and a copy of your national ID card in PDF to talentisrecrutement@hotmail.com, no later than 8 January 2027.",
   "conseil": "AI is what sets this role apart: attach a concrete example (a campaign or content calendar built with an AI tool, with results) rather than a mere mention in your CV."
+ },
+ "conseil-norvegien-pour-les-refugies-responsable-de-projet-wash": {
+  "titre": "WASH Project Manager",
+  "description": "The Norwegian Refugee Council is hiring a WASH Project Manager to lead a portfolio of water, hygiene and sanitation projects in North Kivu and South Kivu, based in Goma. The role also involves managing the local WASH team, overseeing budgets and strengthening partnerships with local actors. Applications must be submitted through NRC's official recruitment portal.",
+  "niveau": "A university degree in water engineering, civil engineering or a relevant field, and at least 5 years of experience managing WASH projects in humanitarian contexts, including team supervision and budget management. Fluent French required, English an asset.",
+  "financement": "",
+  "pays": "DR Congo (Goma)"
+ },
+ "mtn-car-fibreco-responsable-des-ventes-sales-infrastructure-fibre-opti": {
+  "titre": "Sales Manager – Wholesale Fibre Infrastructure",
+  "description": "MTN, through its subsidiary CAR FibreCo, is recruiting a Sales Manager in Bangui to grow the wholesale business of its fixed fibre infrastructure, serving both group operating companies and external clients. The role focuses on commercial strategy, client relationship management and contract delivery. To apply, use MTN's official recruitment portal through the link provided.",
+  "niveau": "Bachelor's degree (at least 4 years) in business administration, marketing or commerce; at least 5 years of sales experience in telecommunications (B2B or wholesale); working knowledge of English; availability for regional and international travel.",
+  "financement": "Not specified in the advertisement",
+  "pays": "Central African Republic (Bangui)"
+ },
+ "onu-femmes-consultant-e-charge-e-de-la-facilitation-de-la-retraite-ann": {
+  "titre": "Consultant for facilitation of the annual retreat of the UN Women office",
+  "description": "UN Women Senegal is recruiting a consultant to design and facilitate the annual staff retreat, expected to take place outside Dakar, probably in the Petite Côte area. The assignment covers preparation, five days of facilitation and the final report. Applications must be submitted online through the official job link before 7 January 2027.",
+  "niveau": "Master's degree or equivalent in international development, organisational development, social sciences, communication or coaching, and at least 7 years of experience in facilitation, team building and coaching. Fluency in French and English required.",
+  "financement": "Short-term consultancy of 9 days (remuneration not specified in the announcement)",
+  "pays": "Senegal (Dakar, Petite Côte)"
+ },
+ "canada-jobbank-50986133": {
+  "titre": "Alarm system technician, Lethbridge",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "28,00 CA$ per hour"
  }
 }
