@@ -1,6 +1,50 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "offres": [
+  {
+   "id": "talentis-consultante-marketing-communication-lome",
+   "type": "emploi",
+   "contrat": "Consultance",
+   "titre": "Consultante en marketing et communication, TALENTIS, Lomé",
+   "organisme": "TALENTIS – Recrutement & Talent",
+   "pays": "Togo (Lomé)",
+   "niveau": "Bac+3 minimum en marketing ou communication ; 3 ans d'expérience",
+   "dateLimite": "2027-01-08",
+   "international": false,
+   "lien": "https://www.emploitogo.info/une-consultante-en-marketing-et-communication-08-01-2027/",
+   "description": "Recrutement au Togo : le cabinet TALENTIS – Recrutement & Talent cherche une consultante en marketing et communication à Lomé, capable d'intégrer les outils d'intelligence artificielle dans les stratégies de communication. Bac+3 et 3 ans d'expérience demandés. Candidature par e-mail jusqu'au 8 janvier 2027. Annonce relayée par EmploiTogo.",
+   "profil": [
+    "Bac+3 minimum en marketing, communication ou domaine proche.",
+    "Au moins 3 ans d'expérience en marketing et communication.",
+    "Savoir intégrer les outils d'intelligence artificielle dans les stratégies marketing.",
+    "Organisation, initiative et autonomie ; une expérience de commercial en agence est un atout."
+   ],
+   "postuler": "Envoyez un CV détaillé, les attestations qui prouvent votre expérience et une copie de votre CNI en PDF à talentisrecrutement@hotmail.com, au plus tard le 8 janvier 2027.",
+   "conseil": "L'IA est le critère qui distingue ce poste : joignez un exemple concret (une campagne ou un calendrier de contenus préparé avec un outil d'IA, avec les résultats obtenus) plutôt qu'une simple mention dans le CV.",
+   "publie": "2027-01-01"
+  },
+  {
+   "id": "talentis-secretaire-comptable-assistante-direction-lome",
+   "type": "emploi",
+   "titre": "Secrétaire comptable et assistante de direction, TALENTIS, Lomé",
+   "organisme": "TALENTIS – Recrutement & Talent",
+   "pays": "Togo (Lomé)",
+   "niveau": "Attestation de formation ; 1 à 2 ans d'expérience",
+   "financement": "2 postes",
+   "dateLimite": "2027-01-08",
+   "international": false,
+   "lien": "https://www.emploitogo.info/talentis-recrutement-talent-recrute-08-01-2027-02-postes/",
+   "description": "Avis de recrutement à Lomé : le cabinet TALENTIS – Recrutement & Talent recrute un(e) secrétaire comptable (zone de Nukafu) et une assistante de direction (zone de Kpogan). Les candidats doivent habiter près du lieu de travail. Dossier à envoyer via WhatsApp jusqu'au 8 janvier 2027. Annonce relayée par EmploiTogo.",
+   "profil": [
+    "Secrétaire comptable : au moins 1 an d'expérience et de bonnes bases en comptabilité.",
+    "Secrétaire comptable : résider à Nukafu ou dans ses environs.",
+    "Assistante de direction : au moins 2 ans d'expérience.",
+    "Assistante de direction : résider impérativement à Kpogan ou dans ses environs."
+   ],
+   "postuler": "Préparez un CV détaillé, une copie de votre attestation de formation et une copie de votre carte nationale d'identité (CNI) en PDF, puis contactez le cabinet sur WhatsApp au +228 72 86 00 09 ou 91 13 36 25, au plus tard le 8 janvier 2027.",
+   "conseil": "La condition d'habiter près du lieu de travail est stricte : indiquez votre quartier en haut du CV. Pour le poste comptable, citez les logiciels et opérations que vous maîtrisez (saisie, rapprochements, déclarations).",
+   "publie": "2027-01-01"
+  },
   {
    "id": "dppa-political-affairs-officer-sanctions-p3-new-york",
    "type": "emploi",
