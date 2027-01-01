@@ -2,6 +2,128 @@
  "maj": "2027-01-01",
  "offres": [
   {
+   "id": "bureau-prevention-genocide-associate-political-affairs-p2-new-york",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Associate Political Affairs Officer (P-2), prévention du génocide, New York",
+   "organisme": "Bureau des conseillers spéciaux du Secrétaire général pour la prévention du génocide et la responsabilité de protéger (ONU)",
+   "pays": "États-Unis (New York)",
+   "niveau": "Licence en sciences politiques, relations internationales, droit… ; 2 ans d'expérience",
+   "financement": "Poste P-2 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-02-14",
+   "international": true,
+   "description": "Le Bureau des conseillers spéciaux du Secrétaire général de l'ONU pour la prévention du génocide et la responsabilité de protéger recrute à New York un Associate Political Affairs Officer P-2. Le poste analyse les risques d'atrocités de masse et prépare notes et éléments de langage. Accessible avec une Licence et 2 ans d'expérience, anglais exigé.",
+   "missions": [
+    "Recueillir et analyser l'information sur les évolutions liées à la prévention du génocide, des crimes de guerre et des crimes contre l'humanité.",
+    "Préparer des notes d'information, documents de fond et éléments de langage sur la responsabilité de protéger.",
+    "Évaluer le risque d'atrocités de masse à partir de rapports pays et régionaux.",
+    "Créer des bases de données et des visualisations (graphiques, tableaux) pour appuyer la décision.",
+    "Assurer la liaison avec les entités de l'ONU, les États membres et la société civile."
+   ],
+   "profil": [
+    "Licence en sciences politiques, relations internationales, économie internationale, droit ou administration publique.",
+    "Au moins 2 ans d'expérience dans ces domaines ou en résolution des conflits.",
+    "Au moins 1 an d'expérience avec le cadre de la responsabilité de protéger (exigé) ; une expérience en analyse de données est souhaitée.",
+    "Anglais exigé."
+   ],
+   "conseil": "L'expérience d'un an sur la responsabilité de protéger est obligatoire : décrivez précisément où vous l'avez acquise (ONG de droits humains, recherche, système d'alerte précoce). Un poste P-2 accessible avec une Licence est rare, ne le laissez pas passer.",
+   "lien": "https://careers.un.org/jobSearchDescription/290242?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290242 avant le 14 février 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2027-01-01"
+  },
+  {
+   "id": "dppa-stage-communication-semaine-consolidation-paix-new-york",
+   "type": "stage",
+   "secteur": "onu",
+   "titre": "Stage communication et design, DPPA (consolidation de la paix), New York",
+   "organisme": "Département des affaires politiques et de la consolidation de la paix de l'ONU (DPPA)",
+   "pays": "États-Unis (New York)",
+   "niveau": "Master en cours, dernière année de Licence ou diplômé depuis moins d'un an",
+   "financement": "Stage non rémunéré",
+   "dateLimite": "2027-01-15",
+   "international": true,
+   "description": "Le Bureau d'appui à la consolidation de la paix de l'ONU (DPPA) recrute à New York un stagiaire en communication pour préparer la Semaine de la consolidation de la paix de juin 2027. Le stage porte sur la création de visuels, d'infographies, de supports imprimés et d'une page web. Anglais courant exigé ; stage ouvert à toutes les nationalités.",
+   "missions": [
+    "Concevoir des présentations et des supports visuels pour la Semaine de la consolidation de la paix, selon la charte graphique de l'ONU.",
+    "Créer des visuels pour les réseaux sociaux, des infographies et des illustrations.",
+    "Aider à concevoir les supports numériques et imprimés des événements, campagnes et lettres d'information.",
+    "Développer une page web responsive pour le projet en appliquant les bonnes pratiques UI/UX."
+   ],
+   "profil": [
+    "Être inscrit en Master, en dernière année de Licence, ou diplômé depuis moins d'un an.",
+    "Maîtriser les logiciels courants ; des compétences en design graphique et web sont au cœur du stage.",
+    "Anglais courant à l'écrit et à l'oral ; une autre langue de l'ONU est un atout.",
+    "Intérêt démontré pour le travail de l'ONU et aisance dans un environnement multiculturel."
+   ],
+   "conseil": "Pour un stage de design, le portfolio compte plus que la lettre : joignez 3 ou 4 réalisations (infographie, affiche, page web) avec un lien, et montrez que vous savez respecter une charte graphique.",
+   "lien": "https://careers.un.org/jobSearchDescription/289443?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 289443 avant le 15 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement. Stage non rémunéré : les frais de voyage, de visa et de logement sont à la charge du stagiaire.",
+   "publie": "2027-01-01"
+  },
+  {
+   "id": "onug-traducteur-francais-p4-geneve",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Linguiste de langue française (P-4), ONU Genève",
+   "organisme": "Office des Nations Unies à Genève (ONUG)",
+   "pays": "Suisse (Genève)",
+   "niveau": "Licence en langues, traduction, droit, économie… ; 5 ans d'expérience et concours de traducteur de l'ONU réussi",
+   "financement": "Poste P-4 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-02-14",
+   "international": true,
+   "description": "L'Office des Nations Unies à Genève recrute un linguiste de langue française de classe P-4 pour son service de documentation. Le poste consiste à traduire, réviser et post-éditer des documents de l'ONU vers le français. Attention : il est réservé aux personnes qui ont déjà réussi le concours de recrutement de traducteurs de langue française de l'ONU (ou un test interne équivalent).",
+   "missions": [
+    "Traduire vers le français des documents couvrant tous les domaines de travail de l'ONU.",
+    "Réviser et évaluer le travail des traducteurs débutants pour les aider à progresser.",
+    "Post-éditer des traductions automatiques en garantissant exactitude et conformité aux normes de l'ONU.",
+    "Utiliser et promouvoir les outils et technologies linguistiques, et contribuer au contrôle qualité.",
+    "Mener les échanges avec les services auteurs des documents."
+   ],
+   "profil": [
+    "Licence en langues, traduction, interprétation ou dans un domaine utile (droit, économie, relations internationales…), de préférence dans une université francophone.",
+    "Avoir réussi un concours de recrutement de linguistes de l'ONU en français ou un test interne correspondant (obligatoire).",
+    "Au moins 5 ans d'expérience en traduction, révision ou domaine linguistique, avec les outils de traduction.",
+    "Au moins 2 ans d'expérience de traduction de qualité en autorévision."
+   ],
+   "conseil": "Si vous n'avez pas encore passé le concours de traducteurs de l'ONU, ne postulez pas ici : surveillez plutôt l'annonce du prochain concours de langue française sur careers.un.org, c'est la vraie porte d'entrée pour ce métier.",
+   "lien": "https://careers.un.org/jobSearchDescription/290398?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 290398 avant le 14 février 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2027-01-01"
+  },
+  {
+   "id": "monusco-public-information-officer-multimedia-p4-kinshasa",
+   "type": "emploi",
+   "secteur": "onu",
+   "contrat": "CDD",
+   "titre": "Public Information Officer multimédia (P-4), MONUSCO, Kinshasa",
+   "organisme": "Mission de l'ONU pour la stabilisation en RD Congo (MONUSCO)",
+   "pays": "RD Congo (Kinshasa)",
+   "niveau": "Master (ou Licence + 2 ans) en communication, journalisme, multimédia… ; 7 ans d'expérience",
+   "financement": "Poste P-4 de l'ONU, salaire et indemnités selon le barème international",
+   "dateLimite": "2027-01-15",
+   "international": true,
+   "description": "La MONUSCO recrute à Kinshasa un Public Information Officer P-4 chargé de diriger la production multimédia de la mission : vidéos, photos, reportages, graphiques et récits numériques. Le poste demande 7 ans d'expérience en communication ou journalisme et la maîtrise de l'anglais et du français. Offre publiée sur le portail officiel de l'ONU.",
+   "missions": [
+    "Planifier et superviser la production de contenus multimédias (vidéos, photos, documentaires, animations) au service du mandat de la mission.",
+    "Assurer la direction éditoriale et le contrôle qualité selon les normes de l'ONU.",
+    "Piloter les contenus du site web, des réseaux sociaux et de la télévision de la mission.",
+    "Coordonner la couverture des grandes activités de la mission et des déplacements des responsables.",
+    "Valider les productions sensibles dans le cadre de la délégation reçue et encadrer l'équipe multimédia."
+   ],
+   "profil": [
+    "Master en communication, journalisme, production multimédia ou médias numériques (ou Licence et 2 ans d'expérience en plus).",
+    "Au moins 7 ans d'expérience progressive en information, journalisme ou production multimédia.",
+    "Expérience exigée de la supervision d'équipes et de flux de production multimédia.",
+    "Anglais et français exigés ; une expérience en mission de paix ou en contexte humanitaire est un atout."
+   ],
+   "conseil": "Joignez à votre notice un lien vers un portfolio en ligne (reportages, vidéos, campagnes) et précisez pour chacun votre rôle : pour un poste de chef multimédia, c'est la preuve de direction éditoriale qui compte plus que la technique.",
+   "lien": "https://careers.un.org/jobSearchDescription/291283?language=fr",
+   "postuler": "Créez votre profil sur careers.un.org, remplissez votre notice personnelle (Personal History Profile) et postulez à l'offre n° 291283 avant le 15 janvier 2027. L'ONU ne demande aucun frais à aucune étape du recrutement.",
+   "publie": "2027-01-01"
+  },
+  {
    "id": "talentis-consultante-marketing-communication-lome",
    "type": "emploi",
    "contrat": "Consultance",
