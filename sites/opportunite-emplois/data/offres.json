@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "offres": [
   {
    "id": "bureau-prevention-genocide-associate-political-affairs-p2-new-york",
@@ -4291,19 +4291,6 @@
    "lien": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Senegal-Any/HIV-Data-Officer_Requisition-2026201672"
   },
   {
-   "id": "unicef-approvisionnement-kinshasa",
-   "type": "emploi",
-   "titre": "Responsable des services d'approvisionnement (P-4)",
-   "organisme": "UNICEF",
-   "pays": "RD Congo (Kinshasa)",
-   "niveau": "Cadre expérimenté (achats, P-4)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-19",
-   "description": "Direction des achats et de l'approvisionnement du bureau de l'UNICEF en RD Congo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://jobs.unicef.org/jobs/procurement-services-manager-p-4-ft-70199-kinshasa-dem-rep-of-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the"
-  },
-  {
    "id": "msf-oca-sante-mentale-ebola",
    "type": "emploi",
    "secteur": "ong",
@@ -4344,34 +4331,6 @@
    "publie": "2026-11-19",
    "description": "Appui technique aux programmes de protection de l'IRC au Tchad, basé à N'Djamena avec des visites régulières sur le terrain. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
    "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/NDjamena-Chad/Protection-Specialist_JR00006086"
-  },
-  {
-   "id": "irc-medecin-consultant-mongo",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Médecin consultant",
-   "organisme": "International Rescue Committee (IRC)",
-   "pays": "Tchad (Mongo)",
-   "niveau": "Médecin",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-19",
-   "description": "Consultations médicales et appui aux unités nutritionnelles de l'IRC dans la zone de Mongo. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Medecin-Consultant_JR00006093-1"
-  },
-  {
-   "id": "wv-supply-chain-bangui",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Coordinateur(trice) supply chain et contrats",
-   "organisme": "World Vision International",
-   "pays": "République centrafricaine (Bangui)",
-   "niveau": "Professionnel expérimenté (logistique, achats)",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-19",
-   "description": "Coordination des achats, de la chaîne d'approvisionnement et des contrats de World Vision en Centrafrique. Lisez la fiche officielle pour le profil exact et la procédure de candidature.",
-   "lien": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Bangui-Central-African-Republic/Coordinateur-Supply-Chain-et-Contrats_JR54100"
   },
   {
    "id": "enabel-projets-evenements-abidjan",
@@ -4441,20 +4400,6 @@
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50760149"
   },
   {
-   "id": "pam-rdc-charge-programme-beni-kalemie",
-   "type": "emploi",
-   "secteur": "onu",
-   "titre": "Chargé(e) de programme – Responsable de programme (2 postes)",
-   "organisme": "Programme alimentaire mondial (PAM)",
-   "pays": "RD Congo (Beni et Kalemie)",
-   "niveau": "Expérience en gestion de programmes humanitaires",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-20",
-   "description": "Le PAM recrute deux responsables de programme, l'un à Beni (Nord-Kivu), l'autre à Kalemie (Tanganyika). Candidature sur le portail officiel du PAM (offre JR128417).",
-   "lien": "https://wd3.myworkdaysite.com/fr-FR/recruiting/wfp/job_openings/details/Programme-Policy-Officer---Head-of-Programme_JR128417-1"
-  },
-  {
    "id": "unicef-rdc-consultant-financement-vert",
    "type": "emploi",
    "secteur": "onu",
@@ -4468,48 +4413,6 @@
    "description": "L'UNICEF RDC recrute un(e) consultant(e) pour mobiliser des financements climatiques et verts, en télétravail avec des missions à Kinshasa. Candidature sur le site officiel de l'UNICEF.",
    "lien": "https://jobs.unicef.org/jobs/green-financing-consultant-kinshaha-drc-6-months-remote-with-travel-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the",
    "international": true
-  },
-  {
-   "id": "ficr-rdc-assistant-finance-beni-butembo",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Assistant finance et administration (Beni/Butembo)",
-   "organisme": "Fédération internationale de la Croix-Rouge (FICR)",
-   "pays": "RD Congo (Beni/Butembo)",
-   "niveau": "Formation en comptabilité ou finance",
-   "financement": "Poste rémunéré (contrat national)",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-20",
-   "description": "La FICR renforce sa riposte à Ebola et recrute un assistant finance et administration à Beni/Butembo. Candidature sur le portail carrières officiel de la FICR.",
-   "lien": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162166"
-  },
-  {
-   "id": "ficr-rdc-assistant-finance-mongbwalu",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Assistant finance et administration (Mongbwalu)",
-   "organisme": "Fédération internationale de la Croix-Rouge (FICR)",
-   "pays": "RD Congo (Mongbwalu)",
-   "niveau": "Formation en comptabilité ou finance",
-   "financement": "Poste rémunéré (contrat national)",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-20",
-   "description": "Poste d'assistant finance et administration pour la riposte Ebola de la FICR à Mongbwalu (Ituri). Candidature sur le portail officiel de la FICR (S19333).",
-   "lien": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162164"
-  },
-  {
-   "id": "ficr-rdc-officier-finance-kisangani",
-   "type": "emploi",
-   "secteur": "ong",
-   "titre": "Officier finance et administration (Kisangani)",
-   "organisme": "Fédération internationale de la Croix-Rouge (FICR)",
-   "pays": "RD Congo (Kisangani)",
-   "niveau": "Diplôme en finance ou gestion, expérience en ONG",
-   "financement": "Poste rémunéré (contrat national)",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-20",
-   "description": "La FICR recrute un officier finance et administration à Kisangani dans le cadre de sa riposte à Ebola. Candidature sur le portail officiel de la FICR (S19336).",
-   "lien": "https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162168"
   },
   {
    "id": "drc-senegal-developpeur-power-platform",
@@ -4623,20 +4526,6 @@
    "description": "CRS recrute à Bamako un coordinateur financier pour son projet de lutte contre le paludisme financé par le Fonds mondial. Aucune date limite n'est indiquée : candidature sur le portail officiel de CRS.",
    "lien": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003027",
    "secteur": "ong"
-  },
-  {
-   "id": "oms-cameroun-assistant-achats",
-   "type": "emploi",
-   "titre": "Assistant aux achats",
-   "organisme": "Organisation mondiale de la Santé (OMS)",
-   "pays": "Cameroun (Yaoundé)",
-   "niveau": "Formation en achats, logistique ou gestion",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-22",
-   "description": "Le bureau de l'OMS au Cameroun recrute un assistant aux achats à Yaoundé. Candidature sur le portail carrières officiel de l'OMS (2604666).",
-   "lien": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604666",
-   "secteur": "onu"
   },
   {
    "id": "medair-rdc-roving-ipc-focal-point",
@@ -5137,21 +5026,6 @@
    "description": "Concern Worldwide recrute à Goma un officier chargé des achats complexes et des appels d'offres. Candidature sur le portail officiel de Concern.",
    "lien": "https://jobs.concern.net/jobs/1306?lang=en-gb&previousLocale=en-GB",
    "secteur": "ong"
-  },
-  {
-   "id": "intersos-rdc-coordinateur-logistique",
-   "type": "emploi",
-   "titre": "Coordinateur logistique et approvisionnement",
-   "organisme": "INTERSOS",
-   "pays": "RD Congo (Goma)",
-   "niveau": "Expérience de coordination logistique humanitaire",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-25",
-   "description": "INTERSOS recrute à Goma un coordinateur logistique et approvisionnement pour sa mission en RDC. Candidature sur le site officiel d'INTERSOS.",
-   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6aaa57a405a0826a36cb8a04/",
-   "secteur": "ong",
-   "international": true
   },
   {
    "id": "crs-guinee-charge-projet-chaine-approvisionnement",
@@ -5667,21 +5541,6 @@
    "publie": "2026-11-26",
    "description": "Le PNUD Côte d'Ivoire recrute un(e) spécialiste pour piloter sa composante intelligence artificielle et innovation par les données. Candidature sur le portail officiel du PNUD (38258).",
    "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38258",
-   "secteur": "onu",
-   "international": false
-  },
-  {
-   "id": "oim-guinee-medecin-sante-migrations",
-   "type": "emploi",
-   "titre": "Médecin national(e) en santé des migrations (NO-B)",
-   "organisme": "Organisation internationale pour les migrations (OIM)",
-   "pays": "Guinée (Conakry)",
-   "niveau": "Docteur en médecine, expérience en santé publique",
-   "financement": "Poste national rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-26",
-   "description": "L'OIM Guinée recrute à Conakry un(e) médecin pour son programme d'aide au retour volontaire et à la réintégration. Candidature sur le portail officiel de l'OIM (24229).",
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24229",
    "secteur": "onu",
    "international": false
   },
@@ -6349,34 +6208,6 @@
    "international": true
   },
   {
-   "id": "crs-tchad-charge-projet-protection",
-   "type": "emploi",
-   "titre": "Chargé(e) de projet senior – Protection",
-   "organisme": "Catholic Relief Services (CRS)",
-   "pays": "Tchad",
-   "niveau": "Expérience en protection humanitaire",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-27",
-   "description": "CRS Tchad recrute un(e) chargé(e) de projet senior en protection. Candidature sur le portail officiel de CRS (3003120).",
-   "lien": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003120",
-   "secteur": "ong"
-  },
-  {
-   "id": "crs-tchad-responsable-meal",
-   "type": "emploi",
-   "titre": "Responsable MEAL",
-   "organisme": "Catholic Relief Services (CRS)",
-   "pays": "Tchad",
-   "niveau": "Expérience confirmée en suivi-évaluation",
-   "financement": "Poste rémunéré",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-27",
-   "description": "CRS Tchad recrute un(e) responsable du suivi, de l'évaluation, de la redevabilité et de l'apprentissage. Candidature sur le portail officiel de CRS (3003124).",
-   "lien": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003124",
-   "secteur": "ong"
-  },
-  {
    "id": "canada-jobbank-50804537",
    "type": "emploi",
    "titre": "Soigneur/soigneuse de bétail, Saint-Urbain-de-Charlevoix",
@@ -6951,21 +6782,6 @@
    "international": false
   },
   {
-   "id": "irc-chauffeur-e",
-   "type": "emploi",
-   "titre": "Chauffeur(e)",
-   "organisme": "IRC (International Rescue Committee)",
-   "pays": "RD Congo (Kalémie)",
-   "niveau": "Brevet de formation en conduite automobile minimum, permis de plus de trois ans, deux ans d'expérience comme chauffeur professionnel, bon niveau de français",
-   "financement": "Poste salarié à temps plein selon les conditions IRC (rémunération non précisée dans l'annonce)",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-11-28",
-   "description": "L'IRC, ONG internationale d'aide aux populations touchées par les conflits et les catastrophes, recrute un(e) chauffeur(e) pour son département Opérations et Supply Chain à Kalémie, dans la province du Tanganyika. Le poste consiste à conduire les véhicules pour les déplacements et missions officielles, assurer l'entretien quotidien et la traçabilité des véhicules. La candidature se fait en ligne sur le portail de recrutement officiel de l'IRC avant le 2 décembre 2026 à minuit.",
-   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Kalemie-Democratic-Republic-of-the-Congo/CHAUFFEUR-E-_JR00006096-1",
-   "secteur": "ong",
-   "international": false
-  },
-  {
    "id": "canada-jobbank-50787783",
    "type": "emploi",
    "titre": "Technologue en ultrasonographie médicale, East York",
@@ -7503,20 +7319,6 @@
    "lien": "https://careers.jsi.org/JSIInternet/Careers/jobdescription.cfm?id=160585&intern=0",
    "secteur": "ong",
    "international": false
-  },
-  {
-   "id": "programme-alimentaire-mondial-assistant-e-aux-operations-informatiques",
-   "type": "emploi",
-   "titre": "Assistant(e) aux opérations informatiques",
-   "organisme": "Programme alimentaire mondial (PAM)",
-   "pays": "RD Congo (Kalémie)",
-   "niveau": "Études secondaires achevées (certificat post-secondaire souhaité) et 5 ans d'expérience; maîtrise du français requise",
-   "financement": "Non précisé dans l'annonce",
-   "dateLimite": "2026-12-02",
-   "publie": "2026-12-01",
-   "description": "Le Programme alimentaire mondial recrute un(e) assistant(e) aux opérations informatiques à Kalémie, en RD Congo. Le poste consiste à assurer la maintenance des systèmes et du matériel, la gestion des données et la formation de base des utilisateurs. La candidature se fait en ligne sur le portail de recrutement officiel du PAM avant le 2 décembre 2026 à 23 h 59 (heure de Kinshasa), sans frais.",
-   "lien": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kalemie-Congo-The-Dem-RepOf/IT-Operations-Assistant_JR128920",
-   "secteur": "onu"
   },
   {
    "id": "care-nederland-consultance-pour-l-evaluation-finale-du-projet-tuma",
@@ -11863,7 +11665,7 @@
    "pays": "Canada (Saint-Laurent, QC)",
    "niveau": "Voir les exigences sur l'annonce officielle",
    "financement": "20,80 $ CA de l'heure",
-   "dateLimite": "2026-12-31",
+   "dateLimite": "2027-01-13",
    "publie": "2026-12-21",
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
@@ -12549,7 +12351,7 @@
    "pays": "Canada (London, ON)",
    "niveau": "Voir les exigences sur l'annonce officielle",
    "financement": "5 500 $ CA MONTH par mois / 30 à 35 heure",
-   "dateLimite": "2027-01-04",
+   "dateLimite": "2027-01-14",
    "publie": "2026-12-23",
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
@@ -13559,6 +13361,50 @@
    "international": true,
    "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50986133",
+   "contrat": "Temps plein"
+  },
+  {
+   "id": "search-for-common-ground-associe-e-media-et-communication",
+   "type": "emploi",
+   "titre": "Associé(e) Média et Communication",
+   "organisme": "Search for Common Ground",
+   "pays": "Centrafrique (Sibut, Mbaïki)",
+   "niveau": "Diplôme universitaire Bac+3 minimum en journalisme, communication ou médias, avec 3 à 5 ans d'expérience professionnelle",
+   "financement": "CDD de 12 mois renouvelable",
+   "dateLimite": "2027-01-03",
+   "publie": "2027-01-02",
+   "description": "Search for Common Ground recrute un(e) Associé(e) Média et Communication pour un projet de renforcement de la société civile et de la gouvernance inclusive en RCA, basé à Sibut ou Mbaïki avec des déplacements réguliers. Le poste consiste à produire des contenus radio et audiovisuels impartiaux, animer un réseau de radios partenaires et gérer la communication digitale du projet. Les candidatures se font via le portail officiel de recrutement de Search, à la date limite indiquée.",
+   "lien": "https://sfrgorg.rec.pro.ukg.net/SEA1506SFCG/JobBoard/4cbb4f6e-0c88-42f6-86d6-6570baa7090b/OpportunityDetail?opportunityId=3509b429-cfb2-4217-b5c6-a95abf02d9bb",
+   "secteur": "ong",
+   "international": false
+  },
+  {
+   "id": "save-the-children-international-responsable-du-centre-de-resultats-et-",
+   "type": "emploi",
+   "titre": "Responsable du Centre de résultats et de ressources (remplacement congé maternité)",
+   "organisme": "Save the Children International",
+   "pays": "Kenya",
+   "niveau": "Expertise reconnue en recherche, suivi-évaluation et apprentissage, avec d'excellentes compétences en communication en anglais",
+   "financement": "CDD de 10 mois (remplacement congé maternité), hybride ou télétravail",
+   "dateLimite": "2027-01-03",
+   "publie": "2027-01-02",
+   "description": "Save the Children International recrute un responsable pour son Centre de résultats et de ressources, rattaché au département Parrainage, pour un remplacement de congé maternité. Le poste, basé au Kenya dans tout bureau agréé de l'organisation avec possibilité de télétravail, vise à démontrer l'impact du programme de parrainage sur les inégalités et à piloter recherche, évaluation et apprentissage. Les candidatures se font exclusivement via le portail officiel de recrutement de Save the Children.",
+   "lien": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18465",
+   "secteur": "ong"
+  },
+  {
+   "id": "canada-jobbank-50531372",
+   "type": "emploi",
+   "titre": "Adjoint administratif/adjointe administrative, Fredericton",
+   "organisme": "Grooming Tails Pet Salon",
+   "pays": "Canada (Fredericton, NB)",
+   "niveau": "Voir les exigences sur l'annonce officielle",
+   "financement": "18,00 $ CA de l'heure",
+   "dateLimite": "2027-01-14",
+   "publie": "2027-01-02",
+   "international": true,
+   "description": "Poste en anglais. Offre publiée par l'employeur sur le Guichet-Emplois du gouvernement du Canada, qui accepte aussi les candidats sans permis de travail canadien. L'employeur a demandé une étude d'impact (EIMT) pour embaucher un travailleur étranger ; le permis de travail reste à obtenir après l'embauche.",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50531372",
    "contrat": "Temps plein"
   }
  ]

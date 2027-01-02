@@ -264,13 +264,6 @@
   "financement": "",
   "pays": "Cameroon (Yaoundé)"
  },
- "programme-alimentaire-mondial-assistant-e-aux-operations-informatiques": {
-  "titre": "IT Operations Assistant",
-  "description": "The World Food Programme is recruiting an IT Operations Assistant in Kalemie, DR Congo. The role covers system and equipment maintenance, data management and basic user training. Applications must be submitted online through the official WFP recruitment portal by 2 December 2026 at 23:59 (Kinshasa time), at no cost.",
-  "niveau": "Completed secondary education (post-secondary certificate in the field an asset); 5 years of experience; fluent French required",
-  "financement": "Not specified in the advertisement",
-  "pays": "DR Congo (Kalemie)"
- },
  "ocdi-caritas-togo-charge-animation-logistique": {
   "titre": "Community outreach and logistics officer",
   "description": "OCDI/Caritas Togo, an organisation of the Togo Bishops' Conference, is hiring a community outreach and logistics officer to run its awareness activities and support project logistics. Ad relayed by JobRelais; send your application as a single file by e-mail to the address in the ad before 21 December at 16:00.",
@@ -527,13 +520,6 @@
   "titre": "HR Managers (recruitment, careers, training) – Lomé",
   "niveau": "Bachelor's to Master's in human resources, 5 to 10 years' experience",
   "description": "Recruitment firm AfricSearch Togo is hiring a recruitment manager, a career management manager and a training manager for a port-handling company in Lomé. All three roles require a bachelor's to master's degree in HR (or training engineering) and 5 to 10 years' experience. Email your full application to the firm before 18 December 2026, stating the position. Listing relayed by JobRelais."
- },
- "pam-rdc-charge-programme-beni-kalemie": {
-  "titre": "Programme Policy Officer – Head of Programme (2 posts)",
-  "description": "WFP is hiring two heads of programme, one in Beni (North Kivu) and one in Kalemie (Tanganyika). Apply on the official WFP portal (job JR128417).",
-  "niveau": "Experience managing humanitarian programmes",
-  "financement": "Paid position",
-  "pays": "DR Congo (Beni and Kalemie)"
  },
  "monusco-charge-droits-humains-no-c-kinshasa": {
   "titre": "Human Rights Officer (NO-C)",
@@ -865,12 +851,6 @@
   "niveau": "Experience in humanitarian security and team management",
   "financement": "12-month renewable contract",
   "pays": "Central African Republic"
- },
- "irc-medecin-consultant-mongo": {
-  "titre": "Consultant Doctor",
-  "description": "Medical consultations and support to IRC's nutrition units in the Mongo area. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Doctor",
-  "financement": "Paid position"
  },
  "fondation-paul-gerin-lajoie-consultance-evaluation-fieres-mali": {
   "titre": "Consultancy: final evaluation of the FIERES project (Mali)",
@@ -1356,13 +1336,6 @@
   "description": "National post managing projects and events for the CALAO programme and Enabel's office in Côte d'Ivoire. Read the official posting for the exact profile and how to apply.",
   "niveau": "Professional (national contract)",
   "financement": "Paid position"
- },
- "ficr-rdc-officier-finance-kisangani": {
-  "titre": "Finance and Administration Officer (Kisangani)",
-  "description": "IFRC is hiring a finance and administration officer in Kisangani as part of its Ebola response. Apply on the official IFRC portal (S19336).",
-  "niveau": "Degree in finance or management, NGO experience",
-  "financement": "Paid position (national contract)",
-  "pays": "DR Congo (Kisangani)"
  },
  "fhi360-rdc-directeur-financier-adjoint": {
   "titre": "Associate Director, Finance",
@@ -1899,13 +1872,6 @@
   "postuler": "Apply online on Plan International's careers site (offer link) by 5 January 2027. The post is 100% based in Aswan.",
   "conseil": "The post is recruited locally in Aswan: state that you can work there and cite a training or employment programme you organised, with the number of participants and their placement rate."
  },
- "ficr-rdc-assistant-finance-beni-butembo": {
-  "titre": "Finance and Administration Assistant (Beni/Butembo)",
-  "description": "IFRC is scaling up its Ebola response and hiring a finance and administration assistant in Beni/Butembo. Apply on the official IFRC careers portal.",
-  "niveau": "Background in accounting or finance",
-  "financement": "Paid position (national contract)",
-  "pays": "DR Congo (Beni/Butembo)"
- },
  "yas-togo-responsable-regional-head-of-region": {
   "titre": "Regional Head (Head of Region)",
   "description": "Yas Togo, a subsidiary of Axian Group, is hiring a Head of Region to drive distribution strategy and sales channels at regional level. The permanent role also covers product availability, sales planning and cost optimisation. Applications are submitted through the official Axian Group recruitment portal.",
@@ -2110,13 +2076,6 @@
   "niveau": "Experience managing development programmes",
   "financement": "Paid position (full time)",
   "pays": "Togo"
- },
- "ficr-rdc-assistant-finance-mongbwalu": {
-  "titre": "Finance and Administration Assistant (Mongbwalu)",
-  "description": "Finance and administration assistant post for IFRC's Ebola response in Mongbwalu (Ituri). Apply on the official IFRC portal (S19333).",
-  "niveau": "Background in accounting or finance",
-  "financement": "Paid position (national contract)",
-  "pays": "DR Congo (Mongbwalu)"
  },
  "ficr-rca-officier-finance-bangui": {
   "titre": "Finance Officer",
@@ -2375,13 +2334,6 @@
   "postuler": "On Job Bank posting 50938012, click \"How to apply\" to get the employer's contact, then send your CV (and a short cover letter) by 6 January 2027. The employer also accepts candidates without a Canadian work permit. Never pay to apply.",
   "conseil": "Describe a specific breakdown you diagnosed and fixed (machine, cause, downtime avoided): it is the best proof of experience for this trade."
  },
- "oim-guinee-medecin-sante-migrations": {
-  "titre": "National Migration Health Physician (NO-B)",
-  "description": "IOM Guinea is hiring a physician in Conakry for its assisted voluntary return and reintegration programme. Apply on the official IOM portal (24229).",
-  "niveau": "Medical doctor with public health experience",
-  "financement": "Paid national position",
-  "pays": "Guinea (Conakry)"
- },
  "onu-habitat-stage-appui-programmes-le-caire": {
   "titre": "Programme support internship, UN-Habitat, Cairo",
   "organisme": "UN-Habitat (United Nations Human Settlements Programme) – Regional Office for Arab States",
@@ -2625,12 +2577,6 @@
   "niveau": "Bachelor's degree or equivalent in public health, nutrition, child development or a relevant field; at least 2 years of experience in health programmes, field experience and knowledge of emergency contexts; French required.",
   "financement": "11-month temporary appointment (TA); salary not specified in the announcement",
   "pays": "Togo (Lomé)"
- },
- "wv-supply-chain-bangui": {
-  "titre": "Supply Chain and Contracts Coordinator",
-  "description": "Coordinating procurement, supply chain and contracts for World Vision in the Central African Republic. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Experienced professional (logistics, procurement)",
-  "financement": "Paid position"
  },
  "astrazeneca-young-health-bourses-afs-youth-assembly-2027": {
   "titre": "AstraZeneca Young Health Scholarships for the AFS Youth Assembly 2027",
@@ -3020,13 +2966,6 @@
   "financement": "IRC contract (salary not specified in the advertisement)",
   "pays": "DR Congo (Bunia)"
  },
- "crs-tchad-responsable-meal": {
-  "titre": "MEAL Manager",
-  "description": "CRS Chad is hiring a monitoring, evaluation, accountability and learning manager. Apply on CRS's official portal (3003124).",
-  "niveau": "Solid monitoring and evaluation experience",
-  "financement": "Paid position",
-  "pays": "Chad"
- },
  "alima-senegal-charge-recrutement": {
   "titre": "Recruitment, Career Paths and Pool Management Officer (bilingual)",
   "description": "ALIMA is hiring a bilingual recruitment officer at its Dakar operational headquarters, starting January 2027. No deadline is given: apply on ALIMA's official portal.",
@@ -3302,13 +3241,6 @@
   "niveau": "Senior executive",
   "financement": "Paid position"
  },
- "irc-chauffeur-e": {
-  "titre": "Driver",
-  "description": "The IRC, an international NGO helping people affected by conflict and disaster, is recruiting a driver for its Operations and Supply Chain department in Kalemie, Tanganyika province. The role involves driving vehicles for city trips and official missions, and carrying out daily and weekly vehicle checks and maintenance. Applications must be submitted online through the IRC's official recruitment portal by midnight on 2 December 2026.",
-  "niveau": "Vocational certificate in driving minimum, driving licence held for over three years, two years' experience as a professional driver, good French",
-  "financement": "Full-time employment under IRC terms (salary not specified in the advertisement)",
-  "pays": "DR Congo (Kalemie)"
- },
  "canada-jobbank-50771182": {
   "titre": "Administrative assistant, Brampton",
   "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
@@ -3401,12 +3333,6 @@
   ],
   "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 289993 by 30 December 2026.",
   "conseil": "Apply quickly, the deadline is short. Highlight a census or large survey (DHS, MICS) whose data you analysed and a dashboard you published."
- },
- "unicef-approvisionnement-kinshasa": {
-  "titre": "Procurement Services Manager (P-4)",
-  "description": "Leading procurement and supply for the UNICEF office in DR Congo. Read the official posting for the exact profile and how to apply.",
-  "niveau": "Senior (procurement, P-4)",
-  "financement": "Paid position"
  },
  "intersos-coordinateur-protection-bamako": {
   "titre": "Protection Coordinator, INTERSOS Mali",
@@ -3865,13 +3791,6 @@
   "niveau": "Master's degree in human resources management or related field, at least 8 years of HR experience including 3 years in an international organization, mastery of French and English required",
   "financement": "12-month fixed-term appointment, P-4 level subject to classification",
   "pays": "DR Congo (Bunia)"
- },
- "intersos-rdc-coordinateur-logistique": {
-  "titre": "Logistics and Supply Coordinator",
-  "description": "INTERSOS is hiring a logistics and supply coordinator in Goma for its DRC mission. Apply on INTERSOS's official site.",
-  "niveau": "Experience coordinating humanitarian logistics",
-  "financement": "Paid position",
-  "pays": "DR Congo (Goma)"
  },
  "save-the-children-medecin-sante-nutrition-bunia": {
   "titre": "Health and Nutrition Senior Officer / Medical Doctor",
@@ -5757,13 +5676,6 @@
   "financement": "12-month fixed-term contract, renewable, grade G7",
   "pays": "Senegal (Dakar)"
  },
- "oms-cameroun-assistant-achats": {
-  "titre": "Procurement Assistant",
-  "description": "The WHO office in Cameroon is hiring a procurement assistant in Yaoundé. Apply on the official WHO careers portal (2604666).",
-  "niveau": "Background in procurement, logistics or management",
-  "financement": "Paid position",
-  "pays": "Cameroon (Yaoundé)"
- },
  "oms-administrateur-trice-national-e-en-medicaments-essentiels": {
   "titre": "National Officer, Essential Medicines",
   "description": "The WHO Country Office in Cameroon is recruiting a National Officer to support the Ministry of Public Health in developing and monitoring national pharmaceutical policies and improving access to quality essential medicines. The 12-month full-time post is based in Yaoundé. Applications must be submitted online through the official WHO recruitment portal by 13 December 2026.",
@@ -6298,13 +6210,6 @@
   "niveau": "Master's degree in political science, social sciences, public administration, international studies, economics or a related field (or a bachelor's degree plus 2 additional years of relevant experience), at least 5 years of experience in humanitarian affairs, fluency in English and French (UN level III)",
   "financement": "Fixed-term limited appointment (FTA), one year, renewable depending on mandate and funding",
   "pays": "Senegal (Dakar)"
- },
- "crs-tchad-charge-projet-protection": {
-  "titre": "Senior Project Officer – Protection",
-  "description": "CRS Chad is hiring a senior protection project officer. Apply on CRS's official portal (3003120).",
-  "niveau": "Experience in humanitarian protection",
-  "financement": "Paid position",
-  "pays": "Chad"
  },
  "onu-habitat-wastewater-technical-coordinator-tunisie": {
   "titre": "Consultant: wastewater technical coordinator, UN-Habitat Tunisia",
@@ -7989,5 +7894,25 @@
   ],
   "conseil": "Add a link to an online portfolio (reports, videos, campaigns) to your profile and state your role in each: for a multimedia lead, proof of editorial leadership matters more than technique.",
   "postuler": "Create your profile on careers.un.org, complete your Personal History Profile and apply to job opening 291283 by 15 January 2027. The UN charges no fee at any stage of recruitment."
+ },
+ "search-for-common-ground-associe-e-media-et-communication": {
+  "titre": "Media and Communications Associate",
+  "description": "Search for Common Ground is recruiting a Media and Communications Associate for a civil society and inclusive governance project in the Central African Republic, based in Sibut or Mbaïki with regular travel. The role involves producing impartial radio and audiovisual content, coordinating a network of partner radio stations, and managing the project's digital communications. Applications are submitted through Search's official recruitment portal before the stated deadline.",
+  "niveau": "Bachelor's degree (Bac+3) minimum in journalism, communications, media or a related field, with 3 to 5 years of professional experience",
+  "financement": "12-month fixed-term contract, renewable",
+  "pays": "Central African Republic (Sibut, Mbaïki)"
+ },
+ "save-the-children-international-responsable-du-centre-de-resultats-et-": {
+  "titre": "Head of the Results and Resources Centre (maternity leave cover)",
+  "description": "Save the Children International is recruiting a Head of the Results and Resources Centre, part of its Sponsorship department, to cover a maternity leave. Based in Kenya at any approved Save the Children office, with hybrid or remote working, the role aims to demonstrate the impact of the sponsorship programme on inequality and to lead research, evaluation and learning. Applications must be submitted through Save the Children's official recruitment portal.",
+  "niveau": "Recognised expertise in research, monitoring and evaluation, and learning, with excellent communication skills in English",
+  "financement": "10-month fixed-term contract (maternity leave cover), hybrid or remote working",
+  "pays": "Kenya"
+ },
+ "canada-jobbank-50531372": {
+  "titre": "Administrative assistant, Fredericton",
+  "description": "English-language position. Posted by the employer on the Government of Canada Job Bank, which also accepts applicants without a Canadian work permit. The employer has applied for a Labour Market Impact Assessment (LMIA) to hire a foreign worker; the work permit must be obtained after hiring.",
+  "niveau": "See the requirements in the official posting",
+  "financement": "18,00 CA$ per hour"
  }
 }

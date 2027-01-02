@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "taux_date": "2026-12-31",
  "registre_date": "2026-12-31",
  "taux": {
@@ -41,80 +41,13 @@
   "KWD": 0.32496
  },
  "sources": {
-  "reed": 17,
+  "reed": 16,
   "himalayas": 1,
-  "jobicy": 1,
+  "jobicy": 0,
   "adzuna": 0,
   "arbeitnow": 0
  },
  "offres": [
-  {
-   "id": "jobicy-174084",
-   "source": "jobicy",
-   "titre": "Outbound Account Development Representative - BeNeLux",
-   "entreprise": "Samsara",
-   "lieu": "Netherlands",
-   "pays": "Pays-Bas",
-   "region": "europe",
-   "teletravail": true,
-   "contrat": "Full-Time",
-   "salaire": null,
-   "postuler": "https://jobicy.com/jobs/174084-outbound-account-development-representative-benelux-2",
-   "page_source": "https://jobicy.com/jobs/174084-outbound-account-development-representative-benelux-2",
-   "publie": "2027-01-01",
-   "expire": null,
-   "vu_le": "2027-01-01"
-  },
-  {
-   "id": "reed-57709451",
-   "source": "reed",
-   "titre": "GRC Analyst (Information Security / FinTech)",
-   "entreprise": "Rise Technical Recruitment Limited",
-   "lieu": "London",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 40000.0,
-    "max": 65000.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 2620000,
-    "fcfa_mois_max": 4270000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/grc-analyst-information-security-fintech/57709451",
-   "page_source": "https://www.reed.co.uk/jobs/grc-analyst-information-security-fintech/57709451",
-   "publie": "2026-12-23",
-   "expire": "2027-02-03",
-   "vu_le": "2027-01-01",
-   "sponsor_agree": false
-  },
-  {
-   "id": "reed-57709479",
-   "source": "reed",
-   "titre": "Head of Product (AI / B2B SaaS)",
-   "entreprise": "Rise Technical Recruitment Limited",
-   "lieu": "London",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 90000.0,
-    "max": 130000.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 5910000,
-    "fcfa_mois_max": 8530000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/head-of-product-ai-b2b-saas/57709479",
-   "page_source": "https://www.reed.co.uk/jobs/head-of-product-ai-b2b-saas/57709479",
-   "publie": "2026-12-23",
-   "expire": "2027-02-03",
-   "vu_le": "2027-01-01",
-   "sponsor_agree": false
-  },
   {
    "id": "reed-57701954",
    "source": "reed",
@@ -130,7 +63,7 @@
    "page_source": "https://www.reed.co.uk/jobs/teacher-of-modern-foreign-languages/57701954",
    "publie": "2026-12-21",
    "expire": "2027-02-01",
-   "vu_le": "2027-01-01",
+   "vu_le": "2027-01-02",
    "sponsor_agree": true
   },
   {
@@ -148,7 +81,7 @@
    "page_source": "https://www.reed.co.uk/jobs/teacher-of-mathematics/57701961",
    "publie": "2026-12-21",
    "expire": "2027-02-01",
-   "vu_le": "2027-01-01",
+   "vu_le": "2027-01-02",
    "sponsor_agree": true
   },
   {
@@ -173,7 +106,7 @@
    "page_source": "https://www.reed.co.uk/jobs/estates-officer/57692868",
    "publie": "2026-12-17",
    "expire": "2027-01-28",
-   "vu_le": "2027-01-01",
+   "vu_le": "2027-01-02",
    "sponsor_agree": true
   },
   {
@@ -191,7 +124,7 @@
    "page_source": "https://www.reed.co.uk/jobs/senior-electronics-engineer/57691568",
    "publie": "2026-12-16",
    "expire": "2027-01-27",
-   "vu_le": "2027-01-01",
+   "vu_le": "2027-01-02",
    "sponsor_agree": false
   },
   {
@@ -209,32 +142,7 @@
    "page_source": "https://www.reed.co.uk/jobs/business-sales-executive/57677472",
    "publie": "2026-12-11",
    "expire": "2027-01-22",
-   "vu_le": "2027-01-01",
-   "sponsor_agree": false
-  },
-  {
-   "id": "reed-57670545",
-   "source": "reed",
-   "titre": "Pharmacist",
-   "entreprise": "Gatley View Ltd t/a Gatley Village Pharmacy",
-   "lieu": "SK84NG",
-   "pays": "Royaume-Uni",
-   "region": "uk",
-   "teletravail": false,
-   "contrat": "",
-   "salaire": {
-    "min": 45000.0,
-    "max": 50000.0,
-    "devise": "GBP",
-    "periode": "annual",
-    "fcfa_mois_min": 2950000,
-    "fcfa_mois_max": 3280000
-   },
-   "postuler": "https://www.reed.co.uk/jobs/pharmacist/57670545",
-   "page_source": "https://www.reed.co.uk/jobs/pharmacist/57670545",
-   "publie": "2026-12-10",
-   "expire": "2027-01-21",
-   "vu_le": "2027-01-01",
+   "vu_le": "2027-01-02",
    "sponsor_agree": false
   },
   {
@@ -259,7 +167,32 @@
    "page_source": "https://www.reed.co.uk/jobs/health-services-manager/57670551",
    "publie": "2026-12-10",
    "expire": "2027-01-21",
-   "vu_le": "2027-01-01",
+   "vu_le": "2027-01-02",
+   "sponsor_agree": false
+  },
+  {
+   "id": "reed-57670545",
+   "source": "reed",
+   "titre": "Pharmacist",
+   "entreprise": "Gatley View Ltd t/a Gatley Village Pharmacy",
+   "lieu": "SK84NG",
+   "pays": "Royaume-Uni",
+   "region": "uk",
+   "teletravail": false,
+   "contrat": "",
+   "salaire": {
+    "min": 45000.0,
+    "max": 50000.0,
+    "devise": "GBP",
+    "periode": "annual",
+    "fcfa_mois_min": 2950000,
+    "fcfa_mois_max": 3280000
+   },
+   "postuler": "https://www.reed.co.uk/jobs/pharmacist/57670545",
+   "page_source": "https://www.reed.co.uk/jobs/pharmacist/57670545",
+   "publie": "2026-12-10",
+   "expire": "2027-01-21",
+   "vu_le": "2027-01-02",
    "sponsor_agree": false
   },
   {
@@ -277,7 +210,32 @@
    "page_source": "https://himalayas.app/companies/cultural-vistas/jobs/program-assistant",
    "publie": "2026-12-07",
    "expire": "2027-02-05",
-   "vu_le": "2027-01-01"
+   "vu_le": "2027-01-02"
+  },
+  {
+   "id": "reed-57652093",
+   "source": "reed",
+   "titre": "Head of Production - Paper Manufacturing",
+   "entreprise": "Yolk Recruitment Ltd",
+   "lieu": "GL15SF",
+   "pays": "Royaume-Uni",
+   "region": "uk",
+   "teletravail": false,
+   "contrat": "",
+   "salaire": {
+    "min": 120000.0,
+    "max": 120000.0,
+    "devise": "GBP",
+    "periode": "annual",
+    "fcfa_mois_min": 7870000,
+    "fcfa_mois_max": 7870000
+   },
+   "postuler": "https://www.reed.co.uk/jobs/head-of-production-paper-manufacturing/57652093",
+   "page_source": "https://www.reed.co.uk/jobs/head-of-production-paper-manufacturing/57652093",
+   "publie": "2026-12-04",
+   "expire": "2027-01-15",
+   "vu_le": "2027-01-02",
+   "sponsor_agree": false
   }
  ]
 }
