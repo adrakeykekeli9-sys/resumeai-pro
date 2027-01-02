@@ -176,8 +176,7 @@ h1 em{background:linear-gradient(90deg,#F2B734,#FFE29A,#F2B734);background-size:
 .promo .doc.cv{animation:oe-float 7s ease-in-out infinite}.promo .doc.lm{animation:oe-float 7s ease-in-out -3.5s infinite}.promo .rank{animation:oe-float 6s ease-in-out -1.5s infinite}
 @keyframes oe-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
 .dest-grid .flag{transition:transform .3s}.dest-grid a:hover .flag{transform:scale(1.15) rotate(-6deg)}
-@supports (animation-timeline:view()){.list .card,.panel,.dest-grid a,.prog,.cv-box,.promo,article.page h2{animation:oe-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 20%}
-@keyframes oe-reveal{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}}
+/* Pas d'apparition au défilement : Google affiche la page sans défiler et voyait le contenu transparent (chute des impressions le 25/12/2026) */
 }
 `;
 

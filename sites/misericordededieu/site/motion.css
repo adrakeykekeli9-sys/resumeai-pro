@@ -74,21 +74,5 @@
   /* Versets : le filet doré se dessine à l'apparition */
   blockquote.verse { position: relative; }
 
-  /* Apparition au défilement, sans JavaScript (navigateurs récents) */
-  @supports (animation-timeline: view()) {
-    .channel-card, .topic-pill, .founder, .cta-box, .cta-final, blockquote.verse, .prayer,
-    .archive li, article.entry h2, .section-title, .section-tag, .section-desc, ul.horaire li, .psalm p {
-      animation: mdd-reveal linear both;
-      animation-timeline: view();
-      animation-range: entry 0% cover 22%;
-    }
-    @keyframes mdd-reveal {
-      from { opacity: 0; translate: 0 26px; scale: .985; }
-      to { opacity: 1; translate: 0 0; scale: 1; }
-    }
-    .divider {
-      animation: mdd-draw linear both; animation-timeline: view(); animation-range: entry 0% cover 30%;
-    }
-    @keyframes mdd-draw { from { scale: 0 1; } to { scale: 1 1; } }
-  }
+  /* Pas d'apparition au défilement : Google affiche la page sans défiler et verrait le contenu transparent */
 }
